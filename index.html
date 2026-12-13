@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Newtonia | University physics">Newtonia | Física universitaria</title>
+   <meta name="description" content="Material de estudio de física universitaria para ingeniería y física: lecciones, simuladores y autoevaluaciones.">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css">
+   <link rel="stylesheet" href="css/responsive.css">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="css/frsm2.css">
+   <link rel="stylesheet" href="css/newtonia.css">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica.html" data-en="Mechanics">Mecánica</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <main class="nw-main">
+<section class="nw-hero">
+         <div class="container">
+            <div class="nw-hero-text">
+               <h1 data-en="Study university physics, topic by topic">Estudia física universitaria, tema por tema</h1>
+               <p class="hero-focus" data-en="Lessons with worked examples, simulators you can manipulate and questions to check what you understood.">Lecciones con ejemplos resueltos, simuladores que puedes manipular y preguntas para comprobar lo que entendiste.</p>
+            </div>
+            <div class="nw-spectrum">
+               <div class="nw-ver" role="group" aria-label="Versión" data-en-aria-label="Version">
+                  <button type="button" data-set-ver="ing" data-en="Engineering">Ingeniería</button>
+                  <button type="button" data-set-ver="fis" data-en="Physics">Física</button>
+               </div>
+               <svg id="prisma" aria-hidden="true"></svg>
+               <nav aria-label="Áreas de la física" data-en-aria-label="Areas of physics">
+                  <ul data-for="ing">
+                     <li><a href="cursos.html#i1"><span data-en="Measurement and tools">Medición y herramientas</span><small data-en="Module 1">Módulo 1</small></a></li>
+                     <li><a href="cursos.html#i2"><span data-en="Mechanics">Mecánica</span><small data-en="Modules 2 to 4. First lesson available">Módulos 2 a 4. Primera lección disponible</small></a></li>
+                     <li><a href="cursos.html#i5"><span data-en="Fluids">Fluidos</span><small data-en="Module 5">Módulo 5</small></a></li>
+                     <li><a href="cursos.html#i6"><span data-en="Heat and thermodynamics">Calor y termodinámica</span><small data-en="Module 6">Módulo 6</small></a></li>
+                     <li><a href="cursos.html#i7"><span data-en="Waves and sound">Ondas y sonido</span><small data-en="Module 7">Módulo 7</small></a></li>
+                     <li><a href="cursos.html#i8"><span data-en="Electricity and magnetism">Electricidad y magnetismo</span><small data-en="Modules 8 and 9">Módulos 8 y 9</small></a></li>
+                     <li><a href="cursos.html#i10"><span data-en="Optics and modern physics">Óptica y física moderna</span><small data-en="Module 10">Módulo 10</small></a></li>
+                  </ul>
+                  <ul data-for="fis">
+                     <li><a href="cursos.html#f1"><span data-en="Foundations and methods">Fundamentos y métodos</span><small data-en="Modules 1 and 2">Módulos 1 y 2</small></a></li>
+                     <li><a href="cursos.html#f3"><span data-en="Mechanics">Mecánica</span><small data-en="Modules 3 to 5. First lesson available">Módulos 3 a 5. Primera lección disponible</small></a></li>
+                     <li><a href="cursos.html#f7"><span data-en="Electromagnetism and optics">Electromagnetismo y óptica</span><small data-en="Modules 7 to 9">Módulos 7 a 9</small></a></li>
+                     <li><a href="cursos.html#f6"><span data-en="Relativity, modern physics">Relatividad y física moderna</span><small data-en="Modules 6 and 10">Módulos 6 y 10</small></a></li>
+                     <li><a href="cursos.html#f11"><span data-en="Quantum mechanics">Mecánica cuántica</span><small data-en="Modules 11 and 12">Módulos 11 y 12</small></a></li>
+                     <li><a href="cursos.html#f13"><span data-en="Thermal and statistical">Termodinámica y estadística</span><small data-en="Modules 13 and 14">Módulos 13 y 14</small></a></li>
+                     <li><a href="cursos.html#f15"><span data-en="Matter, advanced topics">Materia y temas avanzados</span><small data-en="Modules 15 to 17">Módulos 15 a 17</small></a></li>
+                  </ul>
+               </nav>
+            </div>
+         </div>
+      </section>
+      <section class="nw-section nw-alt" id="versiones">
+         <div class="container">
+            <h2 class="frsm-title" data-en="What will &lt;span>you study?&lt;/span>">¿Qué vas <span>a estudiar?</span></h2>
+            <div class="nw-entries">
+               <div class="nw-entry lab-panel">
+                  <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-wrench" aria-hidden="true"></i></span><h3 data-en="Engineering">Ingeniería</h3></div>
+                  <p data-en="To calculate and apply.">Para calcular y aplicar.</p>
+                  <ul class="nw-plain"><li data-en="10 modules and 53 lessons, in the order of &lt;i>College Physics&lt;/i>">10 módulos y 53 lecciones, en el orden de <i>College Physics</i></li><li data-en="Uses vectors and single-variable calculus">Usa vectores y cálculo de una variable</li><li data-en="Each lesson ends with a design case">Cada lección cierra con un caso de diseño</li></ul>
+                  <a class="pub-btn" href="cursos.html" data-set-ver="ing" data-en="I study engineering">Estudio ingeniería</a>
+               </div>
+               <div class="nw-entry lab-panel">
+                  <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-superscript" aria-hidden="true"></i></span><h3 data-en="Physics">Física</h3></div>
+                  <p data-en="To derive each law and understand how far it holds.">Para deducir y entender hasta dónde vale cada ley.</p>
+                  <ul class="nw-plain"><li data-en="17 modules and 126 lessons, up to quantum mechanics and solid state">17 módulos y 126 lecciones, hasta mecánica cuántica y estado sólido</li><li data-en="Uses vector calculus, differential equations and linear algebra">Usa cálculo vectorial, ecuaciones diferenciales y álgebra lineal</li><li data-en="Each lesson ends with a full derivation">Cada lección cierra con una deducción completa</li></ul>
+                  <a class="pub-btn" href="cursos.html" data-set-ver="fis" data-en="I study physics">Estudio física</a>
+               </div>
+               <div class="nw-entry lab-panel">
+                  <div class="nw-area-top"><span class="frsm-icon"><i class="fa fa-flask" aria-hidden="true"></i></span><h3 data-en="Labs">Laboratorios</h3></div>
+                  <p data-en="To reach the lab with the theory reviewed.">Para llegar al laboratorio con la teoría repasada.</p>
+                  <ul class="nw-plain"><li data-en="33 Physics I and II experiments">33 experimentos de Física I y II</li><li data-en="Follows the RUM manuals: FISI 3173 and FISI 3174">Sigue los manuales del RUM: FISI 3173 y FISI 3174</li><li data-en="Each experiment links to its theory">Cada experimento enlaza con su teoría</li></ul>
+                  <a class="pub-btn" href="laboratorios.html" data-en="See the labs">Ver los laboratorios</a>
+               </div>
+            </div>
+         </div>
+      </section>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="mecanica.html" data-en="Mechanics">Mecánica</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js"></script>
+   <script src="js/frsm.js"></script>
+   <script src="js/newtonia.js"></script>
+</body>
+</html>
