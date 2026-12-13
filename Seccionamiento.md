@@ -336,7 +336,7 @@ Según el catálogo subgraduado 2025-2026. La correspondencia con los módulos e
 | F16 | FISI 4871 |
 | F17 | Sin equivalente claro |
 
-## El prisma de la portada (versión 1.2)
+## El prisma de la portada (desde la versión 1.2)
 
 Cada color agrupa módulos, y los siete cubren la versión completa. El enlace lleva al primer módulo del grupo.
 
@@ -363,7 +363,7 @@ Cada color agrupa módulos, y los siete cubren la versión completa. El enlace l
 
 ## Cómo se vería en el sitio
 
-- **Inicio:** el prisma se queda. Debajo, dos entradas: «Estudio ingeniería» y «Estudio física».
+- **Inicio:** animaciones de Newton, el prisma con los temas y, debajo, las entradas: «Estudio ingeniería» y «Estudio física».
 - **Cursos:** un selector Ingeniería / Física cambia los módulos y recuerda la elección.
 - **Lecciones compartidas:** una lección común tiene una sola página, con un bloque final distinto por versión (caso de diseño o deducción). Así no se mantiene por duplicado.
 

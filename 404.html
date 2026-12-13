@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Page not found | Newtonia">Página no encontrada | Newtonia</title>
+   <meta name="robots" content="noindex">
+   <meta name="description" content="Esta página no existe en Newtonia. Vuelve al inicio, a los cursos o a los laboratorios.">
+   <!-- The server shows this page at whatever address failed (e.g. /a/b/c), so relative links
+        are resolved from the site's root. On GitHub Pages the root is /repository/. -->
+   <script>(function(){if(location.protocol==='file:')return;var b='/',p=location.pathname.split('/')[1];if(/\.github\.io$/.test(location.hostname)&&p&&p.indexOf('.')<0)b='/'+p+'/';var e=document.createElement('base');e.href=b;document.head.appendChild(e)})();</script>
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css">
+   <link rel="stylesheet" href="css/responsive.css">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="css/frsm2.css">
+   <link rel="stylesheet" href="css/newtonia.css">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica.html" data-en="Mechanics">Mecánica</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <main class="nw-main">
+      <section class="nw-hero nw-404">
+         <div class="container">
+            <div class="nw-hero-text">
+               <p class="nw-404-code">404</p>
+               <h1 data-en="This page does not exist">Esta página no existe</h1>
+               <p class="hero-focus" data-en="The address may be misspelled or the page may have moved.">Puede que la dirección esté mal escrita o que la página haya cambiado de lugar.</p>
+               <a class="hero-btn" href="index.html" data-en="Go to the home page">Ir al inicio</a>
+               <p class="nw-404-links"><a href="cursos.html" data-en="Find a lesson in Courses">Buscar una lección en Cursos</a> <a href="laboratorios.html" data-en="See the labs">Ver los laboratorios</a></p>
+            </div>
+            <div class="nw-show nw-404-cat" aria-hidden="true"><div class="nw-px" style="--w:136;--h:84;--f:16;background-image:url(animaciones-newton/newton-gato-sprites.png)"></div></div>
+         </div>
+      </section>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="mecanica.html" data-en="Mechanics">Mecánica</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js"></script>
+   <script src="js/frsm.js"></script>
+   <script src="js/newtonia.js"></script>
+   <script>/* <base> would send the skip link to the home page */document.querySelectorAll('a[href^="#"]').forEach(function(a){a.href=location.pathname+location.search+a.getAttribute("href")});</script>
+</body>
+</html>

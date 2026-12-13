@@ -6,8 +6,9 @@ Archivo interno. No publicar junto con el sitio: contiene rutas de tu disco.
 1. QUÉ ES
 
 Newtonia es un sitio de estudio de física universitaria, en español con
-opción de inglés. Parte de la plantilla FRSM 2.1 (base y colores) y tiene
-como imagen de portada un prisma que reparte la luz en siete temas.
+opción de inglés. Parte de la plantilla FRSM 2.1 (base y colores). La portada
+abre con animaciones de Newton en pixel art y sigue con un prisma que reparte
+la luz en siete temas.
 
 Tiene tres entradas:
   - Ingeniería: 10 módulos y 53 lecciones, en el orden de College Physics 2e.
@@ -39,18 +40,24 @@ El detalle, tema por tema, está en CHECKLIST.md.
 3. DÓNDE ESTÁ CADA COSA
 
 Versión de trabajo:
+  D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia 1.3
+Versiones anteriores, se conservan sin cambios:
   D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia 1.2
-Versión anterior, se conserva sin cambios:
   D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia
 
-Archivos de la versión 1.2:
-  index.html                  portada con el prisma y las tres entradas
+Archivos de la versión 1.3:
+  index.html                  portada: animaciones, prisma y las tres entradas
   cursos.html                 módulos, lecciones, buscador y códigos del RUM
   laboratorios.html           experimentos de Física I y II
+  404.html                    página de error con la animación del gato; sus
+                              enlaces salen de la raíz del sitio
   mecanica.html               lista de lecciones de mecánica
   mecanica-segunda-ley.html   lección modelo
   css\newtonia.css            estilos propios, encima de los de FRSM
-  js\newtonia.js              progreso, selector de versión, buscador y prisma
+  js\newtonia.js              progreso, selector de versión, buscador,
+                              animaciones de la portada y prisma
+  animaciones-newton\         15 animaciones: GIF, hojas PNG y código (fuente\).
+                              La portada usa las hojas PNG.
   js\i18n.js                  cambio de idioma
   js\sim-plano.js             simulador del plano inclinado
   Seccionamiento.md           temario completo con los capítulos de cada libro
@@ -82,7 +89,10 @@ Ideas para el sitio (documento privado):
     pie de página. La lección sigue enlazada desde las demás páginas.
   - En la versión 1.2 el prisma tiene siete temas propios para cada versión,
     con un selector Ingeniería / Física.
-  - Los cambios nuevos se hacen en la versión 1.2.
+  - En la versión 1.3 las animaciones de Newton ocupan el lugar del prisma en
+    la portada y van cambiando solas; el prisma con sus enlaces pasa a la
+    sección siguiente, "Elige tu tema".
+  - Los cambios nuevos se hacen en la versión 1.3.
   - Cada tema se llena en este orden: documento de teoría, práctica en PDF
     y respuestas.
 
@@ -159,6 +169,7 @@ Carpetas para FISI 3151, junto a las actuales:
   - Escribir problemas y figuras propios, sin copiarlos de los libros.
   - Antes de publicar, sacar la carpeta Libros de la versión anterior y no
     subir los archivos internos (CONTEXTO, CHECKLIST y Seccionamiento).
+    De animaciones-newton solo hacen falta los PNG.
   - No se ha revisado cómo se imprimen las lecciones web.
 
 
