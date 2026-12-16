@@ -98,6 +98,8 @@ Ideas para el sitio (documento privado):
     Cursos, que tiene un índice fijo. El menú solo lleva a las secciones: los
     módulos y las lecciones se alcanzan desde Cursos. El amarillo no se usa como
     texto sobre blanco, porque no se lee.
+  - Al compartir un enlace aparece images/og-newtonia.png (1200 x 630). Si cambia
+    la dirección del sitio, hay que cambiarla en las etiquetas og: de cada página.
   - Los cambios nuevos se hacen en la versión 1.4.
   - Sitio publicado: https://ckimper.github.io/newtonia/
     Al cambiar un CSS o JS, subir también el número "?v=1.4" de los enlaces
