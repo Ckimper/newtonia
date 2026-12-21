@@ -4,7 +4,7 @@
    Bluffolk for the name and the page titles. The seven spectrum colours
    mean one thing: the group of modules, in the home prism and in Courses.
    Every page opens with a dark band and Newton in pixel art.
-   Version 1.4.
+   Version 2.1.
    ===================================================================== */
 :root { --gold: #8a6a00; }                 /* FRSM yellow, dark enough for small text on white */
 
@@ -320,6 +320,42 @@ html[data-ver="ing"] [data-for="fis"], html[data-ver="fis"] [data-for="ing"] { d
    .nw-path .ready > div { padding: 12px 16px 18px; }
    .nw-table th, .nw-table td { padding: 11px 12px; }
 }
+
+/* ---------- lab guides ---------- */
+.nw-files { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.nw-head .nw-files .pub-btn { background: var(--frsm-yellow); border-color: var(--frsm-yellow); color: var(--frsm-dark) !important; }
+.nw-head .nw-files .pub-btn.ghost { background: transparent; border-color: #fff; color: #fff !important; }
+.nw-head .nw-files .pub-btn:hover { background: #fff; border-color: #fff; color: var(--frsm-dark) !important; }
+.nw-first { margin-bottom: 52px; padding: 26px 30px; background: #fff9e3; border-radius: 12px; }
+.nw-first h2 { font-size: 23px; margin: 0 0 8px; }
+.nw-first p { max-width: 760px; margin: 0; }
+.nw-main .nw-go { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 14px; }
+.nw-idea { margin: 6px 0 22px; padding: 16px 20px; border-left: 6px solid var(--frsm-yellow); background: #fff9e3; border-radius: 0 10px 10px 0; }
+.nw-idea p { margin: 0; }
+.nw-lesson .nw-body p { overflow-wrap: anywhere; }
+.nw-fig { margin: 8px 0 26px; max-width: 560px; }
+.nw-fig svg { display: block; width: 100%; height: auto; font: 15px 'Poppins', sans-serif; fill: var(--frsm-ink); }
+.nw-fig img { display: block; width: 100%; height: auto; border: 1px solid var(--frsm-line); border-radius: 8px; }
+.nw-fig .p-grid { stroke: #e3e7e6; stroke-width: 1; fill: none; }
+.nw-fig .p-axis { stroke: var(--frsm-dark); stroke-width: 2; fill: none; }
+.nw-fig .p-l { font-weight: 600; }
+.nw-fig figcaption { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 8px; font-size: 14.5px; }
+.nw-fig figcaption i { display: inline-block; width: 22px; height: 4px; margin-right: 8px; vertical-align: middle; }
+.nw-fig figcaption i.dot { width: 10px; height: 10px; border-radius: 50%; }
+.nw-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 28px; align-items: start; }
+.nw-data { grid-template-columns: max-content minmax(0, 1fr); }
+@media (max-width: 767px) {
+   .nw-two, .nw-data { grid-template-columns: minmax(0, 1fr); }
+   .nw-first { padding: 20px 18px; margin-bottom: 40px; }
+}
+@media print { .nw-fig, .nw-idea { break-inside: avoid; } .nw-idea, .nw-first { background: none; } }
+/* the template styles .text; KaTeX uses that class for words inside equations */
+.katex .text { all: unset; }
+.nw-body .nw-tablewrap { margin-bottom: 20px; }
+.nw-dib svg { margin: 6px 0 14px; }
+
+/* contains KaTeX’s hidden accessible text, so wide tables scroll inside their box */
+.nw-body .nw-tablewrap { position: relative; }
 
 /* ---------- footer: one compact band ---------- */
 .site-footer { padding: 40px 0 22px; }
