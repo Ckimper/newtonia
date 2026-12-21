@@ -13,7 +13,7 @@ Cada tema tiene tres espacios por llenar, en este orden:
 | Grupo | Temas | Teoría | Práctica | Respuestas |
 |---|---|---|---|---|
 | A. FISI 3151 | 34 | 2 | 19 | 19 |
-| B. Newtonia, Ingeniería | 53 | 0 | 0 | 0 |
+| B. Newtonia, Ingeniería | 53 | 53 | 53 | 53 |
 | C. Newtonia, Física | 126 | 0 | 0 | 0 |
 | D. Laboratorios (guía y respuestas) | 33 | 33 | — | 33 |
 
@@ -107,104 +107,104 @@ CP es *College Physics 2e* (OpenStax).
 
 | Lección | Título | Teoría | Práctica | Respuestas | Temas FISI 3151 | Fuente |
 |---|---|---|---|---|---|---|
-| I1.1 | Unidades, conversiones y análisis dimensional | ☐ | ☐ | ☐ | 1, 2 | CP 1.2 |
-| I1.2 | Precisión, incertidumbre y estimación | ☐ | ☐ | ☐ | 2 | CP 1.3, 1.4 |
-| I1.3 | Vectores y componentes | ☐ | ☐ | ☐ | 3, 4 | CP 3.2, 3.3 |
-| I1.4 | Derivadas e integrales para física | ☐ | ☐ | ☐ |  |  |
+| I1.1 | Unidades, conversiones y análisis dimensional | ☑ | ☑ | ☑ | 1, 2 | CP 1.2 |
+| I1.2 | Precisión, incertidumbre y estimación | ☑ | ☑ | ☑ | 2 | CP 1.3, 1.4 |
+| I1.3 | Vectores y componentes | ☑ | ☑ | ☑ | 3, 4 | CP 3.2, 3.3 |
+| I1.4 | Derivadas e integrales para física | ☑ | ☑ | ☑ |  |  |
 
 ### 2. Movimiento y fuerzas (FISI 3171)
 
 | Lección | Título | Teoría | Práctica | Respuestas | Temas FISI 3151 | Fuente |
 |---|---|---|---|---|---|---|
-| I2.1 | Cinemática en una dimensión | ☐ | ☐ | ☐ | 5, 6, 7, 8 | CP 2 |
-| I2.2 | Proyectiles y velocidad relativa | ☐ | ☐ | ☐ | 9, 10 | CP 3.4, 3.5 |
-| I2.3 | Leyes de Newton y diagramas de cuerpo libre | ☐ | ☐ | ☐ | 11, 12 | CP 4.1–4.6 |
-| I2.4 | Segunda ley de Newton en el plano inclinado **(lección web escrita)** | ☐ | ☐ | ☐ | 12, 14, 15 | CP 4.3, 4.5, 5.1 |
-| I2.5 | Cuerpos conectados, cables y poleas | ☐ | ☐ | ☐ | 13, 15 | CP 4.7 |
-| I2.6 | Arrastre y velocidad terminal | ☐ | ☐ | ☐ |  | CP 5.2 |
-| I2.7 | Movimiento circular, curvas y peraltes | ☐ | ☐ | ☐ | 28 | CP 6.1–6.3 |
-| I2.8 | Gravitación y satélites | ☐ | ☐ | ☐ | 33 | CP 6.5, 6.6 |
+| I2.1 | Cinemática en una dimensión | ☑ | ☑ | ☑ | 5, 6, 7, 8 | CP 2 |
+| I2.2 | Proyectiles y velocidad relativa | ☑ | ☑ | ☑ | 9, 10 | CP 3.4, 3.5 |
+| I2.3 | Leyes de Newton y diagramas de cuerpo libre | ☑ | ☑ | ☑ | 11, 12 | CP 4.1–4.6 |
+| I2.4 | Segunda ley de Newton en el plano inclinado **(lección web escrita)** | ☑ | ☑ | ☑ | 12, 14, 15 | CP 4.3, 4.5, 5.1 |
+| I2.5 | Cuerpos conectados, cables y poleas | ☑ | ☑ | ☑ | 13, 15 | CP 4.7 |
+| I2.6 | Arrastre y velocidad terminal | ☑ | ☑ | ☑ |  | CP 5.2 |
+| I2.7 | Movimiento circular, curvas y peraltes | ☑ | ☑ | ☑ | 28 | CP 6.1–6.3 |
+| I2.8 | Gravitación y satélites | ☑ | ☑ | ☑ | 33 | CP 6.5, 6.6 |
 
 ### 3. Energía y momento lineal (FISI 3171)
 
 | Lección | Título | Teoría | Práctica | Respuestas | Temas FISI 3151 | Fuente |
 |---|---|---|---|---|---|---|
-| I3.1 | Trabajo y energía cinética | ☐ | ☐ | ☐ | 16 | CP 7.1, 7.2 |
-| I3.2 | Energía potencial y conservación | ☐ | ☐ | ☐ | 17, 18 | CP 7.3–7.6 |
-| I3.3 | Potencia y eficiencia | ☐ | ☐ | ☐ | 19 | CP 7.7, 7.9 |
-| I3.4 | Impulso y choques | ☐ | ☐ | ☐ | 20, 21, 22, 23 | CP 8.1–8.6 |
-| I3.5 | Propulsión de cohetes | ☐ | ☐ | ☐ |  | CP 8.7 |
+| I3.1 | Trabajo y energía cinética | ☑ | ☑ | ☑ | 16 | CP 7.1, 7.2 |
+| I3.2 | Energía potencial y conservación | ☑ | ☑ | ☑ | 17, 18 | CP 7.3–7.6 |
+| I3.3 | Potencia y eficiencia | ☑ | ☑ | ☑ | 19 | CP 7.7, 7.9 |
+| I3.4 | Impulso y choques | ☑ | ☑ | ☑ | 20, 21, 22, 23 | CP 8.1–8.6 |
+| I3.5 | Propulsión de cohetes | ☑ | ☑ | ☑ |  | CP 8.7 |
 
 ### 4. Estática, rotación y materiales (FISI 3171)
 
 | Lección | Título | Teoría | Práctica | Respuestas | Temas FISI 3151 | Fuente |
 |---|---|---|---|---|---|---|
-| I4.1 | Equilibrio y torque | ☐ | ☐ | ☐ | 25 | CP 9.1–9.4 |
-| I4.2 | Máquinas simples | ☐ | ☐ | ☐ |  | CP 9.5 |
-| I4.3 | Esfuerzo, deformación y módulos elásticos | ☐ | ☐ | ☐ | 34 | CP 5.3 |
-| I4.4 | Dinámica de rotación y momento de inercia | ☐ | ☐ | ☐ | 24, 25, 26, 27 | CP 10.1–10.4 |
-| I4.5 | Momento angular y giróscopos | ☐ | ☐ | ☐ | 27 | CP 10.5–10.7 |
+| I4.1 | Equilibrio y torque | ☑ | ☑ | ☑ | 25 | CP 9.1–9.4 |
+| I4.2 | Máquinas simples | ☑ | ☑ | ☑ |  | CP 9.5 |
+| I4.3 | Esfuerzo, deformación y módulos elásticos | ☑ | ☑ | ☑ | 34 | CP 5.3 |
+| I4.4 | Dinámica de rotación y momento de inercia | ☑ | ☑ | ☑ | 24, 25, 26, 27 | CP 10.1–10.4 |
+| I4.5 | Momento angular y giróscopos | ☑ | ☑ | ☑ | 27 | CP 10.5–10.7 |
 
 ### 5. Fluidos (FISI 3171)
 
 | Lección | Título | Teoría | Práctica | Respuestas | Temas FISI 3151 | Fuente |
 |---|---|---|---|---|---|---|
-| I5.1 | Presión y manómetros | ☐ | ☐ | ☐ | 29 | CP 11.1–11.6 |
-| I5.2 | Flotación y tensión superficial | ☐ | ☐ | ☐ | 30, 32 | CP 11.7, 11.8 |
-| I5.3 | Caudal y ecuación de Bernoulli | ☐ | ☐ | ☐ | 31 | CP 12.1–12.3 |
-| I5.4 | Viscosidad, Poiseuille y turbulencia | ☐ | ☐ | ☐ | 32 | CP 12.4–12.6 |
+| I5.1 | Presión y manómetros | ☑ | ☑ | ☑ | 29 | CP 11.1–11.6 |
+| I5.2 | Flotación y tensión superficial | ☑ | ☑ | ☑ | 30, 32 | CP 11.7, 11.8 |
+| I5.3 | Caudal y ecuación de Bernoulli | ☑ | ☑ | ☑ | 31 | CP 12.1–12.3 |
+| I5.4 | Viscosidad, Poiseuille y turbulencia | ☑ | ☑ | ☑ | 32 | CP 12.4–12.6 |
 
 ### 6. Calor y termodinámica (FISI 3171)
 
 | Lección | Título | Teoría | Práctica | Respuestas | Temas FISI 3151 | Fuente |
 |---|---|---|---|---|---|---|
-| I6.1 | Temperatura y dilatación térmica | ☐ | ☐ | ☐ |  | CP 13.1, 13.2 |
-| I6.2 | Gas ideal, cambios de fase y humedad | ☐ | ☐ | ☐ |  | CP 13.3–13.6 |
-| I6.3 | Calorimetría y calor latente | ☐ | ☐ | ☐ |  | CP 14.1–14.3 |
-| I6.4 | Conducción, convección y radiación | ☐ | ☐ | ☐ |  | CP 14.4–14.7 |
-| I6.5 | Primera ley y procesos | ☐ | ☐ | ☐ |  | CP 15.1, 15.2 |
-| I6.6 | Motores, refrigeradores y ciclo de Carnot | ☐ | ☐ | ☐ |  | CP 15.3–15.5 |
-| I6.7 | Entropía | ☐ | ☐ | ☐ |  | CP 15.6, 15.7 |
+| I6.1 | Temperatura y dilatación térmica | ☑ | ☑ | ☑ |  | CP 13.1, 13.2 |
+| I6.2 | Gas ideal, cambios de fase y humedad | ☑ | ☑ | ☑ |  | CP 13.3–13.6 |
+| I6.3 | Calorimetría y calor latente | ☑ | ☑ | ☑ |  | CP 14.1–14.3 |
+| I6.4 | Conducción, convección y radiación | ☑ | ☑ | ☑ |  | CP 14.4–14.7 |
+| I6.5 | Primera ley y procesos | ☑ | ☑ | ☑ |  | CP 15.1, 15.2 |
+| I6.6 | Motores, refrigeradores y ciclo de Carnot | ☑ | ☑ | ☑ |  | CP 15.3–15.5 |
+| I6.7 | Entropía | ☑ | ☑ | ☑ |  | CP 15.6, 15.7 |
 
 ### 7. Vibraciones, ondas y sonido (FISI 3171)
 
 | Lección | Título | Teoría | Práctica | Respuestas | Temas FISI 3151 | Fuente |
 |---|---|---|---|---|---|---|
-| I7.1 | Movimiento armónico y péndulo | ☐ | ☐ | ☐ | 34 | CP 16.1–16.6 |
-| I7.2 | Amortiguamiento y resonancia | ☐ | ☐ | ☐ |  | CP 16.7, 16.8 |
-| I7.3 | Ondas y superposición | ☐ | ☐ | ☐ |  | CP 16.9–16.11 |
-| I7.4 | Sonido, decibeles y efecto Doppler | ☐ | ☐ | ☐ |  | CP 17.1–17.5 |
-| I7.5 | Ultrasonido | ☐ | ☐ | ☐ |  | CP 17.7 |
+| I7.1 | Movimiento armónico y péndulo | ☑ | ☑ | ☑ | 34 | CP 16.1–16.6 |
+| I7.2 | Amortiguamiento y resonancia | ☑ | ☑ | ☑ |  | CP 16.7, 16.8 |
+| I7.3 | Ondas y superposición | ☑ | ☑ | ☑ |  | CP 16.9–16.11 |
+| I7.4 | Sonido, decibeles y efecto Doppler | ☑ | ☑ | ☑ |  | CP 17.1–17.5 |
+| I7.5 | Ultrasonido | ☑ | ☑ | ☑ |  | CP 17.7 |
 
 ### 8. Electricidad y circuitos (FISI 3172)
 
 | Lección | Título | Teoría | Práctica | Respuestas | Temas FISI 3151 | Fuente |
 |---|---|---|---|---|---|---|
-| I8.1 | Carga, campo eléctrico y ley de Gauss | ☐ | ☐ | ☐ |  | CP 18; Serway 15.8 |
-| I8.2 | Potencial y capacitores | ☐ | ☐ | ☐ |  | CP 19 |
-| I8.3 | Resistencia, potencia y seguridad eléctrica | ☐ | ☐ | ☐ |  | CP 20.1–20.6 |
-| I8.4 | Circuitos de corriente directa y leyes de Kirchhoff | ☐ | ☐ | ☐ |  | CP 21.1–21.5 |
-| I8.5 | Circuitos RC | ☐ | ☐ | ☐ |  | CP 21.6 |
+| I8.1 | Carga, campo eléctrico y ley de Gauss | ☑ | ☑ | ☑ |  | CP 18; Serway 15.8 |
+| I8.2 | Potencial y capacitores | ☑ | ☑ | ☑ |  | CP 19 |
+| I8.3 | Resistencia, potencia y seguridad eléctrica | ☑ | ☑ | ☑ |  | CP 20.1–20.6 |
+| I8.4 | Circuitos de corriente directa y leyes de Kirchhoff | ☑ | ☑ | ☑ |  | CP 21.1–21.5 |
+| I8.5 | Circuitos RC | ☑ | ☑ | ☑ |  | CP 21.6 |
 
 ### 9. Magnetismo, inducción y corriente alterna (FISI 3172)
 
 | Lección | Título | Teoría | Práctica | Respuestas | Temas FISI 3151 | Fuente |
 |---|---|---|---|---|---|---|
-| I9.1 | Fuerza magnética, motores y efecto Hall | ☐ | ☐ | ☐ |  | CP 22.1–22.8 |
-| I9.2 | Campos de corrientes y ley de Ampère | ☐ | ☐ | ☐ |  | CP 22.9–22.11 |
-| I9.3 | Inducción, generadores y transformadores | ☐ | ☐ | ☐ |  | CP 23.1–23.8 |
-| I9.4 | Circuitos RL y RLC | ☐ | ☐ | ☐ |  | CP 23.9–23.12 |
-| I9.5 | Ondas electromagnéticas | ☐ | ☐ | ☐ |  | CP 24 |
+| I9.1 | Fuerza magnética, motores y efecto Hall | ☑ | ☑ | ☑ |  | CP 22.1–22.8 |
+| I9.2 | Campos de corrientes y ley de Ampère | ☑ | ☑ | ☑ |  | CP 22.9–22.11 |
+| I9.3 | Inducción, generadores y transformadores | ☑ | ☑ | ☑ |  | CP 23.1–23.8 |
+| I9.4 | Circuitos RL y RLC | ☑ | ☑ | ☑ |  | CP 23.9–23.12 |
+| I9.5 | Ondas electromagnéticas | ☑ | ☑ | ☑ |  | CP 24 |
 
 ### 10. Óptica y física moderna aplicada (FISI 3172)
 
 | Lección | Título | Teoría | Práctica | Respuestas | Temas FISI 3151 | Fuente |
 |---|---|---|---|---|---|---|
-| I10.1 | Reflexión, refracción y fibra óptica | ☐ | ☐ | ☐ |  | CP 25.1–25.5 |
-| I10.2 | Lentes, espejos e instrumentos | ☐ | ☐ | ☐ |  | CP 25.6, 25.7, 26 |
-| I10.3 | Interferencia, difracción y resolución | ☐ | ☐ | ☐ |  | CP 27 |
-| I10.4 | Relatividad y cuantización en la tecnología | ☐ | ☐ | ☐ |  | CP 28, 29 |
-| I10.5 | Átomos, láseres, núcleo y energía nuclear | ☐ | ☐ | ☐ |  | CP 30, 31, 32.5, 32.6 |
+| I10.1 | Reflexión, refracción y fibra óptica | ☑ | ☑ | ☑ |  | CP 25.1–25.5 |
+| I10.2 | Lentes, espejos e instrumentos | ☑ | ☑ | ☑ |  | CP 25.6, 25.7, 26 |
+| I10.3 | Interferencia, difracción y resolución | ☑ | ☑ | ☑ |  | CP 27 |
+| I10.4 | Relatividad y cuantización en la tecnología | ☑ | ☑ | ☑ |  | CP 28, 29 |
+| I10.5 | Átomos, láseres, núcleo y energía nuclear | ☑ | ☑ | ☑ |  | CP 30, 31, 32.5, 32.6 |
 
 ## C. Newtonia, versión Física
 

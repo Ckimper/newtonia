@@ -91,6 +91,18 @@ Guías de laboratorio (fuentes y PDF, fuera del sitio):
   Ejemplos y preguntas propios, sin resolver el pre ni el post-laboratorio.
 Repasos:
   D:\ClaudeLand\02-Academico\Repasos-UPR6\FISI3151_Repasos
+  FISI3171_Repasos (I1.1-I7.5) y FISI3172_Repasos (I8.1-I10.5): las 53
+  lecciones de Ingeniería, 4 PDF cada una (Teoria, Basicos, Practica,
+  Respuestas). Se publican en repasos\ (212 PDF) con nombres como
+  Teoria_I2-1.pdf. Todo sale de FISI3171_Repasos\generador (también las
+  de 3172; el campo curso:'3172' elige la carpeta):
+    node gen.js I9.3        genera y compila una lección y copia sus PDF
+    node marca.js I9.3      la marca en CHECKLIST.md
+    node enlaza_cursos.js   pone los 4 enlaces de cada lección en
+                            cursos.html y los estilos .nw-pdf en newtonia.css
+  OJO: después de correr build.js de los laboratorios hay que correr otra
+  vez enlaza_cursos.js (es idempotente), porque build.js rehace cursos.html
+  y newtonia.css desde la 1.4.
 Libros:
   D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia\Libros
   D:\Order\01_Estudios\Libros
@@ -128,6 +140,7 @@ Ideas para el sitio (documento privado):
     La guía del instructor NO va en el sitio: contiene el laboratorio resuelto.
   - Los cambios nuevos se hacen en la versión 2.1.
   - Sitio publicado: https://ckimper.github.io/newtonia/
+  - Versión 2.1 publicada el 21 dic 2026 (revisado: los 160 archivos del sitio coinciden con esta carpeta).
     Al cambiar un CSS o JS, subir también el número "?v=2.1" de los enlaces
     en todas las páginas HTML, para que el navegador no use la copia vieja.
   - Cada tema se llena en este orden: documento de teoría, práctica en PDF
