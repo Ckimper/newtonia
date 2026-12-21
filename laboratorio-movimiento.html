@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="One-dimensional motion | Newtonia">Movimiento en una dimensión | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 2 de FISI 3173: gráficas de posición y velocidad con el sensor de movimiento.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Movimiento en una dimensión | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 2 de FISI 3173: gráficas de posición y velocidad con el sensor de movimiento.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-movimiento.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#conceptos" data-en="Concepts">Conceptos</a>
+         <a href="#sensor" data-en="The sensor">El sensor</a>
+         <a href="#graficas" data-en="Graphs">Gráficas</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 2">FISI 3173, experimento 2</span></p>
+         <h1 class="frsm-title" data-en="One-dimensional &lt;span>motion&lt;/span>">Movimiento en <span>una dimensión</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to go from words to position and velocity graphs, and from graphs to a real motion in front of the sensor.">Guía de preparación. Aprendes a pasar de palabras a gráficas de posición y velocidad, y de las gráficas a un movimiento real frente al sensor.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-2-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-2-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px edge" style="--w:96;--h:72;--f:4;background-image:url(animaciones-newton/newton-paseo-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="The same motion can be told with words, with a graph or with an equation. In this experiment you &lt;b>predict&lt;/b> the graphs of a motion described in words, you &lt;b>walk&lt;/b> in front of a sensor to test them and then you &lt;b>describe&lt;/b> which motion produces a given graph.">Un mismo movimiento se puede contar con palabras, con una gráfica o con una ecuación. En este experimento <b>predices</b> las gráficas de un movimiento descrito en palabras, <b>caminas</b> frente a un sensor para comprobarlas y luego <b>describes</b> qué movimiento produce una gráfica dada.</p>
+<p data-en="Before you arrive, review the line \(y=mx+b\) and the meaning of the slope (&lt;a href=&quot;laboratorio-medicion.html#ecuacion&quot;>guide to experiment 1&lt;/a>), and the kinematic equations with constant acceleration.">Antes de llegar, repasa la recta \(y=mx+b\) y el significado de la pendiente (<a href="laboratorio-medicion.html#ecuacion">guía del experimento 1</a>), y las ecuaciones de cinemática con aceleración constante.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="A person stands still 2 m from the sensor. What does the graph of position against time look like?">Una persona se queda quieta a 2 m del sensor. ¿Cómo es la gráfica de su posición contra el tiempo?</legend>
+<button type="button" class="nw-opt" data-en="A single point">Un solo punto</button>
+<button type="button" class="nw-opt" data-en="A horizontal line at 2 m">Una línea horizontal a la altura de 2 m</button>
+<button type="button" class="nw-opt" data-en="A line that goes up">Una línea que sube</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#ejemplo&quot;>worked example&lt;/a>.">Guarda tu predicción y compárala con el <a href="#ejemplo">ejemplo resuelto</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="conceptos">
+<h2 data-en="Position, displacement and velocity">Posición, desplazamiento y velocidad</h2>
+<p data-en="To say where an object is we need an origin and a positive direction. Here the sensor sets them: it is at \(x=0\), and \(x\) increases as you move away from it.">Para decir dónde está un objeto hace falta un origen y un sentido positivo. Aquí los fija el sensor: él está en \(x=0\), y \(x\) aumenta al alejarse de él.</p>
+<p data-en="The &lt;b>displacement&lt;/b> compares the end with the beginning; the &lt;b>distance travelled&lt;/b> adds up the whole path:">El <b>desplazamiento</b> compara el final con el principio; la <b>distancia recorrida</b> suma todo el camino:</p>
+<div class="nw-eq" data-en="\[\Delta x=x_f-x_i\qquad \bar v=\frac{\Delta x}{\Delta t}\qquad \text{average speed}=\frac{\text{distance}}{\Delta t}\]">\[\Delta x=x_f-x_i\qquad \bar v=\frac{\Delta x}{\Delta t}\qquad \text{rapidez media}=\frac{\text{distancia}}{\Delta t}\]</div>
+<p data-en="The average velocity \(\bar v\) can be negative, and also zero even if you moved. The average speed is never negative. The &lt;b>instantaneous velocity&lt;/b> is the average velocity over a very short interval, and it is what the program calculates between two consecutive readings.">La velocidad media \(\bar v\) puede ser negativa, y también cero aunque te hayas movido. La rapidez media nunca es negativa. La <b>velocidad instantánea</b> es la velocidad media en un intervalo muy corto, y es lo que el programa calcula entre dos lecturas seguidas.</p>
+<div class="nw-idea"><p data-en="&lt;b>The sign of the velocity tells the direction, not the speed.&lt;/b> If you move away from the sensor, \(v\gt0\); if you approach it, \(v\lt0\). With \(v=-2\) m/s you go faster than with \(v=+1\) m/s, but towards the sensor."><b>El signo de la velocidad indica el sentido, no la rapidez.</b> Si te alejas del sensor, \(v\gt0\); si te acercas, \(v\lt0\). Con \(v=-2\) m/s vas más rápido que con \(v=+1\) m/s, pero hacia el sensor.</p></div>
+<h3 data-en="When the velocity changes">Cuando la velocidad cambia</h3>
+<div class="nw-eq">\[\bar a=\frac{\Delta v}{\Delta t}\]</div>
+<p data-en="Then there is acceleration, in \(\mathrm{m/s^2}\), and the position graph is no longer straight but curved. An object speeds up when \(a\) and \(v\) have the &lt;b>same sign&lt;/b>, and slows down when they have opposite signs.">Entonces hay aceleración, en \(\mathrm{m/s^2}\), y la gráfica de posición deja de ser recta y se curva. Un objeto gana rapidez cuando \(a\) y \(v\) tienen el <b>mismo signo</b>, y la pierde cuando tienen signos opuestos.</p>
+</section>
+
+<section id="sensor">
+<h2 data-en="How the sensor measures">Cómo mide el sensor</h2>
+<p data-en="The sensor sends out an ultrasound pulse and measures how long it takes to come back. The pulse covers the distance twice, there and back:">El sensor emite un pulso de ultrasonido y mide el tiempo que tarda en volver. El pulso recorre la distancia dos veces, de ida y de vuelta:</p>
+<div class="nw-law" data-en="\[x=\frac{v_s\,t_{\text{echo}}}{2}\]">\[x=\frac{v_s\,t_{\text{eco}}}{2}\]</div>
+<p data-en="In air at 20 °C, \(v_s\approx343\) m/s. For a person 2.0 m away, the echo takes about 12 ms.">En aire a 20 °C, \(v_s\approx343\) m/s. Para una persona a 2.0 m, el eco tarda unos 12 ms.</p>
+<h3 data-en="Why the velocity graph is noisier">Por qué la gráfica de velocidad tiene más ruido</h3>
+<p data-en="The velocity comes from subtracting two positions and dividing by a short time. If each position has uncertainty \(\delta x\),">La velocidad se obtiene restando dos posiciones y dividiendo entre un tiempo corto. Si cada posición tiene incertidumbre \(\delta x\),</p>
+<div class="nw-eq">\[\delta v=\frac{\sqrt2\,\delta x}{\Delta t}\]</div>
+<p data-en="With \(\delta x=2\) mm and \(\Delta t=0.10\) s we get \(\delta v\approx0.03\) m/s. Do not read every small spike as a real change in the motion.">Con \(\delta x=2\) mm y \(\Delta t=0.10\) s resulta \(\delta v\approx0.03\) m/s. No interpretes cada pico pequeño como un cambio real del movimiento.</p>
+</section>
+
+<section id="graficas">
+<h2 data-en="Reading and predicting graphs">Leer y predecir gráficas</h2>
+<p data-en="Split the motion into &lt;b>stages&lt;/b>: a new one starts whenever the velocity changes. If the velocity is constant during the stage,">Divide el movimiento en <b>tramos</b>: empieza uno nuevo cada vez que cambia la velocidad. Si la velocidad es constante en el tramo,</p>
+<div class="nw-eq" data-en="\[x_{\text{final}}=x_{\text{initial}}+v\,\Delta t\]">\[x_{\text{final}}=x_{\text{inicial}}+v\,\Delta t\]</div>
+<p data-en="The displacement \(v\,\Delta t\) is also the &lt;b>area&lt;/b> between the velocity graph and the time axis; it counts as negative if it lies below the axis. This way you can check one graph with the other.">El desplazamiento \(v\,\Delta t\) es también el <b>área</b> entre la gráfica de velocidad y el eje del tiempo; cuenta como negativa si queda debajo del eje. Así puedes comprobar una gráfica con la otra.</p>
+<p data-en="When you compare the two graphs, ask yourself for each stage: does the position graph go up, go down or stay level? How steep is it? What is the value of the velocity graph during that same stage?">Al comparar las dos gráficas, pregúntate en cada tramo: ¿la de posición sube, baja o queda horizontal?, ¿qué tan inclinada está?, ¿qué valor tiene en ese mismo tramo la de velocidad?</p>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A person is 1.0 m from the sensor. They move away at 0.50 m/s for 4.0 s, stop for 2.0 s and return towards the sensor at 0.80 m/s for 2.5 s.">Una persona está a 1.0 m del sensor. Se aleja a 0.50 m/s durante 4.0 s, se detiene 2.0 s y regresa hacia el sensor a 0.80 m/s durante 2.5 s.</p>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col" data-en="Stage">Tramo</th><th scope="col" data-en="Time (s)">Tiempo (s)</th><th scope="col">\(v\) (m/s)</th><th scope="col">\(v\,\Delta t\) (m)</th><th scope="col" data-en="Final position (m)">Posición al final (m)</th></tr></thead>
+<tbody>
+<tr><td data-en="Moves away">Se aleja</td><td data-en="0 to 4.0">0 a 4.0</td><td>+0.50</td><td>+2.0</td><td>1.0 + 2.0 = 3.0</td></tr>
+<tr><td data-en="Stops">Se detiene</td><td data-en="4.0 to 6.0">4.0 a 6.0</td><td>0</td><td>0</td><td>3.0</td></tr>
+<tr><td data-en="Returns">Regresa</td><td data-en="6.0 to 8.5">6.0 a 8.5</td><td>−0.80</td><td>−2.0</td><td>3.0 − 2.0 = 1.0</td></tr>
+</tbody></table></div>
+<div class="nw-two"><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Posición: sube de 1 a 3 metros, queda horizontal y baja a 1 metro." data-en-aria-label="Position: rises from 1 to 3 metres, stays level and falls to 1 metre."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M112.7 14V268"/><text x="112.7" y="290" text-anchor="middle">1</text><path class="p-grid" d="M159.3 14V268"/><text x="159.3" y="290" text-anchor="middle">2</text><path class="p-grid" d="M206 14V268"/><text x="206" y="290" text-anchor="middle">3</text><path class="p-grid" d="M252.7 14V268"/><text x="252.7" y="290" text-anchor="middle">4</text><path class="p-grid" d="M299.3 14V268"/><text x="299.3" y="290" text-anchor="middle">5</text><path class="p-grid" d="M346 14V268"/><text x="346" y="290" text-anchor="middle">6</text><path class="p-grid" d="M392.7 14V268"/><text x="392.7" y="290" text-anchor="middle">7</text><path class="p-grid" d="M439.3 14V268"/><text x="439.3" y="290" text-anchor="middle">8</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">9</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 204.5H486"/><text x="57" y="210.5" text-anchor="end">1</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">2</text><path class="p-grid" d="M66 77.5H486"/><text x="57" y="83.5" text-anchor="end">3</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">4</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 204.5L252.7 77.5L346 77.5L462.7 204.5" fill="none" stroke="#bf2f40" stroke-width="4"/><circle cx="66" cy="204.5" r="4" fill="#252f2d"/><circle cx="89.3" cy="188" r="4" fill="#252f2d"/><circle cx="112.7" cy="173.4" r="4" fill="#252f2d"/><circle cx="136" cy="155.6" r="4" fill="#252f2d"/><circle cx="159.3" cy="139.7" r="4" fill="#252f2d"/><circle cx="182.7" cy="125.8" r="4" fill="#252f2d"/><circle cx="206" cy="108" r="4" fill="#252f2d"/><circle cx="229.3" cy="92.7" r="4" fill="#252f2d"/><circle cx="252.7" cy="80.7" r="4" fill="#252f2d"/><circle cx="276" cy="75.6" r="4" fill="#252f2d"/><circle cx="299.3" cy="76.2" r="4" fill="#252f2d"/><circle cx="322.7" cy="75.6" r="4" fill="#252f2d"/><circle cx="346" cy="79.4" r="4" fill="#252f2d"/><circle cx="369.3" cy="101.6" r="4" fill="#252f2d"/><circle cx="392.7" cy="127.7" r="4" fill="#252f2d"/><circle cx="416" cy="153.7" r="4" fill="#252f2d"/><circle cx="439.3" cy="177.8" r="4" fill="#252f2d"/><circle cx="462.7" cy="200.7" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Position x (m)">Posición x (m)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Prediction">Predicción</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Velocidad: 0.5, luego cero y luego menos 0.8 metros por segundo." data-en-aria-label="Velocity: 0.5, then zero and then minus 0.8 metres per second."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M112.7 14V268"/><text x="112.7" y="290" text-anchor="middle">1</text><path class="p-grid" d="M159.3 14V268"/><text x="159.3" y="290" text-anchor="middle">2</text><path class="p-grid" d="M206 14V268"/><text x="206" y="290" text-anchor="middle">3</text><path class="p-grid" d="M252.7 14V268"/><text x="252.7" y="290" text-anchor="middle">4</text><path class="p-grid" d="M299.3 14V268"/><text x="299.3" y="290" text-anchor="middle">5</text><path class="p-grid" d="M346 14V268"/><text x="346" y="290" text-anchor="middle">6</text><path class="p-grid" d="M392.7 14V268"/><text x="392.7" y="290" text-anchor="middle">7</text><path class="p-grid" d="M439.3 14V268"/><text x="439.3" y="290" text-anchor="middle">8</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">9</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">−1</text><path class="p-grid" d="M66 204.5H486"/><text x="57" y="210.5" text-anchor="end">−0.5</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">0</text><path class="p-grid" d="M66 77.5H486"/><text x="57" y="83.5" text-anchor="end">0.5</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">1</text><path class="p-axis" d="M66 14V268H486"/><path class="p-axis" d="M66 141H486"/><path d="M66 77.5L252.7 77.5" fill="none" stroke="#bf2f40" stroke-width="4"/><path d="M252.7 77.5L252.7 141" fill="none" stroke="#bf2f40" stroke-width="2" stroke-dasharray="6 6"/><path d="M252.7 141L346 141" fill="none" stroke="#bf2f40" stroke-width="4"/><path d="M346 141L346 242.6" fill="none" stroke="#bf2f40" stroke-width="2" stroke-dasharray="6 6"/><path d="M346 242.6L462.7 242.6" fill="none" stroke="#bf2f40" stroke-width="4"/><circle cx="77.7" cy="75" r="4" fill="#252f2d"/><circle cx="101" cy="82.6" r="4" fill="#252f2d"/><circle cx="124.3" cy="69.9" r="4" fill="#252f2d"/><circle cx="147.7" cy="77.5" r="4" fill="#252f2d"/><circle cx="171" cy="85.1" r="4" fill="#252f2d"/><circle cx="194.3" cy="69.9" r="4" fill="#252f2d"/><circle cx="217.7" cy="80" r="4" fill="#252f2d"/><circle cx="241" cy="92.7" r="4" fill="#252f2d"/><circle cx="264.3" cy="120.7" r="4" fill="#252f2d"/><circle cx="287.7" cy="143.5" r="4" fill="#252f2d"/><circle cx="311" cy="138.5" r="4" fill="#252f2d"/><circle cx="334.3" cy="156.2" r="4" fill="#252f2d"/><circle cx="357.7" cy="229.9" r="4" fill="#252f2d"/><circle cx="381" cy="245.1" r="4" fill="#252f2d"/><circle cx="404.3" cy="245.1" r="4" fill="#252f2d"/><circle cx="427.7" cy="237.5" r="4" fill="#252f2d"/><circle cx="451" cy="232.4" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Velocity v (m/s)">Velocidad v (m/s)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Prediction">Predicción</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The data are illustrative, taken every 0.5 s. Each velocity comes from two consecutive positions.">Las medidas son ilustrativas, tomadas cada 0.5 s. Cada velocidad sale de dos posiciones seguidas.</p>
+<p data-en="&lt;b>The whole trip.&lt;/b> The displacement is \(1.0-1.0=0\), so \(\bar v=0\). The distance is 4.0 m and the average speed, \(4.0/8.5=0.47\) m/s."><b>Todo el recorrido.</b> El desplazamiento es \(1.0-1.0=0\), así que \(\bar v=0\). La distancia es 4.0 m y la rapidez media, \(4.0/8.5=0.47\) m/s.</p>
+<p data-en="&lt;b>Comparison with the data.&lt;/b> The linear fit of the readings between 0.5 and 3.5 s gives \(x=0.502\,t+1.00\), with \(r^2=0.9994\). The equation of that stage is \(x=x_0+v\,t\), so \(v=0.502\) m/s, within 0.4 % of the planned 0.50 m/s."><b>Comparación con las medidas.</b> El ajuste lineal de las lecturas entre 0.5 y 3.5 s da \(x=0.502\,t+1.00\), con \(r^2=0.9994\). La ecuación de ese tramo es \(x=x_0+v\,t\), por lo que \(v=0.502\) m/s, a 0.4 % de los 0.50 m/s planeados.</p>
+<p data-en="&lt;b>Why do the data round off the corners?&lt;/b> Because starting and stopping take time. The prediction is an ideal model; when you fit a line, use only the readings from the middle of the stage."><b>¿Por qué las medidas redondean las esquinas?</b> Porque arrancar y frenar toman tiempo. La predicción es un modelo ideal; al ajustar una recta, usa solo las lecturas del centro del tramo.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Drawing the position graph as if it were a map of the path. The horizontal axis is time: even if the person does not move, the graph goes on.">Dibujar la gráfica de posición como si fuera un mapa del camino. El eje horizontal es el tiempo: aunque la persona no se mueva, la gráfica avanza.</li>
+   <li data-en="Drawing jumps in position. Nobody goes from 1 m to 3 m without covering what lies between.">Dibujar la posición con saltos. Nadie pasa de 1 m a 3 m sin recorrer lo que hay entre ellos.</li>
+   <li data-en="Forgetting the negative sign when approaching the sensor.">Olvidar el signo negativo al acercarse al sensor.</li>
+   <li data-en="Confusing “at rest” with “at the origin”: \(v=0\) does not mean \(x=0\).">Confundir “detenido” con “en el origen”: \(v=0\) no significa \(x=0\).</li>
+   <li data-en="Leaving the line of the sensor or swinging your arms: the echo may come from a hand or a chair.">Salirse de la línea del sensor o balancear los brazos: el eco puede venir de una mano o de una silla.</li>
+   <li data-en="Getting too close: below a certain minimum distance the sensor does not measure well. Look up that value for yours.">Acercarse demasiado: por debajo de cierta distancia mínima el sensor no mide bien. Busca ese valor en el tuyo.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A person goes from \(x=3.0\) m to \(x=1.2\) m in 4.0 s. Calculate their average velocity. Are they approaching the sensor or moving away?"><b>1.</b> Una persona pasa de \(x=3.0\) m a \(x=1.2\) m en 4.0 s. Calcula su velocidad media. ¿Se acerca o se aleja del sensor?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\(\bar v=(1.2-3.0)/4.0=-0.45\) m/s. They approach the sensor.">\(\bar v=(1.2-3.0)/4.0=-0.45\) m/s. Se acerca al sensor.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> The echo of a pulse takes 8.0 ms to come back. How far away is the object? Use \(v_s=343\) m/s."><b>2.</b> El eco de un pulso tarda 8.0 ms en volver. ¿A qué distancia está el objeto? Usa \(v_s=343\) m/s.</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(x=(343)(0.0080)/2=1.4\) m.">\(x=(343)(0.0080)/2=1.4\) m.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> A person is 0.80 m from the sensor. They stand still for 2.0 s, move away at 0.60 m/s for 5.0 s, stop for 1.0 s and return at 0.90 m/s for 2.0 s. Draw the two graphs and find the final position, the displacement, the distance, the average velocity and the average speed."><b>3.</b> Una persona está a 0.80 m del sensor. Se queda quieta 2.0 s, se aleja a 0.60 m/s durante 5.0 s, se detiene 1.0 s y regresa a 0.90 m/s durante 2.0 s. Dibuja las dos gráficas y halla la posición final, el desplazamiento, la distancia, la velocidad media y la rapidez media.</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="&lt;p>Final position: 2.0 m. Displacement: +1.2 m. Distance: 3.0 + 1.8 = 4.8 m. Over 10.0 s, the average velocity is +0.12 m/s and the average speed, 0.48 m/s.&lt;/p>"><p>Posición final: 2.0 m. Desplazamiento: +1.2 m. Distancia: 3.0 + 1.8 = 4.8 m. En 10.0 s, la velocidad media es +0.12 m/s y la rapidez media, 0.48 m/s.</p></div><div class="nw-two"><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Posición: 0.8 metros hasta 2 s, sube a 3.8 a los 7 s, sigue igual hasta 8 s y baja a 2.0 a los 10 s." data-en-aria-label="Position: 0.8 metres until 2 s, rises to 3.8 at 7 s, stays until 8 s and falls to 2.0 at 10 s."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">2</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">4</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">6</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">8</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">10</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 204.5H486"/><text x="57" y="210.5" text-anchor="end">1</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">2</text><path class="p-grid" d="M66 77.5H486"/><text x="57" y="83.5" text-anchor="end">3</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">4</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 217.2L150 217.2L360 26.7L402 26.7L486 141" fill="none" stroke="#bf2f40" stroke-width="4"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Position x (m)">Posición x (m)</text></svg></figure><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Velocidad: cero, 0.6, cero y menos 0.9 metros por segundo." data-en-aria-label="Velocity: zero, 0.6, zero and minus 0.9 metres per second."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">2</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">4</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">6</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">8</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">10</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">−1</text><path class="p-grid" d="M66 204.5H486"/><text x="57" y="210.5" text-anchor="end">−0.5</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">0</text><path class="p-grid" d="M66 77.5H486"/><text x="57" y="83.5" text-anchor="end">0.5</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">1</text><path class="p-axis" d="M66 14V268H486"/><path class="p-axis" d="M66 141H486"/><path d="M66 141L150 141" fill="none" stroke="#bf2f40" stroke-width="4"/><path d="M150 141L150 64.8" fill="none" stroke="#bf2f40" stroke-width="2" stroke-dasharray="6 6"/><path d="M150 64.8L360 64.8" fill="none" stroke="#bf2f40" stroke-width="4"/><path d="M360 64.8L360 141" fill="none" stroke="#bf2f40" stroke-width="2" stroke-dasharray="6 6"/><path d="M360 141L402 141" fill="none" stroke="#bf2f40" stroke-width="4"/><path d="M402 141L402 255.3" fill="none" stroke="#bf2f40" stroke-width="2" stroke-dasharray="6 6"/><path d="M402 255.3L486 255.3" fill="none" stroke="#bf2f40" stroke-width="4"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Velocity v (m/s)">Velocidad v (m/s)</text></svg></figure></div></div></details>
+<p data-en="&lt;b>4.&lt;/b> The graph shows the velocity of a person who starts at \(x=1.5\) m. Describe their motion in words and find their position at 3, 5 and 9 s."><b>4.</b> La gráfica muestra la velocidad de una persona que empieza en \(x=1.5\) m. Describe su movimiento en palabras y halla su posición a los 3, 5 y 9 s.</p>
+<figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Velocidad: 0.4 metros por segundo de 0 a 3 s, cero de 3 a 5 s y menos 0.3 de 5 a 9 s." data-en-aria-label="Velocity: 0.4 metres per second from 0 to 3 s, zero from 3 to 5 s and minus 0.3 from 5 to 9 s."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M108 14V268"/><text x="108" y="290" text-anchor="middle">1</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">2</text><path class="p-grid" d="M192 14V268"/><text x="192" y="290" text-anchor="middle">3</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">4</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">5</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">6</text><path class="p-grid" d="M360 14V268"/><text x="360" y="290" text-anchor="middle">7</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">8</text><path class="p-grid" d="M444 14V268"/><text x="444" y="290" text-anchor="middle">9</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">10</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">−0.6</text><path class="p-grid" d="M66 225.7H486"/><text x="57" y="231.7" text-anchor="end">−0.4</text><path class="p-grid" d="M66 183.3H486"/><text x="57" y="189.3" text-anchor="end">−0.2</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">0</text><path class="p-grid" d="M66 98.7H486"/><text x="57" y="104.7" text-anchor="end">0.2</text><path class="p-grid" d="M66 56.3H486"/><text x="57" y="62.3" text-anchor="end">0.4</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">0.6</text><path class="p-axis" d="M66 14V268H486"/><path class="p-axis" d="M66 141H486"/><path d="M66 56.3L192 56.3" fill="none" stroke="#bf2f40" stroke-width="4"/><path d="M192 56.3L192 141" fill="none" stroke="#bf2f40" stroke-width="2" stroke-dasharray="6 6"/><path d="M192 141L276 141" fill="none" stroke="#bf2f40" stroke-width="4"/><path d="M276 141L276 204.5" fill="none" stroke="#bf2f40" stroke-width="2" stroke-dasharray="6 6"/><path d="M276 204.5L444 204.5" fill="none" stroke="#bf2f40" stroke-width="4"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Velocity v (m/s)">Velocidad v (m/s)</text></svg></figure><details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="They move away at 0.40 m/s for 3 s, stop for 2 s and return towards the sensor at 0.30 m/s for 4 s. Positions: 2.7, 2.7 and 1.5 m. They end where they started.">Se aleja a 0.40 m/s durante 3 s, se detiene 2 s y regresa hacia el sensor a 0.30 m/s durante 4 s. Posiciones: 2.7, 2.7 y 1.5 m. Termina donde empezó.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> The fit of a stage is \(x=-0.48\,t+3.10\), with \(x\) in metres and \(t\) in seconds. Interpret the two numbers. If the person wanted to walk at 0.50 m/s, what is the percent error of their speed? At what time would they reach \(x=0.50\) m?"><b>5.</b> El ajuste de un tramo es \(x=-0.48\,t+3.10\), con \(x\) en metros y \(t\) en segundos. Interpreta los dos números. Si la persona quería caminar a 0.50 m/s, ¿cuál es el error porcentual de su rapidez? ¿En qué instante llegaría a \(x=0.50\) m?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="At \(t=0\) they were at 3.10 m, and they approach the sensor at 0.48 m/s. Percent error: 4.0 %. They would arrive at \(t=2.60/0.48=5.4\) s.">En \(t=0\) estaba a 3.10 m y se acerca al sensor a 0.48 m/s. Error porcentual: 4.0 %. Llegaría en \(t=2.60/0.48=5.4\) s.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> A cart passes \(x=0.50\), 0.70, 1.30 and 2.30 m at \(t=0\), 1.0, 2.0 and 3.0 s. Calculate the average velocity in each interval. Is there acceleration? If it is constant, how large is it?"><b>6.</b> Un carrito pasa por \(x=0.50\), 0.70, 1.30 y 2.30 m en \(t=0\), 1.0, 2.0 y 3.0 s. Calcula la velocidad media en cada intervalo. ¿Hay aceleración? Si es constante, ¿cuánto vale?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="0.20, 0.60 and 1.00 m/s. Yes: the velocity increases by 0.40 m/s every second, so \(a=0.40\ \mathrm{m/s^2}\).">0.20, 0.60 y 1.00 m/s. Sí hay: la velocidad aumenta 0.40 m/s en cada segundo, así que \(a=0.40\ \mathrm{m/s^2}\).</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> A sensor measures position with \(\delta x=3\) mm. Calculate \(\delta v\) if it takes readings every 0.05 s and every 0.20 s. What is gained and what is lost by spacing them further apart?"><b>7.</b> Un sensor mide la posición con \(\delta x=3\) mm. Calcula \(\delta v\) si toma lecturas cada 0.05 s y cada 0.20 s. ¿Qué se gana y qué se pierde al espaciarlas más?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="0.08 m/s and 0.02 m/s. You gain a velocity graph with less noise; you lose fast changes, such as the instant when the person starts or stops.">0.08 m/s y 0.02 m/s. Se gana una gráfica de velocidad con menos ruido; se pierden los cambios rápidos, como el instante en que la persona arranca o frena.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I drew my predictions &lt;b>before&lt;/b> taking data.">Dibujé mis predicciones <b>antes</b> de tomar datos.</li>
+   <li data-en="The switch on the sensor is set to the mode for people.">El interruptor del sensor está en el modo para personas.</li>
+   <li data-en="The path is free of chairs and backpacks, and I marked the distances on the floor.">El camino está libre de sillas y mochilas, y marqué las distancias en el piso.</li>
+   <li data-en="My position and velocity graphs use the same time scale.">Mis gráficas de posición y velocidad usan la misma escala de tiempo.</li>
+   <li data-en="I compared each stage with my prediction and explained the differences.">Comparé cada tramo con mi predicción y expliqué las diferencias.</li>
+   <li data-en="My descriptions say where it starts, which way it goes, how fast and for how long.">Mis descripciones dicen dónde empieza, hacia dónde va, a qué rapidez y por cuánto tiempo.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-movimiento"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-vectores.html&quot;>Vector addition&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-vectores.html">Suma de vectores</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

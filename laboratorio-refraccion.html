@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Reflection and refraction | Newtonia">Reflexión y refracción | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 9 de FISI 3174: ángulos de incidencia, reflexión y refracción en un trapecio de acrílico.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Reflexión y refracción | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 9 de FISI 3174: ángulos de incidencia, reflexión y refracción en un trapecio de acrílico.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-refraccion.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 9">FISI 3174, experimento 9</span></p>
+         <h1 class="frsm-title" data-en="Reflection and &lt;span>Snell’s law&lt;/span>">Reflexión y <span>ley de Snell</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to predict where a ray of light goes when it reaches a surface and to measure the speed of light in acrylic.">Guía de preparación. Aprendes a predecir por dónde sale un rayo de luz al llegar a una superficie y a medir la rapidez de la luz en el acrílico.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-9-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-9-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:144;--h:84;--f:6;background-image:url(animaciones-newton/newton-prisma-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="A spoon in a glass of water looks bent. Light changes direction when it passes from water to air. In this experiment you send a ray to an acrylic trapezoid, draw the one that bounces and the one that enters, and look for the rule that relates the angles.">Una cuchara dentro de un vaso de agua parece doblada. La luz cambia de dirección al pasar del agua al aire. En este experimento mandas un rayo a un trapecio de acrílico, dibujas el que rebota y el que entra, y buscas la regla que relaciona los ángulos.</p>
+<p data-en="Before you arrive, review the sine function and how to use a protractor.">Antes de llegar, repasa la función seno y cómo usar el transportador.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="A ray passes from air into acrylic at an angle. Which way does it bend?">Un rayo pasa del aire al acrílico con cierta inclinación. ¿Hacia dónde se desvía?</legend>
+<button type="button" class="nw-opt" data-en="Towards the normal">Se acerca a la normal</button>
+<button type="button" class="nw-opt" data-en="Away from the normal">Se aleja de la normal</button>
+<button type="button" class="nw-opt" data-en="It goes straight on">Sigue derecho</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Two laws for a ray">Dos leyes para un rayo</h2>
+<p data-en="When it reaches the boundary between two media, part of the light bounces and part enters. All the angles are measured from the &lt;b>normal&lt;/b>, the perpendicular to the surface.">Al llegar a la frontera entre dos medios, parte de la luz rebota y parte entra. Todos los ángulos se miden desde la <b>normal</b>, la perpendicular a la superficie.</p>
+<div class="nw-law" data-en="\[\theta_{\text{refl}}=\theta_1\qquad n_1\,\sin\theta_1=n_2\,\sin\theta_2\]">\[\theta_{\text{refl}}=\theta_1\qquad n_1\,\operatorname{sen}\theta_1=n_2\,\operatorname{sen}\theta_2\]</div>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 420 200" style="max-width:420px" role="img" aria-label="Rayo que llega a la superficie: uno se refleja con el mismo ángulo y otro entra al acrílico más cerca de la normal." data-en-aria-label="Ray reaching the surface: one reflects at the same angle and another enters the acrylic closer to the normal."><rect x="60" y="100" width="300" height="90" fill="#d5d8d7"/><path d="M60 100L360 100" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M210 14L210 188" fill="none" stroke="#252f2d" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><path d="M121 25L210 100" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M121.0 25.0L164.9 61.9" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M171 67L165.0 55.5L158.6 63.1Z" fill="#bf2f40"/><path d="M210.0 100.0L292.9 30.2" fill="none" stroke="#2c8453" stroke-width="2.8"/><path d="M299 25L286.6 28.9L293.0 36.6Z" fill="#2c8453"/><path d="M210.0 100.0L250.9 168.1" fill="none" stroke="#2b6cb0" stroke-width="2.8"/><path d="M255 175L253.1 162.1L244.5 167.3Z" fill="#2b6cb0"/><text x="188" y="58" style="fill:#bf2f40" text-anchor="middle"><tspan font-style="italic">theta<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><text x="234" y="58" style="fill:#2c8453" text-anchor="middle"><tspan font-style="italic">theta<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><text x="222" y="150" style="fill:#2b6cb0" text-anchor="middle"><tspan font-style="italic">theta<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><text x="74" y="90" style="fill:#252f2d" text-anchor="start" data-en="air, &lt;tspan font-style=&quot;italic&quot;>n&lt;tspan dy=&quot;4&quot; font-size=&quot;11&quot;>1&lt;/tspan>&lt;tspan dy=&quot;-4&quot;>&amp;#8203;&lt;/tspan>&lt;/tspan>">aire, <tspan font-style="italic">n<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><text x="74" y="122" style="fill:#252f2d" text-anchor="start" data-en="acrylic, &lt;tspan font-style=&quot;italic&quot;>n&lt;tspan dy=&quot;4&quot; font-size=&quot;11&quot;>2&lt;/tspan>&lt;tspan dy=&quot;-4&quot;>&amp;#8203;&lt;/tspan>&lt;/tspan>">acrílico, <tspan font-style="italic">n<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><text x="216" y="18" style="fill:#252f2d" text-anchor="start">normal</text><text x="112" y="22" style="fill:#bf2f40" text-anchor="end" data-en="incident">incidente</text><text x="304" y="22" style="fill:#2c8453" text-anchor="start" data-en="reflected">reflejado</text><text x="262" y="178" style="fill:#2b6cb0" text-anchor="start" data-en="refracted">refractado</text></svg></figure>
+<h3 data-en="The index of refraction">El índice de refracción</h3>
+<p data-en="Light travels more slowly inside a material. The &lt;b>index&lt;/b> \(n\) says by what factor:">La luz va más lenta dentro de un material. El <b>índice</b> \(n\) dice cuántas veces:</p>
+<div class="nw-eq">\[n=\frac cv\qquad c=3.00\times10^8\ \mathrm{m/s}\]</div>
+<p data-en="In a vacuum \(n=1\); in air, almost 1; in water, 1.33; in acrylic, about 1.50.">En el vacío \(n=1\); en el aire, casi 1; en el agua, 1.33; en el acrílico, unos 1.50.</p>
+<ul>
+   <li data-en="Entering a medium of larger \(n\), the ray bends &lt;b>towards&lt;/b> the normal.">Si entra a un medio de mayor \(n\), el rayo se <b>acerca</b> a la normal.</li>
+   <li data-en="Entering one of smaller \(n\), it bends &lt;b>away&lt;/b>.">Si entra a uno de menor \(n\), se <b>aleja</b>.</li>
+</ul>
+<div class="nw-idea"><p data-en="&lt;b>Total reflection.&lt;/b> When leaving a dense medium, if the angle exceeds a critical value, no light gets out: it is all reflected. It happens when \(\sin\theta_c=n_2/n_1\). This is how optical fibre works."><b>Reflexión total.</b> Al salir de un medio denso, si el ángulo supera un valor crítico, ya no sale luz: toda se refleja. Ocurre cuando \(\operatorname{sen}\theta_c=n_2/n_1\). Así funciona la fibra óptica.</p></div>
+<h3 data-en="The line">La recta</h3>
+<p data-en="From air to acrylic, \(\sin\theta_1=n\,\sin\theta_2\). A graph of \(\sin\theta_1\) against \(\sin\theta_2\) has slope \(n\).">Del aire al acrílico, \(\operatorname{sen}\theta_1=n\,\operatorname{sen}\theta_2\). Una gráfica de \(\operatorname{sen}\theta_1\) contra \(\operatorname{sen}\theta_2\) tiene pendiente \(n\).</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Trace the outline of the trapezoid on the paper and do not move it until you finish that figure.">Traza el contorno del trapecio en el papel y no lo muevas hasta terminar esa figura.</li>
+   <li data-en="The ray must arrive exactly at the point where the normal crosses the surface.">El rayo debe llegar justo al punto donde la normal cruza la superficie.</li>
+   <li data-en="Mark two well-separated points on each ray and join them with a ruler.">Marca dos puntos bien separados en cada rayo y únelos con regla.</li>
+   <li data-en="For the ray inside, mark where it enters and where it leaves, remove the trapezoid and join the two points.">Para el rayo de adentro, marca por dónde entra y por dónde sale, quita el trapecio y une los dos puntos.</li>
+   <li data-en="Always measure from the normal, not from the surface.">Mide siempre desde la normal, no desde la superficie.</li>
+   <li data-en="Use the centre of the ray: its thickness can cause a difference of one degree.">Usa el centro del rayo: su grosor puede dar un grado de diferencia.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A ray goes from air into an acrylic block. The data are illustrative.">Un rayo entra del aire a un bloque de acrílico. Los datos son ilustrativos.</p>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(\theta_1\)</th><th scope="col">\(\theta_{\text{refl}}\)</th><th scope="col">\(\theta_2\)</th></tr></thead>
+<tbody>
+<tr><td>10°</td><td>10.0°</td><td>6.5°</td></tr>
+<tr><td>20°</td><td>20.0°</td><td>13.5°</td></tr>
+<tr><td>30°</td><td>30.5°</td><td>19.5°</td></tr>
+<tr><td>40°</td><td>40.0°</td><td>25.5°</td></tr>
+<tr><td>50°</td><td>49.5°</td><td>31.0°</td></tr>
+<tr><td>60°</td><td>60.0°</td><td>35.5°</td></tr>
+<tr><td>70°</td><td>70.0°</td><td>39.0°</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Seno del ángulo de incidencia contra seno del de refracción: recta por el origen." data-en-aria-label="Sine of the angle of incidence against sine of the angle of refraction: line through the origin."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M171 14V268"/><text x="171" y="290" text-anchor="middle">0.2</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">0.4</text><path class="p-grid" d="M381 14V268"/><text x="381" y="290" text-anchor="middle">0.6</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">0.8</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 225.7H486"/><text x="57" y="231.7" text-anchor="end">0.2</text><path class="p-grid" d="M66 183.3H486"/><text x="57" y="189.3" text-anchor="end">0.4</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">0.6</text><path class="p-grid" d="M66 98.7H486"/><text x="57" y="104.7" text-anchor="end">0.8</text><path class="p-grid" d="M66 56.3H486"/><text x="57" y="62.3" text-anchor="end">1</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">1.2</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 267.8L71.3 264.6L76.5 261.5L81.8 258.3L87 255.2L92.3 252L97.5 248.9L102.8 245.7L108 242.6L113.3 239.4L118.5 236.3L123.8 233.1L129 230L134.3 226.8L139.5 223.7L144.8 220.5L150 217.4L155.3 214.2L160.5 211.1L165.8 207.9L171 204.8L176.3 201.6L181.5 198.4L186.8 195.3L192 192.1L197.3 189L202.5 185.8L207.8 182.7L213 179.5L218.3 176.4L223.5 173.2L228.7 170.1L234 166.9L239.3 163.8L244.5 160.6L249.7 157.5L255 154.3L260.3 151.2L265.5 148L270.8 144.9L276 141.7L281.3 138.6L286.5 135.4L291.8 132.3L297 129.1L302.3 125.9L307.5 122.8L312.8 119.6L318 116.5L323.3 113.3L328.5 110.2L333.8 107L339 103.9L344.3 100.7L349.5 97.6L354.8 94.4L360 91.3L365.3 88.1L370.5 85L375.8 81.8L381 78.7L386.3 75.5L391.5 72.4L396.8 69.2L402 66.1L407.3 62.9L412.5 59.8L417.8 56.6L423 53.4L428.3 50.3L433.5 47.1L438.8 44L444 40.8L449.3 37.7L454.5 34.5L459.8 31.4L465 28.2L470.3 25.1L475.5 21.9L480.8 18.8L486 15.6" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="125.4" cy="231.2" r="4" fill="#252f2d"/><circle cx="188.6" cy="195.6" r="4" fill="#252f2d"/><circle cx="241.2" cy="162.2" r="4" fill="#252f2d"/><circle cx="292" cy="131.9" r="4" fill="#252f2d"/><circle cx="336.4" cy="105.9" r="4" fill="#252f2d"/><circle cx="370.9" cy="84.7" r="4" fill="#252f2d"/><circle cx="396.4" cy="69.1" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Sine of theta2">Seno de theta2</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Sine of theta1">Seno de theta1</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="&lt;b>Reflection.&lt;/b> The first two angles agree within half a degree, which is what a protractor can be read to."><b>La reflexión.</b> Los dos primeros ángulos coinciden dentro de medio grado, que es lo que se puede leer en un transportador.</p>
+<p data-en="&lt;b>Refraction.&lt;/b> The slope gives \(n=1.49\), within 0.7 % of the accepted value, 1.50."><b>La refracción.</b> La pendiente da \(n=1.49\), a 0.7 % del valor aceptado, 1.50.</p>
+<p data-en="&lt;b>The speed of light in acrylic:&lt;/b>"><b>La rapidez de la luz en el acrílico:</b></p>
+<div class="nw-eq">\[v=\frac{3.00\times10^8}{1.49}=2.01\times10^8\ \mathrm{m/s}\]</div>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Measuring the angles from the surface.">Medir los ángulos desde la superficie.</li>
+   <li data-en="Plotting the angles instead of their sines: that curve is not a line.">Graficar los ángulos en vez de sus senos: esa curva no es una recta.</li>
+   <li data-en="Having the calculator or the program in radians.">Tener la calculadora o el programa en radianes.</li>
+   <li data-en="Swapping the axes: then the slope is \(1/n\).">Invertir los ejes: entonces la pendiente es \(1/n\).</li>
+   <li data-en="Getting \(n\lt 1\) and not being suspicious: light does not go faster than in a vacuum.">Obtener \(n\lt 1\) y no sospechar: la luz no va más rápido que en el vacío.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A ray makes 25° with the surface of a mirror. What is the angle of reflection?"><b>1.</b> Un rayo forma 25° con la superficie de un espejo. ¿Cuánto vale el ángulo de reflexión?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="65°: it is measured from the normal.">65°: se mide desde la normal.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> A ray goes from air into water (n = 1.33) at 45°. At what angle does it continue?"><b>2.</b> Un rayo entra del aire al agua (n = 1.33) a 45°. ¿Con qué ángulo sigue?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(\sin\theta_2=0.707/1.33\), so \(\theta_2=32°\).">\(\operatorname{sen}\theta_2=0.707/1.33\), así que \(\theta_2=32°\).</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> A ray enters a glass at 50° and continues at 28°. What is the index of the glass?"><b>3.</b> Un rayo entra a un vidrio a 50° y sigue a 28°. ¿Cuál es el índice del vidrio?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="\(\sin50°/\sin28°=1.63\).">\(\operatorname{sen}50°/\operatorname{sen}28°=1.63\).</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> What happens if the ray arrives perpendicular to the surface?"><b>4.</b> ¿Qué ocurre si el rayo llega perpendicular a la superficie?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="It does not bend, but it does travel more slowly inside.">No se desvía, pero sí va más lento por dentro.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> Find the critical angle between acrylic (n = 1.50) and air."><b>5.</b> Halla el ángulo crítico entre el acrílico (n = 1.50) y el aire.</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="\(\sin\theta_c=1/1.50\), \(\theta_c=42°\).">\(\operatorname{sen}\theta_c=1/1.50\), \(\theta_c=42°\).</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> Why does a ray that crosses a block with parallel faces leave parallel to the one that entered?"><b>6.</b> ¿Por qué el rayo que atraviesa un bloque de caras paralelas sale paralelo al que entró?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="What it bends on entering it recovers on leaving: the second face undoes the change of the first. It is only shifted sideways.">Lo que se desvía al entrar lo recupera al salir: la segunda cara deshace el cambio de la primera. Solo queda desplazado.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> How long does light take to cross 6.0 cm of acrylic?"><b>7.</b> ¿Cuánto tarda la luz en cruzar 6.0 cm de acrílico?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="\(0.060/(2.0\times10^8)=3.0\times10^{-10}\) s.">\(0.060/(2.0\times10^8)=3.0\times10^{-10}\) s.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I brought a protractor, a ruler and a sharp pencil.">Traje transportador, regla y lápiz afilado.</li>
+   <li data-en="All my angles are measured from the normal.">Todos mis ángulos salen de la normal.</li>
+   <li data-en="I marked the entry and exit of the ray in every figure.">Marqué la entrada y la salida del rayo en cada figura.</li>
+   <li data-en="I am working in degrees.">Trabajo en grados.</li>
+   <li data-en="I calculated \(n\) and the speed of light in acrylic.">Calculé \(n\) y la rapidez de la luz en el acrílico.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-refraccion"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-espejos.html&quot;>Image formation by spherical mirrors&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-espejos.html">Formación de imágenes por espejos esféricos</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

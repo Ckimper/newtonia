@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Faraday’s law | Newtonia">La ley de Faraday | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 8 de FISI 3174: voltaje inducido en una bobina por un imán en movimiento y cambio de flujo magnético.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="La ley de Faraday | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 8 de FISI 3174: voltaje inducido en una bobina por un imán en movimiento y cambio de flujo magnético.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-faraday.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 8">FISI 3174, experimento 8</span></p>
+         <h1 class="frsm-title" data-en="&lt;span>Faraday’s&lt;/span> law and Lenz’s law">La <span>ley de Faraday</span> y la ley de Lenz</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to produce a voltage by moving a magnet, to predict its sign and to measure the change in flux from the area under a curve.">Guía de preparación. Aprendes a producir voltaje moviendo un imán, a predecir su signo y a medir el cambio de flujo con el área de una curva.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-8-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-8-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:124;--h:104;--f:11;background-image:url(animaciones-newton/newton-vacio-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="You have already seen that a current produces a magnetic field. Can a magnetic field produce a current? Yes, but only if something &lt;b>changes&lt;/b>. In this experiment you move a magnet into and out of a coil, watch the voltage that appears and find out what decides its size and sign. This is how electric generators work.">Ya viste que una corriente produce un campo magnético. ¿Puede un campo magnético producir una corriente? Sí, pero solo si algo <b>cambia</b>. En este experimento metes y sacas un imán de una bobina, miras el voltaje que aparece y averiguas qué deciden su tamaño y su signo. Así funcionan los generadores eléctricos.</p>
+<p data-en="Before you arrive, review the &lt;a href=&quot;laboratorio-campo-magnetico.html&quot;>field of a solenoid&lt;/a> and the right-hand rule.">Antes de llegar, repasa el <a href="laboratorio-campo-magnetico.html">campo de un solenoide</a> y la regla de la mano derecha.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You leave a very strong magnet &lt;b>at rest&lt;/b> inside the coil. What does the voltmeter read?">Dejas un imán muy fuerte <b>quieto</b> dentro de la bobina. ¿Qué marca el voltímetro?</legend>
+<button type="button" class="nw-opt" data-en="A large constant voltage">Un voltaje grande y constante</button>
+<button type="button" class="nw-opt" data-en="Zero">Cero</button>
+<button type="button" class="nw-opt" data-en="A voltage that slowly drops">Un voltaje que baja poco a poco</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Changing flux, induced voltage">Flujo que cambia, voltaje que aparece</h2>
+<p data-en="The &lt;b>magnetic flux&lt;/b> measures how much field passes through a surface. It is given in webers: \(1\ \mathrm{Wb}=1\ \mathrm{T\,m^2}=1\ \mathrm{V\,s}\).">El <b>flujo magnético</b> mide cuánto campo atraviesa una superficie. Se da en webers: \(1\ \mathrm{Wb}=1\ \mathrm{T\,m^2}=1\ \mathrm{V\,s}\).</p>
+<div class="nw-law">\[\Phi=BA\cos\theta\qquad\varepsilon=-N\,\frac{d\Phi}{dt}\]</div>
+<p data-en="\(\theta\) is the angle between the field and the perpendicular to the surface. The second is &lt;b>Faraday’s law&lt;/b>: the voltage induced in a coil of \(N\) turns is proportional to how fast the flux changes.">\(\theta\) es el ángulo entre el campo y la perpendicular a la superficie. La segunda es la <b>ley de Faraday</b>: el voltaje inducido en una bobina de \(N\) vueltas es proporcional a la rapidez con que cambia el flujo.</p>
+<h3 data-en="Lenz’s law">La ley de Lenz</h3>
+<p data-en="The minus sign says that the induced current opposes the &lt;b>change&lt;/b> in flux:">El signo menos dice que la corriente inducida se opone al <b>cambio</b> de flujo:</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 190" style="max-width:440px" role="img" aria-label="Al acercar el polo norte, la bobina presenta un polo norte que lo rechaza. Al alejarlo, presenta un polo sur que lo atrae." data-en-aria-label="When the north pole approaches, the coil shows a north pole that repels it. When it moves away, the coil shows a south pole that attracts it."><rect x="86" y="10" width="28" height="24" fill="#2b6cb0"/><rect x="86" y="34" width="28" height="24" fill="#bf2f40"/><text x="100" y="27" style="fill:#ffffff" text-anchor="middle">S</text><text x="100" y="51" style="fill:#ffffff" text-anchor="middle">N</text><path d="M130.0 14.0L130.0 42.0" fill="none" stroke="#252f2d" stroke-width="2.8"/><path d="M130 50L135.0 38.0L125.0 38.0Z" fill="#252f2d"/><rect x="62" y="92" width="76" height="8" fill="#f5c729"/><rect x="62" y="106" width="76" height="8" fill="#f5c729"/><rect x="62" y="120" width="76" height="8" fill="#f5c729"/><rect x="62" y="134" width="76" height="8" fill="#f5c729"/><path d="M100.0 88.0L100.0 76.0" fill="none" stroke="#2c8453" stroke-width="2.8"/><path d="M100 68L95.0 80.0L105.0 80.0Z" fill="#2c8453"/><text x="44" y="98" style="fill:#252f2d" text-anchor="middle">N</text><text x="44" y="142" style="fill:#252f2d" text-anchor="middle">S</text><text x="100" y="176" style="fill:#252f2d" text-anchor="middle" data-en="approaching: repels">se acerca: lo rechaza</text><rect x="306" y="10" width="28" height="24" fill="#2b6cb0"/><rect x="306" y="34" width="28" height="24" fill="#bf2f40"/><text x="320" y="27" style="fill:#ffffff" text-anchor="middle">S</text><text x="320" y="51" style="fill:#ffffff" text-anchor="middle">N</text><path d="M350.0 50.0L350.0 22.0" fill="none" stroke="#252f2d" stroke-width="2.8"/><path d="M350 14L345.0 26.0L355.0 26.0Z" fill="#252f2d"/><rect x="282" y="92" width="76" height="8" fill="#f5c729"/><rect x="282" y="106" width="76" height="8" fill="#f5c729"/><rect x="282" y="120" width="76" height="8" fill="#f5c729"/><rect x="282" y="134" width="76" height="8" fill="#f5c729"/><path d="M320.0 72.0L320.0 82.0" fill="none" stroke="#2c8453" stroke-width="2.8"/><path d="M320 90L325.0 78.0L315.0 78.0Z" fill="#2c8453"/><text x="264" y="98" style="fill:#252f2d" text-anchor="middle">S</text><text x="264" y="142" style="fill:#252f2d" text-anchor="middle">N</text><text x="320" y="176" style="fill:#252f2d" text-anchor="middle" data-en="leaving: attracts">se aleja: lo atrae</text></svg></figure>
+<ul>
+   <li data-en="If the flux increases, the coil creates a field against it.">Si el flujo aumenta, la bobina crea un campo en contra.</li>
+   <li data-en="If it decreases, it creates one in the same direction.">Si disminuye, crea uno a favor.</li>
+</ul>
+<div class="nw-idea"><p data-en="&lt;b>The coil does not oppose the field, but its change.&lt;/b>"><b>La bobina no se opone al campo, sino a que cambie.</b></p></div>
+<h3 data-en="The area under the curve">El área bajo la curva</h3>
+<p data-en="Integrating Faraday’s law:">Al integrar la ley de Faraday:</p>
+<div class="nw-eq">\[N\,\Delta\Phi=-\int\varepsilon\,dt\]</div>
+<p data-en="The area of the voltage against time graph gives the change in flux. It does not depend on how fast you move the magnet.">El área de la gráfica de voltaje contra tiempo da el cambio de flujo. No depende de lo rápido que muevas el imán.</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="The pulse lasts tenths of a second: raise the sample rate to 1000 Hz.">El pulso dura décimas de segundo: sube la frecuencia de muestreo a 1000 Hz.</li>
+   <li data-en="First record a few seconds without moving anything. If it does not read zero, write that value down: it must be subtracted before calculating the area.">Registra primero unos segundos sin mover nada. Si no marca cero, anota ese valor: habrá que restarlo antes de calcular el área.</li>
+   <li data-en="Always connect the sensor with the same polarity; if you reverse it, all the signs change.">Conecta el sensor siempre con la misma polaridad; si la inviertes, cambian todos los signos.</li>
+   <li data-en="Mark the north pole of the magnet with tape.">Marca con cinta el polo norte del imán.</li>
+   <li data-en="Always start and end at the same places: at the centre of the coil and well away from it.">Empieza y termina siempre en los mismos lugares: en el centro de la bobina y bien lejos de ella.</li>
+   <li data-en="Select only the pulse for the area, without long flat stretches.">Selecciona solo el pulso para el área, sin tramos planos largos.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="The same magnet is pulled out of the centre of a 400-turn coil, first quickly and then slowly. The data are illustrative.">Se saca el mismo imán del centro de una bobina de 400 vueltas, primero rápido y luego despacio. Los datos son ilustrativos.</p>
+<figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Dos pulsos de voltaje: uno alto y angosto, otro bajo y ancho, con la misma área." data-en-aria-label="Two voltage pulses: one tall and narrow, the other low and wide, with the same area."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">0.2</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">0.4</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">0.6</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">0.8</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">1</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 225.7H486"/><text x="57" y="231.7" text-anchor="end">50</text><path class="p-grid" d="M66 183.3H486"/><text x="57" y="189.3" text-anchor="end">100</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">150</text><path class="p-grid" d="M66 98.7H486"/><text x="57" y="104.7" text-anchor="end">200</text><path class="p-grid" d="M66 56.3H486"/><text x="57" y="62.3" text-anchor="end">250</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">300</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 268L71.3 268L76.5 268L81.8 268L87 268L92.3 268L97.5 268L102.8 268L108 268L113.3 267.9L118.5 267.6L123.8 266.7L129 264.1L134.3 257.8L139.5 244.7L144.8 221L150 184.5L155.3 137.5L160.5 88.5L165.8 50.7L171 36.4L176.3 50.7L181.5 88.5L186.8 137.5L192 184.5L197.3 221L202.5 244.7L207.8 257.8L213 264.1L218.3 266.7L223.5 267.6L228.8 267.9L234 268L239.3 268L244.5 268L249.8 268L255 268L260.3 268L265.5 268L270.8 268L276 268L281.3 268L286.5 268L291.8 268L297 268L302.3 268L307.5 268L312.8 268L318 268L323.3 268L328.5 268L333.8 268L339 268L344.3 268L349.5 268L354.8 268L360 268L365.3 268L370.5 268L375.8 268L381 268L386.3 268L391.5 268L396.8 268L402 268L407.3 268L412.5 268L417.8 268L423 268L428.3 268L433.5 268L438.8 268L444 268L449.3 268L454.5 268L459.8 268L465 268L470.3 268L475.5 268L480.8 268L486 268" fill="none" stroke="#bf2f40" stroke-width="3"/><path d="M66 268L71.3 268L76.5 268L81.8 268L87 268L92.3 268L97.5 268L102.8 268L108 268L113.3 268L118.5 268L123.8 268L129 268L134.3 268L139.5 268L144.8 268L150 268L155.3 268L160.5 267.9L165.8 267.9L171 267.8L176.3 267.7L181.5 267.6L186.8 267.4L192 267.1L197.3 266.7L202.5 266.2L207.8 265.4L213 264.4L218.3 263.2L223.5 261.6L228.8 259.5L234 257L239.3 254L244.5 250.5L249.8 246.4L255 241.7L260.3 236.5L265.5 230.9L270.8 224.9L276 218.8L281.3 212.7L286.5 206.8L291.8 201.3L297 196.5L302.3 192.4L307.5 189.4L312.8 187.6L318 186.9L323.3 187.6L328.5 189.4L333.8 192.4L339 196.5L344.3 201.3L349.5 206.8L354.8 212.7L360 218.8L365.3 224.9L370.5 230.9L375.8 236.5L381 241.7L386.3 246.4L391.5 250.5L396.8 254L402 257L407.3 259.5L412.5 261.6L417.8 263.2L423 264.4L428.3 265.4L433.5 266.2L438.8 266.7L444 267.1L449.3 267.4L454.5 267.6L459.8 267.7L465 267.8L470.3 267.9L475.5 267.9L480.8 268L486 268" fill="none" stroke="#2b6cb0" stroke-width="3"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Voltage (mV)">Voltaje (mV)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fast">Rápido</span></span><span><i style="background:#2b6cb0"></i><span data-en="Slow">Despacio</span></span></figcaption></figure>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col" data-en="Motion">Movimiento</th><th scope="col" data-en="Peak voltage (mV)">Voltaje máximo (mV)</th><th scope="col" data-en="Area (mV·s)">Área (mV·s)</th></tr></thead>
+<tbody>
+<tr><td data-en="Fast">Rápido</td><td>274</td><td>24.1</td></tr>
+<tr><td data-en="Slow">Despacio</td><td>96</td><td>23.7</td></tr>
+</tbody></table></div>
+<p data-en="The fast pulse is almost three times taller, but lasts less. The areas differ by only 1.7 %: the change in flux is the same, because the magnet made the same trip.">El pulso rápido es casi tres veces más alto, pero dura menos. Las áreas difieren solo un 1.7 %: el cambio de flujo es el mismo, porque el imán hizo el mismo recorrido.</p>
+<p data-en="&lt;b>The change in flux per turn,&lt;/b> with an average area of 23.9 mV·s:"><b>El cambio de flujo por vuelta,</b> con un área media de 23.9 mV·s:</p>
+<div class="nw-eq">\[\Delta\Phi=-\frac{0.0239}{400}=-5.98\times10^{-5}\ \mathrm{Wb}\]</div>
+<p data-en="It is negative because the flux decreases when the magnet is removed.">Es negativo porque al sacar el imán el flujo disminuye.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Saying that “there is a voltage because there is a field”: the flux must change.">Decir que “hay voltaje porque hay campo”: hace falta que el flujo cambie.</li>
+   <li data-en="Comparing peaks instead of areas to compare fluxes.">Comparar los picos en vez de las áreas para comparar flujos.</li>
+   <li data-en="Calculating the area without correcting the sensor’s zero.">Calcular el área sin corregir el cero del sensor.</li>
+   <li data-en="Applying Lenz’s law to the magnet’s field and not to its change.">Aplicar la ley de Lenz al campo del imán y no a su cambio.</li>
+   <li data-en="Measuring \(\theta\) from the plane of the coil: it is measured from its perpendicular.">Medir \(\theta\) desde el plano de la bobina: va desde su perpendicular.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A 0.20 T field passes perpendicularly through a \(30\ \mathrm{cm^2}\) loop. What is the flux? And if you rotate it by 60°?"><b>1.</b> Un campo de 0.20 T atraviesa en perpendicular una espira de \(30\ \mathrm{cm^2}\). ¿Cuánto vale el flujo? ¿Y si la giras 60°?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\((0.20)(3.0\times10^{-3})=6.0\times10^{-4}\) Wb. At 60°, half: \(3.0\times10^{-4}\) Wb.">\((0.20)(3.0\times10^{-3})=6.0\times10^{-4}\) Wb. Con 60°, la mitad: \(3.0\times10^{-4}\) Wb.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> The flux through each turn of a 200-turn coil drops from \(6.0\times10^{-4}\) Wb to zero in 0.040 s. What is the average voltage?"><b>2.</b> El flujo en cada vuelta de una bobina de 200 baja de \(6.0\times10^{-4}\) Wb a cero en 0.040 s. ¿Cuál es el voltaje medio?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="3.0 V.">3.0 V.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> When you push in the north pole, the voltage is positive. What sign does it have when you pull out the north pole? And when you push in the south pole?"><b>3.</b> Al meter el polo norte, el voltaje es positivo. ¿Qué signo tiene al sacar el polo norte? ¿Y al meter el polo sur?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="Negative in both cases.">Negativo en los dos casos.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> You drop the magnet through the whole coil. Describe the graph."><b>4.</b> Dejas caer el imán a través de toda la bobina. Describe la gráfica.</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="Two pulses of opposite sign: one on entering and one on leaving. The second is taller and narrower, because the magnet moves faster, but the areas are equal.">Dos pulsos de signo contrario: uno al entrar y otro al salir. El segundo es más alto y angosto, porque el imán va más rápido, pero las áreas son iguales.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> Why does a magnet fall more slowly inside a copper tube?"><b>5.</b> ¿Por qué un imán cae más despacio dentro de un tubo de cobre?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="The changing flux induces currents in the tube, and their field opposes the fall.">El flujo que cambia induce corrientes en el tubo, y su campo se opone a la caída.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> A triangular pulse reaches 60 mV and lasts 0.20 s. What is its area? If the coil has 300 turns, how much did the flux change in each one?"><b>6.</b> Un pulso triangular llega a 60 mV y dura 0.20 s. ¿Cuál es su área? Si la bobina tiene 300 vueltas, ¿cuánto cambió el flujo en cada una?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="\(\tfrac12(0.060)(0.20)=6.0\times10^{-3}\) V·s; in each turn, \(2.0\times10^{-5}\) Wb.">\(\tfrac12(0.060)(0.20)=6.0\times10^{-3}\) V·s; en cada vuelta, \(2.0\times10^{-5}\) Wb.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> The sensor reads 1.5 mV when nothing is happening and you select 0.40 s for the area. How much error does it introduce?"><b>7.</b> El sensor marca 1.5 mV cuando no pasa nada y seleccionas 0.40 s para el área. ¿Cuánto error introduce?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="0.60 mV·s. In a 24 mV·s pulse it is 2.5 %.">0.60 mV·s. En un pulso de 24 mV·s es un 2.5 %.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I know which is the north pole of my magnet.">Sé cuál es el polo norte de mi imán.</li>
+   <li data-en="I set the sample rate to 1000 Hz.">Puse la frecuencia de muestreo en 1000 Hz.</li>
+   <li data-en="I recorded what the sensor reads at rest.">Anoté lo que marca el sensor en reposo.</li>
+   <li data-en="I predicted the sign of each pulse with Lenz’s law.">Predije el signo de cada pulso con la ley de Lenz.</li>
+   <li data-en="I compared the areas, not the peaks.">Comparé las áreas, no los picos.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-faraday"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-refraccion.html&quot;>Reflection and refraction&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-refraccion.html">Reflexión y refracción</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

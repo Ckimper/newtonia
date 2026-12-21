@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Vector addition | Newtonia">Suma de vectores | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 3 de FISI 3173: suma de fuerzas por el método gráfico, por componentes y en la mesa de fuerza.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Suma de vectores | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 3 de FISI 3173: suma de fuerzas por el método gráfico, por componentes y en la mesa de fuerza.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-vectores.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="Adding vectors">Sumar vectores</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 3">FISI 3173, experimento 3</span></p>
+         <h1 class="frsm-title" data-en="&lt;span>Vector&lt;/span> addition">Suma de <span>vectores</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to add forces in three ways, with a scale drawing, with components and on the force table, and to compare the results.">Guía de preparación. Aprendes a sumar fuerzas de tres maneras, con un dibujo a escala, con componentes y en la mesa de fuerza, y a comparar los resultados.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-3-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-3-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:128;--h:92;--f:9;background-image:url(animaciones-newton/newton-principia-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="If one person pushes a box with 3 N and another with 4 N, the total effect is not always 7 N: it depends on which way each one pushes. In this experiment you balance a ring with several weights and check that forces add like arrows, not like numbers.">Si una persona empuja una caja con 3 N y otra con 4 N, el efecto total no siempre es 7 N: depende de hacia dónde empuja cada una. En este experimento equilibras un anillo con varias pesas y compruebas que las fuerzas se suman como flechas, no como números.</p>
+<p data-en="Before you arrive, review sine, cosine and tangent in a right triangle, and how to use a ruler and a protractor.">Antes de llegar, repasa seno, coseno y tangente en un triángulo rectángulo, y cómo usar regla y transportador.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="Two forces of 3 N and 4 N act on the same point. Which of these values cannot be the magnitude of the sum?">Dos fuerzas de 3 N y 4 N actúan sobre el mismo punto. ¿Cuál de estos valores no puede ser la magnitud de la suma?</legend>
+<button type="button" class="nw-opt" data-en="1 N">1 N</button>
+<button type="button" class="nw-opt" data-en="5 N">5 N</button>
+<button type="button" class="nw-opt" data-en="8 N">8 N</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction. The sum always lies between the difference and the sum of the magnitudes; check it in the theory.">Guarda tu predicción. La suma está siempre entre la diferencia y la suma de las magnitudes; compruébalo en la teoría.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Three ways to add vectors">Tres maneras de sumar vectores</h2>
+<p data-en="A vector has &lt;b>magnitude&lt;/b> and &lt;b>direction&lt;/b>. The direction is given by an angle measured from the positive \(x\) axis, counterclockwise.">Un vector tiene <b>magnitud</b> y <b>dirección</b>. La dirección se da con un ángulo medido desde el eje \(x\) positivo, en sentido contrario a las agujas del reloj.</p>
+<h3 data-en="1. Graphical method">1. Método gráfico</h3>
+<p data-en="Draw the first arrow to scale. From its tip draw the second one. The &lt;b>resultant&lt;/b> goes from the tail of the first to the tip of the last. Measure its length with the ruler and its angle with the protractor.">Dibuja la primera flecha a escala. Desde su punta dibuja la segunda. La <b>resultante</b> va del comienzo de la primera a la punta de la última. Mide su largo con la regla y su ángulo con el transportador.</p>
+<h3 data-en="2. Component method">2. Método de componentes</h3>
+<p data-en="Each vector is split in two, one along each axis:">Cada vector se parte en dos, uno a lo largo de cada eje:</p>
+<div class="nw-law" data-en="\[F_x=F\cos\theta\qquad F_y=F\,\sin\theta\]">\[F_x=F\cos\theta\qquad F_y=F\,\operatorname{sen}\theta\]</div>
+<p data-en="Components along the same axis do add like numbers. Then the vector is rebuilt:">Las componentes del mismo eje sí se suman como números. Luego se reconstruye el vector:</p>
+<div class="nw-eq">\[R=\sqrt{R_x^2+R_y^2}\qquad \tan\theta=\frac{R_y}{R_x}\]</div>
+<div class="nw-idea"><p data-en="&lt;b>Mind the quadrant.&lt;/b> The calculator gives the arctangent between −90° and 90°. If \(R_x\) is negative, add 180° to the angle."><b>Cuidado con el cuadrante.</b> La calculadora da el arco tangente entre −90° y 90°. Si \(R_x\) es negativa, súmale 180° al ángulo.</p></div>
+<h3 data-en="3. The force table">3. La mesa de fuerza</h3>
+<p data-en="On the table, each hanging mass pulls on a ring with a force \(F=mg\). The &lt;b>equilibrant&lt;/b> is the force that leaves the ring at rest in the centre. It has the same magnitude as the resultant and points the opposite way, 180° from it.">En la mesa, cada pesa tira de un anillo con una fuerza \(F=mg\). La <b>equilibrante</b> es la fuerza que deja el anillo quieto en el centro. Tiene la misma magnitud que la resultante y apunta al lado contrario, a 180° de ella.</p>
+<p data-en="Since all the forces carry the same \(g\), you can work directly in “grams” and multiply by \(g\) only at the end.">Como todas las fuerzas llevan el mismo \(g\), puedes trabajar directamente en “gramos” y multiplicar por \(g\) solo al final.</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Level the table before you start.">Nivela la mesa antes de empezar.</li>
+   <li data-en="Always count the mass of the holder: it hangs too.">Cuenta siempre la masa del portamasas: también cuelga.</li>
+   <li data-en="The strings must point to the centre of the ring and the pulleys must be level with the string.">Los hilos deben apuntar al centro del anillo y las poleas quedar a la altura del hilo.</li>
+   <li data-en="Find the angle of the equilibrant first, pulling the string by hand. Then adjust the mass.">Busca primero el ángulo de la equilibrante tirando del hilo con la mano. Después ajusta la masa.</li>
+   <li data-en="When you are close to equilibrium, tap the table: friction in the pulleys can hold the ring even if a few grams are missing.">Al acercarte al equilibrio, da un golpecito a la mesa: la fricción de las poleas puede sostener el anillo aunque falten unos gramos.</li>
+   <li data-en="Write down how much mass you can add or remove without the ring moving. That is the uncertainty of your measurement.">Anota cuánta masa puedes añadir o quitar sin que el anillo se mueva. Esa es la incertidumbre de tu medida.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="Two forces pull on the ring: 200 g at 30° and 150 g at 100°. The data are illustrative.">Dos fuerzas tiran del anillo: 200 g a 30° y 150 g a 100°. Los datos son ilustrativos.</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 330 320" style="max-width:330px" role="img" aria-label="Las dos fuerzas dibujadas una tras otra y la resultante desde el origen." data-en-aria-label="The two forces drawn one after the other and the resultant from the origin."><path d="M20 290L310 290" fill="none" stroke="#d5d8d7" stroke-width="2.4" stroke-linejoin="round"/><path d="M60 310L60 20" fill="none" stroke="#d5d8d7" stroke-width="2.4" stroke-linejoin="round"/><path d="M60.0 290.0L196.0 211.5" fill="none" stroke="#2b6cb0" stroke-width="2.8"/><path d="M202.89419162443238 207.5L190.0 209.2L195.0 217.8Z" fill="#2b6cb0"/><path d="M202.9 207.5L182.8 93.5" fill="none" stroke="#2c8453" stroke-width="2.8"/><path d="M181.4052296381498 85.63004056473929L178.6 98.3L188.4 96.6Z" fill="#2c8453"/><path d="M60.0 290.0L177.3 92.5" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M181.4052296381498 85.63004056473929L171.0 93.4L179.6 98.5Z" fill="#bf2f40"/><text x="170" y="258" style="fill:#2b6cb0" text-anchor="start">200 g</text><text x="199.4052296381498" y="130" style="fill:#2c8453" text-anchor="start">150 g</text><text x="78" y="150" style="fill:#bf2f40" text-anchor="start">R</text><text x="306" y="308" style="fill:#252f2d" text-anchor="middle">x</text><text x="44" y="30" style="fill:#252f2d" text-anchor="middle">y</text></svg></figure>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col" data-en="Force">Fuerza</th><th scope="col" data-en="Angle">Ángulo</th><th scope="col">\(F_x\) (g)</th><th scope="col">\(F_y\) (g)</th></tr></thead>
+<tbody>
+<tr><td>200 g</td><td>30°</td><td>173.2</td><td>100.0</td></tr>
+<tr><td>150 g</td><td>100°</td><td>−26.0</td><td>147.7</td></tr>
+<tr><td data-en="Sum">Suma</td><td></td><td>147.2</td><td>247.7</td></tr>
+</tbody></table></div>
+<p data-en="&lt;b>Magnitude and angle.&lt;/b> \(R=\sqrt{147.2^2+247.7^2}=288\) g and \(\theta=\arctan(247.7/147.2)=59°\). In newtons, \((0.288)(9.81)=2.83\) N."><b>Magnitud y ángulo.</b> \(R=\sqrt{147.2^2+247.7^2}=288\) g y \(\theta=\arctan(247.7/147.2)=59°\). En newtons, \((0.288)(9.81)=2.83\) N.</p>
+<p data-en="&lt;b>Equilibrant.&lt;/b> It should be 288 g at \(59°+180°=239°\)."><b>Equilibrante.</b> Debe ser 288 g a \(59°+180°=239°\).</p>
+<p data-en="&lt;b>Comparison with the table.&lt;/b> On the table the ring stayed centred with 285 g at 239°. The difference in magnitude is"><b>Comparación con la mesa.</b> En la mesa el anillo quedó centrado con 285 g a 239°. La diferencia en magnitud es</p>
+<div class="nw-eq">\[\frac{|285-288|}{288}\times100\%=1.0\%\]</div>
+<p data-en="If the ring did not move when 5 g were changed, the result agrees with the theory.">Si el anillo no se movía al cambiar 5 g, el resultado concuerda con la teoría.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Adding the magnitudes as if they were plain numbers.">Sumar las magnitudes como si fueran números.</li>
+   <li data-en="Confusing the resultant with the equilibrant: they are 180° apart.">Confundir la resultante con la equilibrante: están a 180° una de la otra.</li>
+   <li data-en="Having the calculator in radians.">Tener la calculadora en radianes.</li>
+   <li data-en="Forgetting the mass of the holder.">Olvidar la masa del portamasas.</li>
+   <li data-en="Using a very small scale in the drawing: the larger it is, the smaller the reading error.">Usar una escala muy pequeña en el dibujo: cuanto más grande, menor es el error de lectura.</li>
+   <li data-en="Joining the two arrows by their tips instead of placing them one after the other.">Unir las dos flechas por las puntas en vez de ponerlas una tras otra.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> Find the components of a 5.0 N force at 143°."><b>1.</b> Halla las componentes de una fuerza de 5.0 N a 143°.</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\(F_x=5.0\cos143°=-4.0\) N and \(F_y=5.0\,\sin143°=3.0\) N.">\(F_x=5.0\cos143°=-4.0\) N y \(F_y=5.0\,\operatorname{sen}143°=3.0\) N.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> A boat moves north at 8.0 m/s and the current carries it east at 3.0 m/s. What is its velocity relative to the shore?"><b>2.</b> Una lancha avanza 8.0 m/s hacia el norte y la corriente la arrastra 3.0 m/s hacia el este. ¿Cuál es su velocidad respecto a la orilla?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(\sqrt{8.0^2+3.0^2}=8.5\) m/s, at \(\arctan(3.0/8.0)=21°\) east of north.">\(\sqrt{8.0^2+3.0^2}=8.5\) m/s, a \(\arctan(3.0/8.0)=21°\) del norte hacia el este.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> Add by components a 5.0 N force at 20° and a 3.0 N force at 140°."><b>3.</b> Suma por componentes una fuerza de 5.0 N a 20° y otra de 3.0 N a 140°.</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="\(R_x=2.40\) N, \(R_y=3.64\) N. \(R=4.4\) N at 57°.">\(R_x=2.40\) N, \(R_y=3.64\) N. \(R=4.4\) N a 57°.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> A vector has components \(R_x=-6.0\) and \(R_y=2.5\). A calculator gives arctan(2.5/−6.0) = −22.6°. What is the correct angle?"><b>4.</b> Un vector tiene componentes \(R_x=-6.0\) y \(R_y=2.5\). Una calculadora da arctan(2.5/−6.0) = −22.6°. ¿Cuál es el ángulo correcto?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="The vector is in the second quadrant: −22.6° + 180° = 157.4°.">El vector está en el segundo cuadrante: −22.6° + 180° = 157.4°.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> On the table there are 100 g at 0°, 120 g at 90° and 80 g at 225°. What mass, and at what angle, balances the ring?"><b>5.</b> En la mesa hay 100 g a 0°, 120 g a 90° y 80 g a 225°. ¿Qué masa y en qué ángulo equilibra el anillo?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="\(R_x=43.4\) g and \(R_y=63.4\) g, so \(R=77\) g at 56°. The equilibrant is 77 g at 236°.">\(R_x=43.4\) g y \(R_y=63.4\) g, así que \(R=77\) g a 56°. La equilibrante es 77 g a 236°.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> Three forces of equal magnitude leave the ring in equilibrium. What is the angle between them? Explain with a drawing."><b>6.</b> Tres fuerzas de igual magnitud dejan el anillo en equilibrio. ¿Qué ángulo hay entre ellas? Explica con un dibujo.</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="120°. Placed one after the other they must close the figure, and with three equal sides only an equilateral triangle closes.">120°. Puestas una tras otra deben cerrar la figura, y con tres lados iguales solo se cierra un triángulo equilátero.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> The ring stays centred when up to 4 g are added to a 250 g equilibrant. What is the relative uncertainty? Which part of the equipment causes it?"><b>7.</b> El anillo sigue centrado al añadir hasta 4 g a una equilibrante de 250 g. ¿Cuál es la incertidumbre relativa? ¿Qué pieza del equipo la causa?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="4/250 = 1.6 %. It is caused by friction in the pulleys.">4/250 = 1.6 %. La causa la fricción de las poleas.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I brought a ruler, a protractor, a calculator and graph paper.">Traje regla, transportador, calculadora y papel cuadriculado.</li>
+   <li data-en="My calculator is set to degrees.">La calculadora está en grados.</li>
+   <li data-en="I calculated the components of each case before measuring.">Calculé las componentes de cada caso antes de medir.</li>
+   <li data-en="I added the mass of the holder to each force.">Sumé la masa del portamasas a cada fuerza.</li>
+   <li data-en="I compared the three methods with a percent difference.">Comparé los tres métodos con un por ciento de diferencia.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-vectores"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-aceleracion.html&quot;>Motion with constant acceleration&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-aceleracion.html">Movimiento con aceleración constante</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

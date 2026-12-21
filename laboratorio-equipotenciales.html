@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Equipotential lines and the electric field | Newtonia">Las líneas equipotenciales y el campo eléctrico | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 1 de FISI 3174: medida del potencial entre dos electrodos y trazado de las líneas de campo.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Las líneas equipotenciales y el campo eléctrico | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 1 de FISI 3174: medida del potencial entre dos electrodos y trazado de las líneas de campo.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-equipotenciales.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 1">FISI 3174, experimento 1</span></p>
+         <h1 class="frsm-title" data-en="&lt;span>Equipotential&lt;/span> lines and electric field">Líneas <span>equipotenciales</span> y campo eléctrico</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to draw a field you cannot see: you measure the voltage point by point and from the map you get the direction and strength of the field.">Guía de preparación. Aprendes a dibujar un campo que no se ve: mides el voltaje punto por punto y del mapa sacas la dirección y la intensidad del campo.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-1-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-1-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:144;--h:104;--f:12;background-image:url(animaciones-newton/newton-telescopio-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="Around two charged electrodes there is an electric field. We have no simple device that points at it, but &lt;b>voltage&lt;/b> is easy to measure. In this experiment you look for points with the same voltage on conducting paper, join them into lines and, from those, draw the field.">Alrededor de dos electrodos con carga hay un campo eléctrico. No tenemos un aparato sencillo que lo señale, pero el <b>voltaje</b> sí se mide fácil. En este experimento buscas puntos con el mismo voltaje sobre un papel conductor, los unes en líneas y, a partir de ellas, dibujas el campo.</p>
+<p data-en="Before you arrive, review what a vector is and how to use a voltmeter.">Antes de llegar, repasa qué es un vector y cómo se usa un voltímetro.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="On your map, two equipotential lines are very close in one area and far apart in another. Where is the field stronger?">En tu mapa, dos líneas equipotenciales quedan muy juntas en una zona y muy separadas en otra. ¿Dónde es más intenso el campo?</legend>
+<button type="button" class="nw-opt" data-en="Where they are close">Donde están juntas</button>
+<button type="button" class="nw-opt" data-en="Where they are far apart">Donde están separadas</button>
+<button type="button" class="nw-opt" data-en="It is the same">Es igual</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="A map of voltages">Un mapa de voltajes</h2>
+<p data-en="The &lt;b>electric field&lt;/b> \(\vec E\) is the force per unit charge. The &lt;b>potential&lt;/b> \(V\) is the energy per unit charge and is measured in volts. They are related by:">El <b>campo eléctrico</b> \(\vec E\) es la fuerza por unidad de carga. El <b>potencial</b> \(V\) es la energía por unidad de carga y se mide en voltios. Se relacionan así:</p>
+<div class="nw-law">\[\vec E=\frac{\vec F}{q}\qquad E=\frac{|\Delta V|}{\Delta s}\]</div>
+<p data-en="\(\Delta s\) is the distance between two equipotentials, measured perpendicularly. The field is given in V/m, which is the same as N/C.">\(\Delta s\) es la distancia entre dos equipotenciales, medida en perpendicular. El campo se da en V/m, que es lo mismo que N/C.</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 224" style="max-width:440px" role="img" aria-label="Dos electrodos puntuales de signo contrario: líneas de campo de uno a otro y equipotenciales que las cruzan en ángulo recto." data-en-aria-label="Two point electrodes of opposite sign: field lines from one to the other and equipotentials crossing them at right angles."><circle cx="98.33333333333334" cy="100" r="91.66666666666664" fill="none" stroke="#2b6cb0" stroke-width="2.2"/><circle cx="341.66666666666663" cy="100" r="91.66666666666664" fill="none" stroke="#2b6cb0" stroke-width="2.2"/><circle cx="129.33333333333331" cy="100" r="42.666666666666664" fill="none" stroke="#2b6cb0" stroke-width="2.2"/><circle cx="310.6666666666667" cy="100" r="42.666666666666664" fill="none" stroke="#2b6cb0" stroke-width="2.2"/><path d="M220 5L220 195" fill="none" stroke="#2b6cb0" stroke-width="2.4" stroke-linejoin="round"/><path d="M147 103.8L152.4 106.5L157.9 109L163.4 111.2L169.1 113.3L174.8 115.1L180.5 116.7L186.4 118.2L192.3 119.3L198.2 120.3L204.1 121L210.1 121.5L216.1 121.8L222.1 121.9L228.1 121.7L234.1 121.3L240.1 120.7L246 119.8L251.9 118.7L257.7 117.4L263.5 115.9L269.3 114.1L274.9 112.1L280.5 109.9L286 107.5L291.4 104.8" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M147 96.2L152.4 93.5L157.9 91L163.4 88.8L169.1 86.7L174.8 84.9L180.5 83.3L186.4 81.8L192.3 80.7L198.2 79.7L204.1 79L210.1 78.5L216.1 78.2L222.1 78.1L228.1 78.3L234.1 78.7L240.1 79.3L246 80.2L251.9 81.3L257.7 82.6L263.5 84.1L269.3 85.9L274.9 87.9L280.5 90.1L286 92.5L291.4 95.2" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M144 106.9L147.3 111.9L151 116.7L154.9 121.2L159.2 125.4L163.7 129.4L168.5 133L173.5 136.3L178.7 139.3L184.1 141.9L189.7 144.2L195.4 146L201.2 147.5L207.1 148.6L213 149.3L219 149.6L225 149.5L231 149L236.9 148.1L242.8 146.8L248.5 145.1L254.2 143L259.6 140.6L264.9 137.8L270 134.6L274.9 131.1L279.5 127.3L283.8 123.1L287.9 118.7L291.6 114L295 109.1" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M144 93.1L147.3 88.1L151 83.3L154.9 78.8L159.2 74.6L163.7 70.6L168.5 67L173.5 63.7L178.7 60.7L184.1 58.1L189.7 55.8L195.4 54L201.2 52.5L207.1 51.4L213 50.7L219 50.4L225 50.5L231 51L236.9 51.9L242.8 53.2L248.5 54.9L254.2 57L259.6 59.4L264.9 62.2L270 65.4L274.9 68.9L279.5 72.7L283.8 76.9L287.9 81.3L291.6 86L295 90.9" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M139.8 108L140.1 114L140.8 119.9L142 125.8L143.6 131.6L145.6 137.3L148 142.7L150.8 148L154 153.1L157.6 157.9L161.5 162.5L165.8 166.7L170.3 170.6L175.1 174.2L180.2 177.4L185.5 180.2L191 182.6L196.7 184.6L202.5 186.1L208.3 187.3L214.3 188L220.3 188.2L226.3 188L232.3 187.3L238.2 186.2L243.9 184.7L249.6 182.7L255.1 180.4L260.4 177.6L265.5 174.4L270.4 170.8L274.9 166.9L279.2 162.7L283.1 158.2L286.7 153.4L289.9 148.3L292.7 143L295.1 137.5L297.1 131.8L298.6 126L299.7 120.1L300.3 114.2L300.5 108.2" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M139.8 92L140.1 86L140.8 80.1L142 74.2L143.6 68.4L145.6 62.7L148 57.3L150.8 52L154 46.9L157.6 42.1L161.5 37.5L165.8 33.3L170.3 29.4L175.1 25.8L180.2 22.6L185.5 19.8L191 17.4L196.7 15.4L202.5 13.9L208.3 12.7L214.3 12L220.3 11.8L226.3 12L232.3 12.7L238.2 13.8L243.9 15.3L249.6 17.3L255.1 19.6L260.4 22.4L265.5 25.6L270.4 29.2L274.9 33.1L279.2 37.3L283.1 41.8L286.7 46.6L289.9 51.7L292.7 57L295.1 62.5L297.1 68.2L298.6 74L299.7 79.9L300.3 85.8L300.5 91.8" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M148.0 100.0L228.0 100.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M236 100L224.0 95.0L224.0 105.0Z" fill="#bf2f40"/><path d="M230 100L292 100" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><circle cx="140" cy="100" r="8" fill="#252f2d"/><circle cx="300" cy="100" r="8" fill="#252f2d"/><text x="140" y="104" style="fill:#ffffff" text-anchor="middle">+</text><text x="300" y="104" style="fill:#ffffff" text-anchor="middle">−</text><path d="M96 214L120 214" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><text x="126" y="218" style="fill:#bf2f40" text-anchor="start" data-en="field">campo</text><path d="M230 214L254 214" fill="none" stroke="#2b6cb0" stroke-width="2.4" stroke-linejoin="round"/><text x="260" y="218" style="fill:#2b6cb0" text-anchor="start" data-en="equipotential">equipotencial</text></svg></figure>
+<h3 data-en="What an equipotential is">Qué es una equipotencial</h3>
+<p data-en="A line where the voltage is the same. Moving a charge along it takes no work, so the field cannot have a component along the line:">Una línea donde el voltaje es el mismo. Mover una carga por ella no cuesta trabajo, así que el campo no puede tener componente a lo largo de la línea:</p>
+<div class="nw-idea"><p data-en="&lt;b>The field always crosses equipotentials at right angles&lt;/b> and points from higher to lower voltage."><b>El campo siempre cruza las equipotenciales en ángulo recto</b> y apunta del voltaje mayor al menor.</p></div>
+<h3 data-en="Reading the map">Leer el mapa</h3>
+<ul>
+   <li data-en="Lines close together: the voltage changes quickly and the field is strong.">Líneas juntas: el voltaje cambia rápido y el campo es intenso.</li>
+   <li data-en="Two different equipotentials never cross: a point cannot have two voltages.">Dos equipotenciales distintas nunca se cruzan: un punto no puede tener dos voltajes.</li>
+   <li data-en="A conductor in equilibrium is all at the same voltage, so its surface is an equipotential.">Un conductor en equilibrio está todo al mismo voltaje, así que su superficie es una equipotencial.</li>
+   <li data-en="Between two parallel bars the lines are evenly spaced: the field is uniform.">Entre dos barras paralelas las líneas quedan igualmente separadas: el campo es uniforme.</li>
+</ul>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Check that the electrodes make good contact with the paper: the voltage must be the same all over each electrode.">Comprueba que los electrodos hagan buen contacto con el papel: el voltaje debe ser el mismo en todo el electrodo.</li>
+   <li data-en="Fix one voltmeter lead on the negative electrode and move only the other.">Fija un cable del voltímetro en el electrodo negativo y mueve solo el otro.</li>
+   <li data-en="Rest the tip vertically and press gently, without scratching or piercing the paper.">Apoya la punta en vertical y con presión suave, sin rayar ni perforar el papel.</li>
+   <li data-en="Choose a voltage and find eight to ten points that have it, spread over the whole sheet.">Escoge un voltaje y busca de ocho a diez puntos que lo tengan, repartidos por toda la hoja.</li>
+   <li data-en="Draw smooth curves through the points, not straight segments.">Traza curvas suaves entre los puntos, no segmentos rectos.</li>
+   <li data-en="Draw the electrodes to scale, in the same coordinate system.">Dibuja los electrodos a escala, en el mismo sistema de coordenadas.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="Two parallel bars 10 cm apart are connected to 5.0 V. The data are illustrative.">Dos barras paralelas separadas 10 cm se conectan a 5.0 V. Los datos son ilustrativos.</p>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(x\) (cm)</th><th scope="col">\(V\) (V)</th></tr></thead>
+<tbody>
+<tr><td>0.0</td><td>0.00</td></tr>
+<tr><td>2.0</td><td>1.02</td></tr>
+<tr><td>4.0</td><td>1.97</td></tr>
+<tr><td>6.0</td><td>3.03</td></tr>
+<tr><td>8.0</td><td>3.98</td></tr>
+<tr><td>10.0</td><td>5.00</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Voltaje contra distancia entre las barras: una recta de 0 a 5 voltios." data-en-aria-label="Voltage against distance between the bars: a line from 0 to 5 volts."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">2</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">4</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">6</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">8</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">10</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 225.7H486"/><text x="57" y="231.7" text-anchor="end">1</text><path class="p-grid" d="M66 183.3H486"/><text x="57" y="189.3" text-anchor="end">2</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">3</text><path class="p-grid" d="M66 98.7H486"/><text x="57" y="104.7" text-anchor="end">4</text><path class="p-grid" d="M66 56.3H486"/><text x="57" y="62.3" text-anchor="end">5</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">6</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 267.8L71.3 265.2L76.5 262.5L81.8 259.9L87 257.3L92.3 254.6L97.5 252L102.8 249.3L108 246.7L113.3 244L118.5 241.4L123.8 238.8L129 236.1L134.3 233.5L139.5 230.8L144.8 228.2L150 225.6L155.3 222.9L160.5 220.3L165.8 217.6L171 215L176.3 212.4L181.5 209.7L186.8 207.1L192 204.4L197.3 201.8L202.5 199.1L207.8 196.5L213 193.9L218.3 191.2L223.5 188.6L228.8 185.9L234 183.3L239.3 180.7L244.5 178L249.8 175.4L255 172.7L260.3 170.1L265.5 167.4L270.8 164.8L276 162.2L281.3 159.5L286.5 156.9L291.8 154.2L297 151.6L302.3 149L307.5 146.3L312.8 143.7L318 141L323.3 138.4L328.5 135.8L333.8 133.1L339 130.5L344.3 127.8L349.5 125.2L354.8 122.5L360 119.9L365.3 117.3L370.5 114.6L375.8 112L381 109.3L386.3 106.7L391.5 104.1L396.8 101.4L402 98.8L407.3 96.1L412.5 93.5L417.8 90.9L423 88.2L428.3 85.6L433.5 82.9L438.8 80.3L444 77.6L449.3 75L454.5 72.4L459.8 69.7L465 67.1L470.3 64.4L475.5 61.8L480.8 59.2L486 56.5" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="66" cy="268" r="4" fill="#252f2d"/><circle cx="150" cy="224.8" r="4" fill="#252f2d"/><circle cx="234" cy="184.6" r="4" fill="#252f2d"/><circle cx="318" cy="139.7" r="4" fill="#252f2d"/><circle cx="402" cy="99.5" r="4" fill="#252f2d"/><circle cx="486" cy="56.3" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Distance from the negative bar (cm)">Distancia a la barra negativa (cm)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Voltage V (V)">Voltaje V (V)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The voltage rises in a straight line. The slope is the magnitude of the field:">El voltaje sube en línea recta. La pendiente es la magnitud del campo:</p>
+<div class="nw-eq">\[E=50\ \mathrm{V/m}\approx\frac{5.0\ \mathrm V}{0.10\ \mathrm m}\]</div>
+<p data-en="&lt;b>The direction.&lt;/b> The field goes from the positive bar to the negative one, at right angles to both."><b>La dirección.</b> El campo va de la barra positiva a la negativa, en ángulo recto con las dos.</p>
+<p data-en="&lt;b>Somewhere else.&lt;/b> Near the ends of the bars, the 2 V and 3 V lines are 2.6 cm apart. There the field is only \(E=1.0/0.026=38\) V/m."><b>En otro lugar.</b> Cerca de los extremos de las barras, las líneas de 2 V y 3 V se separan a 2.6 cm. Allí el campo es solo \(E=1.0/0.026=38\) V/m.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Drawing the field along the equipotentials.">Dibujar el campo a lo largo de las equipotenciales.</li>
+   <li data-en="Pointing the field towards the higher voltage.">Apuntar el campo hacia el voltaje mayor.</li>
+   <li data-en="Thinking that where the voltage is zero the field is too. What counts is how the voltage &lt;b>changes&lt;/b>.">Pensar que donde el voltaje es cero el campo también lo es. Lo que cuenta es cómo <b>cambia</b> el voltaje.</li>
+   <li data-en="Letting two equipotentials cross when drawing them by hand.">Dejar que dos equipotenciales se crucen al dibujarlas a mano.</li>
+   <li data-en="Measuring the spacing between lines diagonally.">Medir la separación entre líneas en diagonal.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> Two parallel plates are at 12 V and 3.0 cm apart. What is the field between them?"><b>1.</b> Dos placas paralelas están a 12 V y separadas 3.0 cm. ¿Cuánto vale el campo entre ellas?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="12/0.030 = 400 V/m.">12/0.030 = 400 V/m.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> What force does an electron feel in that field? (\(e=1.6\times10^{-19}\) C)"><b>2.</b> ¿Qué fuerza siente un electrón en ese campo? (\(e=1.6\times10^{-19}\) C)</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(F=eE=6.4\times10^{-17}\) N, towards the positive plate.">\(F=eE=6.4\times10^{-17}\) N, hacia la placa positiva.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> How much work does it take to move a \(2.0\ \mu\mathrm C\) charge along a 6 V equipotential? And to take it from the 2 V line to the 6 V line?"><b>3.</b> ¿Cuánto trabajo cuesta mover una carga de \(2.0\ \mu\mathrm C\) a lo largo de una equipotencial de 6 V? ¿Y llevarla de la línea de 2 V a la de 6 V?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="Zero. Between the lines, \(q\Delta V=(2.0\times10^{-6})(4)=8.0\times10^{-6}\) J.">Cero. Entre las líneas, \(q\Delta V=(2.0\times10^{-6})(4)=8.0\times10^{-6}\) J.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> The equipotentials of a single point charge are circles. Why do those with equally spaced voltages get farther and farther apart?"><b>4.</b> Las equipotenciales de una carga puntual sola son círculos. ¿Por qué los de voltajes igualmente espaciados quedan cada vez más separados?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="Because the field gets weaker with distance, and you must go farther for the same change in voltage.">Porque el campo se debilita con la distancia, y hace falta avanzar más para el mismo cambio de voltaje.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> The 3.0 V and 3.5 V lines are 0.80 cm apart. What is the field between them and where does it point?"><b>5.</b> Las líneas de 3.0 V y 3.5 V están a 0.80 cm. ¿Cuánto vale el campo entre ellas y hacia dónde apunta?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="0.50/0.0080 = 63 V/m, perpendicular to the lines and towards the 3.0 V one.">0.50/0.0080 = 63 V/m, perpendicular a las líneas y hacia la de 3.0 V.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> You place a metal ring between the electrodes. What readings do you expect inside the ring? What is the field there?"><b>6.</b> Colocas un anillo metálico entre los electrodos. ¿Qué lecturas esperas dentro del anillo? ¿Cuánto vale el campo allí?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="The same voltage at every point: the field is zero inside the ring.">El mismo voltaje en todos los puntos: el campo es cero dentro del anillo.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> You replace the 5 V battery with a 10 V one. Does the shape of the equipotentials change? What does change?"><b>7.</b> Cambias la batería de 5 V por una de 10 V. ¿Cambia la forma de las equipotenciales? ¿Qué cambia?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="The shape does not change, because it depends on the electrodes. The voltage of each line and the field at each point double.">La forma no cambia, porque depende de los electrodos. Se duplican el voltaje de cada línea y el campo en cada punto.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I brought graph paper and a ruler.">Traje papel cuadriculado y regla.</li>
+   <li data-en="I checked the contact of the electrodes.">Comprobé el contacto de los electrodos.</li>
+   <li data-en="I have enough points to draw at least three equipotentials per configuration.">Tengo suficientes puntos para trazar al menos tres equipotenciales por configuración.</li>
+   <li data-en="My field lines cross the equipotentials at 90° and have arrows.">Mis líneas de campo cruzan las equipotenciales a 90° y llevan flecha.</li>
+   <li data-en="I calculated the field in a strong region and in a weak one.">Calculé el campo en una zona intensa y en una débil.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-equipotenciales"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-capacitores.html&quot;>Capacitors in series and parallel&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-capacitores.html">Capacitores en serie y en paralelo</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

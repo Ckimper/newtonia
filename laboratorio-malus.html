@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Polarization: Malus’s law | Newtonia">Polarización: la ley de Malus | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 13 de FISI 3174: intensidad de la luz que atraviesa dos polarizadores según el ángulo.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Polarización: la ley de Malus | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 13 de FISI 3174: intensidad de la luz que atraviesa dos polarizadores según el ángulo.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-malus.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 13">FISI 3174, experimento 13</span></p>
+         <h1 class="frsm-title" data-en="Polarization and &lt;span>Malus’s law&lt;/span>">Polarización y la <span>ley de Malus</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to relate the light a filter lets through to the angle at which you turn it, and to justify it with vectors.">Guía de preparación. Aprendes a relacionar la luz que deja pasar un filtro con el ángulo al que lo giras, y a justificarlo con vectores.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-13-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-13-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:124;--h:104;--f:11;background-image:url(animaciones-newton/newton-vacio-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="Turn a pair of polarized sunglasses in front of a phone screen: at a certain position the screen looks black. In this experiment you pass laser light through two polarizers, turn one of them and record how much light reaches the sensor at each angle.">Gira unas gafas polarizadas frente a la pantalla de un celular: en cierta posición la pantalla se ve negra. En este experimento pasas la luz de un láser por dos polarizadores, giras uno de ellos y registras cuánta luz llega al sensor en cada ángulo.</p>
+<p data-en="Before you arrive, review the components of a vector (&lt;a href=&quot;laboratorio-vectores.html&quot;>vector guide&lt;/a>).">Antes de llegar, repasa las componentes de un vector (<a href="laboratorio-vectores.html">guía de vectores</a>).</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You turn the analyzer 45° from the polarizer. What fraction of the maximum light passes?">Giras el analizador 45° respecto al polarizador. ¿Qué fracción de la luz máxima pasa?</legend>
+<button type="button" class="nw-opt" data-en="One quarter">Un cuarto</button>
+<button type="button" class="nw-opt" data-en="One half">La mitad</button>
+<button type="button" class="nw-opt" data-en="71 %">El 71 %</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#ejemplo&quot;>worked example&lt;/a>.">Guarda tu predicción y compárala con el <a href="#ejemplo">ejemplo resuelto</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="A wave that vibrates in one direction">Una onda que vibra en una dirección</h2>
+<p data-en="Light is a wave in which an electric field vibrates perpendicular to its motion. In ordinary light it vibrates in all possible directions. If it vibrates in only one, it is &lt;b>polarized&lt;/b>.">La luz es una onda en la que un campo eléctrico vibra en perpendicular a su avance. En la luz común vibra en todas las direcciones posibles. Si vibra en una sola, está <b>polarizada</b>.</p>
+<p data-en="A polarizer lets through only the part of the field parallel to its axis. The first polarizes the light; the second, the &lt;b>analyzer&lt;/b>, measures in which direction it vibrates.">Un polarizador deja pasar solo la parte del campo paralela a su eje. El primero polariza la luz; el segundo, el <b>analizador</b>, mide en qué dirección vibra.</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 150" style="max-width:440px" role="img" aria-label="Láser, polarizador con eje vertical, analizador girado un ángulo θ y sensor de luz." data-en-aria-label="Laser, polarizer with vertical axis, analyzer turned through an angle θ and light sensor."><rect x="20" y="60" width="60" height="22" fill="#252f2d"/><text x="50" y="75" style="fill:#ffffff" text-anchor="middle" data-en="laser">láser</text><path d="M80 71L360 71" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M80.0 71.0L120.0 71.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M128 71L116.0 66.0L116.0 76.0Z" fill="#bf2f40"/><rect x="360" y="54" width="50" height="34" fill="#2b6cb0"/><text x="385" y="75" style="fill:#ffffff" text-anchor="middle">sensor</text><circle cx="160" cy="71" r="34" fill="none" stroke="#252f2d" stroke-width="2.2"/><path d="M160 37L160 105" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="160" y="126" style="fill:#252f2d" text-anchor="middle" data-en="polarizer">polarizador</text><circle cx="270" cy="71" r="34" fill="none" stroke="#252f2d" stroke-width="2.2"/><path d="M253 100.4L287 41.6" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M270 37L270 71" fill="none" stroke="#252f2d" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><path d="M280.0 53.7A20 20 0 0 0 270.0 51.0" fill="none" stroke="#252f2d" stroke-width="2"/><text x="279" y="46" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">θ</tspan></text><text x="270" y="126" style="fill:#252f2d" text-anchor="middle" data-en="analyzer">analizador</text></svg></figure>
+<h3 data-en="Where the law comes from">De dónde sale la ley</h3>
+<p data-en="The field reaching the analyzer, \(E\), splits into two components. The one parallel to the axis, \(E\cos\theta\), passes and the other is absorbed. The &lt;b>intensity&lt;/b> is proportional to the square of the field:">El campo que llega al analizador, \(E\), se separa en dos componentes. Pasa la paralela al eje, \(E\cos\theta\), y se absorbe la otra. La <b>intensidad</b> es proporcional al cuadrado del campo:</p>
+<div class="nw-law" data-en="\[I=I_{\text{max}}\cos^2\theta\]">\[I=I_{\text{máx}}\cos^2\theta\]</div>
+<ul>
+   <li data-en="At 0° and 180° the maximum passes.">A 0° y 180° pasa el máximo.</li>
+   <li data-en="At 90° and 270° nothing passes: the polarizers are &lt;b>crossed&lt;/b>.">A 90° y 270° no pasa nada: los polarizadores están <b>cruzados</b>.</li>
+</ul>
+<div class="nw-idea"><p data-en="&lt;b>Why the square?&lt;/b> The data are never negative and repeat every 180°, not every 360°. The cosine alone does neither."><b>¿Por qué el cuadrado?</b> Los datos nunca son negativos y repiten cada 180°, no cada 360°. El coseno solo no cumple ninguna de las dos cosas.</p></div>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="&lt;b>Safety:&lt;/b> never look into the laser or its reflection. Remove shiny watches and rings."><b>Seguridad:</b> nunca mires al láser ni a su reflejo. Quítate relojes y anillos brillantes.</li>
+   <li data-en="Align the laser with the centre of the sensor &lt;b>before&lt;/b> you start turning the polarizers.">Alinea el láser con el centro del sensor <b>antes</b> de poner los polarizadores en marcha.</li>
+   <li data-en="Set both polarizers at 0° and check that the maximum is there.">Pon los dos polarizadores en 0° y comprueba que ahí está el máximo.</li>
+   <li data-en="Choose a sensor range that does not saturate: if the peak is flat, lower the sensitivity.">Escoge un rango del sensor que no se sature: si la cima sale plana, baja la sensibilidad.</li>
+   <li data-en="Turn slowly and without stopping up to 360°.">Gira despacio y sin parar hasta 360°.</li>
+   <li data-en="Record the minimum: it is the room light. Subtract it from all the data before fitting.">Anota el mínimo: es la luz del salón. Réstalo a todos los datos antes de ajustar.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="The sensor reads a minimum of 1.8 % of its scale. The data are illustrative.">El sensor marca un mínimo de 1.8 % de su escala. Los datos son ilustrativos.</p>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(\theta\)</th><th scope="col">\(I\) (%)</th><th scope="col" data-en="\(I-I_{\text{min}}\) (%)">\(I-I_{\text{mín}}\) (%)</th></tr></thead>
+<tbody>
+<tr><td>0°</td><td>48.0</td><td>46.2</td></tr>
+<tr><td>15°</td><td>44.7</td><td>42.9</td></tr>
+<tr><td>30°</td><td>36.7</td><td>34.9</td></tr>
+<tr><td>45°</td><td>24.6</td><td>22.8</td></tr>
+<tr><td>60°</td><td>13.5</td><td>11.7</td></tr>
+<tr><td>75°</td><td>4.9</td><td>3.1</td></tr>
+<tr><td>90°</td><td>1.8</td><td>0.0</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Intensidad contra ángulo: máximos en 0, 180 y 360 grados y mínimos en 90 y 270." data-en-aria-label="Intensity against angle: maxima at 0, 180 and 360 degrees and minima at 90 and 270."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M171 14V268"/><text x="171" y="290" text-anchor="middle">90</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">180</text><path class="p-grid" d="M381 14V268"/><text x="381" y="290" text-anchor="middle">270</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">360</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 225.7H486"/><text x="57" y="231.7" text-anchor="end">10</text><path class="p-grid" d="M66 183.3H486"/><text x="57" y="189.3" text-anchor="end">20</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">30</text><path class="p-grid" d="M66 98.7H486"/><text x="57" y="104.7" text-anchor="end">40</text><path class="p-grid" d="M66 56.3H486"/><text x="57" y="62.3" text-anchor="end">50</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">60</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 64.8L71.3 66L76.5 69.6L81.8 75.5L87 83.5L92.3 93.4L97.5 105.1L102.8 118.2L108 132.4L113.3 147.3L118.5 162.6L123.8 177.9L129 192.8L134.3 207L139.5 220.1L144.8 231.7L150 241.7L155.3 249.7L160.5 255.6L165.8 259.2L171 260.4L176.3 259.2L181.5 255.6L186.8 249.7L192 241.7L197.3 231.7L202.5 220.1L207.8 207L213 192.8L218.3 177.9L223.5 162.6L228.8 147.3L234 132.4L239.3 118.2L244.5 105.1L249.8 93.4L255 83.5L260.3 75.5L265.5 69.6L270.8 66L276 64.8L281.3 66L286.5 69.6L291.8 75.5L297 83.5L302.3 93.4L307.5 105.1L312.8 118.2L318 132.4L323.3 147.3L328.5 162.6L333.8 177.9L339 192.8L344.3 207L349.5 220.1L354.8 231.7L360 241.7L365.3 249.7L370.5 255.6L375.8 259.2L381 260.4L386.3 259.2L391.5 255.6L396.8 249.7L402 241.7L407.3 231.7L412.5 220.1L417.8 207L423 192.8L428.3 177.9L433.5 162.6L438.8 147.3L444 132.4L449.3 118.2L454.5 105.1L459.8 93.4L465 83.5L470.3 75.5L475.5 69.6L480.8 66L486 64.8" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="66" cy="64.8" r="4" fill="#252f2d"/><circle cx="83.5" cy="78.8" r="4" fill="#252f2d"/><circle cx="101" cy="112.6" r="4" fill="#252f2d"/><circle cx="118.5" cy="163.9" r="4" fill="#252f2d"/><circle cx="136" cy="210.8" r="4" fill="#252f2d"/><circle cx="153.5" cy="247.3" r="4" fill="#252f2d"/><circle cx="171" cy="260.4" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Angle (°)">Ángulo (°)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Intensity (%)">Intensidad (%)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="&lt;b>The check.&lt;/b> Plotting \(I-I_{\text{min}}\) against \(\cos^2\theta\) gives a line with slope 46.1 % and intercept 0.0 %. It passes almost through the origin, as the law requires."><b>La comprobación.</b> Al graficar \(I-I_{\text{mín}}\) contra \(\cos^2\theta\) sale una recta con pendiente 46.1 % e intercepto 0.0 %. Pasa casi por el origen, como pide la ley.</p>
+<p data-en="&lt;b>One point.&lt;/b> At 60°, the law predicts \(46.2\cos^260°=11.6\) %. The measurement was 11.7 %: a difference of 1.3 %."><b>Un punto.</b> A 60°, la ley predice \(46.2\cos^260°=11.6\) %. Se midió 11.7 %: una diferencia de 1.3 %.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Fitting with \(\cos\theta\) instead of \(\cos^2\theta\).">Ajustar con \(\cos\theta\) en vez de \(\cos^2\theta\).</li>
+   <li data-en="Not subtracting the background light.">No restar la luz de fondo.</li>
+   <li data-en="Leaving the program in radians with data in degrees.">Dejar el programa en radianes con datos en grados.</li>
+   <li data-en="Measuring \(\theta\) from the starting position and not from the axis of the polarizer.">Medir \(\theta\) desde la posición inicial y no desde el eje del polarizador.</li>
+   <li data-en="Believing that a polarizer turns the light: it selects a component.">Creer que un polarizador gira la luz: selecciona una componente.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> What fraction of polarized light passes through an analyzer at 30°? And at 60°?"><b>1.</b> ¿Qué fracción de la luz polarizada pasa por un analizador a 30°? ¿Y a 60°?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="0.75 and 0.25.">0.75 y 0.25.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> At what angle does 10 % of the light pass?"><b>2.</b> ¿A qué ángulo pasa el 10 % de la luz?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="cos θ = √0.10, θ = 72°.">cos θ = √0.10, θ = 72°.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> Unpolarized light of 80 W/m² passes through an ideal polarizer. What intensity comes out?"><b>3.</b> Luz sin polarizar de 80 W/m² atraviesa un polarizador ideal. ¿Qué intensidad sale?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="Half, 40 W/m²: the average of cos² is 1/2.">La mitad, 40 W/m²: el promedio de cos² es 1/2.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> Those 40 W/m² then pass through an analyzer at 35°. How much is left?"><b>4.</b> Esos 40 W/m² pasan luego por un analizador a 35°. ¿Cuánto queda?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="40 cos² 35° = 27 W/m².">40 cos² 35° = 27 W/m².</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> You insert a third polarizer at 45° between two crossed ones. Does light pass now?"><b>5.</b> Entre dos polarizadores cruzados metes un tercero a 45°. ¿Pasa luz ahora?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="Yes. Half passes through the middle one and half of that through the last: a quarter of the light that left the first.">Sí. Pasa la mitad por el del medio y la mitad de eso por el último: un cuarto de la luz que salió del primero.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> Your graph has its maximum at 8° and not at 0°. What happened?"><b>6.</b> Tu gráfica tiene el máximo en 8° y no en 0°. ¿Qué pasó?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="The axes were not aligned at the start. It is fixed by subtracting 8° from all the angles.">Los ejes no estaban alineados al empezar. Se arregla restando 8° a todos los ángulos.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> Why do polarized sunglasses remove the glare from the sea?"><b>7.</b> ¿Por qué las gafas polarizadas quitan el reflejo del mar?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="Light reflected from a horizontal surface is mostly polarized horizontally, and the glasses let only the vertical part through.">La luz reflejada en una superficie horizontal queda polarizada sobre todo en horizontal, y las gafas solo dejan pasar la vertical.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I know the laser safety rules.">Conozco las normas de seguridad del láser.</li>
+   <li data-en="The beam hits the centre of the sensor.">El haz cae en el centro del sensor.</li>
+   <li data-en="The sensor does not saturate at the maximum.">El sensor no se satura en el máximo.</li>
+   <li data-en="I subtracted the minimum from all the data.">Resté el mínimo a todos los datos.</li>
+   <li data-en="I can derive the law from the components of the field.">Sé derivar la ley con las componentes del campo.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-malus"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-young.html&quot;>Interference and diffraction: Young’s experiment&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-young.html">Interferencia y difracción: experimento de Young</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

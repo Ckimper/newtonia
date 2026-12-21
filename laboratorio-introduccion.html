@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Introductory lab: law of cooling | Newtonia">Laboratorio de introducción: ley de enfriamiento | Newtonia</title>
+   <meta name="description" content="Guía del laboratorio de introducción: ley de enfriamiento de Newton con sensor de temperatura y Data Studio.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Laboratorio de introducción: ley de enfriamiento | Newtonia">
+   <meta property="og:description" content="Guía del laboratorio de introducción: ley de enfriamiento de Newton con sensor de temperatura y Data Studio.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-introduccion.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#modelo" data-en="The model">El modelo</a>
+         <a href="#materiales" data-en="Materials">Materiales</a>
+         <a href="#datastudio" data-en="Data Studio">Data Studio</a>
+         <a href="#procedimiento" data-en="Procedure">Procedimiento</a>
+         <a href="#analisis" data-en="Analysis">Análisis</a>
+         <a href="#preguntas" data-en="Questions">Preguntas</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3153, week 1">FISI 3153, semana 1</span></p>
+         <h1 class="frsm-title" data-en="Law of &lt;span>cooling&lt;/span>">Ley de <span>enfriamiento</span></h1>
+         <p class="frsm-lead" data-en="Introductory lab. You measure how a temperature sensor cools in air and in cold water, and you learn to use Data Studio.">Laboratorio de introducción. Mides cómo se enfría un sensor de temperatura en aire y en agua fría, y aprendes a usar Data Studio.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-introduccion.pdf" target="_blank" rel="noopener" data-en="Download the lab sheet (PDF, in Spanish)">Descargar la hoja de laboratorio (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:128;--h:92;--f:12;background-image:url(animaciones-newton/newton-enfriamiento-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="A hot object cools quickly at first and more and more slowly afterwards. In this lab you measure that process and check whether it follows Newton’s law of cooling.">Un objeto caliente se enfría rápido al principio y cada vez más despacio después. En este laboratorio mides ese proceso y compruebas si sigue la ley de enfriamiento de Newton.</p>
+<h3 data-en="Goals">Objetivos</h3>
+<ol>
+   <li data-en="Take data with a sensor and plot them with Data Studio.">Tomar datos con un sensor y representarlos en una gráfica con Data Studio.</li>
+   <li data-en="Find the cooling constant \(k\) of the sensor in air and in cold water.">Determinar la constante de enfriamiento \(k\) del sensor en aire y en agua fría.</li>
+   <li data-en="Check whether the data follow Newton’s law of cooling.">Verificar si los datos siguen la ley de enfriamiento de Newton.</li>
+</ol>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You take the sensor out of the hot water. Once you leave it in the air of the room, and once you put it in cold water. In which case does the temperature drop faster?">Sacas el sensor del agua caliente. Una vez lo dejas en el aire del salón y otra lo metes en agua fría. ¿En cuál caso baja más rápido la temperatura?</legend>
+<button type="button" class="nw-opt" data-en="In air">En el aire</button>
+<button type="button" class="nw-opt" data-en="In cold water">En el agua fría</button>
+<button type="button" class="nw-opt" data-en="The same in both">Igual en los dos</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction. You will test it with your own data.">Guarda tu predicción. La comprobarás con tus propios datos.</p></div>
+</fieldset>
+</section>
+
+<section id="modelo">
+<h2 data-en="The model">El modelo</h2>
+<p data-en="The rate at which the temperature \(T\) of an object changes is proportional to the difference between it and the temperature \(T_a\) of its surroundings:">La rapidez con que cambia la temperatura \(T\) de un objeto es proporcional a la diferencia entre ella y la temperatura \(T_a\) del medio que lo rodea:</p>
+<div class="nw-law">\[\frac{dT}{dt}=-k\,(T-T_a)\]</div>
+<p data-en="The negative sign means that an object hotter than its surroundings cools down. If \(T_a\) and \(k\) do not change, the temperature at each instant is">El signo negativo indica que un objeto más caliente que el medio se enfría. Si \(T_a\) y \(k\) no cambian, la temperatura en cada instante es</p>
+<div class="nw-eq">\[T(t)=T_a+(T_0-T_a)\,e^{-kt}\]</div>
+<p data-en="Here \(T_0\) is the initial temperature, \(t\) the time in seconds and \(k\) the cooling constant, in \(\mathrm{s^{-1}}\).">Aquí \(T_0\) es la temperatura inicial, \(t\) el tiempo en segundos y \(k\) la constante de enfriamiento, en \(\mathrm{s^{-1}}\).</p>
+<figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Curva que baja rápido desde T0 y se acerca poco a poco a la temperatura del medio. En t un medio, la diferencia con el medio es la mitad." data-en-aria-label="Curve that drops quickly from T0 and slowly approaches the temperature of the surroundings. At t one half, the difference with the surroundings is half as large."><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">t<tspan dy="5" font-size="13">1/2</tspan></text><path class="p-grid" d="M66 221.8H486"/><text x="57" y="227.8" text-anchor="end">T<tspan dy="5" font-size="13">a</tspan></text><path class="p-grid" d="M66 37.1H486"/><text x="57" y="43.1" text-anchor="end">T<tspan dy="5" font-size="13">0</tspan></text><path class="p-axis" d="M66 14V268H486"/><path d="M66 221.8L486 221.8" fill="none" stroke="#252f2d" stroke-width="2" stroke-dasharray="6 6"/><path d="M66 129.5L150 129.5L150 268" fill="none" stroke="#252f2d" stroke-width="2" stroke-dasharray="6 6"/><path d="M66 37.1L74.4 49.5L82.8 61L91.2 71.8L99.6 81.8L108 91.2L116.4 99.9L124.8 108.1L133.2 115.7L141.6 122.8L150 129.5L158.4 135.6L166.8 141.4L175.2 146.8L183.6 151.8L192 156.5L200.4 160.9L208.8 165L217.2 168.8L225.6 172.3L234 175.6L242.4 178.7L250.8 181.6L259.2 184.3L267.6 186.8L276 189.2L284.4 191.3L292.8 193.4L301.2 195.3L309.6 197.1L318 198.7L326.4 200.3L334.8 201.7L343.2 203.1L351.6 204.3L360 205.5L368.4 206.6L376.8 207.6L385.2 208.6L393.6 209.4L402 210.3L410.4 211L418.8 211.8L427.2 212.4L435.6 213.1L444 213.7L452.4 214.2L460.8 214.7L469.2 215.2L477.6 215.6L486 216" fill="none" stroke="#bf2f40" stroke-width="4"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time">Tiempo</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Temperature">Temperatura</text></svg></figure>
+<h3 data-en="A quick way to find \(k\)">Una forma rápida de hallar \(k\)</h3>
+<p data-en="If \(t_{1/2}\) is the time it takes the difference \(T-T_a\) to fall by half,">Si \(t_{1/2}\) es el tiempo en que la diferencia \(T-T_a\) baja a la mitad,</p>
+<div class="nw-eq">\[k=\frac{\ln 2}{t_{1/2}}\approx\frac{0.693}{t_{1/2}}\]</div>
+</section>
+
+<section id="materiales">
+<h2 data-en="Materials and safety">Materiales y seguridad</h2>
+<ul>
+   <li data-en="PASCO temperature sensor and PASPORT USB Link interface">Sensor de temperatura PASCO e interfaz PASPORT USB Link</li>
+   <li data-en="Computer with Data Studio">Computadora con Data Studio</li>
+   <li data-en="Electric hot plate">Plancha de calentamiento eléctrica</li>
+   <li data-en="Two beakers: hot water and cold water">Dos vasos de precipitado: agua caliente y agua fría</li>
+   <li data-en="Paper towels">Papel toalla</li>
+</ul>
+<div class="nw-idea"><p data-en="&lt;b>Careful: water at 80 °C burns.&lt;/b> The plate stays hot after you turn it off, and the hot beaker must not be moved by hand. Keep the cable, the interface and the computer away from the plate and the water. Hold the sensor by its handle and wet only the metal part."><b>Cuidado: el agua a 80 °C quema.</b> La plancha sigue caliente después de apagarla y el vaso caliente no se mueve con las manos. Mantén el cable, la interfaz y la computadora lejos de la plancha y del agua. Sostén el sensor por el mango y mójalo solo en la parte metálica.</p></div>
+</section>
+
+<section id="datastudio">
+<h2 data-en="Meet Data Studio">Conoce Data Studio</h2>
+<div class="nw-two"><figure class="nw-fig"><a href="images/labs/datastudio-ventana.png" target="_blank" rel="noopener"><img src="images/labs/datastudio-ventana.png" width="1877" height="1113" loading="lazy" alt="Ventana principal de Data Studio: datos a la izquierda, pantallas debajo y la gráfica en la zona de trabajo." data-en-alt="Main window of Data Studio: data on the left, displays below and the graph in the work area."></a><figcaption><span data-en="Main window (labels in Spanish)">Ventana principal</span></figcaption></figure><figure class="nw-fig"><a href="images/labs/datastudio-grafica.png" target="_blank" rel="noopener"><img src="images/labs/datastudio-grafica.png" width="1658" height="1061" loading="lazy" alt="Barra de la gráfica: ajustar escala, menú Fit de ajustes, menú de sumatoria y menú Data de datos." data-en-alt="Graph toolbar: scale to fit, Fit menu, statistics menu and Data menu."></a><figcaption><span data-en="Graph tools (labels in Spanish)">Herramientas de la gráfica</span></figcaption></figure></div>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col" data-en="To…">Para…</th><th scope="col" data-en="Use…">Usa…</th></tr></thead>
+<tbody>
+<tr><td data-en="Change how many readings it takes per second">Cambiar cuántas lecturas toma por segundo</td><td><i>Setup</i>, <i>Sample Rate</i></td></tr>
+<tr><td data-en="Start and end a run">Empezar y terminar una corrida</td><td data-en="&lt;i>Start&lt;/i>, which changes to &lt;i>Stop&lt;/i>"><i>Start</i>, que cambia a <i>Stop</i></td></tr>
+<tr><td data-en="Read the temperature in large digits">Leer la temperatura en números grandes</td><td><i>Displays</i>, <i>Digits</i></td></tr>
+<tr><td data-en="Open a graph">Abrir una gráfica</td><td><i>Displays</i>, <i>Graph</i></td></tr>
+<tr><td data-en="Show or hide runs">Mostrar u ocultar corridas</td><td data-en="&lt;i>Data&lt;/i> menu of the graph">Menú <i>Data</i> de la gráfica</td></tr>
+<tr><td data-en="Fit an equation to the data">Ajustar una ecuación a los datos</td><td data-en="&lt;i>Fit&lt;/i> menu of the graph">Menú <i>Fit</i> de la gráfica</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="procedimiento">
+<h2 data-en="Procedure">Procedimiento</h2>
+<h3 data-en="Preparation">Preparación</h3>
+<ol>
+   <li data-en="Heat the water to about 80 °C. Meanwhile, go on with steps 2 to 5.">Calienta el agua hasta unos 80 °C. Mientras tanto, sigue con los pasos 2 al 5.</li>
+   <li data-en="Connect the sensor to the USB Link and this to the computer. Open Data Studio: &lt;i>Temperature&lt;/i> should appear under &lt;i>Data&lt;/i> and &lt;i>Graph 1&lt;/i> should open. If it does not, double-click &lt;i>Graph&lt;/i> and put time on the horizontal axis and temperature on the vertical one.">Conecta el sensor al USB Link y este a la computadora. Abre Data Studio: en <i>Data</i> debe aparecer <i>Temperature</i> y debe abrirse <i>Graph 1</i>. Si no se abre, haz doble clic en <i>Graph</i> y pon el tiempo en el eje horizontal y la temperatura en el vertical.</li>
+   <li data-en="In &lt;i>Setup&lt;/i>, raise the &lt;i>Sample Rate&lt;/i> to 10 Hz.">En <i>Setup</i>, sube el <i>Sample Rate</i> a 10 Hz.</li>
+   <li data-en="Open &lt;i>Digits&lt;/i>. With the sensor dry, write down the air temperature. Then measure that of the cold water and dry the sensor.">Abre <i>Digits</i>. Con el sensor seco, anota la temperatura del aire. Luego mide la del agua fría y seca el sensor.</li>
+   <li data-en="Sketch by hand, on the same axes, how you think the sensor will cool in each medium.">Dibuja a mano, en los mismos ejes, cómo crees que se enfriará el sensor en cada medio.</li>
+</ol>
+<h3 data-en="Part 1: cooling in air">Parte 1: enfriamiento en aire</h3>
+<ol>
+   <li data-en="Put the metal part of the sensor in the hot water, without touching the bottom or the walls, and wait until the reading settles.">Introduce la parte metálica del sensor en el agua caliente, sin tocar el fondo ni las paredes, y espera a que la lectura se estabilice.</li>
+   <li data-en="Take the sensor out, dry it at once with a paper towel and press &lt;i>Start&lt;/i>.">Saca el sensor, sécalo de inmediato con papel toalla y presiona <i>Start</i>.</li>
+   <li data-en="Hold it still in the air, away from the hot plate and the air conditioner.">Mantenlo quieto en el aire, lejos de la plancha y del aire acondicionado.</li>
+   <li data-en="Press &lt;i>Stop&lt;/i> when the temperature hardly changes. It may take several minutes.">Presiona <i>Stop</i> cuando la temperatura casi no cambie. Puede tardar varios minutos.</li>
+</ol>
+<h3 data-en="Part 2: cooling in cold water">Parte 2: enfriamiento en agua fría</h3>
+<ol>
+   <li data-en="Heat the sensor again until the reading settles.">Vuelve a calentar el sensor hasta que la lectura se estabilice.</li>
+   <li data-en="Press &lt;i>Start&lt;/i> &lt;b>before&lt;/b> taking it out and move it right away to the cold water. It is very fast, and this way you do not miss the beginning.">Presiona <i>Start</i> <b>antes</b> de sacarlo y pásalo enseguida al agua fría. Es muy rápido, y así no pierdes el comienzo.</li>
+   <li data-en="Press &lt;i>Stop&lt;/i> when the temperature hardly changes.">Presiona <i>Stop</i> cuando la temperatura casi no cambie.</li>
+   <li data-en="Save the file and turn off the hot plate.">Guarda el archivo y apaga la plancha.</li>
+</ol>
+</section>
+
+<section id="analisis">
+<h2 data-en="Analysis">Análisis</h2>
+<ol>
+   <li data-en="In the &lt;i>Data&lt;/i> menu turn on the two final runs to see them in one window.">En el menú <i>Data</i> activa las dos corridas finales para verlas en una sola ventana.</li>
+   <li data-en="Select a run and mark with the mouse only the part where the sensor cools.">Selecciona una corrida y marca con el ratón solo la parte en que el sensor se enfría.</li>
+   <li data-en="In &lt;i>Fit&lt;/i> choose &lt;i>Natural Exponential Fit&lt;/i>. The program fits the equation below.">En <i>Fit</i> escoge <i>Natural Exponential Fit</i>. El programa ajusta la ecuación de abajo.</li>
+   <li data-en="Repeat with the other run and fill in the table on your sheet.">Repite con la otra corrida y completa la tabla de tu hoja.</li>
+</ol>
+<div class="nw-eq">\[y=A+B\,e^{-Cx}\]</div>
+<p data-en="Compare it with the model: \(C\) is the cooling constant \(k\). Check in the fit window which letter goes with the exponent.">Compárala con la del modelo: \(C\) es la constante de enfriamiento \(k\). Confirma en la ventana del ajuste qué letra acompaña al exponente.</p>
+<p data-en="&lt;b>Check \(k\) by hand for Part 1.&lt;/b> Read \(T_0\) on the graph and the time at which the temperature reaches \((T_0+T_a)/2\), and use the \(t_{1/2}\) formula."><b>Comprueba \(k\) a mano para la Parte 1.</b> Lee en la gráfica \(T_0\) y el tiempo en que la temperatura llega a \((T_0+T_a)/2\), y usa la fórmula de \(t_{1/2}\).</p>
+</section>
+
+<section id="preguntas">
+<h2 data-en="Questions for your report">Preguntas para tu informe</h2>
+<ol>
+   <li data-en="Does the trend of the graphs obey Newton’s law of cooling? What is your evidence?">¿La tendencia de las gráficas obedece la ley de enfriamiento de Newton? ¿En qué te basas?</li>
+   <li data-en="What temperature do the data of each graph tend to? Compare it with the \(T_a\) you measured.">¿A qué temperatura tienden los datos de cada gráfica? Compárala con la \(T_a\) que mediste.</li>
+   <li data-en="In which medium is \(k\) larger? How many times larger? Explain why.">¿En qué medio es mayor \(k\)? ¿Cuántas veces mayor? Explica por qué.</li>
+   <li data-en="Do the graphs agree with your prediction? What would you change in it?">¿Coinciden las gráficas con tu predicción? ¿Qué cambiarías en ella?</li>
+</ol>
+<p data-en="In the conclusion write the value of \(k\) in each medium with its units, whether the data follow the model and how you know, and which factor may have affected your results the most.">En la conclusión escribe el valor de \(k\) en cada medio con sus unidades, si los datos siguen el modelo y cómo lo sabes, y qué factor pudo afectar más tus resultados.</p>
+<p data-en="&lt;b>Lab author:&lt;/b> Frank Rafael Sánchez Monteza.&lt;br>&lt;b>Reference:&lt;/b> M. I. Davidzon, “Newton’s law of cooling and its interpretation,” &lt;i>Int. J. Heat Mass Transf.&lt;/i>, vol. 55, no. 21–22, pp. 5397–5402, 2012. &lt;a href=&quot;https://doi.org/10.1016/j.ijheatmasstransfer.2012.03.035&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>doi: 10.1016/j.ijheatmasstransfer.2012.03.035&lt;/a>"><b>Autor del laboratorio:</b> Frank Rafael Sánchez Monteza.<br><b>Referencia:</b> M. I. Davidzon, “Newton’s law of cooling and its interpretation,” <i>Int. J. Heat Mass Transf.</i>, vol. 55, no. 21–22, pp. 5397–5402, 2012. <a href="https://doi.org/10.1016/j.ijheatmasstransfer.2012.03.035" target="_blank" rel="noopener">doi: 10.1016/j.ijheatmasstransfer.2012.03.035</a></p>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-introduccion"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-medicion.html&quot;>measurement and mathematical relations&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-medicion.html">medición y relaciones matemáticas</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

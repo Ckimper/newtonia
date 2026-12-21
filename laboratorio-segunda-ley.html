@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Newton’s second law | Newtonia">La segunda ley de Newton | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 6 de FISI 3173: relación entre fuerza, masa y aceleración con un carrito, una pesa colgante y un ventilador.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="La segunda ley de Newton | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 6 de FISI 3173: relación entre fuerza, masa y aceleración con un carrito, una pesa colgante y un ventilador.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-segunda-ley.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 6">FISI 3173, experimento 6</span></p>
+         <h1 class="frsm-title" data-en="Newton’s &lt;span>second law&lt;/span>">La <span>segunda ley</span> de Newton</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to separate the effect of force from the effect of mass, and to read each one in the slope of a graph.">Guía de preparación. Aprendes a separar el efecto de la fuerza del efecto de la masa, y a leer cada uno en la pendiente de una gráfica.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-6-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-6-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:136;--h:80;--f:9;background-image:url(animaciones-newton/newton-mantel-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="The acceleration of a cart depends on two things: how hard it is pulled and how much mass it has. To find out how each one matters, you change only one at a time. First you change the force and keep the mass fixed; then you do the opposite.">La aceleración de un carrito depende de dos cosas: cuánto tiran de él y cuánta masa tiene. Para saber cómo influye cada una, cambias solo una a la vez. Primero cambias la fuerza y dejas fija la masa; después haces lo contrario.</p>
+<p data-en="Before you arrive, review the &lt;a href=&quot;mecanica-segunda-ley.html&quot;>second law lesson&lt;/a> and how to get the acceleration from a quadratic fit (&lt;a href=&quot;laboratorio-aceleracion.html&quot;>acceleration guide&lt;/a>).">Antes de llegar, repasa la <a href="mecanica-segunda-ley.html">lección de la segunda ley</a> y cómo se saca la aceleración de un ajuste cuadrático (<a href="laboratorio-aceleracion.html">guía de aceleración</a>).</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="A hanging mass pulls on an accelerating cart through a string. The tension in the string is…">Una pesa cuelga de un hilo y tira de un carrito que acelera. La tensión del hilo es…</legend>
+<button type="button" class="nw-opt" data-en="equal to the weight of the hanging mass">igual al peso de la pesa</button>
+<button type="button" class="nw-opt" data-en="less than that weight">menor que ese peso</button>
+<button type="button" class="nw-opt" data-en="greater than that weight">mayor que ese peso</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Force, mass and acceleration">Fuerza, masa y aceleración</h2>
+<div class="nw-law">\[\sum\vec F=m\vec a\]</div>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 200" style="max-width:440px" role="img" aria-label="Carrito de masa M sobre una pista, unido por un hilo y una polea a una pesa colgante m." data-en-aria-label="Cart of mass M on a track, joined by a string over a pulley to a hanging mass m."><path d="M20 90L340 90" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="90" y="50" width="80" height="32" fill="#2b6cb0"/><circle cx="106" cy="85" r="6" fill="#252f2d"/><circle cx="154" cy="85" r="6" fill="#252f2d"/><text x="130" y="71" style="fill:#ffffff" text-anchor="middle"><tspan font-style="italic">M</tspan></text><path d="M170 66L352 66" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><circle cx="352" cy="78" r="12" fill="none" stroke="#252f2d" stroke-width="2.2"/><path d="M364 78L364 130" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="350" y="130" width="28" height="28" fill="#2c8453"/><text x="364" y="149" style="fill:#ffffff" text-anchor="middle"><tspan font-style="italic">m</tspan></text><path d="M176.0 66.0L228.0 66.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M236 66L224.0 61.0L224.0 71.0Z" fill="#bf2f40"/><text x="210" y="56" style="fill:#bf2f40" text-anchor="middle"><tspan font-style="italic">T</tspan></text><path d="M364.0 126.0L364.0 100.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M364 92L359.0 104.0L369.0 104.0Z" fill="#bf2f40"/><text x="376" y="112" style="fill:#bf2f40" text-anchor="start"><tspan font-style="italic">T</tspan></text><path d="M364.0 158.0L364.0 186.0" fill="none" stroke="#b5611a" stroke-width="2.8"/><path d="M364 194L369.0 182.0L359.0 182.0Z" fill="#b5611a"/><text x="376" y="186" style="fill:#b5611a" text-anchor="start"><tspan font-style="italic">mg</tspan></text></svg></figure>
+<h3 data-en="The cart and the hanging mass">El carrito y la pesa</h3>
+<p data-en="The two bodies move together, with the same acceleration \(a\). Without friction, the second law for each one is">Los dos cuerpos se mueven juntos, con la misma aceleración \(a\). Sin fricción, la segunda ley para cada uno es</p>
+<div class="nw-eq">\[T=Ma\qquad mg-T=ma\]</div>
+<p data-en="Adding the two equations cancels the tension:">Al sumar las dos ecuaciones desaparece la tensión:</p>
+<div class="nw-eq">\[a=\frac{m\,g}{M+m}\qquad T=m(g-a)\]</div>
+<div class="nw-idea"><p data-en="&lt;b>The tension is not the weight.&lt;/b> If the hanging mass accelerates downwards, part of its weight goes into accelerating itself, and that is why \(T\lt mg\)."><b>La tensión no es el peso.</b> Si la pesa baja acelerando, algo de su peso se usa en acelerarla a ella misma, y por eso \(T\lt mg\).</p></div>
+<h3 data-en="Two graphs, two slopes">Dos gráficas, dos pendientes</h3>
+<ul>
+   <li data-en="Fixed mass: \(T=Ma\). A graph of \(T\) against \(a\) is a line through the origin and its slope is the &lt;b>mass&lt;/b> of the cart.">Masa fija: \(T=Ma\). Una gráfica de \(T\) contra \(a\) es una recta por el origen y su pendiente es la <b>masa</b> del carrito.</li>
+   <li data-en="Fixed force: \(a=F(1/M)\). A graph of \(a\) against \(1/M\) is a line and its slope is the &lt;b>force&lt;/b>.">Fuerza fija: \(a=F(1/M)\). Una gráfica de \(a\) contra \(1/M\) es una recta y su pendiente es la <b>fuerza</b>.</li>
+</ul>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Level the track: the cart must stay where you put it.">Nivela la pista: el carrito debe quedarse quieto donde lo pongas.</li>
+   <li data-en="The string must run parallel to the track and go over the pulley without rubbing.">El hilo debe ir paralelo a la pista y pasar por la polea sin rozar.</li>
+   <li data-en="Weigh the cart with everything it carries, and the hanging mass with its hook.">Pesa el carrito con todo lo que lleva encima, y la pesa con su gancho.</li>
+   <li data-en="Release the cart 10 cm from the sensor and stop it by hand before the pulley.">Suelta el carrito a 10 cm del sensor y detenlo con la mano antes de la polea.</li>
+   <li data-en="Fit the parabola only while the hanging mass is falling.">Ajusta la parábola solo mientras la pesa va bajando.</li>
+   <li data-en="To measure the force of the fan, balance the cart with small weights: when it does not move, the hanging weight equals the thrust.">Para medir la fuerza del ventilador, equilibra el carrito con pesitas pequeñas: cuando no se mueve, el peso colgante iguala al empuje.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A 0.752 kg cart is pulled by hanging masses from 20 to 60 g. The data are illustrative.">Un carrito de 0.752 kg es halado por pesas de 20 a 60 g. Los datos son ilustrativos.</p>
+<h3 data-en="Part 1. Fixed mass">Parte 1. Masa fija</h3>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(m\) (kg)</th><th scope="col">\(a\) (\(\mathrm{m/s^2}\))</th><th scope="col">\(T\) (N)</th></tr></thead>
+<tbody>
+<tr><td>0.020</td><td>0.250</td><td>0.191</td></tr>
+<tr><td>0.030</td><td>0.371</td><td>0.283</td></tr>
+<tr><td>0.040</td><td>0.489</td><td>0.372</td></tr>
+<tr><td>0.050</td><td>0.604</td><td>0.460</td></tr>
+<tr><td>0.060</td><td>0.718</td><td>0.545</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Tensión contra aceleración: recta que pasa casi por el origen." data-en-aria-label="Tension against acceleration: a line that passes almost through the origin."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M171 14V268"/><text x="171" y="290" text-anchor="middle">0.2</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">0.4</text><path class="p-grid" d="M381 14V268"/><text x="381" y="290" text-anchor="middle">0.6</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">0.8</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 225.7H486"/><text x="57" y="231.7" text-anchor="end">0.1</text><path class="p-grid" d="M66 183.3H486"/><text x="57" y="189.3" text-anchor="end">0.2</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">0.3</text><path class="p-grid" d="M66 98.7H486"/><text x="57" y="104.7" text-anchor="end">0.4</text><path class="p-grid" d="M66 56.3H486"/><text x="57" y="62.3" text-anchor="end">0.5</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">0.6</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 267.1L71.3 263.9L76.5 260.7L81.8 257.5L87 254.3L92.3 251.1L97.5 247.9L102.8 244.7L108 241.5L113.3 238.3L118.5 235.1L123.8 231.9L129 228.7L134.3 225.5L139.5 222.3L144.8 219.1L150 215.9L155.3 212.7L160.5 209.5L165.8 206.3L171 203L176.3 199.8L181.5 196.6L186.8 193.4L192 190.2L197.3 187L202.5 183.8L207.8 180.6L213 177.4L218.3 174.2L223.5 171L228.7 167.8L234 164.6L239.3 161.4L244.5 158.2L249.7 155L255 151.8L260.3 148.6L265.5 145.4L270.8 142.2L276 139L281.3 135.8L286.5 132.6L291.8 129.4L297 126.1L302.3 122.9L307.5 119.7L312.8 116.5L318 113.3L323.3 110.1L328.5 106.9L333.8 103.7L339 100.5L344.3 97.3L349.5 94.1L354.8 90.9L360 87.7L365.3 84.5L370.5 81.3L375.8 78.1L381 74.9L386.3 71.7L391.5 68.5L396.8 65.3L402 62.1L407.3 58.9L412.5 55.7L417.8 52.5L423 49.2L428.3 46L433.5 42.8L438.8 39.6L444 36.4L449.3 33.2L454.5 30L459.8 26.8L465 23.6L470.3 20.4L475.5 17.2L480.8 14" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="197.3" cy="187.1" r="4" fill="#252f2d"/><circle cx="260.8" cy="148.3" r="4" fill="#252f2d"/><circle cx="322.7" cy="110.3" r="4" fill="#252f2d"/><circle cx="383.1" cy="73.4" r="4" fill="#252f2d"/><circle cx="442.9" cy="37.3" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Acceleration a (m/s²)">Aceleración a (m/s²)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Tension T (N)">Tensión T (N)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="First row: \(T=(0.020)(9.8-0.250)=0.191\) N. The fit gives \(T=0.757\,a+0.002\) (N).">Primera fila: \(T=(0.020)(9.8-0.250)=0.191\) N. El ajuste da \(T=0.757\,a+0.002\) (N).</p>
+<p data-en="&lt;b>The slope&lt;/b> is 0.757 kg, within 0.6 % of the 0.752 kg from the scale. &lt;b>The intercept&lt;/b>, 0.002 N, is the force needed to overcome the little friction of the track."><b>La pendiente</b> es 0.757 kg, a 0.6 % de los 0.752 kg de la balanza. <b>El intercepto</b>, 0.002 N, es la fuerza que hace falta para vencer la poca fricción de la pista.</p>
+<h3 data-en="Part 2. Fixed force">Parte 2. Fuerza fija</h3>
+<p data-en="The fan pushes with \(F=0.24\) N.">El ventilador empuja con \(F=0.24\) N.</p>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(M\) (kg)</th><th scope="col">\(1/M\) (\(\mathrm{kg^{-1}}\))</th><th scope="col">\(a\) (\(\mathrm{m/s^2}\))</th></tr></thead>
+<tbody>
+<tr><td>0.800</td><td>1.250</td><td>0.304</td></tr>
+<tr><td>0.820</td><td>1.220</td><td>0.300</td></tr>
+<tr><td>0.840</td><td>1.190</td><td>0.290</td></tr>
+<tr><td>0.860</td><td>1.163</td><td>0.286</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Aceleración contra el inverso de la masa: recta por el origen." data-en-aria-label="Acceleration against the inverse of mass: a line through the origin."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">0.3</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">0.6</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">0.9</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">1.2</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">1.5</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 204.5H486"/><text x="57" y="210.5" text-anchor="end">0.1</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">0.2</text><path class="p-grid" d="M66 77.5H486"/><text x="57" y="83.5" text-anchor="end">0.3</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">0.4</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 268L71.3 265.1L76.5 262.2L81.8 259.3L87 256.3L92.3 253.4L97.5 250.5L102.8 247.6L108 244.7L113.3 241.8L118.5 238.9L123.8 236L129 233L134.3 230.1L139.5 227.2L144.8 224.3L150 221.4L155.3 218.5L160.5 215.6L165.8 212.7L171 209.7L176.3 206.8L181.5 203.9L186.8 201L192 198.1L197.3 195.2L202.5 192.3L207.8 189.4L213 186.4L218.3 183.5L223.5 180.6L228.8 177.7L234 174.8L239.3 171.9L244.5 169L249.8 166L255 163.1L260.3 160.2L265.5 157.3L270.8 154.4L276 151.5L281.3 148.6L286.5 145.7L291.8 142.7L297 139.8L302.3 136.9L307.5 134L312.8 131.1L318 128.2L323.3 125.3L328.5 122.4L333.8 119.4L339 116.5L344.3 113.6L349.5 110.7L354.8 107.8L360 104.9L365.3 102L370.5 99.1L375.8 96.1L381 93.2L386.3 90.3L391.5 87.4L396.8 84.5L402 81.6L407.3 78.7L412.5 75.7L417.8 72.8L423 69.9L428.3 67L433.5 64.1L438.8 61.2L444 58.3L449.3 55.4L454.5 52.4L459.8 49.5L465 46.6L470.3 43.7L475.5 40.8L480.8 37.9L486 35" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="416" cy="75" r="4" fill="#252f2d"/><circle cx="407.5" cy="77.5" r="4" fill="#252f2d"/><circle cx="399.3" cy="83.9" r="4" fill="#252f2d"/><circle cx="391.6" cy="86.4" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="1/M (kg⁻¹)">1/M (kg⁻¹)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Acceleration a (m/s²)">Aceleración a (m/s²)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The line through the origin has a slope of 0.245 N, within 1.9 % of the thrust measured with the small weights. The four points lie very close together: adding 20 g to an 800 g cart changes the mass very little.">La recta por el origen tiene pendiente 0.245 N, a 1.9 % del empuje medido con las pesitas. Los cuatro puntos quedan muy juntos: añadir 20 g a un carrito de 800 g cambia poco la masa.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Using \(T=mg\) even though the hanging mass is accelerating.">Usar \(T=mg\) aunque la pesa esté acelerando.</li>
+   <li data-en="Forgetting the mass of the hook or of the fan.">Olvidar la masa del gancho o la del ventilador.</li>
+   <li data-en="Taking the coefficient of \(t^2\) as the acceleration, without multiplying by 2.">Tomar el coeficiente de \(t^2\) como la aceleración, sin multiplicar por 2.</li>
+   <li data-en="Plotting \(a\) against \(M\) and expecting a line: the line appears with \(1/M\).">Graficar \(a\) contra \(M\) y esperar una recta: la recta sale con \(1/M\).</li>
+   <li data-en="Changing force and mass at the same time.">Cambiar la fuerza y la masa a la vez.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A 0.50 kg cart is pulled by a 50 g hanging mass. Without friction, find the acceleration and the tension."><b>1.</b> Un carrito de 0.50 kg es halado por una pesa de 50 g. Sin fricción, halla la aceleración y la tensión.</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\(a=(0.050)(9.8)/0.55=0.89\ \mathrm{m/s^2}\) and \(T=(0.50)(0.89)=0.45\) N.">\(a=(0.050)(9.8)/0.55=0.89\ \mathrm{m/s^2}\) y \(T=(0.50)(0.89)=0.45\) N.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> In the previous problem, how much does the hanging mass weigh? Why is the tension smaller?"><b>2.</b> En el problema anterior, ¿cuánto pesa la pesa? ¿Por qué la tensión es menor?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="0.49 N. A part of the weight, 0.04 N, accelerates the hanging mass itself.">0.49 N. Una parte del peso, 0.04 N, acelera a la propia pesa.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> You hold the cart by hand and the mass hangs at rest. How large is the tension?"><b>3.</b> Sostienes el carrito con la mano y la pesa cuelga quieta. ¿Cuánto vale la tensión?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="Equal to the weight, \(mg\), because the acceleration is zero.">Igual al peso, \(mg\), porque la aceleración es cero.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> A graph of \(T\) against \(a\) has a slope of 0.61 kg and an intercept of 0.03 N. What does each number mean?"><b>4.</b> Una gráfica de \(T\) contra \(a\) tiene pendiente 0.61 kg e intercepto 0.03 N. ¿Qué significa cada número?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="The slope is the mass of the cart, 0.61 kg. The intercept is the friction force, about 0.03 N.">La pendiente es la masa del carrito, 0.61 kg. El intercepto es la fuerza de fricción, unos 0.03 N.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> A fan gives a 0.60 kg cart an acceleration of 0.40 m/s². What acceleration would it give with 0.20 kg of extra load?"><b>5.</b> Un ventilador da a un carrito de 0.60 kg una aceleración de 0.40 m/s². ¿Qué aceleración le daría con 0.20 kg más de carga?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="\(F=0.24\) N and \(a=0.24/0.80=0.30\ \mathrm{m/s^2}\).">\(F=0.24\) N y \(a=0.24/0.80=0.30\ \mathrm{m/s^2}\).</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> Why is it useful to spread the masses over very different values in the second part?"><b>6.</b> ¿Por qué conviene repartir las masas entre valores muy distintos en la segunda parte?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="Because with similar masses the points lie close together and a small error in \(a\) changes the slope a lot.">Porque con masas parecidas los puntos quedan juntos y un error pequeño en \(a\) cambia mucho la pendiente.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> A box moves to the right and the net force on it points to the left. What happens to it?"><b>7.</b> Una caja se mueve hacia la derecha y la fuerza neta sobre ella apunta a la izquierda. ¿Qué le pasa?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="Its acceleration points to the left: it slows down, stops and, if the force goes on, moves back to the left.">Su aceleración apunta a la izquierda: pierde rapidez, se detiene y, si la fuerza continúa, vuelve hacia la izquierda.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="The track is level.">La pista está nivelada.</li>
+   <li data-en="I measured the mass of the hook and of the loaded cart.">Medí la masa del gancho y la del carrito cargado.</li>
+   <li data-en="I calculate the tension with the measured acceleration, not with the weight.">Calculo la tensión con la aceleración medida, no con el peso.</li>
+   <li data-en="I know what the slope of each graph represents.">Sé qué representa la pendiente de cada gráfica.</li>
+   <li data-en="I compared each slope with a direct measurement.">Comparé cada pendiente con una medida directa.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-segunda-ley"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-tercera-ley.html&quot;>Newton’s third law&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-tercera-ley.html">La tercera ley de Newton</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

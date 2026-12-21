@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Torque and equilibrium | Newtonia">Torque y equilibrio | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 11 de FISI 3173: momento de una fuerza y condiciones de equilibrio de una regla con masas colgantes.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Torque y equilibrio | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 11 de FISI 3173: momento de una fuerza y condiciones de equilibrio de una regla con masas colgantes.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-torque.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 11">FISI 3173, experimento 11</span></p>
+         <h1 class="frsm-title" data-en="&lt;span>Torque&lt;/span> and equilibrium">El <span>torque</span> y el equilibrio</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to calculate the torque of each weight and to predict where to hang a mass so that a metre stick balances.">Guía de preparación. Aprendes a calcular el torque de cada peso y a predecir dónde colgar una masa para que una regla quede en equilibrio.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-11-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-11-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:96;--h:104;--f:6;background-image:url(animaciones-newton/newton-malabares-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="Why is a door handle far from the hinges? The same force turns more when it is applied farther from the axis. In this experiment you hang masses from a metre stick supported at one point, look for the positions that balance it and find the rule that relates them.">¿Por qué la manija de una puerta está lejos de las bisagras? La misma fuerza hace girar más cuando se aplica más lejos del eje. En este experimento cuelgas masas de una regla apoyada en un punto, buscas las posiciones que la equilibran y descubres la regla que las relaciona.</p>
+<p data-en="Before you arrive, review weight, \(W=mg\), and free-body diagrams.">Antes de llegar, repasa el peso, \(W=mg\), y los diagramas de cuerpo libre.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="A mass hangs 20 cm to the left of the support. Where do you hang twice the mass to balance it?">Una masa cuelga a 20 cm a la izquierda del apoyo. ¿Dónde cuelgas el doble de masa para equilibrar?</legend>
+<button type="button" class="nw-opt" data-en="At 40 cm">A 40 cm</button>
+<button type="button" class="nw-opt" data-en="At 20 cm">A 20 cm</button>
+<button type="button" class="nw-opt" data-en="At 10 cm">A 10 cm</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#ejemplo&quot;>worked example&lt;/a>.">Guarda tu predicción y compárala con el <a href="#ejemplo">ejemplo resuelto</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Forces that turn">Fuerzas que hacen girar</h2>
+<p data-en="&lt;b>Torque&lt;/b> measures how much a force tends to turn a body about an axis:">El <b>torque</b> mide cuánto tiende una fuerza a hacer girar un cuerpo alrededor de un eje:</p>
+<div class="nw-law" data-en="\[\tau=rF\,\sin\theta=F\,d\]">\[\tau=rF\,\operatorname{sen}\theta=F\,d\]</div>
+<p data-en="\(r\) is the distance from the axis to the point where the force acts and \(\theta\) the angle between them. The &lt;b>lever arm&lt;/b> \(d\) is the perpendicular distance from the axis to the line of the force. It is measured in N·m.">\(r\) es la distancia del eje al punto donde se aplica la fuerza y \(\theta\) el ángulo entre las dos. El <b>brazo</b> \(d\) es la distancia perpendicular del eje a la línea de la fuerza. Se mide en N·m.</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 170" style="max-width:440px" role="img" aria-label="Regla apoyada en un punto con una masa colgada a cada lado." data-en-aria-label="Metre stick on a support with a mass hanging on each side."><rect x="30" y="60" width="380" height="14" fill="#f5c729"/><path d="M200 74L184 104L216 104Z" fill="#252f2d"/><path d="M150 104L250 104" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M200 30L200 60" fill="none" stroke="#252f2d" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><path d="M80 74L80 100" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="66" y="100" width="28" height="28" fill="#2b6cb0"/><path d="M80.0 128.0L80.0 152.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M80 160L85.0 148.0L75.0 148.0Z" fill="#bf2f40"/><text x="90" y="152" style="fill:#bf2f40" text-anchor="start"><tspan font-style="italic">F<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M380 74L380 100" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="368" y="100" width="24" height="22" fill="#2c8453"/><path d="M380.0 122.0L380.0 138.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M380 146L385.0 134.0L375.0 134.0Z" fill="#bf2f40"/><text x="390" y="142" style="fill:#bf2f40" text-anchor="start"><tspan font-style="italic">F<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M196.0 40.0L90.0 40.0" fill="none" stroke="#252f2d" stroke-width="2.8"/><path d="M82 40L94.0 45.0L94.0 35.0Z" fill="#252f2d"/><text x="140" y="32" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">d<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M204.0 40.0L370.0 40.0" fill="none" stroke="#252f2d" stroke-width="2.8"/><path d="M378 40L366.0 35.0L366.0 45.0Z" fill="#252f2d"/><text x="290" y="32" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">d<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></tspan></text></svg></figure>
+<p data-en="Torques that turn counterclockwise are taken as positive and the others as negative.">Los torques que giran en contra de las agujas del reloj se toman positivos y los otros, negativos.</p>
+<h3 data-en="The two conditions of equilibrium">Las dos condiciones de equilibrio</h3>
+<div class="nw-eq">\[\sum\vec F=0\qquad\sum\tau=0\]</div>
+<ul>
+   <li data-en="The first says that the body does not move along: the support carries all the weight.">La primera dice que el cuerpo no se traslada: el apoyo sostiene todo el peso.</li>
+   <li data-en="The second says that it does not turn: \(F_1d_1=F_2d_2\).">La segunda dice que no gira: \(F_1d_1=F_2d_2\).</li>
+</ul>
+<div class="nw-idea"><p data-en="&lt;b>The stick also has weight.&lt;/b> Its weight acts at its centre of gravity. If the support is right there, its lever arm is zero and it does not count. If you put the support elsewhere, you must include it."><b>La regla también pesa.</b> Su peso actúa en su centro de gravedad. Si el apoyo está justo ahí, su brazo es cero y no cuenta. Si lo pones en otro sitio, hay que incluirlo.</p></div>
+<p data-en="Since all the weights share the same \(g\), at equilibrium you can compare \(m\,d\) instead of \(mg\,d\).">Como todos los pesos llevan la misma \(g\), en el equilibrio puedes comparar \(m\,d\) en vez de \(mg\,d\).</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="First balance the stick alone and write down that point: it is its centre of gravity, and it rarely falls exactly at 50.0 cm.">Primero equilibra la regla sola y anota ese punto: es su centro de gravedad, y rara vez cae exactamente en 50.0 cm.</li>
+   <li data-en="Measure all the distances &lt;b>from the support&lt;/b>, not from the end of the stick.">Mide todas las distancias <b>desde el apoyo</b>, no desde el extremo de la regla.</li>
+   <li data-en="Add the mass of the hook or clamp to the hanging mass.">Suma la masa del gancho o de la pinza a la masa colgada.</li>
+   <li data-en="Wait for the stick to stop swinging before deciding that it is balanced.">Espera a que la regla deje de oscilar antes de decidir que está en equilibrio.</li>
+   <li data-en="Move the last mass until the stick just tips to each side: the midpoint is your measurement and half that interval, the uncertainty.">Mueve la última masa hasta que la regla apenas se incline a cada lado: el punto medio es tu medida y la mitad de ese intervalo, la incertidumbre.</li>
+   <li data-en="Predict the position before trying it.">Predice la posición antes de probarla.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="The data are illustrative.">Los datos son ilustrativos.</p>
+<h3 data-en="Case 1. Support at the centre of gravity">Caso 1. Apoyo en el centro de gravedad</h3>
+<p data-en="On the left hang 40 g at 20.0 cm and 20 g at 10.0 cm. Where do 60 g on the right balance them?">A la izquierda cuelgan 40 g a 20.0 cm y 20 g a 10.0 cm. ¿Dónde equilibran 60 g a la derecha?</p>
+<div class="nw-eq">\[d=\frac{(40)(20.0)+(20)(10.0)}{60}=16.7\ \mathrm{cm}\]</div>
+<p data-en="On the bench, balance was reached at 16.4 cm: a difference of 1.8 %.">En la mesa se logró el equilibrio a 16.4 cm: una diferencia de 1.8 %.</p>
+<h3 data-en="Case 2. Support away from the centre">Caso 2. Apoyo fuera del centro</h3>
+<p data-en="A 92 g stick, with its centre of gravity at 50.0 cm, is supported at 40.0 cm. It carries 100 g at 10.0 cm and 50 g at 60.0 cm.">Una regla de 92 g, con su centro de gravedad en 50.0 cm, se apoya en 40.0 cm. Cuelgan 100 g en 10.0 cm y 50 g en 60.0 cm.</p>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col" data-en="Weight">Peso</th><th scope="col" data-en="Arm (m)">Brazo (m)</th><th scope="col" data-en="Force (N)">Fuerza (N)</th><th scope="col">\(\tau\) (N·m)</th></tr></thead>
+<tbody>
+<tr><td>100 g</td><td>0.300</td><td>0.980</td><td>+0.294</td></tr>
+<tr><td>50 g</td><td>0.200</td><td>0.490</td><td>−0.098</td></tr>
+<tr><td data-en="Stick, 92 g">Regla, 92 g</td><td>0.100</td><td>0.902</td><td>−0.090</td></tr>
+<tr><td data-en="Sum">Suma</td><td></td><td></td><td>+0.106</td></tr>
+</tbody></table></div>
+<p data-en="The sum is not zero: the stick turns to the left. To balance it, the 50 g must go at">La suma no es cero: la regla gira hacia la izquierda. Para equilibrarla, los 50 g deben ir a</p>
+<div class="nw-eq">\[d=\frac{(100)(30.0)-(92)(10.0)}{50}=41.6\ \mathrm{cm}\]</div>
+<p data-en="from the support, that is, at the 81.6 cm mark.">del apoyo, es decir, en la marca de 81.6 cm.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Measuring distances from the end of the stick.">Medir las distancias desde el extremo de la regla.</li>
+   <li data-en="Forgetting the weight of the stick when the support is not at its centre of gravity.">Olvidar el peso de la regla cuando el apoyo no está en su centro de gravedad.</li>
+   <li data-en="Believing that equal mass on each side is enough.">Creer que basta con tener la misma masa a cada lado.</li>
+   <li data-en="Mixing centimetres and metres when writing torque in N·m.">Mezclar centímetros y metros al escribir el torque en N·m.</li>
+   <li data-en="Calling the N·m of torque joules: torque is not an energy.">Llamar joules a los N·m del torque: el torque no es una energía.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A 12 N force pushes a door perpendicularly 0.80 m from the hinges. What torque does it make? And at 0.20 m?"><b>1.</b> Una fuerza de 12 N empuja una puerta en perpendicular a 0.80 m de las bisagras. ¿Qué torque hace? ¿Y a 0.20 m?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="9.6 N·m and 2.4 N·m.">9.6 N·m y 2.4 N·m.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> The same 12 N force, at 0.80 m, is applied at 30° to the door. What is the torque?"><b>2.</b> La misma fuerza de 12 N, a 0.80 m, se aplica a 30° respecto a la puerta. ¿Cuánto vale el torque?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\((0.80)(12)\,\sin30°=4.8\) N·m.">\((0.80)(12)\,\operatorname{sen}30°=4.8\) N·m.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> A 25 kg child sits 1.8 m from the centre of a seesaw. How far away must a 30 kg child sit?"><b>3.</b> Una niña de 25 kg se sienta a 1.8 m del centro de un sube y baja. ¿A qué distancia debe sentarse otra de 30 kg?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="(25)(1.8)/30 = 1.5 m.">(25)(1.8)/30 = 1.5 m.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> With the support at the centre of gravity, 50 g hang at 30 cm and 30 g at 15 cm, both on the left. What mass at 40 cm on the right balances them?"><b>4.</b> Con el apoyo en el centro de gravedad, cuelgan 50 g a 30 cm y 30 g a 15 cm, las dos a la izquierda. ¿Qué masa colgada a 40 cm a la derecha equilibra?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="(1500 + 450)/40 = 49 g.">(1500 + 450)/40 = 49 g.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> A stick balances alone at 50 cm. With 60 g hanging at the 10 cm mark, it balances at 34 cm. What is the mass of the stick?"><b>5.</b> Una regla se equilibra sola en 50 cm. Al colgarle 60 g en la marca de 10 cm, se equilibra en 34 cm. ¿Cuál es la masa de la regla?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="(60)(24) = M(16), so M = 90 g.">(60)(24) = M(16), de donde M = 90 g.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> In the previous problem, what force does the support exert?"><b>6.</b> En el problema anterior, ¿qué fuerza hace el apoyo?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="It carries everything: \((0.150)(9.8)=1.47\) N upwards.">Sostiene todo: \((0.150)(9.8)=1.47\) N hacia arriba.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> Why is a tight bolt easier to loosen with a long wrench?"><b>7.</b> ¿Por qué un tornillo apretado se afloja mejor con una llave larga?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="With a longer arm, the same force makes more torque.">Con más brazo, la misma fuerza hace más torque.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I found the centre of gravity of the stick before hanging anything.">Hallé el centro de gravedad de la regla antes de colgar nada.</li>
+   <li data-en="I measure the lever arms from the support.">Mido los brazos desde el apoyo.</li>
+   <li data-en="I added the mass of the hooks.">Sumé la masa de los ganchos.</li>
+   <li data-en="I made a drawing with all the forces, including the weight of the stick.">Hice un dibujo con todas las fuerzas, incluido el peso de la regla.</li>
+   <li data-en="I wrote my prediction before each trial.">Escribí mi predicción antes de cada prueba.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-torque"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-inercia.html&quot;>Rotational inertia&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-inercia.html">Inercia rotacional</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

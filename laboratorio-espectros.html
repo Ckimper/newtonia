@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Spectral lines | Newtonia">Líneas espectrales | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 15 de FISI 3174: líneas de emisión del mercurio medidas con una rejilla de difracción.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Líneas espectrales | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 15 de FISI 3174: líneas de emisión del mercurio medidas con una rejilla de difracción.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-espectros.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 15">FISI 3174, experimento 15</span></p>
+         <h1 class="frsm-title" data-en="Atomic &lt;span>spectra&lt;/span>">Los <span>espectros</span> atómicos</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to split the light of a lamp into its colours and to measure the wavelength of each one, as is done with the stars.">Guía de preparación. Aprendes a separar la luz de una lámpara en sus colores y a medir la longitud de onda de cada uno, como se hace con las estrellas.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-15-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-15-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:144;--h:84;--f:6;background-image:url(animaciones-newton/newton-prisma-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="We know what stars are made of without having gone to any: each element emits its own colours, like a fingerprint. In this experiment you split the light of a mercury lamp with a grating, measure the angle of each line and calculate its wavelength.">Sabemos de qué están hechas las estrellas sin haber ido a ninguna: cada elemento emite unos colores propios, como una huella digital. En este experimento separas la luz de una lámpara de mercurio con una rejilla, mides el ángulo de cada línea y calculas su longitud de onda.</p>
+<p data-en="Before you arrive, review &lt;a href=&quot;laboratorio-young.html&quot;>interference&lt;/a>. The grating uses the same formula.">Antes de llegar, repasa la <a href="laboratorio-young.html">interferencia</a>. La rejilla usa la misma fórmula.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="In a diffraction grating, which colour is deflected more?">En una rejilla de difracción, ¿qué color se desvía más?</legend>
+<button type="button" class="nw-opt" data-en="Violet">El violeta</button>
+<button type="button" class="nw-opt" data-en="Red">El rojo</button>
+<button type="button" class="nw-opt" data-en="All the same">Todos igual</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="The fingerprint of each atom">La huella de cada átomo</h2>
+<p data-en="The electrons in an atom can have only certain energies. When it drops from one level to another, the atom emits a photon with the exact difference in energy:">Los electrones de un átomo solo pueden tener ciertas energías. Al bajar de un nivel a otro, el átomo emite un fotón con la diferencia exacta de energía:</p>
+<div class="nw-eq">\[E=hf=\frac{hc}\lambda\]</div>
+<p data-en="Since the levels are different in each element, so are its colours.">Como los niveles son distintos en cada elemento, también lo son sus colores.</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 110" style="max-width:440px" role="img" aria-label="Líneas visibles del mercurio sobre una escala de 400 a 600 nanómetros: violeta, azul, verde y amarillo." data-en-aria-label="Visible lines of mercury on a scale from 400 to 600 nanometres: violet, blue, green and yellow."><rect x="20" y="20" width="400" height="44" fill="#252f2d"/><path d="M360.4 20L360.4 64" fill="none" stroke="#f5c729" stroke-width="2.4" stroke-linejoin="round"/><path d="M361.4 20L361.4 64" fill="none" stroke="#f5c729" stroke-width="2.4" stroke-linejoin="round"/><path d="M303 20L303 64" fill="none" stroke="#2c8453" stroke-width="2.4" stroke-linejoin="round"/><path d="M304 20L304 64" fill="none" stroke="#2c8453" stroke-width="2.4" stroke-linejoin="round"/><path d="M104.4 20L104.4 64" fill="none" stroke="#2b6cb0" stroke-width="2.4" stroke-linejoin="round"/><path d="M105.4 20L105.4 64" fill="none" stroke="#2b6cb0" stroke-width="2.4" stroke-linejoin="round"/><path d="M48.5 20L48.5 64" fill="none" stroke="#7a4fb5" stroke-width="2.4" stroke-linejoin="round"/><path d="M49.5 20L49.5 64" fill="none" stroke="#7a4fb5" stroke-width="2.4" stroke-linejoin="round"/><path d="M40 64L40 70" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="40" y="84" style="fill:#252f2d" text-anchor="middle">400</text><path d="M130 64L130 70" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="130" y="84" style="fill:#252f2d" text-anchor="middle">450</text><path d="M220 64L220 70" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="220" y="84" style="fill:#252f2d" text-anchor="middle">500</text><path d="M310 64L310 70" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="310" y="84" style="fill:#252f2d" text-anchor="middle">550</text><path d="M400 64L400 70" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="400" y="84" style="fill:#252f2d" text-anchor="middle">600 nm</text></svg></figure>
+<h3 data-en="Three kinds of spectrum">Tres clases de espectro</h3>
+<ul>
+   <li data-en="&lt;b>Continuous:&lt;/b> all the colours. It comes from a hot solid, liquid or dense gas."><b>Continuo:</b> todos los colores. Lo da un sólido, un líquido o un gas denso caliente.</li>
+   <li data-en="&lt;b>Emission:&lt;/b> bright lines on a dark background. It comes from a thin, excited gas, like that in the lamp."><b>De emisión:</b> líneas brillantes sobre fondo oscuro. Lo da un gas tenue y excitado, como el de la lámpara.</li>
+   <li data-en="&lt;b>Absorption:&lt;/b> a continuum with dark lines. It appears when light passes through a cooler gas."><b>De absorción:</b> un continuo con líneas oscuras. Aparece cuando la luz atraviesa un gas más frío.</li>
+</ul>
+<h3 data-en="The grating">La rejilla</h3>
+<p data-en="It has hundreds of slits per millimetre. With so many, the maxima come out very thin:">Tiene cientos de rendijas por milímetro. Con tantas, los máximos salen muy finos:</p>
+<div class="nw-law" data-en="\[\lambda=d\,\sin\theta\qquad d=\frac{1\ \mathrm{mm}}{N}\]">\[\lambda=d\,\operatorname{sen}\theta\qquad d=\frac{1\ \mathrm{mm}}{N}\]</div>
+<p data-en="This is the first order (\(n=1\)), with \(N\) slits per millimetre. The larger \(\lambda\), the larger the angle. In a prism it is the opposite: violet is deflected the most.">Es el primer orden (\(n=1\)), con \(N\) rendijas por milímetro. A mayor \(\lambda\), mayor ángulo. En un prisma ocurre al revés: el violeta es el que más se desvía.</p>
+<div class="nw-idea"><p data-en="&lt;b>Measure from side to side.&lt;/b> Each colour appears to the left and right of the white line. Half the angle between the two is \(\theta\), so it does not matter where you placed the zero."><b>Mide de lado a lado.</b> Cada color aparece a izquierda y derecha de la línea blanca. La mitad del ángulo entre los dos es \(\theta\), y así no importa dónde pusiste el cero.</p></div>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="&lt;b>Safety:&lt;/b> the mercury lamp emits ultraviolet and gets hot. Do not look straight at it or touch it."><b>Seguridad:</b> la lámpara de mercurio emite ultravioleta y se calienta. No la mires de frente ni la toques.</li>
+   <li data-en="Switch it on a few minutes before: it takes time to reach full brightness. If you switch it off, you must wait for it to cool.">Enciéndela unos minutos antes: tarda en llegar a su brillo. Si la apagas, hay que esperar a que se enfríe.</li>
+   <li data-en="Adjust the lens until the white line at the centre is sharp and vertical.">Ajusta la lente hasta que la línea blanca del centro quede nítida y vertical.</li>
+   <li data-en="Use the light sensor in its most sensitive range and dim the lights in the room.">Usa el sensor de luz en su rango más sensible y baja las luces del salón.</li>
+   <li data-en="Turn slowly, from one end to the other, without stopping.">Gira despacio, de un extremo al otro, sin parar.</li>
+   <li data-en="Find out whether the rotary sensor measures the angle of the arm or that of its own little wheel: there may be a ratio between the two.">Averigua si el sensor de rotación mide el ángulo del brazo o el de su propia ruedita: puede haber una razón entre los dos.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A grating with 600 lines per millimetre. So \(d=1/600\) mm \(=1667\) nm. The data are illustrative.">Una rejilla de 600 líneas por milímetro. Entonces \(d=1/600\) mm \(=1667\) nm. Los datos son ilustrativos.</p>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col" data-en="Colour">Color</th><th scope="col">\(2\theta\) (rad)</th><th scope="col">\(\lambda\) (nm)</th><th scope="col" data-en="Accepted (nm)">Aceptada (nm)</th><th scope="col">Error</th></tr></thead>
+<tbody>
+<tr><td data-en="Yellow">Amarillo</td><td>0.711</td><td>580</td><td>578.0</td><td>0.4 %</td></tr>
+<tr><td data-en="Green">Verde</td><td>0.665</td><td>544</td><td>546.1</td><td>0.4 %</td></tr>
+<tr><td data-en="Blue">Azul</td><td>0.531</td><td>437</td><td>435.8</td><td>0.3 %</td></tr>
+<tr><td data-en="Violet">Violeta</td><td>0.489</td><td>403</td><td>404.7</td><td>0.3 %</td></tr>
+<tr><td data-en="Ultraviolet">Ultravioleta</td><td>0.444</td><td>367</td><td>365.5</td><td>0.4 %</td></tr>
+</tbody></table></div>
+<p data-en="&lt;b>One line, step by step.&lt;/b> The two green peaks are 0.665 rad apart. So \(\theta=0.3325\) rad and"><b>Una línea, paso a paso.</b> Los dos picos verdes están separados 0.665 rad. Entonces \(\theta=0.3325\) rad y</p>
+<div class="nw-eq" data-en="\[\lambda=(1667)\,\sin(0.3325\ \mathrm{rad})=544\ \mathrm{nm}\]">\[\lambda=(1667)\,\operatorname{sen}(0.3325\ \mathrm{rad})=544\ \mathrm{nm}\]</div>
+<p data-en="&lt;b>The energy of that photon&lt;/b> is \(E=hc/\lambda=1240/544=2.28\) eV. That is the difference between two levels of the mercury atom."><b>La energía de ese fotón</b> es \(E=hc/\lambda=1240/544=2.28\) eV. Esa es la diferencia entre dos niveles del átomo de mercurio.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Using the full angle between the two peaks instead of half.">Usar el ángulo completo entre los dos picos en vez de la mitad.</li>
+   <li data-en="Having the calculator in degrees with angles in radians.">Tener la calculadora en grados con ángulos en radianes.</li>
+   <li data-en="Using the number of lines per millimetre as if it were \(d\).">Usar el número de líneas por milímetro como si fuera \(d\).</li>
+   <li data-en="Mixing first-order lines with second-order ones.">Mezclar líneas de primer orden con las de segundo.</li>
+   <li data-en="Saying that the yellow line is a single one: there are two, at 577 and 579 nm, and the equipment does not separate them.">Decir que la línea amarilla es una sola: son dos, a 577 y 579 nm, y el equipo no las separa.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A grating has 500 lines per millimetre. What is the slit spacing?"><b>1.</b> Una rejilla tiene 500 líneas por milímetro. ¿Cuánto vale la separación entre rendijas?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="2000 nm.">2000 nm.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> With that grating, at what angle does 589 nm light come out in first order?"><b>2.</b> Con esa rejilla, ¿a qué ángulo sale la luz de 589 nm en primer orden?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(\sin\theta=589/2000\), \(\theta=17.1°\).">\(\operatorname{sen}\theta=589/2000\), \(\theta=17.1°\).</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> A line appears at 19.0° on each side with 600 lines per millimetre. What is its wavelength? What colour is it?"><b>3.</b> Una línea aparece a 19.0° a cada lado con 600 líneas por milímetro. ¿Cuál es su longitud de onda? ¿De qué color es?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="543 nm: green.">543 nm: verde.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> What kind of spectrum does a filament bulb give? And a neon sign?"><b>4.</b> ¿Qué tipo de espectro da una bombilla de filamento? ¿Y un letrero de neón?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="Continuous for the bulb; emission for the neon sign.">Continuo la bombilla; de emisión el neón.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> The Sun shows dark lines in its spectrum. What do they tell us?"><b>5.</b> El Sol muestra líneas oscuras en su espectro. ¿Qué nos dicen?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="Which elements are in its atmosphere, cooler than the layers below: they absorb their own colours.">Qué elementos hay en su atmósfera, más fría que las capas de abajo: absorben sus propios colores.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> Which photon has more energy, that of the blue line or that of the yellow one?"><b>6.</b> ¿Qué fotón tiene más energía, el de la línea azul o el de la amarilla?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="The blue one: shorter wavelength, higher frequency. About 2.8 eV against 2.1 eV.">El azul: menor longitud de onda, mayor frecuencia. Unos 2.8 eV frente a 2.1 eV.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> All your wavelengths come out 2 % too large. Random or systematic error? What would you check?"><b>7.</b> Todas tus longitudes de onda salen un 2 % mayores. ¿Error al azar o sistemático? ¿Qué revisarías?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="Systematic. The value of d or the calibration of the rotary sensor.">Sistemático. El valor de d o la calibración del sensor de rotación.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I know the precautions for the mercury lamp.">Conozco las precauciones de la lámpara de mercurio.</li>
+   <li data-en="I recorded the lines per millimetre of the grating and calculated \(d\).">Anoté las líneas por milímetro de la rejilla y calculé \(d\).</li>
+   <li data-en="I measured each colour on both sides.">Medí cada color a los dos lados.</li>
+   <li data-en="I used half the angle, in the right units.">Usé la mitad del ángulo, en las unidades correctas.</li>
+   <li data-en="I compared each line with the accepted one.">Comparé cada línea con la aceptada.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-espectros"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-fotoelectrico.html&quot;>The photoelectric effect&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-fotoelectrico.html">El efecto fotoeléctrico</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

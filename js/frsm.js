@@ -55,6 +55,7 @@ var GOATCOUNTER_CODE = '';
    /* Mark the current page in the menu */
    var page = location.pathname.split('/').pop() || 'index.html';
    var inside = /^mecanica.*\.html$/.test(page); if (inside) page = 'cursos.html';   /* modules and lessons belong to Courses */
+   if (/^laboratorio-/.test(page)) { inside = true; page = 'laboratorios.html'; }   /* lab guides belong to Labs */
    document.querySelectorAll('.navbar-nav .nav-link').forEach(function (a) {
       if (a.getAttribute('href') === page) {
          a.classList.add('active');

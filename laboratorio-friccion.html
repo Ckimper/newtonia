@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Friction forces | Newtonia">Las fuerzas de fricción | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 8 de FISI 3173: coeficientes de fricción estática y cinética con un sensor de fuerza y con un plano inclinado.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Las fuerzas de fricción | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 8 de FISI 3173: coeficientes de fricción estática y cinética con un sensor de fuerza y con un plano inclinado.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-friccion.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 8">FISI 3173, experimento 8</span></p>
+         <h1 class="frsm-title" data-en="&lt;span>Friction&lt;/span> forces">Las fuerzas de <span>fricción</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to tell static from kinetic friction in a graph and to measure the two coefficients in two ways.">Guía de preparación. Aprendes a distinguir la fricción estática de la cinética en una gráfica y a medir los dos coeficientes de dos maneras.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-8-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-8-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:136;--h:80;--f:9;background-image:url(animaciones-newton/newton-mantel-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="It is harder to get a piece of furniture moving than to keep it moving. In this experiment you pull a block with a force sensor and see that difference in a graph. Then you repeat the measurement with an inclined plane, without a sensor, just with an angle.">Cuesta más arrancar un mueble que mantenerlo en movimiento. En este experimento halas un bloque con un sensor de fuerza y ves esa diferencia en una gráfica. Después repites la medida con un plano inclinado, sin sensor, solo con un ángulo.</p>
+<p data-en="Before you arrive, review the inclined plane in the &lt;a href=&quot;mecanica-segunda-ley.html&quot;>second law lesson&lt;/a>.">Antes de llegar, repasa el plano inclinado en la <a href="mecanica-segunda-ley.html">lección de la segunda ley</a>.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You put a weight on the block and the normal force doubles. What happens to the coefficient of friction?">Pones una pesa sobre el bloque y se duplica la fuerza normal. ¿Qué pasa con el coeficiente de fricción?</legend>
+<button type="button" class="nw-opt" data-en="It doubles">Se duplica</button>
+<button type="button" class="nw-opt" data-en="It does not change">No cambia</button>
+<button type="button" class="nw-opt" data-en="It halves">Baja a la mitad</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#ejemplo&quot;>worked example&lt;/a>.">Guarda tu predicción y compárala con el <a href="#ejemplo">ejemplo resuelto</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Two kinds of friction">Dos tipos de fricción</h2>
+<p data-en="&lt;b>Static friction.&lt;/b> While the block does not move, friction matches the force that tries to move it. It has a maximum:"><b>Fricción estática.</b> Mientras el bloque no se mueve, la fricción iguala a la fuerza que intenta moverlo. Tiene un máximo:</p>
+<div class="nw-law">\[f_s\le\mu_sN\qquad f_k=\mu_kN\]</div>
+<p data-en="&lt;b>Kinetic friction.&lt;/b> Once the block slides, friction equals \(\mu_kN\) and hardly depends on the speed. Usually \(\mu_k\lt \mu_s\)."><b>Fricción cinética.</b> Cuando el bloque ya desliza, la fricción vale \(\mu_kN\) y casi no depende de la rapidez. Por lo general \(\mu_k\lt \mu_s\).</p>
+<p data-en="The coefficients have no units and depend on the &lt;b>two&lt;/b> surfaces in contact.">Los coeficientes no tienen unidades y dependen de las <b>dos</b> superficies en contacto.</p>
+<h3 data-en="With the sensor">Con el sensor</h3>
+<p data-en="On a horizontal surface, pulling horizontally, \(N=Mg\). If the block is about to move or moves at constant velocity, the force on the sensor equals the friction.">En una superficie horizontal, halando en horizontal, \(N=Mg\). Si el bloque está a punto de moverse o va a velocidad constante, la fuerza del sensor es igual a la fricción.</p>
+<h3 data-en="With the inclined plane">Con el plano inclinado</h3>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 420 200" style="max-width:420px" role="img" aria-label="Bloque en un plano inclinado con el peso, la normal y la fricción." data-en-aria-label="Block on an inclined plane with its weight, normal force and friction."><path d="M40 180L380 180" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M40 180L340 60" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M110.0 180.0A70 70 0 0 0 104.9 153.8" fill="none" stroke="#252f2d" stroke-width="2"/><text x="128" y="171" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">θ</tspan></text><path d="M180 124L236 101.6L224 71.6L168 94Z" fill="#2b6cb0"/><path d="M202.0 98.0L202.0 164.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M202 172L207.0 160.0L197.0 160.0Z" fill="#bf2f40"/><text x="210" y="164" style="fill:#bf2f40" text-anchor="start"><tspan font-style="italic">Mg</tspan></text><path d="M202.0 98.0L178.9 39.4" fill="none" stroke="#2c8453" stroke-width="2.8"/><path d="M176 32L175.7 45.0L185.1 41.3Z" fill="#2c8453"/><text x="164" y="40" style="fill:#2c8453" text-anchor="middle"><tspan font-style="italic">N</tspan></text><path d="M230.0 86.0L282.6 65.0" fill="none" stroke="#b5611a" stroke-width="2.8"/><path d="M290 62L277.0 61.8L280.7 71.1Z" fill="#b5611a"/><text x="276" y="54" style="fill:#b5611a" text-anchor="middle"><tspan font-style="italic">f</tspan></text></svg></figure>
+<p data-en="Along the plane, the weight pulls with \(Mg\,\sin\theta\); the normal force is \(Mg\cos\theta\). When the two forces balance, the mass cancels:">A lo largo del plano, el peso tira con \(Mg\,\operatorname{sen}\theta\); la normal es \(Mg\cos\theta\). Cuando las dos fuerzas se equilibran, la masa se cancela:</p>
+<div class="nw-eq">\[\mu_s=\tan\theta_s\qquad\mu_k=\tan\theta_k\]</div>
+<p data-en="\(\theta_s\) is the angle at which the block starts by itself. \(\theta_k\), slightly smaller, is the angle at which it slides down at constant velocity after a small push.">\(\theta_s\) es el ángulo en que el bloque arranca solo. \(\theta_k\), un poco menor, es el ángulo en que baja a velocidad constante después de un empujoncito.</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Clean the two surfaces: dust changes the coefficients.">Limpia las dos superficies: el polvo cambia los coeficientes.</li>
+   <li data-en="Pull parallel to the surface. If you pull upwards, the normal force is no longer \(Mg\).">Hala paralelo a la superficie. Si halas hacia arriba, la normal ya no es \(Mg\).</li>
+   <li data-en="Increase the force very slowly, over a few seconds, until it starts.">Aumenta la fuerza muy despacio, unos segundos, hasta que arranque.</li>
+   <li data-en="Then keep the velocity constant. Use the &lt;b>average&lt;/b> of the flat part, not a single point.">Después mantén la velocidad constante. Usa el <b>promedio</b> de la parte plana, no un punto.</li>
+   <li data-en="Use the same face of the block and the same area of the table in every run.">Usa la misma cara del bloque y la misma zona de la mesa en todas las corridas.</li>
+   <li data-en="On the inclined plane, raise it slowly and repeat the angle at least five times: it is what varies the most.">En el plano inclinado, sube despacio y repite el ángulo al menos cinco veces: es lo que más varía.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A 0.250 kg block is loaded with weights. The data are illustrative.">Un bloque de 0.250 kg se carga con pesas. Los datos son ilustrativos.</p>
+<h3 data-en="Reading one run">Leer una corrida</h3>
+<figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Fuerza contra tiempo: sube hasta un máximo de 2.35 newtons, baja de golpe y queda en 1.69." data-en-aria-label="Force against time: rises to a peak of 2.35 newtons, drops suddenly and stays at 1.69."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">1</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">2</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">3</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">4</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">5</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 225.7H486"/><text x="57" y="231.7" text-anchor="end">0.5</text><path class="p-grid" d="M66 183.3H486"/><text x="57" y="189.3" text-anchor="end">1</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">1.5</text><path class="p-grid" d="M66 98.7H486"/><text x="57" y="104.7" text-anchor="end">2</text><path class="p-grid" d="M66 56.3H486"/><text x="57" y="62.3" text-anchor="end">2.5</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">3</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 268L70.2 263L74.4 258.1L78.6 253.1L82.8 248.1L87 243.1L91.2 238.2L95.4 233.2L99.6 228.2L103.8 223.2L108 218.3L112.2 213.3L116.4 208.3L120.6 203.3L124.8 198.4L129 193.4L133.2 188.4L137.4 183.4L141.6 178.5L145.8 173.5L150 168.5L154.2 163.5L158.4 158.6L162.6 153.6L166.8 148.6L171 143.6L175.2 138.7L179.4 133.7L183.6 128.7L187.8 123.7L192 118.8L196.2 113.8L200.4 108.8L204.6 103.9L208.8 98.9L213 93.9L217.2 88.9L221.4 84L225.6 79L229.8 74L234 69L238.2 87.7L242.4 106.3L246.6 124.9L250.8 124.9L255 121.1L259.2 123.5L263.4 129.1L267.6 125.3L271.8 120.7L276 125.7L280.2 128.9L284.4 123.1L288.6 121.3L292.8 127.6L297 127.8L301.2 121.5L305.4 122.9L309.6 128.9L313.8 125.9L318 120.7L322.2 125L326.4 129.1L330.6 123.7L334.8 121L339 127.1L343.2 128.2L347.4 121.9L351.6 122.4L355.8 128.6L360 126.5L364.2 120.8L368.4 124.4L372.6 129.1L376.8 124.3L381 120.8L385.2 126.5L389.4 128.6L393.6 122.3L397.8 121.9L402 128.3L406.2 127.1L410.4 121L414.6 123.8L418.8 129.1L423 125L427.2 120.7L431.4 125.9L435.6 128.9L439.8 122.9L444 121.5L448.2 127.8L452.4 127.6L456.6 121.3L460.8 123.2L465 129L469.2 125.6L473.4 120.7L477.6 125.3L481.8 129L486 123.4" fill="none" stroke="#bf2f40" stroke-width="3"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Force F (N)">Fuerza F (N)</text></svg></figure>
+<p data-en="With a total mass of 0.650 kg, the force rises to 2.35 N, which is the maximum \(f_s\), drops and stays near 1.69 N, which is \(f_k\).">Con una masa total de 0.650 kg, la fuerza sube hasta 2.35 N, que es \(f_s\) máxima, cae y se mantiene cerca de 1.69 N, que es \(f_k\).</p>
+<h3 data-en="All the runs">Todas las corridas</h3>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(N\) (N)</th><th scope="col">\(f_s\) (N)</th><th scope="col">\(f_k\) (N)</th></tr></thead>
+<tbody>
+<tr><td>2.45</td><td>0.93</td><td>0.66</td></tr>
+<tr><td>4.41</td><td>1.68</td><td>1.19</td></tr>
+<tr><td>6.37</td><td>2.35</td><td>1.69</td></tr>
+<tr><td>8.33</td><td>3.14</td><td>2.21</td></tr>
+<tr><td>10.29</td><td>3.83</td><td>2.76</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Fricción contra normal: dos rectas, la estática más empinada que la cinética." data-en-aria-label="Friction against normal force: two lines, the static one steeper than the kinetic one."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M136 14V268"/><text x="136" y="290" text-anchor="middle">2</text><path class="p-grid" d="M206 14V268"/><text x="206" y="290" text-anchor="middle">4</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">6</text><path class="p-grid" d="M346 14V268"/><text x="346" y="290" text-anchor="middle">8</text><path class="p-grid" d="M416 14V268"/><text x="416" y="290" text-anchor="middle">10</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">12</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 217.2H486"/><text x="57" y="223.2" text-anchor="end">1</text><path class="p-grid" d="M66 166.4H486"/><text x="57" y="172.4" text-anchor="end">2</text><path class="p-grid" d="M66 115.6H486"/><text x="57" y="121.6" text-anchor="end">3</text><path class="p-grid" d="M66 64.8H486"/><text x="57" y="70.8" text-anchor="end">4</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">5</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 266.7L71.3 263.8L76.5 261L81.8 258.2L87 255.4L92.3 252.5L97.5 249.7L102.8 246.9L108 244.1L113.3 241.3L118.5 238.4L123.8 235.6L129 232.8L134.3 230L139.5 227.1L144.8 224.3L150 221.5L155.3 218.7L160.5 215.8L165.8 213L171 210.2L176.3 207.4L181.5 204.6L186.8 201.7L192 198.9L197.3 196.1L202.5 193.3L207.8 190.4L213 187.6L218.3 184.8L223.5 182L228.8 179.2L234 176.3L239.3 173.5L244.5 170.7L249.8 167.9L255 165L260.3 162.2L265.5 159.4L270.8 156.6L276 153.8L281.3 150.9L286.5 148.1L291.8 145.3L297 142.5L302.3 139.6L307.5 136.8L312.8 134L318 131.2L323.3 128.4L328.5 125.5L333.8 122.7L339 119.9L344.3 117.1L349.5 114.2L354.8 111.4L360 108.6L365.3 105.8L370.5 102.9L375.8 100.1L381 97.3L386.3 94.5L391.5 91.7L396.8 88.8L402 86L407.3 83.2L412.5 80.4L417.8 77.5L423 74.7L428.3 71.9L433.5 69.1L438.8 66.3L444 63.4L449.3 60.6L454.5 57.8L459.8 55L465 52.1L470.3 49.3L475.5 46.5L480.8 43.7L486 40.9" fill="none" stroke="#bf2f40" stroke-width="3"/><path d="M66 267.7L71.3 265.7L76.5 263.7L81.8 261.6L87 259.6L92.3 257.6L97.5 255.5L102.8 253.5L108 251.5L113.3 249.5L118.5 247.4L123.8 245.4L129 243.4L134.3 241.3L139.5 239.3L144.8 237.3L150 235.3L155.3 233.2L160.5 231.2L165.8 229.2L171 227.1L176.3 225.1L181.5 223.1L186.8 221L192 219L197.3 217L202.5 215L207.8 212.9L213 210.9L218.3 208.9L223.5 206.8L228.8 204.8L234 202.8L239.3 200.8L244.5 198.7L249.8 196.7L255 194.7L260.3 192.6L265.5 190.6L270.8 188.6L276 186.5L281.3 184.5L286.5 182.5L291.8 180.5L297 178.4L302.3 176.4L307.5 174.4L312.8 172.3L318 170.3L323.3 168.3L328.5 166.3L333.8 164.2L339 162.2L344.3 160.2L349.5 158.1L354.8 156.1L360 154.1L365.3 152L370.5 150L375.8 148L381 146L386.3 143.9L391.5 141.9L396.8 139.9L402 137.8L407.3 135.8L412.5 133.8L417.8 131.8L423 129.7L428.3 127.7L433.5 125.7L438.8 123.6L444 121.6L449.3 119.6L454.5 117.5L459.8 115.5L465 113.5L470.3 111.5L475.5 109.4L480.8 107.4L486 105.4" fill="none" stroke="#2b6cb0" stroke-width="3"/><circle cx="151.8" cy="220.8" r="4" fill="#bf2f40"/><circle cx="220.3" cy="182.7" r="4" fill="#bf2f40"/><circle cx="289" cy="148.6" r="4" fill="#bf2f40"/><circle cx="357.6" cy="108.5" r="4" fill="#bf2f40"/><circle cx="426.2" cy="73.4" r="4" fill="#bf2f40"/><circle cx="151.8" cy="234.5" r="4" fill="#2b6cb0"/><circle cx="220.3" cy="207.5" r="4" fill="#2b6cb0"/><circle cx="289" cy="182.1" r="4" fill="#2b6cb0"/><circle cx="357.6" cy="155.7" r="4" fill="#2b6cb0"/><circle cx="426.2" cy="127.8" r="4" fill="#2b6cb0"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Normal force N (N)">Normal N (N)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Friction (N)">Fricción (N)</text></svg><figcaption><span><i style="background:#bf2f40" class="dot"></i><span data-en="Static">Estática</span></span><span><i style="background:#2b6cb0" class="dot"></i><span data-en="Kinetic">Cinética</span></span></figcaption></figure></div>
+<p data-en="The slopes are the coefficients: \(\mu_s=0.37\) and \(\mu_k=0.27\). The intercepts, 0.03 N and 0.01 N, are almost zero.">Las pendientes son los coeficientes: \(\mu_s=0.37\) y \(\mu_k=0.27\). Los interceptos, 0.03 N y 0.01 N, son casi cero.</p>
+<h3 data-en="With the inclined plane">Con el plano inclinado</h3>
+<p data-en="The block starts at 21° and slides at constant velocity at 15°:">El bloque arranca a 21° y baja a velocidad constante a 15°:</p>
+<div class="nw-eq">\[\mu_s=\tan21°=0.38\qquad\mu_k=\tan15°=0.27\]</div>
+<p data-en="The differences between the two methods are 3.6 % and 0.6 %. An error of one degree in the angle already changes \(\mu\) by about 0.02.">Las diferencias entre los dos métodos son 3.6 % y 0.6 %. Un grado de error en el ángulo ya cambia \(\mu\) en unos 0.02.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Always writing \(f_s=\mu_sN\): that holds only just before sliding.">Escribir \(f_s=\mu_sN\) siempre: eso solo vale justo antes de deslizar.</li>
+   <li data-en="Reading \(f_k\) at the peak and not on the flat part.">Leer \(f_k\) en el pico y no en la parte plana.</li>
+   <li data-en="Forgetting to add the weights to the mass of the block.">Olvidar sumar las pesas a la masa del bloque.</li>
+   <li data-en="Using \(N=Mg\) on the inclined plane.">Usar \(N=Mg\) en el plano inclinado.</li>
+   <li data-en="Believing that more mass means a larger coefficient.">Creer que más masa significa un coeficiente mayor.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A 0.50 kg block starts to slide when you pull it with 1.9 N. What is the static coefficient?"><b>1.</b> Un bloque de 0.50 kg empieza a deslizar cuando lo halas con 1.9 N. ¿Cuánto vale el coeficiente estático?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\(\mu_s=1.9/(0.50\times9.8)=0.39\).">\(\mu_s=1.9/(0.50\times9.8)=0.39\).</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> The same block is at rest and you pull it with 1.0 N. How large is the friction?"><b>2.</b> El mismo bloque está quieto y lo halas con 1.0 N. ¿Cuánto vale la fricción?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="1.0 N: static friction only matches the applied force.">1.0 N: la fricción estática solo iguala a la fuerza aplicada.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> A 2.0 kg box slides on the floor with \(\mu_k=0.25\). With what acceleration does it slow down?"><b>3.</b> Una caja de 2.0 kg desliza por el piso con \(\mu_k=0.25\). ¿Con qué aceleración frena?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="\(a=\mu_kg=(0.25)(9.8)=2.5\ \mathrm{m/s^2}\), whatever the mass.">\(a=\mu_kg=(0.25)(9.8)=2.5\ \mathrm{m/s^2}\), sin importar la masa.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> A block has \(\mu_s=0.45\) on a board. At what angle does it start? Does it change if you put another equal block on top?"><b>4.</b> Un bloque tiene \(\mu_s=0.45\) sobre una tabla. ¿A qué ángulo arranca? ¿Cambia si le pones encima otro bloque igual?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="arctan 0.45 = 24°. It does not change: the mass cancels.">arctan 0.45 = 24°. No cambia: la masa se cancela.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> You pull a 1.0 kg block with 4.0 N at 30° above the horizontal. How large is the normal force?"><b>5.</b> Halas un bloque de 1.0 kg con 4.0 N a 30° por encima de la horizontal. ¿Cuánto vale la normal?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="\(N=9.8-4.0\,\sin30°=7.8\) N, less than the weight.">\(N=9.8-4.0\,\operatorname{sen}30°=7.8\) N, menor que el peso.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> In a force against time graph, the flat part oscillates between 1.4 and 1.8 N. What value do you use, and with what uncertainty?"><b>6.</b> En una gráfica de fuerza contra tiempo, la parte plana oscila entre 1.4 y 1.8 N. ¿Qué valor usas y con qué incertidumbre?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="The average, 1.6 N, with about ±0.2 N. Better still, the mean and standard deviation given by the program.">El promedio, 1.6 N, con unos ±0.2 N. Mejor aún, el promedio y la desviación estándar que da el programa.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> A block is placed on a plane at 18°, with \(\mu_s=0.40\) and \(\mu_k=0.30\). Does it move? And if you give it a push downhill?"><b>7.</b> Un bloque se coloca en un plano a 18°, con \(\mu_s=0.40\) y \(\mu_k=0.30\). ¿Se mueve? ¿Y si le das un empujón hacia abajo?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="\(\tan18°=0.32\). It is less than 0.40, so it does not start by itself; it is more than 0.30, so after the push it keeps sliding and speeds up.">\(\tan18°=0.32\). Es menor que 0.40, así que no arranca solo; es mayor que 0.30, así que tras el empujón sigue bajando y acelera.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="The surfaces are clean.">Las superficies están limpias.</li>
+   <li data-en="I zeroed the sensor before pulling.">Puse el sensor en cero antes de halar.</li>
+   <li data-en="I know where to read the maximum static friction and the kinetic friction in the graph.">Sé dónde leer la fricción estática máxima y la cinética en la gráfica.</li>
+   <li data-en="I used the total mass for the normal force.">Usé la masa total para la normal.</li>
+   <li data-en="I compared the coefficients from the two methods.">Comparé los coeficientes de los dos métodos.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-friccion"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-energia.html&quot;>Conservation of energy&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-energia.html">Conservación de energía</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

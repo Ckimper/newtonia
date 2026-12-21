@@ -12,9 +12,10 @@ Cada tema tiene tres espacios por llenar, en este orden:
 
 | Grupo | Temas | Teoría | Práctica | Respuestas |
 |---|---|---|---|---|
-| A. FISI 3151 | 34 | 0 | 17 | 17 |
+| A. FISI 3151 | 34 | 2 | 19 | 19 |
 | B. Newtonia, Ingeniería | 53 | 0 | 0 | 0 |
 | C. Newtonia, Física | 126 | 0 | 0 | 0 |
+| D. Laboratorios (guía y respuestas) | 33 | 33 | — | 33 |
 
 Al terminar un documento, cambia ☐ por ☑ en su fila y actualiza este resumen.
 
@@ -51,8 +52,8 @@ Los temas 18 a 34 son los de tus repasos. **Los temas 1 a 17 son una lista provi
 | 11 | Primera y tercera ley, diagramas de cuerpo libre | ☐ | ☐ | ☐ |
 | 12 | Segunda ley de Newton | ☐ | ☐ | ☐ |
 | 13 | Equilibrio, tensión y poleas | ☐ | ☐ | ☐ |
-| 14 | Fricción | ☐ | ☐ | ☐ |
-| 15 | Planos inclinados y cuerpos conectados | ☐ | ☐ | ☐ |
+| 14 | Fricción | ☑ | ☑ | ☑ |
+| 15 | Planos inclinados y cuerpos conectados | ☑ | ☑ | ☑ |
 
 ### Energía
 
@@ -419,3 +420,54 @@ UP3 es *University Physics, volumen 3* (OpenStax). Las demás fuentes están en 
 | F17.1 | Sistemas con interacción | ☐ | ☐ | ☐ | Pathria 9, 10 |
 | F17.2 | Transiciones de fase y modelo de Ising | ☐ | ☐ | ☐ | Pathria 11, 12 |
 | F17.3 | Grupo de renormalización y fluctuaciones | ☐ | ☐ | ☐ | Pathria 13, 14 |
+
+## D. Laboratorios del RUM
+
+La guía de preparación (teoría, análisis y preguntas de práctica) y sus respuestas están en `..\Material_Laboratorios`.
+
+**En la web (versión 2.1):** introducción y los 33 experimentos, con sus PDF en `guias\`. La guía del instructor no se publica.
+
+Aparte de los 33 del manual: laboratorio de introducción de FISI 3153 (semana 1, ley de enfriamiento de Newton), listo en `Fisica1\Lab00_Introduccion`.
+
+### FISI 3173
+
+| Exp. | Título | Guía | Respuestas |
+|---|---|---|---|
+| 1 | Medición y relaciones matemáticas | ☑ | ☑ |
+| 2 | Movimiento en una dimensión | ☑ | ☑ |
+| 3 | Suma de vectores | ☑ | ☑ |
+| 4 | Movimiento con aceleración constante | ☑ | ☑ |
+| 5 | Movimiento en dos dimensiones: proyectiles | ☑ | ☑ |
+| 6 | La segunda ley de Newton | ☑ | ☑ |
+| 7 | La tercera ley de Newton | ☑ | ☑ |
+| 8 | Las fuerzas de fricción | ☑ | ☑ |
+| 9 | Conservación de energía | ☑ | ☑ |
+| 10 | Conservación de momento | ☑ | ☑ |
+| 11 | Torque y equilibrio | ☑ | ☑ |
+| 12 | Inercia rotacional | ☑ | ☑ |
+| 13 | Densidad y principio de Arquímedes | ☑ | ☑ |
+| 14 | Hidrostática: el principio de Pascal | ☑ | ☑ |
+| 15 | Movimiento armónico simple y ley de Hooke | ☑ | ☑ |
+| 16 | Ondas estacionarias: la cuerda vibrante | ☑ | ☑ |
+| 17 | Calor específico | ☑ | ☑ |
+
+### FISI 3174
+
+| Exp. | Título | Guía | Respuestas |
+|---|---|---|---|
+| 1 | Las líneas equipotenciales y el campo eléctrico | ☑ | ☑ |
+| 2 | Capacitores en serie y en paralelo | ☑ | ☑ |
+| 3 | La ley de Ohm | ☑ | ☑ |
+| 4 | Resistencias en serie y en paralelo | ☑ | ☑ |
+| 5 | Circuitos con redes: leyes de Kirchhoff | ☑ | ☑ |
+| 6 | Circuito RC | ☑ | ☑ |
+| 7 | Investiguemos los campos magnéticos | ☑ | ☑ |
+| 8 | La ley de Faraday | ☑ | ☑ |
+| 9 | Reflexión y refracción | ☑ | ☑ |
+| 10 | Formación de imágenes por espejos esféricos | ☑ | ☑ |
+| 11 | Formación de imágenes por lentes esféricos | ☑ | ☑ |
+| 12 | El ojo humano | ☑ | ☑ |
+| 13 | Polarización: la ley de Malus | ☑ | ☑ |
+| 14 | Interferencia y difracción: experimento de Young | ☑ | ☑ |
+| 15 | Líneas espectrales | ☑ | ☑ |
+| 16 | El efecto fotoeléctrico | ☑ | ☑ |

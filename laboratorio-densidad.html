@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Density and Archimedes’ principle | Newtonia">Densidad y principio de Arquímedes | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 13 de FISI 3173: densidad de cilindros y bloques de metal, y fuerza de empuje en el agua.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Densidad y principio de Arquímedes | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 13 de FISI 3173: densidad de cilindros y bloques de metal, y fuerza de empuje en el agua.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-densidad.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 13">FISI 3173, experimento 13</span></p>
+         <h1 class="frsm-title" data-en="Density and &lt;span>Archimedes’ principle&lt;/span>">Densidad y el <span>principio de Arquímedes</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to identify a metal by its density and to measure the buoyant force of water in two different ways.">Guía de preparación. Aprendes a identificar un metal por su densidad y a medir el empuje del agua de dos maneras distintas.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-13-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-13-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:116;--h:108;--f:12;background-image:url(animaciones-newton/newton-balde-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="An object seems to weigh less in water. How much less? Archimedes answered: as much as the water it displaces weighs. In the first part you find the density of several pieces of metal; in the second you submerge one of them and check that answer by weighing the water that spills.">Un objeto parece pesar menos dentro del agua. ¿Cuánto menos? Arquímedes respondió: lo que pesa el agua que desplaza. En la primera parte hallas la densidad de varias piezas de metal; en la segunda sumerges una de ellas y compruebas esa respuesta pesando el agua que se derrama.</p>
+<p data-en="Before you arrive, review the caliper and error propagation in the &lt;a href=&quot;laboratorio-medicion.html&quot;>measurement guide&lt;/a>.">Antes de llegar, repasa el Vernier y la propagación de errores en la <a href="laboratorio-medicion.html">guía de medición</a>.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="Two blocks of the same size, one of aluminium and one of brass, are fully submerged. Which one gets the larger buoyant force?">Dos bloques del mismo tamaño, uno de aluminio y otro de latón, están sumergidos por completo. ¿Cuál recibe más empuje?</legend>
+<button type="button" class="nw-opt" data-en="The aluminium one">El de aluminio</button>
+<button type="button" class="nw-opt" data-en="The brass one">El de latón</button>
+<button type="button" class="nw-opt" data-en="Both the same">Los dos igual</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Density and buoyancy">Densidad y empuje</h2>
+<p data-en="&lt;b>Density&lt;/b> is the mass per unit volume. It does not depend on the size of the piece, but on the material:">La <b>densidad</b> es la masa por unidad de volumen. No depende del tamaño de la pieza, sino del material:</p>
+<div class="nw-law" data-en="\[\rho=\frac{m}{V}\qquad B=\rho_{\text{fluid}}V_{\text{submerged}}\,g\]">\[\rho=\frac{m}{V}\qquad B=\rho_{\text{fluido}}V_{\text{sumergido}}\,g\]</div>
+<p data-en="The volume of a cylinder is \(\pi D^2L/4\), and that of a block, \(abc\). Remember that \(1\ \mathrm{g/cm^3}=1000\ \mathrm{kg/m^3}\).">El volumen de un cilindro es \(\pi D^2L/4\), y el de un bloque, \(abc\). Recuerda que \(1\ \mathrm{g/cm^3}=1000\ \mathrm{kg/m^3}\).</p>
+<h3 data-en="The buoyant force">El empuje</h3>
+<p data-en="Water pressure increases with depth, so it pushes harder from below than from above. The difference is the &lt;b>buoyant force&lt;/b> \(B\), upwards. It equals the weight of the displaced fluid.">La presión del agua aumenta con la profundidad, así que empuja más por debajo que por arriba. La diferencia es el <b>empuje</b> \(B\), hacia arriba. Es igual al peso del fluido desplazado.</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 400 200" style="max-width:400px" role="img" aria-label="Cilindro colgado de un sensor dentro de un vaso con desborde: el agua desplazada cae a otro vaso." data-en-aria-label="Cylinder hanging from a sensor inside an overflow vessel: the displaced water falls into another beaker."><rect x="120" y="84" width="120" height="100" fill="#d5d8d7"/><path d="M120 60L120 184L240 184L240 100" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M240 100L276 116" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M240 84L276 100" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M240 60L240 84" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="164" y="6" width="32" height="18" fill="#252f2d"/><path d="M180 24L180 112" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="166" y="112" width="28" height="46" fill="#f5c729"/><path d="M160.0 158.0L160.0 124.0" fill="none" stroke="#2c8453" stroke-width="2.8"/><path d="M160 116L155.0 128.0L165.0 128.0Z" fill="#2c8453"/><text x="146" y="140" style="fill:#2c8453" text-anchor="middle"><tspan font-style="italic">B</tspan></text><path d="M180.0 158.0L180.0 174.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M180 182L185.0 170.0L175.0 170.0Z" fill="#bf2f40"/><text x="192" y="176" style="fill:#bf2f40" text-anchor="start"><tspan font-style="italic">W</tspan></text><path d="M188.0 100.0L188.0 70.0" fill="none" stroke="#2b6cb0" stroke-width="2.8"/><path d="M188 62L183.0 74.0L193.0 74.0Z" fill="#2b6cb0"/><text x="196" y="74" style="fill:#2b6cb0" text-anchor="start"><tspan font-style="italic">T</tspan></text><path d="M262 130L262 184L324 184L324 130" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="263" y="156" width="60" height="27" fill="#d5d8d7"/><text x="214" y="18" style="fill:#252f2d" text-anchor="start">sensor</text><text x="330" y="166" style="fill:#252f2d" text-anchor="start" data-en="displaced">desplazada</text></svg></figure>
+<p data-en="If the object hangs at rest in the water, three forces balance: \(T+B=W\). The sensor measures \(T\), the &lt;b>apparent weight&lt;/b>:">Si el objeto cuelga quieto dentro del agua, tres fuerzas se equilibran: \(T+B=W\). El sensor mide \(T\), el <b>peso aparente</b>:</p>
+<div class="nw-eq">\[B=W-T\]</div>
+<div class="nw-idea"><p data-en="&lt;b>The buoyant force depends on the submerged volume, not on the weight of the object.&lt;/b> Nor does it depend on depth, once the object is fully submerged."><b>El empuje depende del volumen sumergido, no del peso del objeto.</b> Tampoco depende de la profundidad, una vez que está sumergido por completo.</p></div>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Measure each dimension with the caliper at several places and average. The diameter matters most: it is squared.">Mide cada dimensión con el Vernier en varios sitios y promedia. El diámetro es la más importante: va al cuadrado.</li>
+   <li data-en="Zero the scale before each weighing.">Pon la balanza en cero antes de cada pesada.</li>
+   <li data-en="Fill the overflow vessel until it drips and wait for it to stop &lt;b>before&lt;/b> lowering the object.">Llena el vaso de desborde hasta que gotee y espera a que pare <b>antes</b> de meter el objeto.</li>
+   <li data-en="Weigh the beaker that collects the water when it is empty and dry.">Pesa el vaso que recoge el agua cuando está vacío y seco.</li>
+   <li data-en="Lower the object slowly, without splashing, and do not let it touch the bottom or the walls.">Baja el objeto despacio, sin salpicar, y no dejes que toque el fondo ni las paredes.</li>
+   <li data-en="Remove the bubbles stuck to the metal: they displace water and increase the buoyant force.">Quita las burbujas pegadas al metal: desplazan agua y aumentan el empuje.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="The data are illustrative.">Los datos son ilustrativos.</p>
+<h3 data-en="Part 1. Density">Parte 1. Densidad</h3>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col" data-en="Piece">Pieza</th><th scope="col">\(m\) (g)</th><th scope="col">\(V\) (\(\mathrm{cm^3}\))</th><th scope="col">\(\rho\) (\(\mathrm{g/cm^3}\))</th><th scope="col" data-en="Accepted">Aceptada</th></tr></thead>
+<tbody>
+<tr><td data-en="Aluminium, cylinder">Aluminio, cilindro</td><td>53.7</td><td>19.85</td><td>2.71</td><td>2.70</td></tr>
+<tr><td data-en="Aluminium, block">Aluminio, bloque</td><td>40.7</td><td>15.00</td><td>2.71</td><td>2.70</td></tr>
+<tr><td data-en="Brass, cylinder">Latón, cilindro</td><td>60.2</td><td>7.09</td><td>8.49</td><td>8.4–8.7</td></tr>
+</tbody></table></div>
+<p data-en="The two aluminium pieces have different mass and volume, but almost the same density. Brass is an alloy, and that is why its density is given as a range.">Las dos piezas de aluminio tienen distinta masa y volumen, pero casi la misma densidad. El latón es una aleación, y por eso su densidad se da como un intervalo.</p>
+<h3 data-en="Part 2. Buoyant force">Parte 2. Empuje</h3>
+<p data-en="The aluminium cylinder weighs 0.527 N in air and 0.330 N submerged. The spilled water weighs 0.194 N.">El cilindro de aluminio pesa 0.527 N en el aire y 0.330 N sumergido. El agua derramada pesa 0.194 N.</p>
+<div class="nw-eq">\[B=0.527-0.330=0.197\ \mathrm{N}\]</div>
+<p data-en="It differs by 1.5 % from the weight of the displaced water. It also agrees with the volume measured with the caliper: \(\rho Vg=(1000)(19.85\times10^{-6})(9.8)=0.195\) N.">Difiere un 1.5 % del peso del agua desplazada. También concuerda con el volumen medido con el Vernier: \(\rho Vg=(1000)(19.85\times10^{-6})(9.8)=0.195\) N.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Using the diameter as if it were the radius.">Usar el diámetro como si fuera el radio.</li>
+   <li data-en="Converting \(\mathrm{cm^3}\) to \(\mathrm{m^3}\) by dividing by 100: it is by a million.">Convertir \(\mathrm{cm^3}\) a \(\mathrm{m^3}\) dividiendo entre 100: es entre un millón.</li>
+   <li data-en="Confusing mass and weight when comparing grams with newtons.">Confundir masa y peso al comparar gramos con newtons.</li>
+   <li data-en="Collecting water that was already dripping before lowering the object.">Recoger agua que ya estaba goteando antes de meter el objeto.</li>
+   <li data-en="Thinking that heavier objects get a larger buoyant force.">Pensar que los objetos más pesados reciben más empuje.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A cylinder has a diameter of 2.00 cm, a length of 5.00 cm and a mass of 133 g. Find its density. What metal could it be?"><b>1.</b> Un cilindro tiene 2.00 cm de diámetro, 5.00 cm de largo y 133 g. Halla su densidad. ¿De qué metal puede ser?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\(V=15.7\ \mathrm{cm^3}\) and \(\rho=8.47\ \mathrm{g/cm^3}\): it agrees with brass.">\(V=15.7\ \mathrm{cm^3}\) y \(\rho=8.47\ \mathrm{g/cm^3}\): concuerda con el latón.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> If you cut that cylinder in half, what is the density of each part?"><b>2.</b> Si cortas ese cilindro por la mitad, ¿cuál es la densidad de cada parte?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="The same: mass and volume are divided equally.">La misma: la masa y el volumen se dividen por igual.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> An object weighs 1.20 N in air and 0.75 N in water. What are the buoyant force and its volume?"><b>3.</b> Un objeto pesa 1.20 N en el aire y 0.75 N en el agua. ¿Cuánto vale el empuje y cuál es su volumen?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="\(B=0.45\) N and \(V=0.45/(1000\times9.8)=4.6\times10^{-5}\ \mathrm{m^3}=46\ \mathrm{cm^3}\).">\(B=0.45\) N y \(V=0.45/(1000\times9.8)=4.6\times10^{-5}\ \mathrm{m^3}=46\ \mathrm{cm^3}\).</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> What is the density of the previous object?"><b>4.</b> ¿Cuál es la densidad del objeto anterior?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="\(\rho/\rho_{\text{water}}=W/B=1.20/0.45=2.7\), that is, \(2.7\ \mathrm{g/cm^3}\).">\(\rho/\rho_{\text{agua}}=W/B=1.20/0.45=2.7\), es decir, \(2.7\ \mathrm{g/cm^3}\).</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> A wooden block of \(0.60\ \mathrm{g/cm^3}\) floats in water. What fraction of its volume is submerged?"><b>5.</b> Un bloque de madera de \(0.60\ \mathrm{g/cm^3}\) flota en agua. ¿Qué fracción de su volumen queda sumergida?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="60 %: the displaced water must weigh the same as the block.">El 60 %: el agua desplazada debe pesar lo mismo que el bloque.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> The caliper gives the diameter with 1 % uncertainty and the length with 0.5 %. What is the uncertainty of the cylinder’s volume?"><b>6.</b> El Vernier da el diámetro con 1 % de incertidumbre y el largo con 0.5 %. ¿Qué incertidumbre tiene el volumen del cilindro?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="\(\sqrt{(2\times1)^2+0.5^2}=2.1\) %.">\(\sqrt{(2\times1)^2+0.5^2}=2.1\) %.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> In salt water, does the same cylinder have a larger or smaller apparent weight than in fresh water?"><b>7.</b> En agua salada, ¿el mismo cilindro pesa aparentemente más o menos que en agua dulce?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="Smaller: salt water is denser and the buoyant force is larger.">Menos: el agua salada es más densa y el empuje es mayor.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I measured each dimension several times.">Medí cada dimensión varias veces.</li>
+   <li data-en="I weighed the empty, dry beaker.">Pesé el vaso vacío y seco.</li>
+   <li data-en="The overflow vessel stopped dripping before I began.">El vaso de desborde dejó de gotear antes de empezar.</li>
+   <li data-en="The object is submerged without touching the vessel and without bubbles.">El objeto está sumergido sin tocar el vaso y sin burbujas.</li>
+   <li data-en="I compared the buoyant force with the weight of the displaced water in the same units.">Comparé el empuje con el peso del agua desplazada en las mismas unidades.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-densidad"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-presion.html&quot;>Hydrostatics: Pascal’s principle&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-presion.html">Hidrostática: el principio de Pascal</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

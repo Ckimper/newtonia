@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Image formation by spherical mirrors | Newtonia">Formación de imágenes por espejos esféricos | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 10 de FISI 3174: distancia focal, ecuación de los espejos y magnificación.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Formación de imágenes por espejos esféricos | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 10 de FISI 3174: distancia focal, ecuación de los espejos y magnificación.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-espejos.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 10">FISI 3174, experimento 10</span></p>
+         <h1 class="frsm-title" data-en="Images from spherical &lt;span>mirrors&lt;/span>">Imágenes con <span>espejos</span> esféricos</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to predict where a concave mirror forms the image, how large, and whether it is upright or inverted.">Guía de preparación. Aprendes a predecir dónde forma la imagen un espejo cóncavo, de qué tamaño y si sale derecha o invertida.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-10-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-10-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:144;--h:104;--f:12;background-image:url(animaciones-newton/newton-telescopio-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="Look at yourself in a spoon: on one side you look upright and on the other, upside down. In this experiment you place a bright object in front of a concave mirror, use a screen to look for the place where the image is sharp and discover the equation that links the two distances.">Mírate en una cuchara: por un lado te ves derecho y por el otro, al revés. En este experimento colocas un objeto luminoso frente a un espejo cóncavo, buscas con una pantalla el lugar donde la imagen queda nítida y descubres la ecuación que une las dos distancias.</p>
+<p data-en="Before you arrive, review the law of reflection (&lt;a href=&quot;laboratorio-refraccion.html&quot;>refraction guide&lt;/a>).">Antes de llegar, repasa la ley de reflexión (<a href="laboratorio-refraccion.html">guía de refracción</a>).</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You cover half of the mirror with paper. What happens to the image on the screen?">Tapas la mitad del espejo con un papel. ¿Qué le pasa a la imagen en la pantalla?</legend>
+<button type="button" class="nw-opt" data-en="Half of it disappears">Desaparece la mitad</button>
+<button type="button" class="nw-opt" data-en="It is complete but dimmer">Sale completa pero más tenue</button>
+<button type="button" class="nw-opt" data-en="Nothing changes">No cambia nada</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="From ray to image">Del rayo a la imagen</h2>
+<p data-en="A &lt;b>concave&lt;/b> mirror brings parallel rays together at a point, the &lt;b>focus&lt;/b> \(F\). A &lt;b>convex&lt;/b> one spreads them, as if they came from a focus behind the mirror. The focal length is half the radius of curvature:">Un espejo <b>cóncavo</b> junta los rayos paralelos en un punto, el <b>foco</b> \(F\). Uno <b>convexo</b> los separa, como si salieran de un foco detrás del espejo. La distancia focal es la mitad del radio de curvatura:</p>
+<div class="nw-law">\[f=\frac R2\qquad\frac1{d_o}+\frac1{d_i}=\frac1f\qquad M=\frac{h_i}{h_o}=-\frac{d_i}{d_o}\]</div>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 200" style="max-width:440px" role="img" aria-label="Dos rayos salen de la punta del objeto, se reflejan en el espejo cóncavo y se cruzan en la imagen, que queda invertida." data-en-aria-label="Two rays leave the tip of the object, reflect off the concave mirror and cross at the image, which is inverted."><path d="M40 100L400 100" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M352.3 44.9L354.1 51.6L355.6 58.4L357 65.3L358.1 72.2L358.9 79.1L359.5 86L359.9 93L360 100L359.9 107L359.5 114L358.9 120.9L358.1 127.8L357 134.7L355.6 141.6L354.1 148.4L352.3 155.1" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M100.0 100.0L100.0 63.0" fill="none" stroke="#2b6cb0" stroke-width="2.8"/><path d="M100 55L95.0 67.0L105.0 67.0Z" fill="#2b6cb0"/><text x="100" y="44" style="fill:#2b6cb0" text-anchor="middle" data-en="object">objeto</text><path d="M100 55L355 55L197 128" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M100 55L358 128L197 128" fill="none" stroke="#2c8453" stroke-width="2.4" stroke-linejoin="round"/><path d="M200.0 55.0L222.0 55.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M230 55L218.0 50.0L218.0 60.0Z" fill="#bf2f40"/><path d="M290.0 128.0L270.0 128.0" fill="none" stroke="#2c8453" stroke-width="2.8"/><path d="M262 128L274.0 133.0L274.0 123.0Z" fill="#2c8453"/><path d="M197.0 100.0L197.0 120.0" fill="none" stroke="#2b6cb0" stroke-width="2.8"/><path d="M197 128L202.0 116.0L192.0 116.0Z" fill="#2b6cb0"/><text x="190" y="146" style="fill:#2b6cb0" text-anchor="middle" data-en="image">imagen</text><circle cx="260" cy="100" r="3" fill="#252f2d"/><text x="266" y="92" style="fill:#252f2d" text-anchor="start"><tspan font-style="italic">F</tspan></text><circle cx="160" cy="100" r="3" fill="#252f2d"/><text x="160" y="116" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">C</tspan></text></svg></figure>
+<h3 data-en="Two rays are enough">Dos rayos bastan</h3>
+<ul>
+   <li data-en="The one that arrives &lt;b>parallel&lt;/b> to the axis leaves through the focus.">El que llega <b>paralelo</b> al eje sale por el foco.</li>
+   <li data-en="The one that passes through the &lt;b>focus&lt;/b> leaves parallel to the axis.">El que pasa por el <b>foco</b> sale paralelo al eje.</li>
+</ul>
+<p data-en="Where they cross is the image. All the other rays from that point reach the same place, and that is why a piece of the mirror is enough to form the whole image.">Donde se cruzan está la imagen. Todos los demás rayos de ese punto llegan al mismo lugar, y por eso un trozo de espejo basta para formar la imagen completa.</p>
+<h3 data-en="The signs">Los signos</h3>
+<ul>
+   <li data-en="\(f\gt 0\) for concave and \(f\lt 0\) for convex.">\(f\gt 0\) en el cóncavo y \(f\lt 0\) en el convexo.</li>
+   <li data-en="\(d_i\gt 0\): &lt;b>real&lt;/b> image, in front of the mirror; it can be projected. \(d_i\lt 0\): &lt;b>virtual&lt;/b>, behind; it is only seen by looking into the mirror.">\(d_i\gt 0\): imagen <b>real</b>, delante del espejo; se puede proyectar. \(d_i\lt 0\): <b>virtual</b>, detrás; solo se ve mirando al espejo.</li>
+   <li data-en="\(M\lt 0\): inverted. \(M\gt 0\): upright.">\(M\lt 0\): invertida. \(M\gt 0\): derecha.</li>
+</ul>
+<h3 data-en="The line">La recta</h3>
+<p data-en="If you plot \(1/d_i\) against \(1/d_o\), the slope should be \(-1\) and the intercept, \(1/f\).">Si graficas \(1/d_i\) contra \(1/d_o\), la pendiente debe ser \(-1\) y el intercepto, \(1/f\).</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Measure \(d_o\) and \(d_i\) from the mirror, not from the zero of the tape if they do not coincide.">Mide \(d_o\) y \(d_i\) desde el espejo, no desde el cero de la cinta si no coinciden.</li>
+   <li data-en="The screen blocks part of the light: use the small one and place it slightly to one side.">La pantalla tapa parte de la luz: usa la pequeña y colócala un poco ladeada.</li>
+   <li data-en="Look for the sharp image from both sides and average.">Busca la imagen nítida acercándote desde los dos lados y promedia.</li>
+   <li data-en="Look at a fine detail, such as the tip of the arrow, to decide the focus.">Fíjate en un detalle fino, como la punta de la flecha, para decidir el enfoque.</li>
+   <li data-en="Keep the object farther than the focus: closer than that there is no image on the screen.">Mantén el objeto más lejos que el foco: más cerca no hay imagen en la pantalla.</li>
+   <li data-en="Dim the lights in the room.">Baja la luz del salón.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A concave mirror marked +250 mm. The data are illustrative.">Un espejo cóncavo marcado +250 mm. Los datos son ilustrativos.</p>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(d_o\) (cm)</th><th scope="col">\(d_i\) (cm)</th><th scope="col">\(1/d_o\)</th><th scope="col">\(1/d_i\)</th></tr></thead>
+<tbody>
+<tr><td>100.0</td><td>33.2</td><td>0.0100</td><td>0.0301</td></tr>
+<tr><td>80.0</td><td>36.6</td><td>0.0125</td><td>0.0273</td></tr>
+<tr><td>70.0</td><td>38.7</td><td>0.0143</td><td>0.0258</td></tr>
+<tr><td>60.0</td><td>43.1</td><td>0.0167</td><td>0.0232</td></tr>
+<tr><td>50.0</td><td>49.6</td><td>0.0200</td><td>0.0202</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Inverso de la distancia de la imagen contra inverso de la del objeto: recta que baja con pendiente cercana a −1." data-en-aria-label="Inverse of the image distance against inverse of the object distance: a falling line with slope close to −1."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">0.005</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">0.01</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">0.015</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">0.02</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">0.025</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 204.5H486"/><text x="57" y="210.5" text-anchor="end">0.01</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">0.02</text><path class="p-grid" d="M66 77.5H486"/><text x="57" y="83.5" text-anchor="end">0.03</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">0.04</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 14.5L71.3 16.4L76.5 18.4L81.8 20.4L87 22.3L92.3 24.3L97.5 26.3L102.8 28.3L108 30.2L113.3 32.2L118.5 34.2L123.8 36.2L129 38.1L134.3 40.1L139.5 42.1L144.8 44L150 46L155.3 48L160.5 50L165.8 51.9L171 53.9L176.3 55.9L181.5 57.8L186.8 59.8L192 61.8L197.3 63.8L202.5 65.7L207.8 67.7L213 69.7L218.3 71.6L223.5 73.6L228.7 75.6L234 77.6L239.3 79.5L244.5 81.5L249.7 83.5L255 85.4L260.3 87.4L265.5 89.4L270.8 91.4L276 93.3L281.3 95.3L286.5 97.3L291.8 99.3L297 101.2L302.3 103.2L307.5 105.2L312.8 107.1L318 109.1L323.3 111.1L328.5 113.1L333.8 115L339 117L344.3 119L349.5 120.9L354.8 122.9L360 124.9L365.3 126.9L370.5 128.8L375.8 130.8L381 132.8L386.3 134.7L391.5 136.7L396.8 138.7L402 140.7L407.3 142.6L412.5 144.6L417.8 146.6L423 148.6L428.3 150.5L433.5 152.5L438.8 154.5L444 156.4L449.3 158.4L454.5 160.4L459.8 162.4L465 164.3L470.3 166.3L475.5 168.3L480.8 170.2L486 172.2" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="234" cy="76.7" r="4" fill="#252f2d"/><circle cx="276" cy="94.5" r="4" fill="#252f2d"/><circle cx="306" cy="103.9" r="4" fill="#252f2d"/><circle cx="346" cy="120.7" r="4" fill="#252f2d"/><circle cx="402" cy="140" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="1/do (cm⁻¹)">1/do (cm⁻¹)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="1/di (cm⁻¹)">1/di (cm⁻¹)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The fit gives a slope of −0.99 and an intercept of 0.0399\(\ \mathrm{cm^{-1}}\). The slope agrees with −1, so the sum \(1/d_o+1/d_i\) is constant.">El ajuste da pendiente −0.99 e intercepto 0.0399\(\ \mathrm{cm^{-1}}\). La pendiente concuerda con −1, así que la suma \(1/d_o+1/d_i\) es constante.</p>
+<div class="nw-eq">\[f=\frac1{0.0399}=25.0\ \mathrm{cm}\]</div>
+<p data-en="It is within 0.2 % of the marked 25.0 cm.">Está a 0.2 % de los 25.0 cm marcados.</p>
+<p data-en="&lt;b>The magnification.&lt;/b> With \(d_o=100\) cm, \(M=-33.2/100=-0.33\): a 4.0 cm arrow comes out inverted and 1.3 cm long. With \(d_o=50\) cm, twice the focus, \(M\approx-1\)."><b>La magnificación.</b> Con \(d_o=100\) cm, \(M=-33.2/100=-0.33\): una flecha de 4.0 cm sale invertida y de 1.3 cm. Con \(d_o=50\) cm, el doble del foco, \(M\approx-1\).</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Forgetting to invert the result: the intercept is \(1/f\), not \(f\).">Olvidar invertir el resultado: el intercepto es \(1/f\), no \(f\).</li>
+   <li data-en="Confusing the focus with the place of the image: they coincide only if the object is very far away.">Confundir el foco con el lugar de la imagen: solo coinciden si el objeto está muy lejos.</li>
+   <li data-en="Confusing the focus with the centre of curvature.">Confundir el foco con el centro de curvatura.</li>
+   <li data-en="Looking for a virtual image on the screen.">Buscar en la pantalla una imagen virtual.</li>
+   <li data-en="Forgetting the minus sign in the magnification.">Olvidar el signo menos de la magnificación.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A concave mirror has a radius of 60 cm. Where does it focus sunlight?"><b>1.</b> Un espejo cóncavo tiene 60 cm de radio. ¿Dónde enfoca la luz del Sol?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="At the focus, at 30 cm.">En el foco, a 30 cm.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> An object is 45 cm from a concave mirror with a focal length of 15 cm. Where is the image and what is the magnification?"><b>2.</b> Un objeto está a 45 cm de un espejo cóncavo de 15 cm de distancia focal. ¿Dónde sale la imagen y con qué magnificación?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="1/di = 1/15 − 1/45, so di = 22.5 cm; M = −0.50: real, inverted and half the size.">1/di = 1/15 − 1/45, así que di = 22.5 cm; M = −0.50: real, invertida y de la mitad del tamaño.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> Now you place the object 10 cm from the same mirror. What changes?"><b>3.</b> Ahora pones el objeto a 10 cm del mismo espejo. ¿Qué cambia?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="di = −30 cm and M = +3.0: a virtual, upright image, three times larger. It is a make-up mirror.">di = −30 cm y M = +3.0: imagen virtual, derecha y tres veces mayor. Es un espejo de maquillaje.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> Convex car mirrors say that objects are closer than they appear. Why?"><b>4.</b> Los retrovisores convexos dicen que los objetos están más cerca de lo que parecen. ¿Por qué?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="A convex mirror always gives a virtual, upright, smaller image, and the brain reads small as far away.">Un espejo convexo da siempre una imagen virtual, derecha y más pequeña, y el cerebro lee lo pequeño como lejano.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> A convex mirror has f = −20 cm and the object is at 60 cm. Find the image."><b>5.</b> Un espejo convexo tiene f = −20 cm y el objeto está a 60 cm. Halla la imagen.</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="1/di = −1/20 − 1/60, di = −15 cm; M = +0.25.">1/di = −1/20 − 1/60, di = −15 cm; M = +0.25.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> For a flat mirror the focal length is infinite. What does the equation say about the image?"><b>6.</b> En un espejo plano la distancia focal es infinita. ¿Qué dice la ecuación sobre la imagen?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="di = −do and M = +1: virtual, upright, the same size and as far behind the mirror as the object is in front.">di = −do y M = +1: virtual, derecha, del mismo tamaño y tan detrás del espejo como el objeto está delante.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> Your line has a slope of −0.90. What measurement error could cause it?"><b>7.</b> Tu recta tiene pendiente −0.90. ¿Qué error de medida la puede causar?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="A misplaced zero: if all the distances are measured from a point that is not the mirror, the inverses do not lie on a line of slope −1.">Un cero mal puesto: si todas las distancias se miden desde un punto que no es el espejo, los inversos no caen en una recta de pendiente −1.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I measure the distances from the mirror.">Mido las distancias desde el espejo.</li>
+   <li data-en="I looked for the focus from both sides.">Busqué el enfoque desde los dos lados.</li>
+   <li data-en="I measured the height of the image as well as its position.">Medí el alto de la imagen además de su posición.</li>
+   <li data-en="I drew a diagram with two rays for one case.">Hice un diagrama con dos rayos para un caso.</li>
+   <li data-en="I compared the focal length with the one marked on the mirror.">Comparé la distancia focal con la que marca el espejo.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-espejos"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-lentes.html&quot;>Image formation by spherical lenses&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-lentes.html">Formación de imágenes por lentes esféricos</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

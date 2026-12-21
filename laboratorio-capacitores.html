@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Capacitors in series and parallel | Newtonia">Capacitores en serie y en paralelo | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 2 de FISI 3174: capacitancia equivalente, carga y voltaje en combinaciones de capacitores.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Capacitores en serie y en paralelo | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 2 de FISI 3174: capacitancia equivalente, carga y voltaje en combinaciones de capacitores.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-capacitores.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 2">FISI 3174, experimento 2</span></p>
+         <h1 class="frsm-title" data-en="&lt;span>Capacitors&lt;/span> in series and in parallel"><span>Capacitores</span> en serie y en paralelo</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to recognise a series and a parallel connection, and to predict the capacitance of any combination.">Guía de preparación. Aprendes a reconocer una conexión en serie y una en paralelo, y a predecir la capacitancia de cualquier combinación.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-2-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-2-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:116;--h:108;--f:12;background-image:url(animaciones-newton/newton-balde-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="A capacitor stores charge. If you connect two, do they store more or less than one alone? It depends on how you join them. In this experiment you measure the capacitance of three capacitors, combine them in several ways and look for the rule of each one.">Un capacitor guarda carga. Si conectas dos, ¿guardan más o menos que uno solo? Depende de cómo los unas. En este experimento mides la capacitancia de tres capacitores, los combinas de varias maneras y buscas la regla de cada una.</p>
+<p data-en="Before you arrive, review the prefixes: \(1\ \mu\mathrm F=10^{-6}\) F.">Antes de llegar, repasa los prefijos: \(1\ \mu\mathrm F=10^{-6}\) F.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You connect a 100 μF and a 300 μF capacitor in series. What does the combination measure?">Conectas en serie un capacitor de 100 μF y otro de 300 μF. ¿Cuánto mide la combinación?</legend>
+<button type="button" class="nw-opt" data-en="400 μF">400 μF</button>
+<button type="button" class="nw-opt" data-en="200 μF">200 μF</button>
+<button type="button" class="nw-opt" data-en="Less than 100 μF">Menos de 100 μF</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#ejemplo&quot;>worked example&lt;/a>.">Guarda tu predicción y compárala con el <a href="#ejemplo">ejemplo resuelto</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Storing charge">Guardar carga</h2>
+<p data-en="A capacitor is two conductors separated by an insulator. The &lt;b>capacitance&lt;/b> says how much charge it stores per volt:">Un capacitor son dos conductores separados por un aislante. La <b>capacitancia</b> dice cuánta carga guarda por cada voltio:</p>
+<div class="nw-law">\[C=\frac{Q}{V}\]</div>
+<p data-en="It is measured in farads: \(1\ \mathrm F=1\ \mathrm{C/V}\).">Se mide en faradios: \(1\ \mathrm F=1\ \mathrm{C/V}\).</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 180" style="max-width:440px" role="img" aria-label="Izquierda: dos capacitores en paralelo con una batería. Derecha: dos capacitores en serie." data-en-aria-label="Left: two capacitors in parallel with a battery. Right: two capacitors in series."><path d="M40 86L40 40L180 40L180 86" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M40 94L40 140L180 140L180 94" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M110 40L110 86" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M110 94L110 140" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M26 86L54 86" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M33 94L47 94" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="20" y="95" style="fill:#252f2d" text-anchor="end"><tspan font-style="italic">V</tspan></text><text x="58" y="84" style="fill:#252f2d" text-anchor="start">+</text><path d="M96 86L124 86" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M96 94L124 94" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="130" y="95" style="fill:#252f2d" text-anchor="start"><tspan font-style="italic">C<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M166 86L194 86" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M166 94L194 94" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="200" y="95" style="fill:#252f2d" text-anchor="start"><tspan font-style="italic">C<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><text x="110" y="168" style="fill:#252f2d" text-anchor="middle" data-en="in parallel">en paralelo</text><path d="M290 86L290 40L340 40" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M348 40L410 40L410 86" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M410 94L410 140L290 140L290 94" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M276 86L304 86" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M283 94L297 94" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="270" y="95" style="fill:#252f2d" text-anchor="end"><tspan font-style="italic">V</tspan></text><text x="308" y="84" style="fill:#252f2d" text-anchor="start">+</text><path d="M340 26L340 54" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M348 26L348 54" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="344" y="20" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">C<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M396 86L424 86" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M396 94L424 94" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="430" y="95" style="fill:#252f2d" text-anchor="start"><tspan font-style="italic">C<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><text x="350" y="168" style="fill:#252f2d" text-anchor="middle" data-en="in series">en serie</text></svg></figure>
+<h3 data-en="In parallel">En paralelo</h3>
+<p data-en="The ends are joined together, so all have the &lt;b>same voltage&lt;/b>. The charges add up:">Los extremos se unen entre sí, así que todos tienen el <b>mismo voltaje</b>. Las cargas se suman:</p>
+<div class="nw-eq">\[C_{\text{eq}}=C_1+C_2+C_3\]</div>
+<h3 data-en="In series">En serie</h3>
+<p data-en="They go one after another. Each one separates the &lt;b>same charge&lt;/b>, and the voltages add up:">Van uno detrás de otro. Cada uno separa la <b>misma carga</b>, y los voltajes se suman:</p>
+<div class="nw-eq">\[\frac1{C_{\text{eq}}}=\frac1{C_1}+\frac1{C_2}+\frac1{C_3}\]</div>
+<div class="nw-idea"><p data-en="&lt;b>To check your sums:&lt;/b> in parallel, the total is larger than the largest; in series, smaller than the smallest."><b>Para comprobar tus cuentas:</b> en paralelo, el total es mayor que el más grande; en serie, menor que el más pequeño.</p></div>
+<h3 data-en="Combinations">Combinaciones</h3>
+<p data-en="They are solved in steps: find two capacitors that are clearly in series or in parallel, replace them with their equivalent, redraw the circuit and repeat.">Se resuelven por pasos: busca dos capacitores que estén claramente en serie o en paralelo, sustitúyelos por su equivalente, dibuja el circuito de nuevo y repite.</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Discharge each capacitor by joining its terminals before measuring it: the meter can be damaged if it is charged.">Descarga cada capacitor uniendo sus terminales antes de medirlo: el medidor puede dañarse si tiene carga.</li>
+   <li data-en="Use the &lt;b>measured&lt;/b> value, not the printed one: the tolerance is usually ±20 %.">Usa el valor <b>medido</b>, no el impreso: la tolerancia suele ser de ±20 %.</li>
+   <li data-en="Disconnect the battery before measuring a capacitance.">Desconecta la batería antes de medir una capacitancia.</li>
+   <li data-en="Electrolytic capacitors have polarity. Respect the minus sign marked on the body.">Los capacitores electrolíticos tienen polaridad. Respeta el signo menos marcado en el cuerpo.</li>
+   <li data-en="The voltmeter is connected in parallel with the component.">El voltímetro se conecta en paralelo con el componente.</li>
+   <li data-en="In series, the voltmeter slowly discharges the capacitors: that is why the voltage drops while you watch.">En serie, el voltímetro descarga poco a poco los capacitores: por eso el voltaje baja mientras lo miras.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="Three capacitors measure \(C_1=98.6\), \(C_2=327\) and \(C_3=214\ \mu\mathrm F\). The data are illustrative.">Tres capacitores miden \(C_1=98.6\), \(C_2=327\) y \(C_3=214\ \mu\mathrm F\). Los datos son ilustrativos.</p>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col" data-en="Connection">Conexión</th><th scope="col" data-en="Calculated (\(\mu\)F)">Calculada (\(\mu\)F)</th><th scope="col" data-en="Measured (\(\mu\)F)">Medida (\(\mu\)F)</th><th scope="col" data-en="Difference">Diferencia</th></tr></thead>
+<tbody>
+<tr><td data-en="1 and 2 in parallel">1 y 2 en paralelo</td><td>426</td><td>421</td><td>1.1 %</td></tr>
+<tr><td data-en="All three in parallel">Los tres en paralelo</td><td>640</td><td>645</td><td>0.8 %</td></tr>
+<tr><td data-en="1 and 2 in series">1 y 2 en serie</td><td>75.8</td><td>76.4</td><td>0.8 %</td></tr>
+<tr><td data-en="All three in series">Los tres en serie</td><td>56.0</td><td>55.1</td><td>1.5 %</td></tr>
+<tr><td data-en="(1 and 2 in parallel) in series with 3">(1 y 2 en paralelo) en serie con 3</td><td>142</td><td>142</td><td>0.3 %</td></tr>
+</tbody></table></div>
+<p data-en="&lt;b>Two in series, step by step.&lt;/b>"><b>Dos en serie, paso a paso.</b></p>
+<div class="nw-eq">\[\frac1{C_{12}}=\frac1{98.6}+\frac1{327}\quad\Rightarrow\quad C_{12}=75.8\ \mu\mathrm F\]</div>
+<p data-en="&lt;b>The last combination.&lt;/b> First the parallel: \(98.6+327=426\ \mu\mathrm F\). That equivalent is in series with \(C_3\):"><b>La última combinación.</b> Primero el paralelo: \(98.6+327=426\ \mu\mathrm F\). Ese equivalente queda en serie con \(C_3\):</p>
+<div class="nw-eq">\[C=\frac{(426)(214)}{426+214}=142\ \mu\mathrm F\]</div>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Forgetting to invert at the end in the series formula.">Olvidar invertir al final en la fórmula de serie.</li>
+   <li data-en="Applying the rules for resistors to capacitors: they are the other way round.">Aplicar a los capacitores las reglas de las resistencias: son al revés.</li>
+   <li data-en="Deciding “series” or “parallel” from how the drawing looks and not from how the terminals are joined.">Decidir “serie” o “paralelo” por cómo se ve el dibujo y no por cómo están unidos los terminales.</li>
+   <li data-en="Believing that a capacitor has a net charge: one plate has \(+Q\) and the other \(-Q\).">Creer que un capacitor tiene carga neta: una placa tiene \(+Q\) y la otra \(-Q\).</li>
+   <li data-en="Reading nF on the meter and writing μF.">Leer nF en el medidor y escribir μF.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A \(47\ \mu\mathrm F\) capacitor is connected to 9.0 V. How much charge does it store?"><b>1.</b> Un capacitor de \(47\ \mu\mathrm F\) se conecta a 9.0 V. ¿Cuánta carga guarda?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\(Q=CV=4.2\times10^{-4}\) C, that is, \(420\ \mu\mathrm C\).">\(Q=CV=4.2\times10^{-4}\) C, es decir, \(420\ \mu\mathrm C\).</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> Find the capacitance of 10 and \(15\ \mu\mathrm F\) in parallel and in series."><b>2.</b> Halla la capacitancia de 10 y \(15\ \mu\mathrm F\) en paralelo y en serie.</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="25 and \(6.0\ \mu\mathrm F\).">25 y \(6.0\ \mu\mathrm F\).</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> The 10 and \(15\ \mu\mathrm F\) capacitors are in series with 12 V. What charge and voltage does each one have?"><b>3.</b> Los de 10 y \(15\ \mu\mathrm F\) están en serie con 12 V. ¿Qué carga y qué voltaje tiene cada uno?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="The same charge, \((6.0)(12)=72\ \mu\mathrm C\). The voltages are 7.2 V and 4.8 V, which add up to 12 V.">La misma carga, \((6.0)(12)=72\ \mu\mathrm C\). Los voltajes son 7.2 V y 4.8 V, que suman 12 V.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> You have several \(30\ \mu\mathrm F\) capacitors. How do you get \(20\ \mu\mathrm F\) with three of them?"><b>4.</b> Tienes varios capacitores de \(30\ \mu\mathrm F\). ¿Cómo consigues \(20\ \mu\mathrm F\) con tres de ellos?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="Two in parallel give \(60\ \mu\mathrm F\); in series with the third, \((60)(30)/90=20\ \mu\mathrm F\).">Dos en paralelo dan \(60\ \mu\mathrm F\); en serie con el tercero, \((60)(30)/90=20\ \mu\mathrm F\).</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> Why does the capacitance decrease in series, if there are more capacitors?"><b>5.</b> ¿Por qué en serie la capacitancia baja, si hay más capacitores?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="The voltage is shared: each one receives less and stores less charge than it would alone with the battery.">El voltaje se reparte: cada uno recibe menos y guarda menos carga que si estuviera solo con la batería.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> How much energy does a \(330\ \mu\mathrm F\) capacitor store at 3.0 V?"><b>6.</b> ¿Cuánta energía guarda un capacitor de \(330\ \mu\mathrm F\) a 3.0 V?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="\(\tfrac12CV^2=1.5\times10^{-3}\) J.">\(\tfrac12CV^2=1.5\times10^{-3}\) J.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> A capacitor marked \(100\ \mu\mathrm F\pm20\) % measures \(88\ \mu\mathrm F\). Is it faulty?"><b>7.</b> Un capacitor marcado \(100\ \mu\mathrm F\pm20\) % mide \(88\ \mu\mathrm F\). ¿Está defectuoso?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="No: it can lie between 80 and \(120\ \mu\mathrm F\).">No: puede estar entre 80 y \(120\ \mu\mathrm F\).</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I can tell series from parallel by the connections.">Sé distinguir serie y paralelo por las conexiones.</li>
+   <li data-en="I discharged the capacitors before measuring them.">Descargué los capacitores antes de medirlos.</li>
+   <li data-en="I measured the three separately and did not use the printed value.">Medí los tres por separado y no usé el valor impreso.</li>
+   <li data-en="I calculated each combination before measuring it.">Calculé cada combinación antes de medirla.</li>
+   <li data-en="My percentages compare the measured value with the calculated one.">Mis porcentajes comparan lo medido con lo calculado.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-capacitores"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-ohm.html&quot;>Ohm’s law&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-ohm.html">La ley de Ohm</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

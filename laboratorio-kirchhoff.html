@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Circuit networks: Kirchhoff’s rules | Newtonia">Circuitos con redes: leyes de Kirchhoff | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 5 de FISI 3174: regla de los nodos y regla de las mallas en circuitos con más de una batería.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Circuitos con redes: leyes de Kirchhoff | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 5 de FISI 3174: regla de los nodos y regla de las mallas en circuitos con más de una batería.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-kirchhoff.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 5">FISI 3174, experimento 5</span></p>
+         <h1 class="frsm-title" data-en="&lt;span>Kirchhoff’s&lt;/span> laws">Las <span>leyes de Kirchhoff</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to solve circuits that are neither series nor parallel, with two rules that come from the conservation of charge and energy.">Guía de preparación. Aprendes a resolver circuitos que no son ni serie ni paralelo, con dos reglas que salen de la conservación de la carga y de la energía.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-5-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-5-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:96;--h:104;--f:6;background-image:url(animaciones-newton/newton-malabares-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="With two batteries in the same circuit, the series and parallel rules are no longer enough. In this experiment you add voltages around closed paths and currents at the junctions, &lt;b>with their signs&lt;/b>, and discover two rules that work in any circuit.">Con dos baterías en el mismo circuito, las reglas de serie y paralelo ya no alcanzan. En este experimento sumas voltajes a lo largo de caminos cerrados y corrientes en los puntos de unión, <b>con su signo</b>, y descubres dos reglas que funcionan en cualquier circuito.</p>
+<p data-en="Before you arrive, review &lt;a href=&quot;laboratorio-ohm.html&quot;>Ohm’s law&lt;/a>, &lt;a href=&quot;laboratorio-resistencias.html&quot;>resistor combinations&lt;/a> and systems of two equations.">Antes de llegar, repasa la <a href="laboratorio-ohm.html">ley de Ohm</a>, las <a href="laboratorio-resistencias.html">combinaciones de resistencias</a> y los sistemas de dos ecuaciones.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You go around a closed path back to the starting point, adding each voltage with its sign. What is the sum?">Recorres un camino cerrado y vuelves al punto de partida, sumando cada voltaje con su signo. ¿Cuánto da la suma?</legend>
+<button type="button" class="nw-opt" data-en="The battery voltage">El voltaje de la batería</button>
+<button type="button" class="nw-opt" data-en="Zero">Cero</button>
+<button type="button" class="nw-opt" data-en="It depends on the path">Depende del camino</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Junctions and loops">Nodos y mallas</h2>
+<ul>
+   <li data-en="A &lt;b>junction&lt;/b> is a point where three or more conductors meet.">Un <b>nodo</b> es un punto donde se unen tres o más conductores.</li>
+   <li data-en="A &lt;b>loop&lt;/b> is any closed path in the circuit.">Una <b>malla</b> es cualquier camino cerrado del circuito.</li>
+</ul>
+<div class="nw-law" data-en="\[\sum_{\text{junction}}I=0\qquad\sum_{\text{loop}}V=0\]">\[\sum_{\text{nodo}}I=0\qquad\sum_{\text{malla}}V=0\]</div>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 200" style="max-width:440px" role="img" aria-label="Circuito con dos baterías y tres resistencias. En el nodo b se unen las corrientes I1 e I2 y sale I3." data-en-aria-label="Circuit with two batteries and three resistors. At junction b, currents I1 and I2 join and I3 leaves."><path d="M46 96L74 96" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M53 104L67 104" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="40" y="105" style="fill:#252f2d" text-anchor="end"><tspan font-style="italic">varepsilon<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><text x="78" y="94" style="fill:#252f2d" text-anchor="start">+</text><path d="M60 96L60 40L119 40" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M119 40L125 47L131 33L137 47L143 33L149 47L155 33L161 40" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="140" y="26" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">R<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M161 40L279 40" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M279 40L285 47L291 33L297 47L303 33L309 47L315 33L321 40" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="300" y="26" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">R<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M321 40L380 40L380 96" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M366 96L394 96" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M373 104L387 104" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="400" y="105" style="fill:#252f2d" text-anchor="start"><tspan font-style="italic">varepsilon<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><text x="362" y="94" style="fill:#252f2d" text-anchor="end">+</text><path d="M380 104L380 160L60 160L60 104" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M220 40L220 79" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M220 79L227 85L213 91L227 97L213 103L227 109L213 115L220 121" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="234" y="105" style="fill:#252f2d" text-anchor="start"><tspan font-style="italic">R<tspan dy="4" font-size="11">3</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M220 121L220 160" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><circle cx="220" cy="40" r="4" fill="#252f2d"/><circle cx="220" cy="160" r="4" fill="#252f2d"/><text x="220" y="26" style="fill:#252f2d" text-anchor="middle">b</text><text x="220" y="182" style="fill:#252f2d" text-anchor="middle">e</text><text x="46" y="36" style="fill:#252f2d" text-anchor="middle">a</text><text x="394" y="36" style="fill:#252f2d" text-anchor="middle">c</text><text x="46" y="176" style="fill:#252f2d" text-anchor="middle">f</text><text x="394" y="176" style="fill:#252f2d" text-anchor="middle">d</text><path d="M170.0 52.0L200.0 52.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M208 52L196.0 47.0L196.0 57.0Z" fill="#bf2f40"/><text x="188" y="68" style="fill:#bf2f40" text-anchor="middle"><tspan font-style="italic">I<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M270.0 52.0L240.0 52.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M232 52L244.0 57.0L244.0 47.0Z" fill="#bf2f40"/><text x="252" y="68" style="fill:#bf2f40" text-anchor="middle"><tspan font-style="italic">I<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M206.0 122.0L206.0 146.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M206 154L211.0 142.0L201.0 142.0Z" fill="#bf2f40"/><text x="196" y="142" style="fill:#bf2f40" text-anchor="end"><tspan font-style="italic">I<tspan dy="4" font-size="11">3</tspan><tspan dy="-4">&#8203;</tspan></tspan></text></svg></figure>
+<p data-en="&lt;b>Junction rule.&lt;/b> Charge neither piles up nor gets lost: what goes in equals what comes out. At junction b, \(I_1+I_2=I_3\)."><b>Regla de los nodos.</b> La carga no se acumula ni se pierde: lo que entra es igual a lo que sale. En el nodo b, \(I_1+I_2=I_3\).</p>
+<p data-en="&lt;b>Loop rule.&lt;/b> Back at the same point, the voltage is the same: rises and drops cancel. It is the conservation of energy."><b>Regla de las mallas.</b> Al volver al mismo punto, el voltaje es el mismo: las subidas y las bajadas se cancelan. Es la conservación de la energía.</p>
+<h3 data-en="The signs">Los signos</h3>
+<ul>
+   <li data-en="Battery, from − to +: rise, \(+\varepsilon\). From + to −: drop, \(-\varepsilon\).">Batería, de − a +: sube, \(+\varepsilon\). De + a −: baja, \(-\varepsilon\).</li>
+   <li data-en="Resistor, along the current: drop, \(-IR\). Against it: rise, \(+IR\).">Resistencia, a favor de la corriente: baja, \(-IR\). En contra: sube, \(+IR\).</li>
+</ul>
+<div class="nw-idea"><p data-en="&lt;b>There is no need to guess the direction of the current.&lt;/b> Draw the arrows as you like and stick to them. If a current comes out negative, it flows opposite to your arrow."><b>No hace falta adivinar el sentido de la corriente.</b> Dibuja las flechas como quieras y sé fiel a ellas. Si una corriente sale negativa, va al revés de tu flecha.</p></div>
+<h3 data-en="When measuring">Al medir</h3>
+<p data-en="\(V_{ab}\) is measured with the red lead at \(a\) and the black one at \(b\): \(V_{ab}=V_a-V_b\). That is why \(V_{ba}=-V_{ab}\).">\(V_{ab}\) se mide con el cable rojo en \(a\) y el negro en \(b\): \(V_{ab}=V_a-V_b\). Por eso \(V_{ba}=-V_{ab}\).</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Label the points of the circuit with letters and draw it in your notebook before building it.">Rotula los puntos del circuito con letras y dibújalo en tu libreta antes de armarlo.</li>
+   <li data-en="Go around each loop in a single direction and always move both leads in that order.">Recorre cada malla en un solo sentido y mueve los dos cables siempre en ese orden.</li>
+   <li data-en="Write down &lt;b>the sign&lt;/b> of each reading. Without it, the sums mean nothing.">Anota <b>el signo</b> de cada lectura. Sin él, las sumas no dan nada.</li>
+   <li data-en="Measure all the voltages with the whole circuit connected.">Mide todos los voltajes con el circuito completo conectado.</li>
+   <li data-en="For the currents at a junction, always place the same ammeter terminal at the junction. That way the sign tells whether the current goes in or out.">Para las corrientes de un nodo, pon siempre el mismo terminal del amperímetro en el nodo. Así el signo dice si la corriente entra o sale.</li>
+   <li data-en="Measure the resistors separately and without the battery.">Mide las resistencias por separado y sin batería.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="In the circuit of the figure, \(\varepsilon_1=3.00\) V, \(\varepsilon_2=1.50\) V, \(R_1=100\), \(R_2=150\) and \(R_3=220\ \Omega\). The data are illustrative.">En el circuito de la figura, \(\varepsilon_1=3.00\) V, \(\varepsilon_2=1.50\) V, \(R_1=100\), \(R_2=150\) y \(R_3=220\ \Omega\). Los datos son ilustrativos.</p>
+<p data-en="&lt;b>The equations.&lt;/b> One junction and two loops, going up through each battery and down through \(R_3\):"><b>Las ecuaciones.</b> Un nodo y dos mallas, recorridas subiendo por cada batería y bajando por \(R_3\):</p>
+<div class="nw-eq">\[I_1+I_2=I_3\]</div>
+<div class="nw-eq">\[3.00-100I_1-220I_3=0\qquad1.50-150I_2-220I_3=0\]</div>
+<p data-en="&lt;b>The solution.&lt;/b> Solve for \(I_1\) and \(I_2\) and substitute into the first one:"><b>La solución.</b> Se despejan \(I_1\) e \(I_2\) y se sustituyen en la primera:</p>
+<div class="nw-eq">\[\frac{3.00-220I_3}{100}+\frac{1.50-220I_3}{150}=I_3\quad\Rightarrow\quad I_3=8.57\ \mathrm{mA}\]</div>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col" data-en="Current">Corriente</th><th scope="col" data-en="Calculated (mA)">Calculada (mA)</th><th scope="col" data-en="Measured (mA)">Medida (mA)</th></tr></thead>
+<tbody>
+<tr><td>\(I_1\)</td><td>11.14</td><td>11.30</td></tr>
+<tr><td>\(I_2\)</td><td>−2.57</td><td>−2.50</td></tr>
+<tr><td>\(I_3\)</td><td>8.57</td><td>8.70</td></tr>
+</tbody></table></div>
+<p data-en="&lt;b>The sign.&lt;/b> \(I_2\) is negative: the current flows opposite to the arrow. The 3.00 V battery forces the 1.50 V one to receive current, as when it is being recharged."><b>El signo.</b> \(I_2\) es negativa: la corriente va al revés de la flecha. La batería de 3.00 V obliga a la de 1.50 V a recibir corriente, como cuando se recarga.</p>
+<p data-en="&lt;b>Check at the junction.&lt;/b> With the measured values, \(11.30-2.50=8.80\) mA against 8.70 mA: 1.1 %."><b>Comprobación en el nodo.</b> Con lo medido, \(11.30-2.50=8.80\) mA frente a 8.70 mA: un 1.1 %.</p>
+<p data-en="&lt;b>Check on the outer loop.&lt;/b> \(3.00-100I_1+150I_2-1.50=3.00-1.114-0.386-1.50=0.00\) V."><b>Comprobación en la malla exterior.</b> \(3.00-100I_1+150I_2-1.50=3.00-1.114-0.386-1.50=0.00\) V.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Changing the direction of an arrow halfway through the problem.">Cambiar el sentido de una flecha a mitad del problema.</li>
+   <li data-en="Adding the voltages without their signs.">Sumar los voltajes sin signo.</li>
+   <li data-en="Writing three loops in a circuit with two independent ones: the third is the sum of the others.">Escribir tres mallas en un circuito con dos independientes: la tercera es la suma de las otras.</li>
+   <li data-en="Believing that a negative current is a mistake.">Creer que una corriente negativa es un error.</li>
+   <li data-en="Mixing mA with Ω and expecting volts: mA times Ω gives millivolts.">Mezclar mA con Ω y esperar voltios: mA por Ω da milivoltios.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> At a junction 25 mA and 40 mA arrive, and 50 mA leave by a third wire. What happens in the fourth wire?"><b>1.</b> A un nodo llegan 25 mA y 40 mA, y por un tercer cable salen 50 mA. ¿Qué pasa en el cuarto cable?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="15 mA leave.">Salen 15 mA.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> In a loop you measure +6.0 V, −2.5 V, −1.2 V and one voltage is missing. What is it?"><b>2.</b> En una malla mides +6.0 V, −2.5 V, −1.2 V y falta un voltaje. ¿Cuánto vale?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="−2.3 V.">−2.3 V.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> You measure Vbc = 1.8 V. What is Vcb? Which point is at the higher voltage?"><b>3.</b> Mides Vbc = 1.8 V. ¿Cuánto vale Vcb? ¿Qué punto está a mayor voltaje?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="−1.8 V. Point b.">−1.8 V. El punto b.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> A single loop has opposing 9.0 V and 3.0 V batteries and resistors of 100 and 200 Ω. What is the current and in what direction does it flow?"><b>4.</b> Una sola malla tiene baterías de 9.0 V y 3.0 V opuestas y resistencias de 100 y 200 Ω. ¿Cuál es la corriente y en qué sentido va?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="(9.0 − 3.0)/300 = 20 mA, in the direction set by the 9.0 V battery.">(9.0 − 3.0)/300 = 20 mA, en el sentido que impone la batería de 9.0 V.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> In the circuit of the figure, \(\varepsilon_1=\varepsilon_2=6.0\) V, \(R_1=R_2=100\ \Omega\) and \(R_3=250\ \Omega\). Find the three currents."><b>5.</b> En el circuito de la figura, \(\varepsilon_1=\varepsilon_2=6.0\) V, \(R_1=R_2=100\ \Omega\) y \(R_3=250\ \Omega\). Halla las tres corrientes.</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="By symmetry \(I_1=I_2=I\) and \(I_3=2I\). Then \(6.0=100I+500I\), so \(I=10\) mA and \(I_3=20\) mA.">Por simetría \(I_1=I_2=I\) e \(I_3=2I\). Entonces \(6.0=100I+500I\), así que \(I=10\) mA e \(I_3=20\) mA.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> What conservation principle lies behind each rule?"><b>6.</b> ¿Qué principio de conservación hay detrás de cada regla?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="Charge for the junction rule; energy for the loop rule.">La de los nodos, la carga; la de las mallas, la energía.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> Your voltages around a loop add up to 0.02 V and each reading has ±0.01 V. Does the rule hold?"><b>7.</b> La suma de tus voltajes en una malla da 0.02 V y cada lectura tiene ±0.01 V. ¿Se cumple la regla?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="Yes. With four readings the uncertainty of the sum is \(\sqrt4(0.01)=0.02\) V.">Sí. Con cuatro lecturas la incertidumbre de la suma es \(\sqrt4(0.01)=0.02\) V.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I drew the circuit with letters and current arrows.">Dibujé el circuito con letras y flechas de corriente.</li>
+   <li data-en="I wrote the equations before measuring.">Escribí las ecuaciones antes de medir.</li>
+   <li data-en="I recorded the sign of every voltage and every current.">Anoté el signo de cada voltaje y cada corriente.</li>
+   <li data-en="I checked the sum in every loop and at every junction.">Comprobé la suma en cada malla y en cada nodo.</li>
+   <li data-en="I compared the sum with the uncertainty, not with exact zero.">Comparé la suma con la incertidumbre, no con el cero exacto.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-kirchhoff"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-rc.html&quot;>RC circuit&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-rc.html">Circuito RC</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

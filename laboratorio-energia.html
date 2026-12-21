@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Conservation of energy | Newtonia">Conservación de energía | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 9 de FISI 3173: energía cinética y potencial de un carrito que baja por una pista inclinada.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Conservación de energía | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 9 de FISI 3173: energía cinética y potencial de un carrito que baja por una pista inclinada.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-energia.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 9">FISI 3173, experimento 9</span></p>
+         <h1 class="frsm-title" data-en="Conservation of &lt;span>energy&lt;/span>">Conservación de <span>energía</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to calculate the kinetic and potential energy of a cart at several points, and to decide whether their sum is conserved.">Guía de preparación. Aprendes a calcular la energía cinética y la potencial de un carrito en varios puntos, y a decidir si su suma se conserva.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-9-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-9-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:128;--h:112;--f:8;background-image:url(animaciones-newton/newton-manzana-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="A cart rolling down a track loses height and gains speed. Is what it loses of one energy what it gains of the other? In this experiment you measure height and speed at several points, calculate the two energies and compare the changes.">Un carrito que baja por una pista pierde altura y gana rapidez. ¿Lo que pierde de una energía es lo que gana de la otra? En este experimento mides la altura y la rapidez en varios puntos, calculas las dos energías y comparas los cambios.</p>
+<p data-en="Before you arrive, review the units: 1 J = 1 kg·m²/s².">Antes de llegar, repasa las unidades: 1 J = 1 kg·m²/s².</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You release the cart from twice the height. Without friction, how fast does it arrive at the bottom?">Sueltas el carrito desde el doble de altura. Sin fricción, ¿con qué rapidez llega abajo?</legend>
+<button type="button" class="nw-opt" data-en="Twice as fast">El doble</button>
+<button type="button" class="nw-opt" data-en="1.4 times as fast">1.4 veces mayor</button>
+<button type="button" class="nw-opt" data-en="The same">La misma</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="From one energy to the other">De una energía a la otra</h2>
+<div class="nw-law">\[K=\tfrac12mv^2\qquad U=mgh\qquad E=K+U\]</div>
+<p data-en="&lt;b>Kinetic&lt;/b> energy depends on speed; &lt;b>gravitational potential&lt;/b> energy, on height. The sum is the &lt;b>mechanical energy&lt;/b>. If only gravity does work, \(E\) does not change:">La <b>cinética</b> depende de la rapidez; la <b>potencial gravitacional</b>, de la altura. La suma es la <b>energía mecánica</b>. Si solo hace trabajo la gravedad, \(E\) no cambia:</p>
+<div class="nw-eq">\[K_0+U_0=K_1+U_1\qquad\Rightarrow\qquad\Delta K=-\Delta U\]</div>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 190" style="max-width:440px" role="img" aria-label="Pista inclinada con el punto de salida y dos fotopuertas a alturas distintas." data-en-aria-label="Tilted track with the starting point and two photogates at different heights."><path d="M30 170L420 170" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M40 50L410 160" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><circle cx="70" cy="50" r="8" fill="#2b6cb0"/><path d="M70 59L70 170" fill="none" stroke="#252f2d" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><text x="60" y="125" style="fill:#252f2d" text-anchor="end"><tspan font-style="italic">h<tspan dy="4" font-size="11">0</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><rect x="206" y="66" width="18" height="40" fill="none" stroke="#bf2f40" stroke-width="2.2"/><path d="M215 106L215 170" fill="none" stroke="#252f2d" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><text x="205" y="145" style="fill:#252f2d" text-anchor="end"><tspan font-style="italic">h<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><rect x="342" y="106" width="18" height="40" fill="none" stroke="#bf2f40" stroke-width="2.2"/><path d="M351 146L351 170" fill="none" stroke="#252f2d" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><text x="340" y="164" style="fill:#252f2d" text-anchor="end"><tspan font-style="italic">h<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M90.0 46.0L132.3 58.7" fill="none" stroke="#2b6cb0" stroke-width="2.8"/><path d="M140 61L129.9 52.8L127.1 62.3Z" fill="#2b6cb0"/><text x="122" y="44" style="fill:#2b6cb0" text-anchor="middle"><tspan font-style="italic">v</tspan></text></svg></figure>
+<p data-en="If it starts from rest, the speed after dropping \(\Delta h\) is">Si parte del reposo, la rapidez después de bajar \(\Delta h\) es</p>
+<div class="nw-eq">\[v=\sqrt{2g\,\Delta h}\]</div>
+<p data-en="The mass cancels and the slope does not appear: only the drop matters.">La masa se cancela y la inclinación no aparece: solo importa cuánto bajó.</p>
+<div class="nw-idea"><p data-en="&lt;b>You choose the zero height.&lt;/b> The value of \(U\) depends on that choice, but the change \(\Delta U\) does not. What matters is to use the same zero throughout the experiment."><b>La altura cero la escoges tú.</b> El valor de \(U\) depende de esa elección, pero el cambio \(\Delta U\) no. Lo importante es usar el mismo cero en todo el experimento.</p></div>
+<h3 data-en="Speed from a photogate">La rapidez con una fotopuerta</h3>
+<p data-en="The photogate measures the time \(\Delta t\) during which the flag of width \(d\) blocks the light: \(v=d/\Delta t\). It is the average speed while the flag goes by; with a narrow flag it is very close to the instantaneous one.">La fotopuerta mide el tiempo \(\Delta t\) que la bandera de ancho \(d\) tapa la luz: \(v=d/\Delta t\). Es la rapidez media mientras pasa la bandera; con una bandera angosta se parece mucho a la instantánea.</p>
+<h3 data-en="If there is friction">Si hay fricción</h3>
+<p data-en="Mechanical energy decreases, and what is missing is the work of friction: \(E_2-E_1=-f\,s\), with \(s\) the distance travelled.">La energía mecánica baja, y lo que falta es el trabajo de la fricción: \(E_2-E_1=-f\,s\), con \(s\) la distancia recorrida.</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Measure the width of the flag with a caliper: its error counts &lt;b>twice&lt;/b> in the kinetic energy, because \(v\) is squared.">Mide el ancho de la bandera con un Vernier: su error pasa <b>doble</b> a la energía cinética, porque \(v\) va al cuadrado.</li>
+   <li data-en="Choose one point on the cart and always measure its height from the table with that same point.">Escoge un punto del carrito y mide siempre su altura desde la mesa con ese mismo punto.</li>
+   <li data-en="Measure the heights \(h_1\) and \(h_2\) with the flag right in the beam of each photogate.">Mide las alturas \(h_1\) y \(h_2\) con la bandera justo en el haz de cada fotopuerta.</li>
+   <li data-en="Release without pushing: the initial kinetic energy must be zero.">Suelta sin empujar: la energía cinética inicial debe ser cero.</li>
+   <li data-en="Stop the cart before it falls.">Detén el carrito antes de que se caiga.</li>
+   <li data-en="Repeat with three starting heights and three runs for each one.">Repite con tres alturas de salida y tres corridas en cada una.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A 0.520 kg cart with a 2.50 cm flag starts from rest. It blocks the photogates for 23.0 ms and 15.5 ms. The data are illustrative.">Un carrito de 0.520 kg con una bandera de 2.50 cm parte del reposo. Tapa las fotopuertas durante 23.0 ms y 15.5 ms. Los datos son ilustrativos.</p>
+<div class="nw-eq">\[v_1=\frac{0.0250}{0.0230}=1.09\ \mathrm{m/s}\qquad v_2=\frac{0.0250}{0.0155}=1.61\ \mathrm{m/s}\]</div>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col" data-en="Point">Punto</th><th scope="col">\(h\) (m)</th><th scope="col">\(v\) (m/s)</th><th scope="col">\(K\) (J)</th><th scope="col">\(U\) (J)</th><th scope="col">\(E\) (J)</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>0.182</td><td>0.00</td><td>0.000</td><td>0.927</td><td>0.927</td></tr>
+<tr><td>1</td><td>0.121</td><td>1.09</td><td>0.307</td><td>0.617</td><td>0.924</td></tr>
+<tr><td>2</td><td>0.048</td><td>1.61</td><td>0.676</td><td>0.245</td><td>0.921</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Energías en los tres puntos: la potencial baja, la cinética sube y la suma casi no cambia." data-en-aria-label="Energies at the three points: potential falls, kinetic rises and the sum hardly changes."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">1</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">2</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 225.7H486"/><text x="57" y="231.7" text-anchor="end">0.2</text><path class="p-grid" d="M66 183.3H486"/><text x="57" y="189.3" text-anchor="end">0.4</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">0.6</text><path class="p-grid" d="M66 98.7H486"/><text x="57" y="104.7" text-anchor="end">0.8</text><path class="p-grid" d="M66 56.3H486"/><text x="57" y="62.3" text-anchor="end">1</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">1.2</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 268L276 203L486 124.8" fill="none" stroke="#2b6cb0" stroke-width="3"/><path d="M66 71.7L276 137.5L486 216.2" fill="none" stroke="#2c8453" stroke-width="3"/><path d="M66 71.7L276 72.5L486 73.1" fill="none" stroke="#bf2f40" stroke-width="3"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Point">Punto</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Energy (J)">Energía (J)</text></svg><figcaption><span><i style="background:#2b6cb0"></i><span data-en="K">K</span></span><span><i style="background:#2c8453"></i><span data-en="U">U</span></span><span><i style="background:#bf2f40"></i><span data-en="E">E</span></span></figcaption></figure>
+<p data-en="&lt;b>The changes.&lt;/b> From point 0 to 2, \(\Delta U=-0.683\) J and \(\Delta K=+0.676\) J. Almost everything potential energy lost, kinetic energy gained."><b>Los cambios.</b> Del punto 0 al 2, \(\Delta U=-0.683\) J y \(\Delta K=+0.676\) J. Casi todo lo que perdió la potencial lo ganó la cinética.</p>
+<p data-en="&lt;b>Mechanical energy&lt;/b> went from 0.927 to 0.921 J, down 0.7 %. It is small, and in the expected direction: friction can only take energy away."><b>La energía mecánica</b> bajó de 0.927 a 0.921 J, un 0.7 %. Es poco, y en el sentido que se espera: la fricción solo puede quitar energía.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Forgetting to square the speed.">Olvidar el cuadrado de la rapidez.</li>
+   <li data-en="Measuring some heights from the table and others from the track.">Medir unas alturas desde la mesa y otras desde la pista.</li>
+   <li data-en="Using the distance along the track instead of the vertical height.">Usar la distancia a lo largo de la pista en vez de la altura vertical.</li>
+   <li data-en="Writing the mass in grams or the width of the flag in centimetres.">Escribir la masa en gramos o el ancho de la bandera en centímetros.</li>
+   <li data-en="Concluding that energy “is not conserved” without comparing the difference with the uncertainty.">Concluir que la energía “no se conserva” sin comparar la diferencia con la incertidumbre.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A 0.40 kg cart moves at 1.5 m/s. What is its kinetic energy? And at twice the speed?"><b>1.</b> Un carrito de 0.40 kg va a 1.5 m/s. ¿Cuál es su energía cinética? ¿Y si va al doble de rapidez?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="0.45 J. At twice the speed, four times as much: 1.8 J.">0.45 J. Al doble de rapidez, cuatro veces más: 1.8 J.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> A cart drops 12 cm from rest, without friction. How fast is it going?"><b>2.</b> Un carrito baja 12 cm desde el reposo, sin fricción. ¿Con qué rapidez llega?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(v=\sqrt{2(9.8)(0.12)}=1.5\) m/s.">\(v=\sqrt{2(9.8)(0.12)}=1.5\) m/s.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> A 2.0 cm flag blocks the light for 16 ms. What is the speed?"><b>3.</b> Una bandera de 2.0 cm tapa la luz durante 16 ms. ¿Cuál es la rapidez?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="0.020/0.016 = 1.3 m/s.">0.020/0.016 = 1.3 m/s.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> A 0.50 kg cart has 0.95 J of mechanical energy at the top and 0.88 J after travelling 1.4 m. What is the average friction force?"><b>4.</b> Un carrito de 0.50 kg tiene 0.95 J de energía mecánica arriba y 0.88 J después de recorrer 1.4 m. ¿Cuánto vale la fuerza de fricción media?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="0.07 J / 1.4 m = 0.05 N.">0.07 J / 1.4 m = 0.05 N.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> Two carts drop the same height, one on a short steep track and the other on a long gentle one. Without friction, which one arrives faster? Which one arrives first?"><b>5.</b> Dos carritos bajan la misma altura, uno por una pista corta y empinada y otro por una larga y suave. Sin fricción, ¿cuál llega más rápido? ¿Cuál llega primero?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="They arrive with the same speed. The one on the steep track arrives first, because it accelerates more and travels less.">Llegan con la misma rapidez. Llega primero el de la pista empinada, porque acelera más y recorre menos.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> The flag is measured with a 2 % error. What error does it cause in the speed, and in the kinetic energy?"><b>6.</b> La bandera se mide con 2 % de error. ¿Qué error pasa a la rapidez y cuál a la energía cinética?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="2 % in the speed and 4 % in the kinetic energy.">2 % en la rapidez y 4 % en la energía cinética.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> A group finds that the mechanical energy increases by 6 % on the way down. Is it possible? What would you check?"><b>7.</b> Un grupo encuentra que la energía mecánica aumenta un 6 % al bajar. ¿Es posible? ¿Qué revisarías?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="Not unless someone pushes. I would check the width of the flag, the heights and whether it was released from rest.">No sin alguien que empuje. Revisaría el ancho de la bandera, las alturas y si se soltó desde el reposo.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I measured the width of the flag with a caliper and entered it in the program.">Medí el ancho de la bandera con Vernier y lo puse en el programa.</li>
+   <li data-en="All the heights use the same zero and the same point of the cart.">Todas las alturas salen del mismo cero y del mismo punto del carrito.</li>
+   <li data-en="The cart starts from rest.">El carrito parte del reposo.</li>
+   <li data-en="My tables are in kg, m, s and J.">Mis tablas están en kg, m, s y J.</li>
+   <li data-en="I compared the change in mechanical energy with the uncertainty.">Comparé el cambio de energía mecánica con la incertidumbre.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-energia"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-momento.html&quot;>Conservation of momentum&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-momento.html">Conservación de momento</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

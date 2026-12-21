@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Newton’s third law | Newtonia">La tercera ley de Newton | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 7 de FISI 3173: fuerzas de interacción entre dos carritos durante un choque y unidos por un hilo.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="La tercera ley de Newton | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 7 de FISI 3173: fuerzas de interacción entre dos carritos durante un choque y unidos por un hilo.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-tercera-ley.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 7">FISI 3173, experimento 7</span></p>
+         <h1 class="frsm-title" data-en="Newton’s &lt;span>third law&lt;/span>">La <span>tercera ley</span> de Newton</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to identify action and reaction pairs, and to check with two sensors that they are always equal and opposite.">Guía de preparación. Aprendes a identificar pares de acción y reacción, y a comprobar con dos sensores que siempre son iguales y opuestos.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-7-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-7-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:160;--h:76;--f:17;background-image:url(animaciones-newton/newton-reaccion-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="When two bodies interact, each one exerts a force on the other. In this experiment two carts with force sensors collide, and then pull on each other with a string. You compare the two forces at each instant, with equal masses and with different masses.">Cuando dos cuerpos interactúan, cada uno ejerce una fuerza sobre el otro. En este experimento dos carritos con sensores de fuerza chocan, y después tiran uno del otro con un hilo. Comparas las dos fuerzas en cada instante, con masas iguales y con masas distintas.</p>
+<p data-en="Before you arrive, review free-body diagrams and the &lt;a href=&quot;laboratorio-segunda-ley.html&quot;>second law&lt;/a>.">Antes de llegar, repasa los diagramas de cuerpo libre y la <a href="laboratorio-segunda-ley.html">segunda ley</a>.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="A truck hits a bicycle head-on. Which one exerts the larger force?">Un camión choca de frente con una bicicleta. ¿Cuál ejerce la fuerza mayor?</legend>
+<button type="button" class="nw-opt" data-en="The truck">El camión</button>
+<button type="button" class="nw-opt" data-en="The bicycle">La bicicleta</button>
+<button type="button" class="nw-opt" data-en="The two forces are equal">Las dos fuerzas son iguales</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#ejemplo&quot;>worked example&lt;/a>.">Guarda tu predicción y compárala con el <a href="#ejemplo">ejemplo resuelto</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Forces in pairs">Fuerzas en pares</h2>
+<p data-en="If body 1 exerts a force on body 2, body 2 exerts on body 1 another of equal magnitude and opposite direction, at the same instant:">Si el cuerpo 1 ejerce una fuerza sobre el 2, el 2 ejerce sobre el 1 otra de igual magnitud y sentido contrario, en el mismo instante:</p>
+<div class="nw-law">\[\vec F_{12}=-\vec F_{21}\]</div>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 420 140" style="max-width:420px" role="img" aria-label="Dos carritos que chocan: cada uno recibe una fuerza que lo aleja del otro." data-en-aria-label="Two colliding carts: each one receives a force that pushes it away from the other."><path d="M20 100L400 100" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="110" y="56" width="90" height="36" fill="#2b6cb0"/><circle cx="130" cy="94" r="6" fill="#252f2d"/><circle cx="180" cy="94" r="6" fill="#252f2d"/><rect x="204" y="40" width="90" height="52" fill="#2c8453"/><circle cx="224" cy="94" r="6" fill="#252f2d"/><circle cx="274" cy="94" r="6" fill="#252f2d"/><text x="155" y="80" style="fill:#ffffff" text-anchor="middle">1</text><text x="249" y="74" style="fill:#ffffff" text-anchor="middle">2</text><path d="M110.0 74.0L48.0 74.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M40 74L52.0 79.0L52.0 69.0Z" fill="#bf2f40"/><text x="70" y="62" style="fill:#bf2f40" text-anchor="middle"><tspan font-style="italic">F<tspan dy="4" font-size="11">21</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M294.0 74.0L356.0 74.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M364 74L352.0 69.0L352.0 79.0Z" fill="#bf2f40"/><text x="334" y="62" style="fill:#bf2f40" text-anchor="middle"><tspan font-style="italic">F<tspan dy="4" font-size="11">12</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><text x="210" y="128" style="fill:#252f2d" text-anchor="middle" data-en="force of 1 on 2: &lt;tspan font-style=&quot;italic&quot;>F&lt;tspan dy=&quot;4&quot; font-size=&quot;11&quot;>12&lt;/tspan>&lt;tspan dy=&quot;-4&quot;>&amp;#8203;&lt;/tspan>&lt;/tspan>">fuerza de 1 sobre 2: <tspan font-style="italic">F<tspan dy="4" font-size="11">12</tspan><tspan dy="-4">&#8203;</tspan></tspan></text></svg></figure>
+<h3 data-en="How to recognise a pair">Cómo reconocer un par</h3>
+<ul>
+   <li data-en="The two forces are of the &lt;b>same kind&lt;/b>: both contact, both gravitational, both friction.">Las dos fuerzas son del <b>mismo tipo</b>: las dos de contacto, las dos gravitacionales, las dos de fricción.</li>
+   <li data-en="They act on &lt;b>different bodies&lt;/b>. That is why they do not cancel each other.">Actúan sobre <b>cuerpos distintos</b>. Por eso no se cancelan entre sí.</li>
+   <li data-en="They are named by swapping the bodies: “A on B” and “B on A”.">Se nombran intercambiando los cuerpos: “A sobre B” y “B sobre A”.</li>
+</ul>
+<div class="nw-idea"><p data-en="&lt;b>Equal forces do not mean equal effects.&lt;/b> With the same force, the body with less mass has the larger acceleration: \(a=F/m\)."><b>Fuerzas iguales no significan efectos iguales.</b> Con la misma fuerza, el cuerpo de menor masa tiene mayor aceleración: \(a=F/m\).</p></div>
+<h3 data-en="A false pair">Un falso par</h3>
+<p data-en="The weight of a book and the normal force of the table are equal when the book is at rest, but they are &lt;b>not&lt;/b> action and reaction: both act on the book and they are of different kinds. The reaction to the weight of the book is the force with which the book attracts the Earth.">El peso de un libro y la normal de la mesa son iguales cuando el libro está quieto, pero <b>no</b> son acción y reacción: actúan las dos sobre el libro y son de distinto tipo. La reacción al peso del libro es la fuerza con que el libro atrae a la Tierra.</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Level the track and set the sensors facing each other, at the same height.">Nivela la pista y pon los sensores mirándose, a la misma altura.</li>
+   <li data-en="Press the zero button on &lt;b>both&lt;/b> sensors before each run, with nothing touching them.">Presiona el botón de cero de los <b>dos</b> sensores antes de cada corrida, sin nada tocándolos.</li>
+   <li data-en="One sensor may read positive when pushed and the other when pulled. Choose a positive direction for the whole track and change the sign of one if needed.">Un sensor puede dar positivo al empujar y el otro al halar. Decide un sentido positivo para toda la pista y cambia el signo de uno si hace falta.</li>
+   <li data-en="The collision lasts hundredths of a second: raise the sample rate or you will miss the peak.">El choque dura centésimas de segundo: sube la frecuencia de muestreo o perderás el máximo.</li>
+   <li data-en="Collide gently. A hard hit saturates the sensor or knocks the carts off the track.">Choca suave. Un golpe fuerte satura el sensor o saca los carritos de la pista.</li>
+   <li data-en="Write down your prediction for each case before measuring it.">Escribe tu predicción de cada caso antes de medirlo.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A 0.80 kg cart hits a 1.30 kg cart that is at rest. The data are illustrative.">Un carrito de 0.80 kg choca con otro de 1.30 kg que está en reposo. Los datos son ilustrativos.</p>
+<figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Fuerza contra tiempo en los dos sensores: dos picos iguales, uno positivo y otro negativo, en el mismo instante." data-en-aria-label="Force against time on the two sensors: two equal peaks, one positive and one negative, at the same instant."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M171 14V268"/><text x="171" y="290" text-anchor="middle">0.05</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">0.1</text><path class="p-grid" d="M381 14V268"/><text x="381" y="290" text-anchor="middle">0.15</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">0.2</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">−8</text><path class="p-grid" d="M66 236.3H486"/><text x="57" y="242.3" text-anchor="end">−6</text><path class="p-grid" d="M66 204.5H486"/><text x="57" y="210.5" text-anchor="end">−4</text><path class="p-grid" d="M66 172.8H486"/><text x="57" y="178.8" text-anchor="end">−2</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">0</text><path class="p-grid" d="M66 109.3H486"/><text x="57" y="115.3" text-anchor="end">2</text><path class="p-grid" d="M66 77.5H486"/><text x="57" y="83.5" text-anchor="end">4</text><path class="p-grid" d="M66 45.8H486"/><text x="57" y="51.8" text-anchor="end">6</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">8</text><path class="p-axis" d="M66 14V268H486"/><path class="p-axis" d="M66 141H486"/><path d="M66 141L71.3 141L76.5 141L81.8 141L87 141L92.3 141L97.5 141L102.8 141L108 141L113.3 141L118.5 141L123.8 141L129 141L134.3 141L139.5 141L144.8 141L150 141L155.3 141L160.5 141L165.8 141L171 141L176.3 140.4L181.5 138.6L186.8 135.6L192 131.6L197.3 126.6L202.5 120.7L207.8 114.1L213 107L218.3 99.5L223.5 91.8L228.7 84.1L234 76.6L239.3 69.4L244.5 62.9L249.7 57L255 52L260.3 47.9L265.5 45L270.8 43.2L276 42.6L281.3 43.2L286.5 45L291.8 47.9L297 52L302.3 57L307.5 62.9L312.8 69.4L318 76.6L323.3 84.1L328.5 91.8L333.8 99.5L339 107L344.3 114.1L349.5 120.7L354.8 126.6L360 131.6L365.3 135.6L370.5 138.6L375.8 140.4L381 141L386.3 141L391.5 141L396.8 141L402 141L407.3 141L412.5 141L417.8 141L423 141L428.3 141L433.5 141L438.8 141L444 141L449.3 141L454.5 141L459.8 141L465 141L470.3 141L475.5 141L480.8 141L486 141" fill="none" stroke="#bf2f40" stroke-width="2"/><path d="M66 141L71.3 141L76.5 141L81.8 141L87 141L92.3 141L97.5 141L102.8 141L108 141L113.3 141L118.5 141L123.8 141L129 141L134.3 141L139.5 141L144.8 141L150 141L155.3 141L160.5 141L165.8 141L171 141L176.3 141.6L181.5 143.4L186.8 146.4L192 150.4L197.3 155.4L202.5 161.3L207.8 167.9L213 175L218.3 182.5L223.5 190.2L228.7 197.9L234 205.4L239.3 212.6L244.5 219.1L249.7 225L255 230L260.3 234.1L265.5 237L270.8 238.8L276 239.4L281.3 238.8L286.5 237L291.8 234.1L297 230L302.3 225L307.5 219.1L312.8 212.6L318 205.4L323.3 197.9L328.5 190.2L333.8 182.5L339 175L344.3 167.9L349.5 161.3L354.8 155.4L360 150.4L365.3 146.4L370.5 143.4L375.8 141.6L381 141L386.3 141L391.5 141L396.8 141L402 141L407.3 141L412.5 141L417.8 141L423 141L428.3 141L433.5 141L438.8 141L444 141L449.3 141L454.5 141L459.8 141L465 141L470.3 141L475.5 141L480.8 141L486 141" fill="none" stroke="#2b6cb0" stroke-width="2"/><circle cx="66" cy="140.5" r="4" fill="#bf2f40"/><circle cx="87" cy="141.6" r="4" fill="#bf2f40"/><circle cx="108" cy="140.7" r="4" fill="#bf2f40"/><circle cx="129" cy="140.2" r="4" fill="#bf2f40"/><circle cx="150" cy="141.5" r="4" fill="#bf2f40"/><circle cx="171" cy="140.8" r="4" fill="#bf2f40"/><circle cx="192" cy="132" r="4" fill="#bf2f40"/><circle cx="213" cy="106.6" r="4" fill="#bf2f40"/><circle cx="234" cy="77.2" r="4" fill="#bf2f40"/><circle cx="255" cy="51.6" r="4" fill="#bf2f40"/><circle cx="276" cy="41.8" r="4" fill="#bf2f40"/><circle cx="297" cy="52.4" r="4" fill="#bf2f40"/><circle cx="318" cy="76.4" r="4" fill="#bf2f40"/><circle cx="339" cy="107.3" r="4" fill="#bf2f40"/><circle cx="360" cy="131.2" r="4" fill="#bf2f40"/><circle cx="381" cy="141.6" r="4" fill="#bf2f40"/><circle cx="402" cy="140.7" r="4" fill="#bf2f40"/><circle cx="423" cy="140.2" r="4" fill="#bf2f40"/><circle cx="444" cy="141.5" r="4" fill="#bf2f40"/><circle cx="465" cy="140.8" r="4" fill="#bf2f40"/><circle cx="486" cy="141.3" r="4" fill="#bf2f40"/><circle cx="66" cy="140.2" r="4" fill="#2b6cb0"/><circle cx="87" cy="141.5" r="4" fill="#2b6cb0"/><circle cx="108" cy="140.8" r="4" fill="#2b6cb0"/><circle cx="129" cy="141.3" r="4" fill="#2b6cb0"/><circle cx="150" cy="140.5" r="4" fill="#2b6cb0"/><circle cx="171" cy="141.6" r="4" fill="#2b6cb0"/><circle cx="192" cy="150" r="4" fill="#2b6cb0"/><circle cx="213" cy="174.2" r="4" fill="#2b6cb0"/><circle cx="234" cy="205.9" r="4" fill="#2b6cb0"/><circle cx="255" cy="229.9" r="4" fill="#2b6cb0"/><circle cx="276" cy="239.7" r="4" fill="#2b6cb0"/><circle cx="297" cy="229.6" r="4" fill="#2b6cb0"/><circle cx="318" cy="206.1" r="4" fill="#2b6cb0"/><circle cx="339" cy="174.7" r="4" fill="#2b6cb0"/><circle cx="360" cy="149.6" r="4" fill="#2b6cb0"/><circle cx="381" cy="141.5" r="4" fill="#2b6cb0"/><circle cx="402" cy="140.8" r="4" fill="#2b6cb0"/><circle cx="423" cy="141.3" r="4" fill="#2b6cb0"/><circle cx="444" cy="140.5" r="4" fill="#2b6cb0"/><circle cx="465" cy="141.6" r="4" fill="#2b6cb0"/><circle cx="486" cy="140.7" r="4" fill="#2b6cb0"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Force F (N)">Fuerza F (N)</text></svg><figcaption><span><i style="background:#bf2f40" class="dot"></i><span data-en="Force on 2">Fuerza sobre 2</span></span><span><i style="background:#2b6cb0" class="dot"></i><span data-en="Force on 1">Fuerza sobre 1</span></span></figcaption></figure>
+<p data-en="&lt;b>The forces.&lt;/b> The two peaks occur at the same time and measure 6.2 N, one positive and one negative. Not only the peak is equal: the whole curve is."><b>Las fuerzas.</b> Los dos picos ocurren a la vez y miden 6.2 N, uno positivo y otro negativo. No solo el máximo es igual: lo es la curva entera.</p>
+<p data-en="&lt;b>The effects.&lt;/b> At that instant the accelerations are"><b>Los efectos.</b> En ese instante las aceleraciones son</p>
+<div class="nw-eq">\[a_1=\frac{6.2}{0.80}=7.8\ \mathrm{m/s^2}\qquad a_2=\frac{6.2}{1.30}=4.8\ \mathrm{m/s^2}\]</div>
+<p data-en="The light cart changes its velocity more, and that is what makes us believe, wrongly, that it received more force.">El carrito liviano cambia más su velocidad, y eso es lo que nos hace creer, por error, que recibió más fuerza.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Believing that the larger or the moving body exerts more force.">Creer que el cuerpo más grande o el que se mueve ejerce más fuerza.</li>
+   <li data-en="Saying that action and reaction cancel: they act on different bodies.">Decir que la acción y la reacción se cancelan: actúan sobre cuerpos distintos.</li>
+   <li data-en="Thinking that the reaction comes “after” the action.">Pensar que la reacción llega “después” de la acción.</li>
+   <li data-en="Comparing the sensors without zeroing both.">Comparar los sensores sin haber puesto el cero en ambos.</li>
+   <li data-en="Reading a different sign as a different force.">Interpretar un signo distinto como una fuerza distinta.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A 50 kg skater pushes a 70 kg skater with 140 N. Find the acceleration of each one while they push, without friction."><b>1.</b> Una patinadora de 50 kg empuja a otra de 70 kg con 140 N. Halla la aceleración de cada una mientras se empujan, sin fricción.</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="The force is the same on both: \(a=140/50=2.8\ \mathrm{m/s^2}\) and \(a=140/70=2.0\ \mathrm{m/s^2}\), in opposite directions.">La fuerza es la misma en las dos: \(a=140/50=2.8\ \mathrm{m/s^2}\) y \(a=140/70=2.0\ \mathrm{m/s^2}\), en sentidos opuestos.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> A hammer hits a nail. What is the reaction to the force of the hammer on the nail? What effect does it have?"><b>2.</b> Un martillo golpea un clavo. ¿Cuál es la reacción a la fuerza del martillo sobre el clavo? ¿Qué efecto tiene?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="The force of the nail on the hammer, equal and opposite. It is what stops the hammer.">La fuerza del clavo sobre el martillo, igual y opuesta. Es la que frena al martillo.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> If the horse pulls the cart and the cart pulls the horse with the same force, how can they move forward?"><b>3.</b> Si el caballo tira del carro y el carro tira del caballo con la misma fuerza, ¿cómo pueden avanzar?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="To know whether the horse accelerates, look only at the forces on it: the ground pushes it forward more than the cart pulls it back.">Para saber si el caballo acelera se miran solo las fuerzas sobre él: el suelo lo empuja hacia adelante más de lo que el carro lo hala hacia atrás.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> Two 0.80 kg carts are joined by a string. From the opposite ends hang masses of 50 g and 80 g. Without friction, find the acceleration and the tension in the string between the carts."><b>4.</b> Dos carritos de 0.80 kg están unidos por un hilo. Por los extremos opuestos cuelgan pesas de 50 g y 80 g. Sin fricción, halla la aceleración y la tensión del hilo que une los carritos.</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="\(a=(0.080-0.050)(9.8)/1.73=0.170\ \mathrm{m/s^2}\). The tension holds the 50 g mass and accelerates its cart: \(T=0.050(9.8+a)+0.80a=0.63\) N.">\(a=(0.080-0.050)(9.8)/1.73=0.170\ \mathrm{m/s^2}\). La tensión sostiene la pesa de 50 g y acelera su carrito: \(T=0.050(9.8+a)+0.80a=0.63\) N.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> In the previous problem, what does each of the two sensors holding the middle string read?"><b>5.</b> En el problema anterior, ¿qué marca cada uno de los dos sensores que sujetan el hilo del medio?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="Both read the same, 0.63 N, because the string has almost no mass.">Los dos marcan lo mismo, 0.63 N, porque el hilo casi no tiene masa.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> One sensor reads +5.8 N and the other −6.1 N at the peak. Is the third law contradicted if each sensor has an uncertainty of ±0.2 N?"><b>6.</b> Un sensor marca +5.8 N y el otro −6.1 N en el máximo. ¿Se contradice la tercera ley si cada sensor tiene una incertidumbre de ±0.2 N?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="No. The difference is 0.3 N and the uncertainty of the difference is \(\sqrt{0.2^2+0.2^2}\approx0.3\) N.">No. La diferencia es 0.3 N y la incertidumbre de la diferencia es \(\sqrt{0.2^2+0.2^2}\approx0.3\) N.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> What is the reaction to the force with which the Earth attracts the Moon? Which of the two accelerates more?"><b>7.</b> ¿Cuál es la reacción a la fuerza con que la Tierra atrae a la Luna? ¿Cuál de las dos se acelera más?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="The equal and opposite force with which the Moon attracts the Earth. The Moon accelerates more, because it has less mass.">La fuerza, igual y opuesta, con que la Luna atrae a la Tierra. Se acelera más la Luna, porque tiene menos masa.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I wrote my predictions and showed them to my instructor.">Escribí mis predicciones y se las enseñé a mi instructor.</li>
+   <li data-en="I zeroed both sensors before each run.">Puse en cero los dos sensores antes de cada corrida.</li>
+   <li data-en="I chose a positive direction for the track.">Definí un sentido positivo para la pista.</li>
+   <li data-en="I compared the whole curves, not only the peak.">Comparé las curvas completas, no solo el máximo.</li>
+   <li data-en="I explained the differences with the uncertainty of the sensor.">Expliqué las diferencias con la incertidumbre del sensor.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-tercera-ley"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-friccion.html&quot;>Friction forces&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-friccion.html">Las fuerzas de fricción</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

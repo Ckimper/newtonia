@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Two-dimensional motion: projectiles | Newtonia">Movimiento en dos dimensiones: proyectiles | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 5 de FISI 3173: velocidad de lanzamiento, tiempo de vuelo y alcance de un proyectil.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Movimiento en dos dimensiones: proyectiles | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 5 de FISI 3173: velocidad de lanzamiento, tiempo de vuelo y alcance de un proyectil.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-proyectiles.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 5">FISI 3173, experimento 5</span></p>
+         <h1 class="frsm-title" data-en="&lt;span>Projectile&lt;/span> motion">Movimiento de <span>proyectiles</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to predict where a projectile lands from its launch speed and to get g from the range at different angles.">Guía de preparación. Aprendes a predecir dónde cae un proyectil a partir de su velocidad de salida y a sacar g del alcance a distintos ángulos.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-5-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-5-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:96;--h:104;--f:6;background-image:url(animaciones-newton/newton-malabares-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="If you know how fast and at what angle a ball leaves, can you tell where it will land before you launch it? In the first part you launch it horizontally from several heights. In the second you change the angle, measure the range and get \(g\) from it.">Si sabes con qué rapidez y con qué ángulo sale una bolita, ¿puedes decir dónde caerá antes de lanzarla? En la primera parte la lanzas horizontal desde varias alturas. En la segunda cambias el ángulo, mides el alcance y de ahí obtienes \(g\).</p>
+<p data-en="Before you arrive, review the components of a vector (&lt;a href=&quot;laboratorio-vectores.html&quot;>vectors guide&lt;/a>) and the equations of &lt;a href=&quot;laboratorio-aceleracion.html&quot;>constant acceleration&lt;/a>.">Antes de llegar, repasa las componentes de un vector (<a href="laboratorio-vectores.html">guía de vectores</a>) y las ecuaciones de <a href="laboratorio-aceleracion.html">aceleración constante</a>.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="From the same height and at the same time, you drop one ball and launch another horizontally. Which one hits the floor first?">Desde la misma altura y a la vez, sueltas una bolita y lanzas otra horizontalmente. ¿Cuál toca primero el piso?</legend>
+<button type="button" class="nw-opt" data-en="The dropped one">La que se suelta</button>
+<button type="button" class="nw-opt" data-en="The launched one">La lanzada</button>
+<button type="button" class="nw-opt" data-en="They land together">Llegan a la vez</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction. The next section tells you how to check it.">Guarda tu predicción. La sección siguiente te dice cómo comprobarla.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Two motions at once">Dos movimientos a la vez</h2>
+<p data-en="The motion of a projectile splits into two that do not disturb each other: a horizontal one, at constant velocity, and a vertical one, with acceleration \(g\) downwards. All they share is time.">El movimiento de un proyectil se separa en dos que no se estorban: uno horizontal, a velocidad constante, y otro vertical, con aceleración \(g\) hacia abajo. Solo comparten el tiempo.</p>
+<div class="nw-law" data-en="\[x=v_0\cos\theta\;t\qquad y=y_0+v_0\,\sin\theta\;t-\tfrac12gt^2\]">\[x=v_0\cos\theta\;t\qquad y=y_0+v_0\,\operatorname{sen}\theta\;t-\tfrac12gt^2\]</div>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 460 230" style="max-width:460px" role="img" aria-label="Trayectoria de un lanzamiento horizontal desde una altura h y de un lanzamiento con ángulo." data-en-aria-label="Path of a horizontal launch from a height h and of a launch at an angle."><path d="M10 200L450 200" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="10" y="70" width="40" height="130" fill="#d5d8d7"/><path d="M50 70L56.8 70.2L63.5 70.9L70.3 72L77 73.6L83.8 75.6L90.5 78.1L97.3 81.1L104 84.4L110.8 88.3L117.5 92.6L124.3 97.3L131 102.5L137.8 108.1L144.5 114.2L151.3 120.8L158 127.8L164.8 135.2L171.5 143.1L178.3 151.5L185.1 160.3L191.8 169.5L198.6 179.2L205.3 189.4L212.1 200" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M50.0 70.0L84.0 70.0" fill="none" stroke="#2b6cb0" stroke-width="2.8"/><path d="M92 70L80.0 65.0L80.0 75.0Z" fill="#2b6cb0"/><text x="76" y="58" style="fill:#2b6cb0" text-anchor="middle"><tspan font-style="italic">v<tspan dy="4" font-size="11">0</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><text x="30" y="140" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">h</tspan></text><text x="120" y="220" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">R</tspan></text><path d="M270 200L275.1 194.1L280.2 188.7L285.3 183.6L290.4 179L295.5 174.7L300.5 170.9L305.6 167.4L310.7 164.4L315.8 161.8L320.9 159.5L326 157.7L331.1 156.3L336.2 155.3L341.3 154.7L346.4 154.5L351.5 154.7L356.6 155.3L361.6 156.3L366.7 157.7L371.8 159.5L376.9 161.8L382 164.4L387.1 167.4L392.2 170.9L397.3 174.7L402.4 179L407.5 183.6L412.6 188.7L417.7 194.1L422.7 200" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M270.0 200.0L296.8 168.1" fill="none" stroke="#2b6cb0" stroke-width="2.8"/><path d="M302 162L290.4 168.0L298.1 174.4Z" fill="#2b6cb0"/><text x="288" y="158" style="fill:#2b6cb0" text-anchor="end"><tspan font-style="italic">v<tspan dy="4" font-size="11">0</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M296.0 200.0A26 26 0 0 0 286.7 180.1" fill="none" stroke="#252f2d" stroke-width="2"/><text x="306" y="192" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">θ</tspan></text><text x="345" y="220" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">R</tspan></text></svg></figure>
+<h3 data-en="Horizontal launch">Lanzamiento horizontal</h3>
+<p data-en="At launch the vertical velocity is zero. The height sets the time of flight, and the time sets the range:">Al salir, la velocidad vertical es cero. La altura fija el tiempo de vuelo, y el tiempo fija el alcance:</p>
+<div class="nw-eq">\[T=\sqrt{\frac{2h}{g}}\qquad R=v_0T=v_0\sqrt{\frac{2h}{g}}\]</div>
+<h3 data-en="Launch at an angle">Lanzamiento con ángulo</h3>
+<p data-en="If it lands at the same height it left,">Si cae a la misma altura de la que sale,</p>
+<div class="nw-eq" data-en="\[T=\frac{2v_0\,\sin\theta}{g}\qquad R=\frac{v_0^2}{g}\,\sin2\theta\]">\[T=\frac{2v_0\,\operatorname{sen}\theta}{g}\qquad R=\frac{v_0^2}{g}\,\operatorname{sen}2\theta\]</div>
+<p data-en="That is why the fit has the form \(R=A\,\sin(2\theta)\), with \(A=v_0^2/g\). Once \(v_0\) is known, the fit gives \(g\).">Por eso el ajuste tiene la forma \(R=A\,\operatorname{sen}(2\theta)\), con \(A=v_0^2/g\). Conocida \(v_0\), el ajuste da \(g\).</p>
+<div class="nw-idea"><p data-en="&lt;b>This formula holds only if it leaves and lands at the same level.&lt;/b> That is why in the second part the sensor is raised to the height of the launcher."><b>Esta fórmula solo vale si sale y cae al mismo nivel.</b> Por eso en la segunda parte se levanta el sensor hasta la altura del lanzador.</p></div>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="&lt;b>Safety:&lt;/b> wear goggles, give a warning before firing and never look into the launcher."><b>Seguridad:</b> usa gafas, avisa antes de disparar y nunca mires dentro del lanzador.</li>
+   <li data-en="Clamp the launcher to the table and check the angle after each shot.">Fija el lanzador a la mesa con la abrazadera y revisa el ángulo después de cada tiro.</li>
+   <li data-en="Always use the same loading position: this way the launch speed is the same.">Usa siempre la misma posición de carga: así la velocidad de salida es la misma.</li>
+   <li data-en="Take a trial shot to know where to place the time-of-flight sensor.">Haz un tiro de prueba para saber dónde poner el sensor de tiempo de vuelo.</li>
+   <li data-en="Measure the height from the bottom of the ball at launch to the surface where it lands: that is the distance this point falls.">Mide la altura desde la parte de abajo de la bolita al salir hasta la superficie donde cae: es la distancia que baja ese punto.</li>
+   <li data-en="Measure the range from the point right below the exit, which you can mark with a plumb line.">Mide el alcance desde el punto justo debajo de la salida, que puedes marcar con una plomada.</li>
+   <li data-en="Repeat each shot three times; the marks on the carbon paper show you how much they vary.">Repite cada tiro tres veces; la mancha en el papel carbón te enseña cuánto varían.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<h3 data-en="Part 1. Horizontal launch">Parte 1. Lanzamiento horizontal</h3>
+<p data-en="The ball leaves at \(v_0=3.42\) m/s from \(h=0.90\) m and the measured range is 1.44 m. The data are illustrative.">La bolita sale a \(v_0=3.42\) m/s desde \(h=0.90\) m y el alcance medido es 1.44 m. Los datos son ilustrativos.</p>
+<div class="nw-eq">\[T=\sqrt{\frac{2(0.90)}{9.8}}=0.429\ \mathrm{s}\qquad R=(3.42)(0.429)=1.47\ \mathrm{m}\]</div>
+<p data-en="The difference is 2.0 %.">La diferencia es de 2.0 %.</p>
+<h3 data-en="Part 2. Range against angle">Parte 2. Alcance contra ángulo</h3>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(\theta\) (°)</th><th scope="col">\(R\) (m)</th></tr></thead>
+<tbody>
+<tr><td>20</td><td>0.76</td></tr>
+<tr><td>30</td><td>1.02</td></tr>
+<tr><td>40</td><td>1.18</td></tr>
+<tr><td>50</td><td>1.17</td></tr>
+<tr><td>60</td><td>1.04</td></tr>
+<tr><td>70</td><td>0.75</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Alcance contra ángulo: sube hasta cerca de 45 grados y luego baja." data-en-aria-label="Range against angle: rises until about 45 degrees and then falls."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M136 14V268"/><text x="136" y="290" text-anchor="middle">15</text><path class="p-grid" d="M206 14V268"/><text x="206" y="290" text-anchor="middle">30</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">45</text><path class="p-grid" d="M346 14V268"/><text x="346" y="290" text-anchor="middle">60</text><path class="p-grid" d="M416 14V268"/><text x="416" y="290" text-anchor="middle">75</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">90</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 231.7H486"/><text x="57" y="237.7" text-anchor="end">0.2</text><path class="p-grid" d="M66 195.4H486"/><text x="57" y="201.4" text-anchor="end">0.4</text><path class="p-grid" d="M66 159.1H486"/><text x="57" y="165.1" text-anchor="end">0.6</text><path class="p-grid" d="M66 122.9H486"/><text x="57" y="128.9" text-anchor="end">0.8</text><path class="p-grid" d="M66 86.6H486"/><text x="57" y="92.6" text-anchor="end">1</text><path class="p-grid" d="M66 50.3H486"/><text x="57" y="56.3" text-anchor="end">1.2</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">1.4</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 268L71.3 259.5L76.5 251.1L81.8 242.7L87 234.3L92.3 225.9L97.5 217.7L102.8 209.5L108 201.4L113.3 193.4L118.5 185.5L123.8 177.7L129 170.1L134.3 162.7L139.5 155.4L144.8 148.2L150 141.3L155.3 134.5L160.5 128L165.8 121.7L171 115.6L176.3 109.7L181.5 104.1L186.8 98.7L192 93.6L197.3 88.8L202.5 84.2L207.8 79.9L213 75.9L218.3 72.2L223.5 68.8L228.8 65.8L234 63L239.3 60.5L244.5 58.4L249.8 56.6L255 55.1L260.3 53.9L265.5 53.1L270.8 52.6L276 52.4L281.3 52.6L286.5 53.1L291.8 53.9L297 55.1L302.3 56.6L307.5 58.4L312.8 60.5L318 63L323.3 65.8L328.5 68.8L333.8 72.2L339 75.9L344.3 79.9L349.5 84.2L354.8 88.8L360 93.6L365.3 98.7L370.5 104.1L375.8 109.7L381 115.6L386.3 121.7L391.5 128L396.8 134.5L402 141.3L407.3 148.2L412.5 155.4L417.8 162.7L423 170.1L428.3 177.7L433.5 185.5L438.8 193.4L444 201.4L449.3 209.5L454.5 217.7L459.8 225.9L465 234.3L470.3 242.7L475.5 251.1L480.8 259.5L486 268" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="159.3" cy="130.1" r="4" fill="#252f2d"/><circle cx="206" cy="82.9" r="4" fill="#252f2d"/><circle cx="252.7" cy="53.9" r="4" fill="#252f2d"/><circle cx="299.3" cy="55.7" r="4" fill="#252f2d"/><circle cx="346" cy="79.3" r="4" fill="#252f2d"/><circle cx="392.7" cy="131.9" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Angle θ (°)">Ángulo θ (°)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Range R (m)">Alcance R (m)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The fit \(R=A\,\sin(2\theta)\) gives \(A=1.19\) m, and therefore">El ajuste \(R=A\,\operatorname{sen}(2\theta)\) da \(A=1.19\) m, y por tanto</p>
+<div class="nw-eq">\[g=\frac{v_0^2}{A}=\frac{(3.42)^2}{1.19}=9.8\ \mathrm{m/s^2}\]</div>
+<p data-en="Look at the table: 40° and 50° give almost the same range, and so do 30° and 60°. They are pairs that add up to 90°.">Fíjate en la tabla: 40° y 50° dan casi el mismo alcance, y también 30° y 60°. Son parejas que suman 90°.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Using the horizontal velocity in the vertical equation.">Usar la velocidad horizontal en la ecuación vertical.</li>
+   <li data-en="Applying the \(\sin2\theta\) formula when the ball lands at another height.">Aplicar la fórmula de \(\operatorname{sen}2\theta\) cuando la bolita cae a otra altura.</li>
+   <li data-en="Thinking that a faster ball takes longer to fall when launched horizontally.">Pensar que una bolita más rápida tarda más en caer cuando se lanza horizontalmente.</li>
+   <li data-en="Measuring the range from the edge of the table and not from below the exit.">Medir el alcance desde el borde de la mesa y no desde debajo de la salida.</li>
+   <li data-en="Leaving the program in radians when typing A*sin(2*x) with angles in degrees.">Dejar el programa en radianes al escribir A*sin(2*x) con ángulos en grados.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A ball leaves a 1.20 m high table horizontally at 2.8 m/s. Find the time of flight and the range."><b>1.</b> Una bolita sale horizontalmente a 2.8 m/s de una mesa de 1.20 m de alto. Halla el tiempo de vuelo y el alcance.</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\(T=\sqrt{2(1.20)/9.8}=0.49\) s and \(R=(2.8)(0.495)=1.39\) m.">\(T=\sqrt{2(1.20)/9.8}=0.49\) s y \(R=(2.8)(0.495)=1.39\) m.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> A ball launched horizontally from 0.80 m lands 1.50 m away. How fast did it leave?"><b>2.</b> Una bolita lanzada horizontalmente desde 0.80 m cae a 1.50 m. ¿Con qué rapidez salió?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(T=\sqrt{2(0.80)/9.8}=0.404\) s; \(v_0=1.50/0.404=3.7\) m/s.">\(T=\sqrt{2(0.80)/9.8}=0.404\) s; \(v_0=1.50/0.404=3.7\) m/s.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> If the height of the fall becomes four times larger, what happens to the time of flight of a horizontal launch?"><b>3.</b> Si la altura de caída se hace cuatro veces mayor, ¿qué pasa con el tiempo de vuelo de un lanzamiento horizontal?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="It doubles, because \(T\) grows with \(\sqrt h\).">Se duplica, porque \(T\) crece con \(\sqrt h\).</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> A projectile leaves at 5.0 m/s at 35° and lands at the same level. Find the time of flight, the range and the maximum height."><b>4.</b> Un proyectil sale a 5.0 m/s con 35° y cae al mismo nivel. Halla el tiempo de vuelo, el alcance y la altura máxima.</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="\(T=0.59\) s, \(R=25\,\sin70°/9.8=2.4\) m and \(H=(5.0\,\sin35°)^2/2g=0.42\) m.">\(T=0.59\) s, \(R=25\,\operatorname{sen}70°/9.8=2.4\) m y \(H=(5.0\,\operatorname{sen}35°)^2/2g=0.42\) m.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> With the same launcher, which other angle gives the same range as 25°? Which of the two shots takes longer?"><b>5.</b> Con el mismo lanzador, ¿qué otro ángulo da el mismo alcance que 25°? ¿Cuál de los dos tiros tarda más?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="65°. The 65° shot takes longer, because its vertical velocity is larger.">65°. Tarda más el de 65°, porque su velocidad vertical es mayor.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> The fit gives A = 1.42 m and the measured launch speed is 3.75 m/s. What value of g results? What is the percent error?"><b>6.</b> El ajuste da A = 1.42 m y la velocidad de salida medida es 3.75 m/s. ¿Qué valor de g resulta? ¿Cuál es el error porcentual?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="\(g=3.75^2/1.42=9.9\ \mathrm{m/s^2}\); 1.1 %.">\(g=3.75^2/1.42=9.9\ \mathrm{m/s^2}\); 1.1 %.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> At the highest point of the path, what are the vertical velocity, the horizontal velocity and the acceleration?"><b>7.</b> En el punto más alto de la trayectoria, ¿cuánto valen la velocidad vertical, la horizontal y la aceleración?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="The vertical one is zero, the horizontal one is still \(v_0\cos\theta\) and the acceleration is still \(g\) downwards.">La vertical es cero, la horizontal sigue siendo \(v_0\cos\theta\) y la aceleración sigue siendo \(g\) hacia abajo.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I have safety goggles and the firing area is clear.">Tengo gafas de seguridad y el área de tiro está libre.</li>
+   <li data-en="The launcher is clamped and I always use the same loading position.">El lanzador está fijo y siempre uso la misma carga.</li>
+   <li data-en="In the second part, the sensor is level with the exit.">En la segunda parte, el sensor está al nivel de la salida.</li>
+   <li data-en="I calculated the expected range before each shot.">Calculé el alcance esperado antes de cada tiro.</li>
+   <li data-en="I fitted A*sin(2*x) and got g from A.">Ajusté A*sin(2*x) y de A obtuve g.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-proyectiles"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-segunda-ley.html&quot;>Newton’s second law&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-segunda-ley.html">La segunda ley de Newton</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

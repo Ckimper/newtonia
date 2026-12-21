@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="The photoelectric effect | Newtonia">El efecto fotoeléctrico | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 16 de FISI 3174: potencial de frenado contra frecuencia y constante de Planck.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="El efecto fotoeléctrico | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 16 de FISI 3174: potencial de frenado contra frecuencia y constante de Planck.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-fotoelectrico.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 16">FISI 3174, experimento 16</span></p>
+         <h1 class="frsm-title" data-en="The &lt;span>photoelectric effect&lt;/span>">El <span>efecto fotoeléctrico</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to measure Planck’s constant with five colours and a line, and to see why light also behaves like a particle.">Guía de preparación. Aprendes a medir la constante de Planck con cinco colores y una recta, y a ver por qué la luz también se comporta como partícula.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-16-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-16-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:128;--h:112;--f:8;background-image:url(animaciones-newton/newton-manzana-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="In the interference lab light behaved like a wave. Here it hits a metal, knocks electrons out of it and behaves like a particle. You measure the maximum energy of those electrons for each colour of mercury and from a line you get &lt;b>Planck’s constant&lt;/b>, one of the most important in physics.">En el laboratorio de interferencia la luz se portó como onda. Aquí choca con un metal, le arranca electrones y se porta como partícula. Mides la energía máxima de esos electrones para cada color del mercurio y de una recta sacas la <b>constante de Planck</b>, una de las más importantes de la física.</p>
+<p data-en="Before you arrive, review &lt;a href=&quot;laboratorio-espectros.html&quot;>spectra&lt;/a> and the energy of a charge at a voltage, \(qV\).">Antes de llegar, repasa los <a href="laboratorio-espectros.html">espectros</a> y la energía de una carga en un voltaje, \(qV\).</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You shine &lt;b>much brighter&lt;/b> yellow light on the metal. What happens to the electrons that come out?">Iluminas el metal con luz amarilla <b>mucho más intensa</b>. ¿Qué les pasa a los electrones que salen?</legend>
+<button type="button" class="nw-opt" data-en="They come out with more energy">Salen con más energía</button>
+<button type="button" class="nw-opt" data-en="More come out, with the same energy">Salen más, con la misma energía</button>
+<button type="button" class="nw-opt" data-en="Both">Las dos cosas</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Light in packets">Luz en paquetes</h2>
+<p data-en="In 1905 Einstein proposed that light arrives in packets, &lt;b>photons&lt;/b>. Each one carries an energy that depends only on its frequency:">Einstein propuso en 1905 que la luz llega en paquetes, los <b>fotones</b>. Cada uno lleva una energía que depende solo de su frecuencia:</p>
+<div class="nw-law" data-en="\[E=hf\qquad K_{\text{max}}=hf-W\]">\[E=hf\qquad K_{\text{máx}}=hf-W\]</div>
+<p data-en="A photon gives all its energy to a single electron. Part is spent on pulling it out of the metal: it is the &lt;b>work function&lt;/b> \(W\). What is left over is kinetic energy.">Un fotón le da toda su energía a un solo electrón. Parte se gasta en sacarlo del metal: es la <b>función de trabajo</b> \(W\). Lo que sobra es energía cinética.</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 160" style="max-width:440px" role="img" aria-label="Un fotón llega a una placa metálica y sale un electrón." data-en-aria-label="A photon reaches a metal plate and an electron comes out."><rect x="150" y="110" width="180" height="34" fill="#d5d8d7"/><text x="240" y="131" style="fill:#252f2d" text-anchor="middle">metal</text><path d="M80 20L86.9 17.5L89.1 21.4L88.4 29.1L90.6 33L97.5 30.5L104.4 28L106.6 31.9L105.9 39.6L108.1 43.5L115 41L121.9 38.5L124.1 42.4L123.4 50.1L125.6 54L132.5 51.5L139.4 49L141.6 52.9L140.9 60.6L143.1 64.5L150 62L156.9 59.5L159.1 63.4L158.4 71.1L160.6 75L167.5 72.5L174.4 70L176.6 73.9L175.9 81.6L178.1 85.5L185 83L191.9 80.5L194.1 84.4L193.4 92.1L195.6 96L202.5 93.5L209.4 91L211.6 94.9L210.9 102.6L213.1 106.5L220 104" fill="none" stroke="#7a4fb5" stroke-width="2.4" stroke-linejoin="round"/><path d="M214.0 101.0L221.1 105.0" fill="none" stroke="#7a4fb5" stroke-width="2.8"/><path d="M228 109L220.1 98.7L215.1 107.4Z" fill="#7a4fb5"/><text x="92" y="66" style="fill:#7a4fb5" text-anchor="end" data-en="photon, &lt;tspan font-style=&quot;italic&quot;>hf&lt;/tspan>">fotón, <tspan font-style="italic">hf</tspan></text><circle cx="330" cy="38" r="6" fill="#2b6cb0"/><path d="M250.0 104.0L315.8 51.0" fill="none" stroke="#2b6cb0" stroke-width="2.8"/><path d="M322 46L309.5 49.6L315.8 57.4Z" fill="#2b6cb0"/><text x="342" y="42" style="fill:#2b6cb0" text-anchor="start" data-en="electron, &lt;tspan font-style=&quot;italic&quot;>K&lt;/tspan>">electrón, <tspan font-style="italic">K</tspan></text></svg></figure>
+<h3 data-en="The stopping potential">El potencial de frenado</h3>
+<p data-en="The electrons that come out charge the device until no more arrive. That voltage \(V\) measures the energy of the fastest ones: \(eV=K_{\text{max}}\). So">Los electrones que salen cargan el aparato hasta que ya no llega ninguno más. Ese voltaje \(V\) mide la energía de los más rápidos: \(eV=K_{\text{máx}}\). Entonces</p>
+<div class="nw-eq">\[V=\frac he\,f-\frac We\]</div>
+<p data-en="A graph of \(V\) against \(f\) is a line with slope \(h/e\) and intercept \(-W/e\).">Una gráfica de \(V\) contra \(f\) es una recta de pendiente \(h/e\) e intercepto \(-W/e\).</p>
+<h3 data-en="What a wave cannot explain">Lo que una onda no explica</h3>
+<ul>
+   <li data-en="The energy of the electrons depends on the &lt;b>colour&lt;/b>, not on the brightness.">La energía de los electrones depende del <b>color</b>, no del brillo.</li>
+   <li data-en="Below a certain frequency none comes out, however much light there is.">Por debajo de cierta frecuencia no sale ninguno, por mucha luz que haya.</li>
+   <li data-en="With very weak light they come out at once, without time to build up energy.">Con luz muy débil salen de inmediato, sin tiempo para acumular energía.</li>
+</ul>
+<div class="nw-idea"><p data-en="&lt;b>Wave and particle.&lt;/b> Light does not change its nature: each experiment shows one side of it. Describing both at once is the job of quantum mechanics."><b>Onda y partícula.</b> La luz no cambia de naturaleza: cada experimento muestra una cara de ella. Describir las dos a la vez es tarea de la mecánica cuántica.</p></div>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="&lt;b>Safety:&lt;/b> the mercury lamp emits ultraviolet and gets very hot. Do not look straight at it or touch it."><b>Seguridad:</b> la lámpara de mercurio emite ultravioleta y se pone muy caliente. No la mires de frente ni la toques.</li>
+   <li data-en="Switch the lamp on about five minutes before.">Enciende la lámpara unos cinco minutos antes.</li>
+   <li data-en="Let &lt;b>a single colour&lt;/b> enter the aperture. If two enter, the voltage comes from the more violet one.">Deja que entre <b>un solo color</b> en la abertura. Si entran dos, el voltaje sale del más violeta.</li>
+   <li data-en="Use the yellow or green filter with those colours: it removes room light and stray ultraviolet.">Pon el filtro amarillo o el verde con esos colores: quita la luz del salón y el ultravioleta que se cuela.</li>
+   <li data-en="Press the discharge button before each measurement and wait for the voltage to settle.">Presiona el botón de descarga antes de cada medida y espera a que el voltaje se estabilice.</li>
+   <li data-en="Check the battery of the device: if it is low, all the readings are wrong.">Revisa la batería del aparato: si está baja, todas las lecturas salen mal.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="The data are illustrative.">Los datos son ilustrativos.</p>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col" data-en="Colour">Color</th><th scope="col">\(f\) (\(10^{14}\) Hz)</th><th scope="col">\(V\) (V)</th></tr></thead>
+<tbody>
+<tr><td data-en="Yellow">Amarillo</td><td>5.19</td><td>0.75</td></tr>
+<tr><td data-en="Green">Verde</td><td>5.49</td><td>0.86</td></tr>
+<tr><td data-en="Blue">Azul</td><td>6.88</td><td>1.46</td></tr>
+<tr><td data-en="Violet">Violeta</td><td>7.41</td><td>1.65</td></tr>
+<tr><td data-en="Ultraviolet">Ultravioleta</td><td>8.20</td><td>2.00</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Potencial de frenado contra frecuencia: recta que corta el eje vertical en un valor negativo." data-en-aria-label="Stopping potential against frequency: a line that cuts the vertical axis at a negative value."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">2</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">4</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">6</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">8</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">10</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">−2</text><path class="p-grid" d="M66 217.2H486"/><text x="57" y="223.2" text-anchor="end">−1</text><path class="p-grid" d="M66 166.4H486"/><text x="57" y="172.4" text-anchor="end">0</text><path class="p-grid" d="M66 115.6H486"/><text x="57" y="121.6" text-anchor="end">1</text><path class="p-grid" d="M66 64.8H486"/><text x="57" y="70.8" text-anchor="end">2</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">3</text><path class="p-axis" d="M66 14V268H486"/><path class="p-axis" d="M66 166.4H486"/><path d="M66 238.2L71.3 235.5L76.5 232.9L81.8 230.2L87 227.6L92.3 225L97.5 222.3L102.8 219.7L108 217.1L113.3 214.4L118.5 211.8L123.8 209.1L129 206.5L134.3 203.9L139.5 201.2L144.8 198.6L150 195.9L155.3 193.3L160.5 190.7L165.8 188L171 185.4L176.3 182.8L181.5 180.1L186.8 177.5L192 174.8L197.3 172.2L202.5 169.6L207.8 166.9L213 164.3L218.3 161.6L223.5 159L228.8 156.4L234 153.7L239.3 151.1L244.5 148.4L249.8 145.8L255 143.2L260.3 140.5L265.5 137.9L270.8 135.3L276 132.6L281.3 130L286.5 127.3L291.8 124.7L297 122.1L302.3 119.4L307.5 116.8L312.8 114.1L318 111.5L323.3 108.9L328.5 106.2L333.8 103.6L339 101L344.3 98.3L349.5 95.7L354.8 93L360 90.4L365.3 87.8L370.5 85.1L375.8 82.5L381 79.8L386.3 77.2L391.5 74.6L396.8 71.9L402 69.3L407.3 66.7L412.5 64L417.8 61.4L423 58.7L428.3 56.1L433.5 53.5L438.8 50.8L444 48.2L449.3 45.5L454.5 42.9L459.8 40.3L465 37.6L470.3 35L475.5 32.3L480.8 29.7L486 27.1" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="284" cy="128.3" r="4" fill="#252f2d"/><circle cx="296.6" cy="122.7" r="4" fill="#252f2d"/><circle cx="355" cy="92.2" r="4" fill="#252f2d"/><circle cx="377.2" cy="82.6" r="4" fill="#252f2d"/><circle cx="410.4" cy="64.8" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Frequency f (10^14 Hz)">Frecuencia f (10^14 Hz)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Voltage V (V)">Voltaje V (V)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The fit gives a slope of \(4.16\times10^{-15}\) V·s and an intercept of −1.41 V.">El ajuste da pendiente \(4.16\times10^{-15}\) V·s e intercepto −1.41 V.</p>
+<p data-en="&lt;b>Planck’s constant:&lt;/b>"><b>La constante de Planck:</b></p>
+<div class="nw-eq">\[h=(4.16\times10^{-15})(1.602\times10^{-19})=6.66\times10^{-34}\ \mathrm{J\,s}\]</div>
+<p data-en="It is within 0.5 % of the accepted value, \(6.626\times10^{-34}\) J·s.">Está a 0.5 % del valor aceptado, \(6.626\times10^{-34}\) J·s.</p>
+<p data-en="&lt;b>The work function:&lt;/b> \(W=1.41\) eV. The line cuts the horizontal axis at \(3.4\times10^{14}\) Hz: it is the threshold frequency. Below it no electrons come out."><b>La función de trabajo:</b> \(W=1.41\) eV. La recta corta el eje horizontal en \(3.4\times10^{14}\) Hz: es la frecuencia umbral. Por debajo no salen electrones.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Plotting against wavelength instead of frequency.">Graficar contra la longitud de onda en vez de la frecuencia.</li>
+   <li data-en="Forgetting the \(10^{14}\) factor of the axis when reading the slope.">Olvidar el factor \(10^{14}\) del eje al leer la pendiente.</li>
+   <li data-en="Believing that more light gives faster electrons.">Creer que más luz da electrones más rápidos.</li>
+   <li data-en="Taking the negative sign of the intercept as a negative work function.">Tomar el signo negativo del intercepto como una función de trabajo negativa.</li>
+   <li data-en="Writing \(W\) in volts: it is in electronvolts.">Escribir \(W\) en voltios: son electronvoltios.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> How much energy, in eV, does a 500 nm photon carry? (hc = 1240 eV·nm)"><b>1.</b> ¿Cuánta energía, en eV, lleva un fotón de 500 nm? (hc = 1240 eV·nm)</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="2.48 eV.">2.48 eV.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> That photon reaches a metal with W = 2.10 eV. With what maximum energy does the electron come out? What is the stopping potential?"><b>2.</b> Ese fotón llega a un metal con W = 2.10 eV. ¿Con qué energía máxima sale el electrón? ¿Cuál es el potencial de frenado?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="0.38 eV and 0.38 V.">0.38 eV y 0.38 V.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> What is the longest wavelength that can knock electrons out of that metal?"><b>3.</b> ¿Cuál es la mayor longitud de onda que arranca electrones de ese metal?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="1240/2.10 = 590 nm.">1240/2.10 = 590 nm.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> Calculate the frequency of the green line of mercury, at 546 nm."><b>4.</b> Calcula la frecuencia de la línea verde del mercurio, de 546 nm.</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="\(f=c/\lambda=3.00\times10^8/(5.46\times10^{-7})=5.49\times10^{14}\) Hz.">\(f=c/\lambda=3.00\times10^8/(5.46\times10^{-7})=5.49\times10^{14}\) Hz.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> You repeat the experiment with another metal. What changes in the line and what does not?"><b>5.</b> Repites el experimento con otro metal. ¿Qué cambia en la recta y qué no?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="The intercept changes, because the work function changes. The slope does not: h/e is universal.">Cambia el intercepto, porque cambia la función de trabajo. La pendiente no: h/e es universal.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> A 5 mW red laser does not knock electrons out of a metal and a tiny ultraviolet light does. Explain."><b>6.</b> Un láser rojo de 5 mW no arranca electrones de un metal y una lucecita ultravioleta sí. Explica.</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="Each electron receives a single photon. Red ones do not reach W, however many there are; ultraviolet ones do.">Cada electrón recibe un solo fotón. Los rojos no llegan a W, por muchos que sean; los ultravioleta sí.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> Two points on a line are (\(5.2\times10^{14}\) Hz, 0.70 V) and (\(8.2\times10^{14}\) Hz, 1.96 V). Find \(h\)."><b>7.</b> Dos puntos de una recta son (\(5.2\times10^{14}\) Hz, 0.70 V) y (\(8.2\times10^{14}\) Hz, 1.96 V). Halla \(h\).</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="The slope is \(1.26/(3.0\times10^{14})=4.2\times10^{-15}\) V·s, and \(h=6.7\times10^{-34}\) J·s.">La pendiente es \(1.26/(3.0\times10^{14})=4.2\times10^{-15}\) V·s, y \(h=6.7\times10^{-34}\) J·s.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I know the precautions for the mercury lamp.">Conozco las precauciones de la lámpara de mercurio.</li>
+   <li data-en="A single colour enters the device.">Entra un solo color en el aparato.</li>
+   <li data-en="I used the filters with yellow and green.">Usé los filtros con el amarillo y el verde.</li>
+   <li data-en="I discharged the device before each measurement.">Descargué el aparato antes de cada medida.</li>
+   <li data-en="I got \(h\) from the slope and \(W\) from the intercept.">Saqué \(h\) de la pendiente y \(W\) del intercepto.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-fotoelectrico"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>This is the last guide.&lt;/b> Go back to the &lt;a href=&quot;laboratorios.html&quot;>list of labs&lt;/a>."><b>Esta es la última guía.</b> Vuelve a la <a href="laboratorios.html">lista de laboratorios</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

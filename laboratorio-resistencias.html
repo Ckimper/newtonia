@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Resistors in series and parallel | Newtonia">Resistencias en serie y en paralelo | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 4 de FISI 3174: voltaje, corriente y resistencia equivalente en combinaciones de resistencias.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Resistencias en serie y en paralelo | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 4 de FISI 3174: voltaje, corriente y resistencia equivalente en combinaciones de resistencias.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-resistencias.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 4">FISI 3174, experimento 4</span></p>
+         <h1 class="frsm-title" data-en="&lt;span>Resistors&lt;/span> in series and in parallel"><span>Resistencias</span> en serie y en paralelo</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn how voltage and current are shared among several resistors, and to calculate their equivalent.">Guía de preparación. Aprendes cómo se reparten el voltaje y la corriente entre varias resistencias, y a calcular su equivalente.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-4-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-4-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px edge" style="--w:96;--h:72;--f:4;background-image:url(animaciones-newton/newton-paseo-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="If you turn off a lamp at home, the others stay on. How must they be connected? In this experiment you join three resistors, first in a row and then side by side. You measure voltages, currents and resistances, and look for a rule for each case.">Si en tu casa apagas una lámpara, las demás siguen encendidas. ¿Cómo tienen que estar conectadas? En este experimento unes tres resistencias, primero en fila y luego lado a lado. Mides voltajes, corrientes y resistencias, y buscas una regla para cada caso.</p>
+<p data-en="Before you arrive, review &lt;a href=&quot;laboratorio-ohm.html&quot;>Ohm’s law&lt;/a> and compare with what you saw for &lt;a href=&quot;laboratorio-capacitores.html&quot;>capacitors&lt;/a>.">Antes de llegar, repasa la <a href="laboratorio-ohm.html">ley de Ohm</a> y compara con lo que viste en <a href="laboratorio-capacitores.html">capacitores</a>.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You have a resistor connected to a battery and you add another &lt;b>in parallel&lt;/b>. What happens to the current from the battery?">Tienes una resistencia conectada a una batería y añades otra <b>en paralelo</b>. ¿Qué pasa con la corriente que da la batería?</legend>
+<button type="button" class="nw-opt" data-en="It increases">Aumenta</button>
+<button type="button" class="nw-opt" data-en="It decreases">Disminuye</button>
+<button type="button" class="nw-opt" data-en="It does not change">No cambia</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#ejemplo&quot;>worked example&lt;/a>.">Guarda tu predicción y compárala con el <a href="#ejemplo">ejemplo resuelto</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Two ways to connect">Dos formas de conectar</h2>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 180" style="max-width:440px" role="img" aria-label="Izquierda: resistencias en serie, un solo camino. Derecha: resistencias en paralelo, varios caminos." data-en-aria-label="Left: resistors in series, a single path. Right: resistors in parallel, several paths."><path d="M26 86L54 86" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M33 94L47 94" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="20" y="95" style="fill:#252f2d" text-anchor="end"><tspan font-style="italic">V</tspan></text><text x="58" y="84" style="fill:#252f2d" text-anchor="start">+</text><path d="M40 86L40 40L64 40" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M64 40L70 47L76 33L82 47L88 33L94 47L100 33L106 40" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="85" y="26" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">R<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M106 40L134 40" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M134 40L140 47L146 33L152 47L158 33L164 47L170 33L176 40" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="155" y="26" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">R<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M176 40L194 40L194 140L141 140" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M99 140L105 147L111 133L117 147L123 133L129 147L135 133L141 140" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="120" y="126" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">R<tspan dy="4" font-size="11">3</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M99 140L40 140L40 94" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="118" y="172" style="fill:#252f2d" text-anchor="middle" data-en="in series">en serie</text><path d="M262 86L290 86" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M269 94L283 94" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="256" y="95" style="fill:#252f2d" text-anchor="end"><tspan font-style="italic">V</tspan></text><text x="294" y="84" style="fill:#252f2d" text-anchor="start">+</text><path d="M276 86L276 40L420 40" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M276 94L276 140L420 140" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M324 40L324 69" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M324 69L331 75L317 81L331 87L317 93L331 99L317 105L324 111" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="334" y="78" style="fill:#252f2d" text-anchor="start"><tspan font-style="italic">R<tspan dy="4" font-size="11">1</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M324 111L324 140" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M372 40L372 69" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M372 69L379 75L365 81L379 87L365 93L379 99L365 105L372 111" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="382" y="78" style="fill:#252f2d" text-anchor="start"><tspan font-style="italic">R<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M372 111L372 140" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M420 40L420 69" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M420 69L427 75L413 81L427 87L413 93L427 99L413 105L420 111" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="430" y="78" style="fill:#252f2d" text-anchor="start"><tspan font-style="italic">R<tspan dy="4" font-size="11">3</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><path d="M420 111L420 140" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="350" y="172" style="fill:#252f2d" text-anchor="middle" data-en="in parallel">en paralelo</text></svg></figure>
+<h3 data-en="In series">En serie</h3>
+<p data-en="There is a single path, so the &lt;b>current is the same&lt;/b> in all of them. The battery voltage is shared:">Hay un solo camino, así que la <b>corriente es la misma</b> en todas. El voltaje de la batería se reparte:</p>
+<div class="nw-eq">\[V=V_1+V_2+V_3\qquad R_{\text{eq}}=R_1+R_2+R_3\]</div>
+<h3 data-en="In parallel">En paralelo</h3>
+<p data-en="All are joined to the same two points, so they have the &lt;b>same voltage&lt;/b>. The current is shared:">Todas están unidas a los mismos dos puntos, así que tienen el <b>mismo voltaje</b>. La corriente se reparte:</p>
+<div class="nw-eq">\[I=I_1+I_2+I_3\qquad\frac1{R_{\text{eq}}}=\frac1{R_1}+\frac1{R_2}+\frac1{R_3}\]</div>
+<div class="nw-idea"><p data-en="&lt;b>To check your sums:&lt;/b> in series, the total is larger than the largest; in parallel, smaller than the smallest."><b>Para comprobar tus cuentas:</b> en serie, el total es mayor que la más grande; en paralelo, menor que la más pequeña.</p></div>
+<h3 data-en="Why is it the opposite of capacitors?">¿Por qué es al revés que en los capacitores?</h3>
+<p data-en="Compare the definitions: \(V=IR\) and \(V=Q/C\). Resistance multiplies; capacitance divides. So where one adds up, the inverse of the other adds up.">Compara las definiciones: \(V=IR\) y \(V=Q/C\). La resistencia multiplica; la capacitancia divide. Por eso, donde una se suma, de la otra se suma el inverso.</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Measure each resistor &lt;b>out of the circuit&lt;/b> and without the battery: otherwise the multimeter reads the combination.">Mide cada resistencia <b>fuera del circuito</b> y sin batería: de otro modo el multímetro lee la combinación.</li>
+   <li data-en="Read the colour bands to know what value to expect before measuring.">Lee las bandas de color para saber qué valor esperar antes de medir.</li>
+   <li data-en="To measure a current you must &lt;b>open&lt;/b> the circuit and insert the ammeter at that point.">Para medir una corriente hay que <b>abrir</b> el circuito y meter el amperímetro en ese lugar.</li>
+   <li data-en="To measure a voltage you open nothing: you touch both sides of the component.">Para medir un voltaje no se abre nada: se tocan los dos lados del componente.</li>
+   <li data-en="Also measure the battery voltage with the circuit connected: it usually drops a little.">Mide también el voltaje de la batería con el circuito conectado: suele bajar un poco.</li>
+   <li data-en="Close the switch only while reading.">Cierra el interruptor solo mientras lees.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="Three resistors measure 100.4, 217 and 329 Ω, and the battery, 3.02 V. The data are illustrative.">Tres resistencias miden 100.4, 217 y 329 Ω, y la batería, 3.02 V. Los datos son ilustrativos.</p>
+<p data-en="&lt;b>In series.&lt;/b> \(R_{\text{eq}}=100.4+217+329=646\ \Omega\) and \(I=3.02/646=4.67\) mA."><b>En serie.</b> \(R_{\text{eq}}=100.4+217+329=646\ \Omega\) e \(I=3.02/646=4.67\) mA.</p>
+<p data-en="&lt;b>In parallel.&lt;/b> \(R_{\text{eq}}=56.8\ \Omega\) and \(I=3.02/56.8=53.2\) mA."><b>En paralelo.</b> \(R_{\text{eq}}=56.8\ \Omega\) e \(I=3.02/56.8=53.2\) mA.</p>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(R\) (\(\Omega\))</th><th scope="col" data-en="\(V\) in series (V)">\(V\) en serie (V)</th><th scope="col" data-en="\(I\) in series (mA)">\(I\) en serie (mA)</th><th scope="col" data-en="\(V\) in parallel (V)">\(V\) en paralelo (V)</th><th scope="col" data-en="\(I\) in parallel (mA)">\(I\) en paralelo (mA)</th></tr></thead>
+<tbody>
+<tr><td>100.4</td><td>0.47</td><td>4.67</td><td>3.02</td><td>30.1</td></tr>
+<tr><td>217</td><td>1.01</td><td>4.67</td><td>3.02</td><td>13.9</td></tr>
+<tr><td>329</td><td>1.54</td><td>4.67</td><td>3.02</td><td>9.2</td></tr>
+<tr><td>Total</td><td>3.02</td><td>4.67</td><td>3.02</td><td>53.2</td></tr>
+</tbody></table></div>
+<p data-en="Read the table by columns. In series, the voltages add up to 3.02 V and there is a single current. In parallel, there is a single voltage and the currents add up to the total.">Lee la tabla por columnas. En serie, los voltajes suman 3.02 V y la corriente es una sola. En paralelo, el voltaje es uno solo y las corrientes suman el total.</p>
+<p data-en="&lt;b>What was measured.&lt;/b> The multimeter gives 645 Ω in series and 57.2 Ω in parallel: differences of 0.2 % and 0.7 %."><b>Lo medido.</b> El multímetro da 645 Ω en serie y 57.2 Ω en paralelo: diferencias de 0.2 % y 0.7 %.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Forgetting to invert at the end in the parallel formula.">Olvidar invertir al final en la fórmula de paralelo.</li>
+   <li data-en="Measuring a resistance with the battery connected.">Medir una resistencia con la batería conectada.</li>
+   <li data-en="Believing that the first resistor in the row “uses up” current and the last one gets less.">Creer que la primera resistencia de la fila “gasta” corriente y a la última le llega menos.</li>
+   <li data-en="Connecting the ammeter in parallel.">Conectar el amperímetro en paralelo.</li>
+   <li data-en="Assuming that in parallel more current flows through the larger resistor: it flows through the smaller one.">Suponer que en paralelo pasa más corriente por la resistencia mayor: pasa por la menor.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> Find the equivalent resistance of 40 Ω and 60 Ω in series and in parallel."><b>1.</b> Halla la resistencia equivalente de 40 Ω y 60 Ω en serie y en paralelo.</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="100 Ω and 24 Ω.">100 Ω y 24 Ω.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> The 40 and 60 Ω resistors are in series with 12 V. Find the current and the voltage across each one."><b>2.</b> Las de 40 y 60 Ω están en serie con 12 V. Halla la corriente y el voltaje de cada una.</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="0.12 A; 4.8 V and 7.2 V.">0.12 A; 4.8 V y 7.2 V.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> The same ones, in parallel with 12 V. Find the current in each one and the total."><b>3.</b> Las mismas, en paralelo con 12 V. Halla la corriente de cada una y la total.</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="0.30 A and 0.20 A; in total, 0.50 A.">0.30 A y 0.20 A; en total, 0.50 A.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> A 20 Ω resistor is in series with two 30 Ω resistors that are in parallel with each other. What is the equivalent?"><b>4.</b> Una resistencia de 20 Ω está en serie con dos de 30 Ω que están en paralelo entre sí. ¿Cuál es la equivalente?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="20 + 15 = 35 Ω.">20 + 15 = 35 Ω.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> Three equal bulbs are in series and one burns out. What happens? And if they were in parallel?"><b>5.</b> Tres bombillas iguales están en serie y se funde una. ¿Qué pasa? ¿Y si estaban en paralelo?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="In series they all go out, because the path opens. In parallel the others stay the same.">En serie se apagan todas, porque el camino se abre. En paralelo las otras siguen igual.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> A multimeter reads 75 Ω for the parallel combination of a 100 Ω resistor and an unknown one. What is its value?"><b>6.</b> Un multímetro da 75 Ω para la combinación en paralelo de una resistencia de 100 Ω y otra desconocida. ¿Cuánto vale esta?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="1/R = 1/75 − 1/100, so R = 300 Ω.">1/R = 1/75 − 1/100, de donde R = 300 Ω.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> A resistor has red, red, brown and gold bands. What values can it have?"><b>7.</b> Una resistencia tiene bandas roja, roja, marrón y dorada. ¿Qué valores puede tener?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="22 × 10 = 220 Ω, with ±5 %: between 209 and 231 Ω.">22 × 10 = 220 Ω, con ±5 %: entre 209 y 231 Ω.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I measured each resistor out of the circuit.">Medí cada resistencia fuera del circuito.</li>
+   <li data-en="I know how to open the circuit to measure current.">Sé abrir el circuito para medir corriente.</li>
+   <li data-en="My instructor checked the connections.">Mi instructor revisó las conexiones.</li>
+   <li data-en="I predicted each value before measuring it.">Predije cada valor antes de medirlo.</li>
+   <li data-en="I compared the rules with those for capacitors.">Comparé las reglas con las de los capacitores.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-resistencias"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-kirchhoff.html&quot;>Circuit networks: Kirchhoff’s rules&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-kirchhoff.html">Circuitos con redes: leyes de Kirchhoff</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

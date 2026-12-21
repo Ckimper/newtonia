@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Standing waves: the vibrating string | Newtonia">Ondas estacionarias: la cuerda vibrante | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 16 de FISI 3173: ondas estacionarias, longitud de onda, rapidez y densidad lineal de una cuerda.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Ondas estacionarias: la cuerda vibrante | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 16 de FISI 3173: ondas estacionarias, longitud de onda, rapidez y densidad lineal de una cuerda.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-ondas.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 16">FISI 3173, experimento 16</span></p>
+         <h1 class="frsm-title" data-en="Waves on a &lt;span>string&lt;/span>">Ondas en una <span>cuerda</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to count the segments of a standing wave and to get from them the speed of the wave and the mass per metre of the string.">Guía de preparación. Aprendes a contar los segmentos de una onda estacionaria y a sacar de ellos la rapidez de la onda y la masa por metro de la cuerda.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-16-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-16-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:136;--h:80;--f:9;background-image:url(animaciones-newton/newton-mantel-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="A guitar is tuned by tightening the strings: changing the tension changes the sound. In this experiment a vibrator shakes a string at a fixed frequency. With certain weights, clear and steady segments appear. From them you get the speed of the wave for each tension.">Una guitarra se afina apretando las cuerdas: al cambiar la tensión cambia el sonido. En este experimento un vibrador sacude una cuerda a frecuencia fija. Con ciertas pesas aparecen segmentos quietos y bien definidos. De ellos obtienes la rapidez de la onda para cada tensión.</p>
+<p data-en="Before you arrive, review what wavelength, frequency and period are.">Antes de llegar, repasa qué son la longitud de onda, la frecuencia y el periodo.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="The string vibrates with 4 segments. You want to see 2, without changing the frequency or the length. What do you do with the weights?">La cuerda vibra con 4 segmentos. Quieres ver 2, sin cambiar la frecuencia ni el largo. ¿Qué haces con las pesas?</legend>
+<button type="button" class="nw-opt" data-en="Add mass">Pongo más masa</button>
+<button type="button" class="nw-opt" data-en="Remove mass">Quito masa</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#ejemplo&quot;>worked example&lt;/a>.">Guarda tu predicción y compárala con el <a href="#ejemplo">ejemplo resuelto</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Waves that do not travel">Ondas que no avanzan</h2>
+<div class="nw-law">\[v=\lambda f\qquad v=\sqrt{\frac{T}{\mu}}\]</div>
+<p data-en="The first equality holds for any wave. The second, for a string with tension \(T\) and &lt;b>linear density&lt;/b> \(\mu=m/\ell\), its mass per metre.">La primera igualdad vale para cualquier onda. La segunda, para una cuerda con tensión \(T\) y <b>densidad lineal</b> \(\mu=m/\ell\), su masa por metro.</p>
+<h3 data-en="Standing wave">Onda estacionaria</h3>
+<p data-en="The wave goes, reflects at the end and comes back. If the length fits exactly, the two combine into a pattern that does not travel.">La onda va, se refleja en el extremo y vuelve. Si el largo encaja justo, las dos se combinan en un patrón que no avanza.</p>
+<figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Onda estacionaria de tres segmentos con cuatro nodos." data-en-aria-label="Standing wave with three segments and four nodes."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M136 14V268"/><text x="136" y="290" text-anchor="middle">0.2</text><path class="p-grid" d="M206 14V268"/><text x="206" y="290" text-anchor="middle">0.4</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">0.6</text><path class="p-grid" d="M346 14V268"/><text x="346" y="290" text-anchor="middle">0.8</text><path class="p-grid" d="M416 14V268"/><text x="416" y="290" text-anchor="middle">1</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">1.2</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">−1.5</text><path class="p-grid" d="M66 225.7H486"/><text x="57" y="231.7" text-anchor="end">−1</text><path class="p-grid" d="M66 183.3H486"/><text x="57" y="189.3" text-anchor="end">−0.5</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">0</text><path class="p-grid" d="M66 98.7H486"/><text x="57" y="104.7" text-anchor="end">0.5</text><path class="p-grid" d="M66 56.3H486"/><text x="57" y="62.3" text-anchor="end">1</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">1.5</text><path class="p-axis" d="M66 14V268H486"/><path class="p-axis" d="M66 141H486"/><path d="M66 141L71.3 131L76.5 121.2L81.8 111.7L87 102.6L92.3 94L97.5 86L102.8 78.8L108 72.5L113.3 67.1L118.5 62.8L123.8 59.5L129 57.4L134.3 56.4L139.5 56.6L144.8 58L150 60.5L155.3 64.1L160.5 68.8L165.8 74.5L171 81.1L176.3 88.6L181.5 96.8L186.8 105.6L192 114.8L197.3 124.5L202.5 134.4L207.8 144.3L213 154.2L218.3 164L223.5 173.4L228.8 182.4L234 190.8L239.3 198.5L244.5 205.4L249.8 211.4L255 216.4L260.3 220.4L265.5 223.3L270.8 225.1L276 225.7L281.3 225.1L286.5 223.3L291.8 220.4L297 216.4L302.3 211.4L307.5 205.4L312.8 198.5L318 190.8L323.3 182.4L328.5 173.4L333.8 164L339 154.2L344.3 144.3L349.5 134.4L354.8 124.5L360 114.8L365.2 105.6L370.5 96.8L375.8 88.6L381 81.1L386.3 74.5L391.5 68.8L396.8 64.1L402 60.5L407.3 58L412.5 56.6L417.7 56.4L423 57.4L428.3 59.5L433.5 62.8L438.8 67.1L444 72.5L449.3 78.8L454.5 86L459.8 94L465 102.6L470.2 111.7L475.5 121.2L480.8 131L486 141" fill="none" stroke="#bf2f40" stroke-width="3"/><path d="M66 141L71.3 151L76.5 160.8L81.8 170.3L87 179.4L92.3 188L97.5 196L102.8 203.2L108 209.5L113.3 214.9L118.5 219.2L123.8 222.5L129 224.6L134.3 225.6L139.5 225.4L144.8 224L150 221.5L155.3 217.9L160.5 213.2L165.8 207.5L171 200.9L176.3 193.4L181.5 185.2L186.8 176.4L192 167.2L197.3 157.5L202.5 147.6L207.8 137.7L213 127.8L218.3 118L223.5 108.6L228.8 99.6L234 91.2L239.3 83.5L244.5 76.6L249.8 70.6L255 65.6L260.3 61.6L265.5 58.7L270.8 56.9L276 56.3L281.3 56.9L286.5 58.7L291.8 61.6L297 65.6L302.3 70.6L307.5 76.6L312.8 83.5L318 91.2L323.3 99.6L328.5 108.6L333.8 118L339 127.8L344.3 137.7L349.5 147.6L354.8 157.5L360 167.2L365.2 176.4L370.5 185.2L375.8 193.4L381 200.9L386.3 207.5L391.5 213.2L396.8 217.9L402 221.5L407.3 224L412.5 225.4L417.7 225.6L423 224.6L428.3 222.5L433.5 219.2L438.8 214.9L444 209.5L449.3 203.2L454.5 196L459.8 188L465 179.4L470.2 170.3L475.5 160.8L480.8 151L486 141" fill="none" stroke="#bf2f40" stroke-width="3" stroke-dasharray="6 6"/><circle cx="66" cy="141" r="4" fill="#252f2d"/><circle cx="206" cy="141" r="4" fill="#252f2d"/><circle cx="346" cy="141" r="4" fill="#252f2d"/><circle cx="486" cy="141" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Position on the string (m)">Posición en la cuerda (m)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Displacement (cm)">Desplazamiento (cm)</text></svg><figcaption><span><i style="background:#252f2d" class="dot"></i><span data-en="Nodes">Nodos</span></span></figcaption></figure>
+<p data-en="The &lt;b>nodes&lt;/b> do not move; the &lt;b>antinodes&lt;/b>, between them, move the most. Each segment is &lt;b>half&lt;/b> a wavelength. With \(n\) segments in a length \(L\):">Los <b>nodos</b> no se mueven; los <b>antinodos</b>, entre ellos, se mueven al máximo. Cada segmento mide <b>media</b> longitud de onda. Con \(n\) segmentos en un largo \(L\):</p>
+<div class="nw-eq">\[\lambda=\frac{2L}{n}\]</div>
+<div class="nw-idea"><p data-en="&lt;b>Here the vibrator sets the frequency.&lt;/b> Changing the tension changes the speed, and with it the wavelength. Only certain tensions fit a whole number of segments."><b>Aquí la frecuencia la fija el vibrador.</b> Al cambiar la tensión cambia la rapidez, y con ella la longitud de onda. Solo con ciertas tensiones cabe un número entero de segmentos.</p></div>
+<h3 data-en="The line">La recta</h3>
+<p data-en="If \(T=\mu v^2\), a graph of \(T\) against \(v^2\) is a line through the origin with slope \(\mu\). If you plot \(T\) against \(v\), you get a parabola \(T=\mu v^2\).">Si \(T=\mu v^2\), una gráfica de \(T\) contra \(v^2\) es una recta por el origen con pendiente \(\mu\). Si graficas \(T\) contra \(v\), sale una parábola \(T=\mu v^2\).</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Measure \(L\) from the vibrator to the pulley: it is the part that vibrates, not the whole string.">Mide \(L\) del vibrador a la polea: es la parte que vibra, no la cuerda entera.</li>
+   <li data-en="Add mass little by little until the segments look as wide as possible.">Añade masa poco a poco hasta que los segmentos se vean lo más anchos posible.</li>
+   <li data-en="Count segments, not nodes: there is one more node than segments.">Cuenta segmentos, no nodos: hay un nodo más que segmentos.</li>
+   <li data-en="Include the mass of the hanger in the tension.">Incluye la masa del portapesas en la tensión.</li>
+   <li data-en="For \(\mu\), weigh a long piece of the same string, several metres: a short one weighs too little for the scale.">Para \(\mu\), pesa un trozo largo de la misma cuerda, de varios metros: uno corto pesa demasiado poco para la balanza.</li>
+   <li data-en="Check the frequency of the vibrator with your instructor. Plugged into the 60 Hz mains, it may vibrate at 60 or 120 Hz depending on the model.">Comprueba con tu instructor la frecuencia del vibrador. Conectado a la red de 60 Hz, puede vibrar a 60 o a 120 Hz según el modelo.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A string of \(L=1.20\) m vibrates at 120 Hz. The data are illustrative.">Una cuerda de \(L=1.20\) m vibra a 120 Hz. Los datos son ilustrativos.</p>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(n\)</th><th scope="col">\(\lambda\) (m)</th><th scope="col">\(v\) (m/s)</th><th scope="col">\(T\) (N)</th></tr></thead>
+<tbody>
+<tr><td>2</td><td>1.200</td><td>144.0</td><td>8.487</td></tr>
+<tr><td>3</td><td>0.800</td><td>96.0</td><td>3.773</td></tr>
+<tr><td>4</td><td>0.600</td><td>72.0</td><td>2.127</td></tr>
+<tr><td>5</td><td>0.480</td><td>57.6</td><td>1.352</td></tr>
+<tr><td>6</td><td>0.400</td><td>48.0</td><td>0.949</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Tensión contra rapidez al cuadrado: una recta por el origen." data-en-aria-label="Tension against speed squared: a line through the origin."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">5000</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">10000</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">15000</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">20000</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">25000</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 217.2H486"/><text x="57" y="223.2" text-anchor="end">2</text><path class="p-grid" d="M66 166.4H486"/><text x="57" y="172.4" text-anchor="end">4</text><path class="p-grid" d="M66 115.6H486"/><text x="57" y="121.6" text-anchor="end">6</text><path class="p-grid" d="M66 64.8H486"/><text x="57" y="70.8" text-anchor="end">8</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">10</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 268L71.3 264.7L76.5 261.5L81.8 258.2L87 255L92.3 251.7L97.5 248.5L102.8 245.2L108 242L113.3 238.7L118.5 235.5L123.8 232.2L129 229L134.3 225.7L139.5 222.5L144.8 219.2L150 216L155.3 212.7L160.5 209.5L165.8 206.2L171 203L176.3 199.7L181.5 196.5L186.8 193.2L192 190L197.3 186.8L202.5 183.5L207.8 180.3L213 177L218.3 173.8L223.5 170.5L228.8 167.3L234 164L239.3 160.8L244.5 157.5L249.8 154.3L255 151L260.3 147.8L265.5 144.5L270.8 141.3L276 138L281.3 134.8L286.5 131.5L291.8 128.3L297 125L302.3 121.8L307.5 118.5L312.8 115.3L318 112L323.3 108.8L328.5 105.6L333.8 102.3L339 99.1L344.3 95.8L349.5 92.6L354.8 89.3L360 86.1L365.3 82.8L370.5 79.6L375.8 76.3L381 73.1L386.3 69.8L391.5 66.6L396.8 63.3L402 60.1L407.3 56.8L412.5 53.6L417.8 50.3L423 47.1L428.3 43.8L433.5 40.6L438.8 37.3L444 34.1L449.3 30.9L454.5 27.6L459.8 24.4L465 21.1L470.3 17.9L475.5 14.6" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="414.4" cy="52.4" r="4" fill="#252f2d"/><circle cx="220.8" cy="172.2" r="4" fill="#252f2d"/><circle cx="153.1" cy="214" r="4" fill="#252f2d"/><circle cx="121.7" cy="233.6" r="4" fill="#252f2d"/><circle cx="104.7" cy="243.9" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="v² (m²/s²)">v² (m²/s²)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Tension T (N)">Tensión T (N)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="&lt;b>One row, step by step.&lt;/b> With \(n=3\): \(\lambda=2(1.20)/3=0.800\) m, \(v=(0.800)(120)=96.0\) m/s, and the tension from 385 g is \((0.385)(9.8)=3.773\) N."><b>Una fila, paso a paso.</b> Con \(n=3\): \(\lambda=2(1.20)/3=0.800\) m, \(v=(0.800)(120)=96.0\) m/s, y la tensión de 385 g es \((0.385)(9.8)=3.773\) N.</p>
+<p data-en="&lt;b>The slope&lt;/b> is \(\mu=4.09\times10^{-4}\) kg/m. Weighing 5.00 m of the same string gives 2.05 g, that is, \(4.10\times10^{-4}\) kg/m. The difference is 0.2 %."><b>La pendiente</b> es \(\mu=4.09\times10^{-4}\) kg/m. Al pesar 5.00 m de la misma cuerda se obtienen 2.05 g, es decir, \(4.10\times10^{-4}\) kg/m. La diferencia es de 0.2 %.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Taking one segment as a full wavelength.">Tomar un segmento como una longitud de onda completa.</li>
+   <li data-en="Counting nodes instead of segments.">Contar nodos en vez de segmentos.</li>
+   <li data-en="Using \(f=60\) Hz without confirming it: if the vibrator runs at 120, \(\mu\) comes out four times larger.">Usar \(f=60\) Hz sin confirmarlo: si el vibrador va a 120, \(\mu\) sale cuatro veces mayor.</li>
+   <li data-en="Confusing the tension \(T\) with the period \(T\).">Confundir la tensión \(T\) con el periodo \(T\).</li>
+   <li data-en="Writing the tension in grams.">Escribir la tensión en gramos.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A 0.90 m string vibrates with 3 segments at 60 Hz. Find the wavelength and the speed."><b>1.</b> Una cuerda de 0.90 m vibra con 3 segmentos a 60 Hz. Halla la longitud de onda y la rapidez.</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="0.60 m and 36 m/s.">0.60 m y 36 m/s.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> A string of \(5.0\times10^{-4}\) kg/m carries a tension of 0.80 N. How fast do the waves travel?"><b>2.</b> Una cuerda de \(5.0\times10^{-4}\) kg/m soporta una tensión de 0.80 N. ¿Con qué rapidez viajan las ondas?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(\sqrt{0.80/5.0\times10^{-4}}=40\) m/s.">\(\sqrt{0.80/5.0\times10^{-4}}=40\) m/s.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> To go from 4 to 2 segments, with the same frequency and length, by what factor do you multiply the tension?"><b>3.</b> Para pasar de 4 a 2 segmentos, con la misma frecuencia y el mismo largo, ¿por cuánto multiplicas la tensión?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="By 4: the wavelength and the speed double, and the tension goes with the square.">Por 4: la longitud de onda y la rapidez se duplican, y la tensión va con el cuadrado.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> A 4.00 m string has a mass of 1.2 g. What is its linear density?"><b>4.</b> Una cuerda de 4.00 m pesa 1.2 g. ¿Cuál es su densidad lineal?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="\(3.0\times10^{-4}\) kg/m.">\(3.0\times10^{-4}\) kg/m.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> How many nodes do you see on a string with 5 segments, counting the ends?"><b>5.</b> ¿Cuántos nodos ves en una cuerda con 5 segmentos, contando los extremos?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="6.">6.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> What happens if the tension lies between those for 3 and 4 segments?"><b>6.</b> ¿Qué ocurre si la tensión queda entre la de 3 y la de 4 segmentos?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="A whole number of segments does not fit: the reflections do not reinforce each other and the string hardly vibrates.">No cabe un número entero de segmentos: las reflexiones no se refuerzan y la cuerda casi no vibra.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> A guitar string sounds at 196 Hz. By how much must you increase the tension to make it sound at 220 Hz?"><b>7.</b> Una cuerda de guitarra suena a 196 Hz. ¿Cuánto debes aumentar la tensión para que suene a 220 Hz?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="\((220/196)^2=1.26\): 26 % more.">\((220/196)^2=1.26\): un 26 % más.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I confirmed the frequency of the vibrator.">Confirmé la frecuencia del vibrador.</li>
+   <li data-en="I measured the vibrating length, not the total.">Medí el largo que vibra, no el total.</li>
+   <li data-en="I count segments and use \(\lambda=2L/n\).">Cuento segmentos y uso \(\lambda=2L/n\).</li>
+   <li data-en="The tensions are in newtons and include the hanger.">Las tensiones están en newtons e incluyen el portapesas.</li>
+   <li data-en="I measured the linear density with a long piece of string.">Medí la densidad lineal con un trozo largo de cuerda.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-ondas"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-calor.html&quot;>Specific heat&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-calor.html">Calor específico</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

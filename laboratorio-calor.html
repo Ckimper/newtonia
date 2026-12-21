@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Specific heat | Newtonia">Calor específico | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 17 de FISI 3173: calorimetría: identificar un metal por su calor específico.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Calor específico | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 17 de FISI 3173: calorimetría: identificar un metal por su calor específico.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-calor.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 17">FISI 3173, experimento 17</span></p>
+         <h1 class="frsm-title" data-en="&lt;span>Specific heat&lt;/span> of a metal"><span>Calor específico</span> de un metal</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to identify a metal by the heat it gives to water inside a calorimeter.">Guía de preparación. Aprendes a identificar un metal por el calor que cede al agua dentro de un calorímetro.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-17-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-17-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:128;--h:92;--f:12;background-image:url(animaciones-newton/newton-enfriamiento-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="A kilogram of water needs far more heat than one of copper to warm up by one degree. That amount, the &lt;b>specific heat&lt;/b>, tells one material from another. In this experiment you move a metal from boiling water to the cool water of a calorimeter and, with three temperatures and two masses, find out which metal it is.">Un kilogramo de agua necesita mucho más calor que uno de cobre para calentarse un grado. Esa cantidad, el <b>calor específico</b>, distingue un material de otro. En este experimento pasas un metal del agua hirviendo al agua fresca de un calorímetro y, con tres temperaturas y dos masas, averiguas de qué metal es.</p>
+<p data-en="Before you arrive, review the difference between heat and temperature.">Antes de llegar, repasa la diferencia entre calor y temperatura.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You drop 200 g of metal at 100 °C into 200 g of water at 20 °C. What will the final temperature be?">Echas 200 g de metal a 100 °C en 200 g de agua a 20 °C. ¿Cómo queda la temperatura final?</legend>
+<button type="button" class="nw-opt" data-en="Near 60 °C">Cerca de 60 °C</button>
+<button type="button" class="nw-opt" data-en="Much closer to 20 °C">Mucho más cerca de 20 °C</button>
+<button type="button" class="nw-opt" data-en="Much closer to 100 °C">Mucho más cerca de 100 °C</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#ejemplo&quot;>worked example&lt;/a>.">Guarda tu predicción y compárala con el <a href="#ejemplo">ejemplo resuelto</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Heat out and heat in">El calor que sale y el que entra</h2>
+<div class="nw-law">\[Q=mc\,\Delta T\]</div>
+<p data-en="\(Q\) is the heat, in joules; \(m\), the mass; \(c\), the &lt;b>specific heat&lt;/b>, and \(\Delta T=T_{\text{final}}-T_{\text{initial}}\). If the body cools down, \(Q\) is negative.">\(Q\) es el calor, en joules; \(m\), la masa; \(c\), el <b>calor específico</b>, y \(\Delta T=T_{\text{final}}-T_{\text{inicial}}\). Si el cuerpo se enfría, \(Q\) es negativo.</p>
+<h3 data-en="Inside the calorimeter">Dentro del calorímetro</h3>
+<p data-en="The calorimeter is an insulated cup. If no heat escapes, all the heat given by the metal goes to the water, until both reach the same temperature \(T_f\):">El calorímetro es un vaso aislado. Si no se escapa calor, todo el que cede el metal lo recibe el agua, hasta que los dos quedan a la misma temperatura \(T_f\):</p>
+<div class="nw-eq" data-en="\[m_mc_m(T_m-T_f)=m_wc_w(T_f-T_w)\]">\[m_mc_m(T_m-T_f)=m_ac_a(T_f-T_a)\]</div>
+<p data-en="Solving for the specific heat of the metal:">Se despeja el calor específico del metal:</p>
+<div class="nw-eq" data-en="\[c_m=\frac{m_wc_w(T_f-T_w)}{m_m(T_m-T_f)}\]">\[c_m=\frac{m_ac_a(T_f-T_a)}{m_m(T_m-T_f)}\]</div>
+<p data-en="For water, \(c_w=4186\ \mathrm{J/(kg\,°C)}\).">Para el agua, \(c_a=4186\ \mathrm{J/(kg\,°C)}\).</p>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">Material</th><th scope="col">\(c\) (\(\mathrm{J/(kg\,°C)}\))</th></tr></thead>
+<tbody>
+<tr><td data-en="Water">Agua</td><td>4186</td></tr>
+<tr><td data-en="Aluminium">Aluminio</td><td>900</td></tr>
+<tr><td data-en="Iron">Hierro</td><td>450</td></tr>
+<tr><td data-en="Copper">Cobre</td><td>387</td></tr>
+<tr><td data-en="Brass">Latón</td><td>380</td></tr>
+<tr><td data-en="Lead">Plomo</td><td>128</td></tr>
+</tbody></table></div>
+<div class="nw-idea"><p data-en="&lt;b>Heat is not the same as temperature.&lt;/b> The metal drops about 70 °C and the water rises less than 10 °C, but the heat given and the heat received are equal."><b>El calor no es lo mismo que la temperatura.</b> El metal baja unos 70 °C y el agua sube menos de 10 °C, pero el calor cedido y el recibido son iguales.</p></div>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="&lt;b>Safety:&lt;/b> wear goggles and use tongs. The boiling water, the hot plate and the metal burn."><b>Seguridad:</b> usa gafas y pinzas. El agua hirviendo, la plancha y el metal queman.</li>
+   <li data-en="Leave the metal in the boiling water for several minutes, without touching the bottom, so that it reaches its temperature.">Deja el metal en el agua hirviendo varios minutos, sin tocar el fondo, para que alcance su temperatura.</li>
+   <li data-en="Weigh the calorimeter empty and then with water: the mass of the water comes from the difference.">Pesa el calorímetro vacío y luego con agua: la masa del agua sale por diferencia.</li>
+   <li data-en="Use enough water to cover the metal, but no more: with too much, the temperature change is small and hard to measure.">Pon agua suficiente para cubrir el metal, pero no más: con demasiada, el cambio de temperatura es pequeño y difícil de medir.</li>
+   <li data-en="Move the metal quickly, shaking off the hot water stuck to it.">Pasa el metal rápido, sacudiendo el agua caliente que lleva pegada.</li>
+   <li data-en="Cover, stir gently and record the &lt;b>maximum&lt;/b> temperature, not the one after a while.">Tapa, agita con suavidad y anota la temperatura <b>máxima</b>, no la que haya al cabo de un rato.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="An unknown 210 g metal goes from 99.5 °C into 150 g of water at 23.0 °C. The data are illustrative.">Un metal desconocido de 210 g pasa de 99.5 °C a 150 g de agua a 23.0 °C. Los datos son ilustrativos.</p>
+<figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Temperatura del agua: constante en 23 grados, sube al entrar el metal y se nivela cerca de 31.6." data-en-aria-label="Water temperature: constant at 23 degrees, rises when the metal enters and levels off near 31.6."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M136 14V268"/><text x="136" y="290" text-anchor="middle">20</text><path class="p-grid" d="M206 14V268"/><text x="206" y="290" text-anchor="middle">40</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">60</text><path class="p-grid" d="M346 14V268"/><text x="346" y="290" text-anchor="middle">80</text><path class="p-grid" d="M416 14V268"/><text x="416" y="290" text-anchor="middle">100</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">120</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">22</text><path class="p-grid" d="M66 225.7H486"/><text x="57" y="231.7" text-anchor="end">24</text><path class="p-grid" d="M66 183.3H486"/><text x="57" y="189.3" text-anchor="end">26</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">28</text><path class="p-grid" d="M66 98.7H486"/><text x="57" y="104.7" text-anchor="end">30</text><path class="p-grid" d="M66 56.3H486"/><text x="57" y="62.3" text-anchor="end">32</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">34</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 246.8L69.5 246.8L73 246.8L76.5 246.8L80 246.8L83.5 246.8L87 246.8L90.5 246.8L94 246.8L97.5 246.8L101 246.8L104.5 246.8L108 246.8L111.5 246.8L115 246.8L118.5 246.8L122 246.8L125.5 246.8L129 246.8L132.5 246.8L136 246.8L139.5 231L143 216.6L146.5 203.4L150 191.3L153.5 180.3L157 170.3L160.5 161.1L164 152.8L167.5 145.1L171 138.1L174.5 131.8L178 125.9L181.5 120.6L185 115.8L188.5 111.4L192 107.3L195.5 103.6L199 100.2L202.5 97.2L206 94.3L209.5 91.8L213 89.4L216.5 87.3L220 85.3L223.5 83.6L227 81.9L230.5 80.4L234 79.1L237.5 77.8L241 76.7L244.5 75.7L248 74.7L251.5 73.9L255 73.1L258.5 72.4L262 71.7L265.5 71.1L269 70.6L272.5 70.1L276 69.6L279.5 69.2L283 68.8L286.5 68.5L290 68.1L293.5 67.8L297 67.6L300.5 67.3L304 67.1L307.5 66.9L311 66.7L314.5 66.6L318 66.4L321.5 66.3L325 66.1L328.5 66L332 65.9L335.5 65.8L339 65.7L342.5 65.7L346 65.6L349.5 65.5L353 65.4L356.5 65.4L360 65.3L363.5 65.3L367 65.3L370.5 65.2L374 65.2L377.5 65.1L381 65.1L384.5 65.1L388 65.1L391.5 65L395 65L398.5 65L402 65L405.5 65L409 65L412.5 64.9L416 64.9L419.5 64.9L423 64.9L426.5 64.9L430 64.9L433.5 64.9L437 64.9L440.5 64.9L444 64.9L447.5 64.9L451 64.9L454.5 64.8L458 64.8L461.5 64.8L465 64.8L468.5 64.8L472 64.8L475.5 64.8L479 64.8L482.5 64.8L486 64.8" fill="none" stroke="#bf2f40" stroke-width="3"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Water temperature (°C)">Temperatura del agua (°C)</text></svg></figure>
+<p data-en="The water levels off at 31.6 °C. It received">El agua se nivela en 31.6 °C. Recibió</p>
+<div class="nw-eq">\[Q=(0.150)(4186)(31.6-23.0)=5400\ \mathrm{J}\]</div>
+<p data-en="and that is the heat the metal gave when it dropped 67.9 °C:">y ese es el calor que cedió el metal al bajar 67.9 °C:</p>
+<div class="nw-eq">\[c_m=\frac{5400}{(0.210)(67.9)}=379\ \mathrm{J/(kg\,°C)}\]</div>
+<p data-en="&lt;b>Which metal is it?&lt;/b> It is within 2.1 % of copper and 0.3 % of brass. The sensor has ±0.5 °C, which in a rise of 8.6 °C is already 6 %. This measurement cannot tell the two apart: you must also look at the colour or the density."><b>¿Qué metal es?</b> Está a 2.1 % del cobre y a 0.3 % del latón. El sensor tiene ±0.5 °C, y eso en una subida de 8.6 °C ya es un 6 %. Con esta medida no se pueden distinguir los dos: hay que mirar también el color o la densidad.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Using the mass of the calorimeter with water as if it were that of the water.">Usar la masa del calorímetro con agua como si fuera la del agua.</li>
+   <li data-en="Subtracting the temperatures the wrong way round.">Restar las temperaturas al revés.</li>
+   <li data-en="Using the same \(\Delta T\) for the metal and the water.">Usar la misma \(\Delta T\) para el metal y para el agua.</li>
+   <li data-en="Mixing grams with \(\mathrm{J/(kg\,°C)}\).">Mezclar gramos con \(\mathrm{J/(kg\,°C)}\).</li>
+   <li data-en="Adding 273 to the differences: a change of 1 °C is equal to one of 1 K.">Sumar 273 a las diferencias: un cambio de 1 °C es igual a uno de 1 K.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> How much heat is needed to raise 200 g of water from 25 °C to 75 °C?"><b>1.</b> ¿Cuánto calor hace falta para subir 200 g de agua de 25 °C a 75 °C?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\((0.200)(4186)(50)=4.2\times10^4\) J.">\((0.200)(4186)(50)=4.2\times10^4\) J.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> With that same heat, by how many degrees would a 200 g aluminium block rise?"><b>2.</b> Con ese mismo calor, ¿cuántos grados subiría un bloque de aluminio de 200 g?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="41860/(0.200 × 900) = 233 °C.">41860/(0.200 × 900) = 233 °C.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> A 0.150 kg metal at 98 °C is dropped into 0.200 kg of water at 22 °C. They end at 32.6 °C. Find the specific heat and identify it."><b>3.</b> Un metal de 0.150 kg a 98 °C se echa en 0.200 kg de agua a 22 °C. Quedan a 32.6 °C. Halla el calor específico e identifícalo.</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="\((0.200)(4186)(10.6)/[(0.150)(65.4)]=905\ \mathrm{J/(kg\,°C)}\): aluminium.">\((0.200)(4186)(10.6)/[(0.150)(65.4)]=905\ \mathrm{J/(kg\,°C)}\): aluminio.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> The metal cools a little in the air while you move it. Is the calculated specific heat larger or smaller than the real one?"><b>4.</b> El metal se enfría un poco en el aire al pasarlo. ¿El calor específico calculado sale mayor o menor que el real?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="Smaller: the water warms up less than it should.">Menor: el agua se calienta menos de lo que debería.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> And if you carry a few drops of boiling water with the metal?"><b>5.</b> ¿Y si arrastras unas gotas de agua hirviendo con el metal?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="Larger: those drops also heat the water and it looks as if the metal gave more heat.">Mayor: esas gotas también calientan el agua y parece que el metal cedió más calor.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> You mix 100 g of water at 80 °C with 300 g at 20 °C. What is the final temperature?"><b>6.</b> Mezclas 100 g de agua a 80 °C con 300 g a 20 °C. ¿A qué temperatura quedan?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="(100 × 80 + 300 × 20)/400 = 35 °C.">(100 × 80 + 300 × 20)/400 = 35 °C.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> Why do islands have steadier temperatures than the interior of a continent?"><b>7.</b> ¿Por qué las islas tienen temperaturas más estables que el interior de un continente?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="The sea has a very high specific heat: it absorbs or gives a lot of heat while its temperature changes little.">El mar tiene un calor específico muy alto: absorbe o cede mucho calor cambiando poco de temperatura.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I have goggles and tongs.">Tengo gafas y pinzas.</li>
+   <li data-en="I weighed the dry metal and the empty calorimeter.">Pesé el metal seco y el calorímetro vacío.</li>
+   <li data-en="I recorded the temperature of the cool water just before adding the metal.">Anoté la temperatura del agua fresca justo antes de meter el metal.</li>
+   <li data-en="I stirred and waited for the temperature to level off.">Agité y esperé a que la temperatura se nivelara.</li>
+   <li data-en="I decided which metal it is taking the uncertainty into account.">Decidí qué metal es teniendo en cuenta la incertidumbre.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-calor"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-equipotenciales.html&quot;>Equipotential lines and the electric field&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-equipotenciales.html">Las líneas equipotenciales y el campo eléctrico</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

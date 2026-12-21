@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="RC circuit | Newtonia">Circuito RC | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 6 de FISI 3174: carga y descarga de un capacitor, constante de tiempo y vida media.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Circuito RC | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 6 de FISI 3174: carga y descarga de un capacitor, constante de tiempo y vida media.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-rc.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 6">FISI 3174, experimento 6</span></p>
+         <h1 class="frsm-title" data-en="The &lt;span>RC circuit&lt;/span>">El <span>circuito RC</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to read an exponential curve and to get from it the time constant of a circuit.">Guía de preparación. Aprendes a leer una curva exponencial y a sacar de ella la constante de tiempo de un circuito.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-6-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-6-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:128;--h:92;--f:12;background-image:url(animaciones-newton/newton-enfriamiento-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="A camera flash takes a few seconds to be ready: a capacitor is charging through a resistor. How long does it take and what does it depend on? In this experiment you record the voltage of a capacitor while it charges and discharges, and fit an exponential.">El flash de una cámara tarda unos segundos en estar listo: hay un capacitor cargándose a través de una resistencia. ¿Cuánto tarda y de qué depende? En este experimento registras el voltaje de un capacitor mientras se carga y mientras se descarga, y ajustas una exponencial.</p>
+<p data-en="Before you arrive, review the exponential function, the natural logarithm and &lt;a href=&quot;laboratorio-capacitores.html&quot;>capacitors&lt;/a>. The curve is the same one you saw when heating the sensor in the &lt;a href=&quot;laboratorio-introduccion.html&quot;>introduction&lt;/a>.">Antes de llegar, repasa la función exponencial, el logaritmo natural y los <a href="laboratorio-capacitores.html">capacitores</a>. La curva es la misma que viste al calentar el sensor en la <a href="laboratorio-introduccion.html">introducción</a>.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="A capacitor drops from 4 V to 2 V in 7 seconds. How much longer does it take to reach 1 V?">Un capacitor baja de 4 V a 2 V en 7 segundos. ¿Cuánto más tarda en llegar a 1 V?</legend>
+<button type="button" class="nw-opt" data-en="3.5 s">3.5 s</button>
+<button type="button" class="nw-opt" data-en="7 s">7 s</button>
+<button type="button" class="nw-opt" data-en="14 s">14 s</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Charging and discharging">Cargar y descargar</h2>
+<p data-en="As it discharges, the capacitor drives current through the resistor. The less charge remains, the less it pushes, so it drops quickly at first and slowly at the end:">Al descargarse, el capacitor empuja corriente por la resistencia. Cuanta menos carga queda, menos empuja, así que baja rápido al principio y lento al final:</p>
+<div class="nw-law">\[V=V_0\,e^{-t/\tau}\qquad\tau=RC\]</div>
+<p data-en="When charging with a battery of voltage \(V_0\) the opposite happens:">Al cargarse con una batería de voltaje \(V_0\) ocurre lo contrario:</p>
+<div class="nw-eq">\[V=V_0\left(1-e^{-t/\tau}\right)\]</div>
+<figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Voltaje contra tiempo: la carga sube hacia 3 voltios y la descarga baja hacia cero." data-en-aria-label="Voltage against time: charging rises towards 3 volts and discharging falls towards zero."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">10</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">20</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">30</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">40</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">50</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 231.7H486"/><text x="57" y="237.7" text-anchor="end">0.5</text><path class="p-grid" d="M66 195.4H486"/><text x="57" y="201.4" text-anchor="end">1</text><path class="p-grid" d="M66 159.1H486"/><text x="57" y="165.1" text-anchor="end">1.5</text><path class="p-grid" d="M66 122.9H486"/><text x="57" y="128.9" text-anchor="end">2</text><path class="p-grid" d="M66 86.6H486"/><text x="57" y="92.6" text-anchor="end">2.5</text><path class="p-grid" d="M66 50.3H486"/><text x="57" y="56.3" text-anchor="end">3</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">3.5</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 268L71.3 254.8L76.5 242.4L81.8 230.8L87 219.8L92.3 209.6L97.5 199.9L102.8 190.9L108 182.3L113.3 174.3L118.5 166.8L123.8 159.8L129 153.1L134.3 146.9L139.5 141L144.8 135.5L150 130.4L155.3 125.5L160.5 121L165.8 116.7L171 112.7L176.3 108.9L181.5 105.3L186.8 102L192 98.9L197.3 95.9L202.5 93.2L207.8 90.6L213 88.1L218.3 85.8L223.5 83.7L228.8 81.7L234 79.8L239.3 78L244.5 76.3L249.8 74.7L255 73.2L260.3 71.8L265.5 70.5L270.8 69.3L276 68.2L281.3 67.1L286.5 66.1L291.8 65.1L297 64.2L302.3 63.4L307.5 62.6L312.8 61.8L318 61.1L323.3 60.5L328.5 59.9L333.8 59.3L339 58.7L344.3 58.2L349.5 57.7L354.8 57.3L360 56.9L365.3 56.5L370.5 56.1L375.8 55.7L381 55.4L386.3 55.1L391.5 54.8L396.8 54.5L402 54.3L407.3 54L412.5 53.8L417.8 53.6L423 53.4L428.3 53.2L433.5 53L438.8 52.9L444 52.7L449.3 52.6L454.5 52.4L459.8 52.3L465 52.2L470.3 52.1L475.5 51.9L480.8 51.8L486 51.8" fill="none" stroke="#2b6cb0" stroke-width="3"/><path d="M66 50.3L71.3 63.5L76.5 75.9L81.8 87.5L87 98.4L92.3 108.7L97.5 118.4L102.8 127.4L108 135.9L113.3 144L118.5 151.5L123.8 158.5L129 165.2L134.3 171.4L139.5 177.2L144.8 182.7L150 187.9L155.3 192.8L160.5 197.3L165.8 201.6L171 205.6L176.3 209.4L181.5 213L186.8 216.3L192 219.4L197.3 222.4L202.5 225.1L207.8 227.7L213 230.2L218.3 232.5L223.5 234.6L228.8 236.6L234 238.5L239.3 240.3L244.5 242L249.8 243.6L255 245.1L260.3 246.4L265.5 247.7L270.8 249L276 250.1L281.3 251.2L286.5 252.2L291.8 253.2L297 254.1L302.3 254.9L307.5 255.7L312.8 256.5L318 257.2L323.3 257.8L328.5 258.4L333.8 259L339 259.6L344.3 260.1L349.5 260.6L354.8 261L360 261.4L365.3 261.8L370.5 262.2L375.8 262.5L381 262.9L386.3 263.2L391.5 263.5L396.8 263.8L402 264L407.3 264.3L412.5 264.5L417.8 264.7L423 264.9L428.3 265.1L433.5 265.3L438.8 265.4L444 265.6L449.3 265.7L454.5 265.9L459.8 266L465 266.1L470.3 266.2L475.5 266.3L480.8 266.4L486 266.5" fill="none" stroke="#bf2f40" stroke-width="3"/><path d="M150 268L150 130.4" fill="none" stroke="#252f2d" stroke-width="3" stroke-dasharray="6 6"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Voltage V (V)">Voltaje V (V)</text></svg><figcaption><span><i style="background:#2b6cb0"></i><span data-en="Charging">Carga</span></span><span><i style="background:#bf2f40"></i><span data-en="Discharging">Descarga</span></span><span><i style="background:#252f2d"></i><span data-en="t=τ">t=τ</span></span></figcaption></figure>
+<h3 data-en="The time constant">La constante de tiempo</h3>
+<p data-en="\(\tau=RC\) is measured in seconds. It is the time in which the discharge drops to 37 % of the initial value, or the charge reaches 63 % of the final one. After \(5\tau\) less than 1 % is left.">\(\tau=RC\) se mide en segundos. Es el tiempo en que la descarga baja al 37 % del valor inicial, o la carga llega al 63 % del final. Tras \(5\tau\) queda menos del 1 %.</p>
+<div class="nw-eq">\[1\ \Omega\cdot\mathrm F=1\ \frac{\mathrm V}{\mathrm A}\cdot\frac{\mathrm C}{\mathrm V}=1\ \frac{\mathrm C}{\mathrm{C/s}}=1\ \mathrm s\]</div>
+<h3 data-en="The half-life">La vida media</h3>
+<p data-en="It is the time in which the voltage drops by half, no matter where you start counting:">Es el tiempo en que el voltaje baja a la mitad, sin importar desde dónde empieces a contar:</p>
+<div class="nw-eq">\[t_{1/2}=\tau\ln2=0.693\,\tau\]</div>
+<div class="nw-idea"><p data-en="&lt;b>The fit.&lt;/b> The program fits \(V=A\,e^{-Ct}+B\). So \(\tau=1/C\), and \(B\) only absorbs the sensor’s zero offset."><b>El ajuste.</b> El programa ajusta \(V=A\,e^{-Ct}+B\). Entonces \(\tau=1/C\), y \(B\) solo recoge el cero mal puesto del sensor.</p></div>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Connect the electrolytic capacitor with the correct polarity.">Conecta el capacitor electrolítico con la polaridad correcta.</li>
+   <li data-en="Before charging it, discharge it completely by joining its terminals.">Antes de cargarlo, descárgalo del todo uniendo sus terminales.</li>
+   <li data-en="Place the voltage sensor in parallel with the capacitor.">Pon el sensor de voltaje en paralelo con el capacitor.</li>
+   <li data-en="Coordinate: “Start” and the switch at the same time. If they are out of step, fit only from where the curve begins.">Coordina: “Start” y el interruptor a la vez. Si se desfasan, ajusta solo desde que empieza la curva.</li>
+   <li data-en="Take data for at least \(5\tau\). Calculate \(RC\) beforehand to know how long that is.">Toma datos durante al menos \(5\tau\). Calcula \(RC\) antes para saber cuánto es.</li>
+   <li data-en="Measure \(R\) and \(C\) with the multimeter: the printed value of the capacitor can be off by 20 %.">Mide \(R\) y \(C\) con el multímetro: el valor impreso del capacitor puede variar un 20 %.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="Discharge of a \(103\ \mu\mathrm F\) capacitor through a 99.6 kΩ resistor. The data are illustrative.">Descarga de un capacitor de \(103\ \mu\mathrm F\) por una resistencia de 99.6 kΩ. Los datos son ilustrativos.</p>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(t\) (s)</th><th scope="col">\(V\) (V)</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>3.00</td></tr>
+<tr><td>5</td><td>1.87</td></tr>
+<tr><td>10</td><td>1.14</td></tr>
+<tr><td>15</td><td>0.72</td></tr>
+<tr><td>20</td><td>0.44</td></tr>
+<tr><td>30</td><td>0.16</td></tr>
+<tr><td>40</td><td>0.08</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Voltaje contra tiempo en la descarga, con el ajuste exponencial." data-en-aria-label="Voltage against time during discharge, with the exponential fit."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M171 14V268"/><text x="171" y="290" text-anchor="middle">10</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">20</text><path class="p-grid" d="M381 14V268"/><text x="381" y="290" text-anchor="middle">30</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">40</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 231.7H486"/><text x="57" y="237.7" text-anchor="end">0.5</text><path class="p-grid" d="M66 195.4H486"/><text x="57" y="201.4" text-anchor="end">1</text><path class="p-grid" d="M66 159.1H486"/><text x="57" y="165.1" text-anchor="end">1.5</text><path class="p-grid" d="M66 122.9H486"/><text x="57" y="128.9" text-anchor="end">2</text><path class="p-grid" d="M66 86.6H486"/><text x="57" y="92.6" text-anchor="end">2.5</text><path class="p-grid" d="M66 50.3H486"/><text x="57" y="56.3" text-anchor="end">3</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">3.5</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 50.3L71.3 60.5L76.5 70.2L81.8 79.4L87 88.2L92.3 96.6L97.5 104.6L102.8 112.2L108 119.5L113.3 126.5L118.5 133.1L123.8 139.4L129 145.4L134.3 151.1L139.5 156.6L144.8 161.8L150 166.7L155.3 171.5L160.5 176L165.8 180.3L171 184.4L176.3 188.3L181.5 192L186.8 195.6L192 198.9L197.3 202.2L202.5 205.2L207.8 208.2L213 211L218.3 213.6L223.5 216.2L228.8 218.6L234 220.9L239.3 223.1L244.5 225.2L249.8 227.2L255 229.1L260.3 230.9L265.5 232.7L270.8 234.3L276 235.9L281.3 237.4L286.5 238.8L291.8 240.2L297 241.5L302.3 242.7L307.5 243.9L312.8 245L318 246.1L323.3 247.1L328.5 248.1L333.8 249L339 249.9L344.3 250.8L349.5 251.6L354.8 252.3L360 253.1L365.3 253.8L370.5 254.4L375.8 255.1L381 255.7L386.3 256.2L391.5 256.8L396.8 257.3L402 257.8L407.3 258.3L412.5 258.7L417.8 259.2L423 259.6L428.3 260L433.5 260.4L438.8 260.7L444 261.1L449.3 261.4L454.5 261.7L459.8 262L465 262.3L470.3 262.5L475.5 262.8L480.8 263L486 263.3" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="66" cy="50.3" r="4" fill="#252f2d"/><circle cx="118.5" cy="132.3" r="4" fill="#252f2d"/><circle cx="171" cy="185.1" r="4" fill="#252f2d"/><circle cx="223.5" cy="215.5" r="4" fill="#252f2d"/><circle cx="276" cy="235.9" r="4" fill="#252f2d"/><circle cx="381" cy="256.4" r="4" fill="#252f2d"/><circle cx="486" cy="262.5" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Voltage V (V)">Voltaje V (V)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The fit gives \(C=0.0957\ \mathrm{s^{-1}}\). The time constant is">El ajuste da \(C=0.0957\ \mathrm{s^{-1}}\). La constante de tiempo es</p>
+<div class="nw-eq">\[\tau=\frac1{0.0957}=10.4\ \mathrm s\]</div>
+<p data-en="&lt;b>From the components:&lt;/b> \(RC=(9.96\times10^4)(1.03\times10^{-4})=10.3\) s. The difference is 1.9 %."><b>Con los componentes:</b> \(RC=(9.96\times10^4)(1.03\times10^{-4})=10.3\) s. La diferencia es de 1.9 %.</p>
+<p data-en="&lt;b>The half-life:&lt;/b> \(0.693\,\tau=7.2\) s. On the graph, the voltage passes through 1.50 V at 7.3 s."><b>La vida media:</b> \(0.693\,\tau=7.2\) s. En la gráfica, el voltaje pasa por 1.50 V a los 7.3 s.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Taking the coefficient \(C\) of the fit as the time constant or as the capacitance.">Tomar el coeficiente \(C\) del ajuste como la constante de tiempo o como la capacitancia.</li>
+   <li data-en="Confusing \(\tau\) with the half-life.">Confundir \(\tau\) con la vida media.</li>
+   <li data-en="Saying that the capacitor discharges “in” \(\tau\) seconds: 37 % is still left.">Decir que el capacitor se descarga “en” \(\tau\) segundos: todavía le queda el 37 %.</li>
+   <li data-en="Forgetting the prefixes k and μ when calculating \(RC\).">Olvidar los prefijos k y μ al calcular \(RC\).</li>
+   <li data-en="Including in the fit the data taken before the switch was moved.">Incluir en el ajuste los datos anteriores a mover el interruptor.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> Calculate the time constant of 47 kΩ and \(220\ \mu\mathrm F\). How long does it take to discharge almost completely?"><b>1.</b> Calcula la constante de tiempo de 47 kΩ y \(220\ \mu\mathrm F\). ¿Cuánto tarda en descargarse casi por completo?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="10.3 s; about 52 s, that is, 5τ.">10.3 s; unos 52 s, es decir, 5τ.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> That capacitor starts at 6.0 V. What is its voltage after 15 s?"><b>2.</b> Ese capacitor empieza a 6.0 V. ¿Qué voltaje tiene a los 15 s?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(6.0\,e^{-15/10.3}=1.41\) V.">\(6.0\,e^{-15/10.3}=1.41\) V.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> A fit gives \(V=4.8e^{-0.125t}+0.02\). Find the time constant and the half-life."><b>3.</b> Un ajuste da \(V=4.8e^{-0.125t}+0.02\). Halla la constante de tiempo y la vida media.</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="τ = 1/0.125 = 8.0 s and 5.5 s.">τ = 1/0.125 = 8.0 s y 5.5 s.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> What happens to the discharge curve if you double the resistance? And if you double the initial voltage?"><b>4.</b> ¿Qué le pasa a la curva de descarga si duplicas la resistencia? ¿Y si duplicas el voltaje inicial?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="With more resistance it takes twice as long. With more voltage it starts higher, but the time constant does not change.">Con más resistencia tarda el doble. Con más voltaje empieza más arriba, pero la constante de tiempo no cambia.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> A capacitor charges from 9.0 V with \(\tau=4.0\) s. How long does it take to reach 6.0 V?"><b>5.</b> Un capacitor se carga con 9.0 V y \(\tau=4.0\) s. ¿Cuánto tarda en llegar a 6.0 V?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="\(1-6.0/9.0=e^{-t/4.0}\), so \(t=4.0\ln3=4.4\) s.">\(1-6.0/9.0=e^{-t/4.0}\), así que \(t=4.0\ln3=4.4\) s.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> Just as the switch closes, with the capacitor empty, what is the current? And much later?"><b>6.</b> Justo al cerrar el interruptor, con el capacitor vacío, ¿cuánto vale la corriente? ¿Y mucho después?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="At first \(I=V_0/R\), because the capacitor has no voltage yet. In the end, zero.">Al principio \(I=V_0/R\), porque el capacitor aún no tiene voltaje. Al final, cero.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> You want to get \(\tau\) from a line. What do you plot against time?"><b>7.</b> Quieres sacar \(\tau\) de una recta. ¿Qué graficas contra el tiempo?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="\(\ln V\). Since \(\ln V=\ln V_0-t/\tau\), the slope is \(-1/\tau\).">\(\ln V\). Como \(\ln V=\ln V_0-t/\tau\), la pendiente es \(-1/\tau\).</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I calculated \(RC\) and know how long to take data.">Calculé \(RC\) y sé cuánto tiempo tomar datos.</li>
+   <li data-en="I checked the polarity of the capacitor.">Revisé la polaridad del capacitor.</li>
+   <li data-en="The capacitor started discharged.">El capacitor empezó descargado.</li>
+   <li data-en="I got \(\tau\) as \(1/C\) from the fit.">Saqué \(\tau\) como \(1/C\) del ajuste.</li>
+   <li data-en="I compared the half-life from the graph with \(0.693\,\tau\).">Comparé la vida media de la gráfica con \(0.693\,\tau\).</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-rc"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-campo-magnetico.html&quot;>Investigating magnetic fields&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-campo-magnetico.html">Investiguemos los campos magnéticos</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

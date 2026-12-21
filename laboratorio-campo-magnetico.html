@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Investigating magnetic fields | Newtonia">Investiguemos los campos magnéticos | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 7 de FISI 3174: campo de un solenoide según la posición y la corriente, y permeabilidad del vacío.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Investiguemos los campos magnéticos | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 7 de FISI 3174: campo de un solenoide según la posición y la corriente, y permeabilidad del vacío.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-campo-magnetico.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 7">FISI 3174, experimento 7</span></p>
+         <h1 class="frsm-title" data-en="The &lt;span>magnetic field&lt;/span> of a solenoid">El <span>campo magnético</span> de un solenoide</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to produce a magnetic field with a current and to obtain a constant of nature from the slope of a graph.">Guía de preparación. Aprendes a producir un campo magnético con corriente y a obtener, de la pendiente de una gráfica, una constante de la naturaleza.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-7-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-7-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:144;--h:104;--f:12;background-image:url(animaciones-newton/newton-telescopio-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="A coiled wire carrying current behaves like a magnet that you can switch on and off. In this experiment you measure its field inside and towards the outside, and then change it with the current. In the second part you draw the patterns of permanent magnets.">Un alambre enrollado y con corriente se comporta como un imán que puedes encender y apagar. En este experimento mides su campo por dentro y hacia afuera, y luego lo cambias con la corriente. En la segunda parte dibujas los patrones de imanes permanentes.</p>
+<p data-en="Before you arrive, review the idea of a field in the &lt;a href=&quot;laboratorio-equipotenciales.html&quot;>equipotential lines&lt;/a> guide.">Antes de llegar, repasa el concepto de campo en la guía de <a href="laboratorio-equipotenciales.html">líneas equipotenciales</a>.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You move the sensor from the centre of the solenoid to its edge. How does the field change?">Mueves el sensor desde el centro del solenoide hasta el borde. ¿Cómo cambia el campo?</legend>
+<button type="button" class="nw-opt" data-en="It falls in a straight line from the centre">Baja en línea recta desde el centro</button>
+<button type="button" class="nw-opt" data-en="It hardly changes and drops near the edge">Casi no cambia y baja cerca del borde</button>
+<button type="button" class="nw-opt" data-en="It increases towards the edge">Aumenta hacia el borde</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#ejemplo&quot;>worked example&lt;/a>.">Guarda tu predicción y compárala con el <a href="#ejemplo">ejemplo resuelto</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Currents that act as magnets">Corrientes que hacen de imán</h2>
+<p data-en="Every current produces a magnetic field \(\vec B\), measured in teslas (T). In a long &lt;b>solenoid&lt;/b>, the fields of all the turns add up inside and almost cancel outside:">Toda corriente produce un campo magnético \(\vec B\), que se mide en teslas (T). En un <b>solenoide</b> largo, los campos de todas las vueltas se suman por dentro y casi se cancelan por fuera:</p>
+<div class="nw-law">\[B=\mu_0\,\frac NL\,I\]</div>
+<p data-en="\(N\) is the number of turns and \(L\) the length of the solenoid. \(\mu_0=4\pi\times10^{-7}\ \mathrm{T\,m/A}\) is the &lt;b>permeability of free space&lt;/b>.">\(N\) es el número de vueltas y \(L\) el largo del solenoide. \(\mu_0=4\pi\times10^{-7}\ \mathrm{T\,m/A}\) es la <b>permeabilidad del vacío</b>.</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 200" style="max-width:440px" role="img" aria-label="Corte de un solenoide: el campo es uniforme y horizontal por dentro y se abre al salir." data-en-aria-label="Cross-section of a solenoid: the field is uniform and horizontal inside and spreads out at the ends."><circle cx="140" cy="80" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="140" cy="130" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="156" cy="80" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="156" cy="130" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="172" cy="80" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="172" cy="130" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="188" cy="80" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="188" cy="130" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="204" cy="80" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="204" cy="130" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="220" cy="80" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="220" cy="130" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="236" cy="80" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="236" cy="130" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="252" cy="80" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="252" cy="130" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="268" cy="80" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="268" cy="130" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="284" cy="80" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="284" cy="130" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="300" cy="80" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><circle cx="300" cy="130" r="3" fill="none" stroke="#252f2d" stroke-width="2.2"/><path d="M90.0 92.0L342.0 92.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M350 92L338.0 87.0L338.0 97.0Z" fill="#bf2f40"/><path d="M80.0 105.0L352.0 105.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M360 105L348.0 100.0L348.0 110.0Z" fill="#bf2f40"/><path d="M90.0 118.0L342.0 118.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M350 118L338.0 113.0L338.0 123.0Z" fill="#bf2f40"/><path d="M392 61L391.7 70.2L390.7 73.9L389 76.8L386.7 79.1L383.7 81.2L380.1 82.9L375.7 84.5L370.5 85.9L364.6 87.1L357.9 88.1L350.3 89.1L341.6 89.8L331.8 90.5L320.6 91.1L307.5 91.5L291.7 91.8L270.8 91.9L220 92L169.2 91.9L148.3 91.8L132.5 91.5L119.4 91.1L108.2 90.5L98.4 89.8L89.7 89.1L82.1 88.1L75.4 87.1L69.5 85.9L64.3 84.5L59.9 82.9L56.3 81.2L53.3 79.1L51 76.8L49.3 73.9L48.3 70.2L48 61L48.3 51.8L49.3 48.1L51 45.2L53.3 42.9L56.3 40.8L59.9 39.1L64.3 37.5L69.5 36.1L75.4 34.9L82.1 33.9L89.7 32.9L98.4 32.2L108.2 31.5L119.4 30.9L132.5 30.5L148.3 30.2L169.2 30.1L220 30L270.8 30.1L291.7 30.2L307.5 30.5L320.6 30.9L331.8 31.5L341.6 32.2L350.3 32.9L357.9 33.9L364.6 34.9L370.5 36.1L375.7 37.5L380.1 39.1L383.7 40.8L386.7 42.9L389 45.2L390.7 48.1L391.7 51.8L392 61" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M392 149L391.7 158.2L390.7 161.9L389 164.8L386.7 167.1L383.7 169.2L380.1 170.9L375.7 172.5L370.5 173.9L364.6 175.1L357.9 176.1L350.3 177.1L341.6 177.8L331.8 178.5L320.6 179.1L307.5 179.5L291.7 179.8L270.8 179.9L220 180L169.2 179.9L148.3 179.8L132.5 179.5L119.4 179.1L108.2 178.5L98.4 177.8L89.7 177.1L82.1 176.1L75.4 175.1L69.5 173.9L64.3 172.5L59.9 170.9L56.3 169.2L53.3 167.1L51 164.8L49.3 161.9L48.3 158.2L48 149L48.3 139.8L49.3 136.1L51 133.2L53.3 130.9L56.3 128.8L59.9 127.1L64.3 125.5L69.5 124.1L75.4 122.9L82.1 121.9L89.7 120.9L98.4 120.2L108.2 119.5L119.4 118.9L132.5 118.5L148.3 118.2L169.2 118.1L220 118L270.8 118.1L291.7 118.2L307.5 118.5L320.6 118.9L331.8 119.5L341.6 120.2L350.3 120.9L357.9 121.9L364.6 122.9L370.5 124.1L375.7 125.5L380.1 127.1L383.7 128.8L386.7 130.9L389 133.2L390.7 136.1L391.7 139.8L392 149" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M226.0 30.0L218.0 30.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M210 30L222.0 35.0L222.0 25.0Z" fill="#bf2f40"/><path d="M226.0 180.0L218.0 180.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M210 180L222.0 185.0L222.0 175.0Z" fill="#bf2f40"/><text x="110" y="150" style="fill:#2b6cb0" text-anchor="middle">S</text><text x="330" y="150" style="fill:#2b6cb0" text-anchor="middle">N</text><text x="376" y="109" style="fill:#bf2f40" text-anchor="start"><tspan font-style="italic">B</tspan></text><text x="220" y="152" style="fill:#252f2d" text-anchor="middle" data-en="&lt;tspan font-style=&quot;italic&quot;>N&lt;/tspan> turns, length &lt;tspan font-style=&quot;italic&quot;>L&lt;/tspan>"><tspan font-style="italic">N</tspan> vueltas, largo <tspan font-style="italic">L</tspan></text></svg></figure>
+<h3 data-en="The direction">El sentido</h3>
+<p data-en="&lt;b>Right-hand rule:&lt;/b> curl your fingers in the direction of the current and your thumb points to the north pole of the solenoid."><b>Regla de la mano derecha:</b> enrolla los dedos en el sentido de la corriente y el pulgar apunta hacia el polo norte del solenoide.</p>
+<h3 data-en="Field lines">Las líneas de campo</h3>
+<ul>
+   <li data-en="They leave the north pole and enter the south, and they close inside the magnet.">Salen del polo norte y entran por el sur, y por dentro del imán se cierran.</li>
+   <li data-en="Where they are closer together, the field is stronger.">Donde están más juntas, el campo es más intenso.</li>
+   <li data-en="Between opposite poles they go from one to the other; between like poles they turn away.">Entre polos opuestos van de uno a otro; entre polos iguales se apartan.</li>
+</ul>
+<div class="nw-idea"><p data-en="&lt;b>There are no single poles.&lt;/b> If you break a magnet, each piece has its own north and south."><b>No hay polos sueltos.</b> Si partes un imán, cada pedazo tiene su norte y su sur.</p></div>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="The sensor measures only the field along its axis: keep it aligned with the solenoid.">El sensor mide solo el campo a lo largo de su eje: mantenlo alineado con el solenoide.</li>
+   <li data-en="Zero the sensor far from the solenoid, to subtract the Earth’s field.">Pon el sensor en cero lejos del solenoide, para restar el campo de la Tierra.</li>
+   <li data-en="Keep phones, magnets and iron objects away.">Aleja celulares, imanes y objetos de hierro.</li>
+   <li data-en="The ammeter goes in series with the solenoid.">El amperímetro va en serie con el solenoide.</li>
+   <li data-en="Do not leave the current at its maximum longer than needed: the wire heats up.">No dejes la corriente al máximo más tiempo del necesario: el alambre se calienta.</li>
+   <li data-en="Write down the units: 1 mT = 10 gauss.">Anota las unidades: 1 mT = 10 gauss.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A solenoid with 560 turns, 15.0 cm long and 2.0 cm in radius. The data are illustrative.">Un solenoide de 560 vueltas, 15.0 cm de largo y 2.0 cm de radio. Los datos son ilustrativos.</p>
+<h3 data-en="Part 1. Along the axis, with 1.0 A">Parte 1. A lo largo del eje, con 1.0 A</h3>
+<figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Campo a lo largo del eje: una meseta en el centro que cae cerca de los bordes, a 7.5 centímetros." data-en-aria-label="Field along the axis: a plateau in the centre that falls near the edges, at 7.5 centimetres."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">−15</text><path class="p-grid" d="M136 14V268"/><text x="136" y="290" text-anchor="middle">−10</text><path class="p-grid" d="M206 14V268"/><text x="206" y="290" text-anchor="middle">−5</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">0</text><path class="p-grid" d="M346 14V268"/><text x="346" y="290" text-anchor="middle">5</text><path class="p-grid" d="M416 14V268"/><text x="416" y="290" text-anchor="middle">10</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">15</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 217.2H486"/><text x="57" y="223.2" text-anchor="end">1</text><path class="p-grid" d="M66 166.4H486"/><text x="57" y="172.4" text-anchor="end">2</text><path class="p-grid" d="M66 115.6H486"/><text x="57" y="121.6" text-anchor="end">3</text><path class="p-grid" d="M66 64.8H486"/><text x="57" y="70.8" text-anchor="end">4</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">5</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 264.4L71.3 264L76.5 263.6L81.8 263.1L87 262.4L92.3 261.7L97.5 260.8L102.8 259.7L108 258.4L113.3 256.7L118.5 254.7L123.8 252.1L129 248.7L134.3 244.4L139.5 238.7L144.8 231.2L150 221.2L155.3 208.2L160.5 191.6L165.8 171.8L171 149.9L176.3 128L181.5 108.2L186.8 91.6L192 78.6L197.3 68.7L202.5 61.2L207.8 55.6L213 51.3L218.3 48L223.5 45.5L228.8 43.6L234 42L239.3 40.9L244.5 39.9L249.8 39.2L255 38.6L260.3 38.2L265.5 37.9L270.8 37.8L276 37.7L281.3 37.8L286.5 37.9L291.8 38.2L297 38.6L302.3 39.2L307.5 39.9L312.8 40.9L318 42L323.3 43.6L328.5 45.5L333.8 48L339 51.3L344.3 55.6L349.5 61.2L354.8 68.7L360 78.6L365.3 91.6L370.5 108.2L375.8 128L381 149.9L386.3 171.8L391.5 191.6L396.8 208.2L402 221.2L407.3 231.2L412.5 238.7L417.8 244.4L423 248.7L428.3 252.1L433.5 254.7L438.8 256.7L444 258.4L449.3 259.7L454.5 260.8L459.8 261.7L465 262.4L470.3 263.1L475.5 263.6L480.8 264L486 264.4" fill="none" stroke="#bf2f40" stroke-width="3"/><path d="M171 268L171 14" fill="none" stroke="#252f2d" stroke-width="3" stroke-dasharray="6 6"/><path d="M381 268L381 14" fill="none" stroke="#252f2d" stroke-width="3" stroke-dasharray="6 6"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Distance from the centre (cm)">Distancia al centro (cm)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Field B (mT)">Campo B (mT)</text></svg><figcaption><span><i style="background:#252f2d"></i><span data-en="Edges">Bordes</span></span></figcaption></figure>
+<p data-en="The field is almost constant in the central region and at the edge it is already half. That is why the sensor must be at the centre for the second part.">El campo es casi constante en la zona central y en el borde ya vale la mitad. Por eso el sensor debe estar en el centro para la segunda parte.</p>
+<h3 data-en="Part 2. At the centre, changing the current">Parte 2. En el centro, cambiando la corriente</h3>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(I\) (A)</th><th scope="col">\(B\) (mT)</th></tr></thead>
+<tbody>
+<tr><td>0.20</td><td>0.95</td></tr>
+<tr><td>0.40</td><td>1.86</td></tr>
+<tr><td>0.60</td><td>2.81</td></tr>
+<tr><td>0.80</td><td>3.70</td></tr>
+<tr><td>1.00</td><td>4.63</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Campo contra corriente: recta por el origen." data-en-aria-label="Field against current: line through the origin."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M136 14V268"/><text x="136" y="290" text-anchor="middle">0.2</text><path class="p-grid" d="M206 14V268"/><text x="206" y="290" text-anchor="middle">0.4</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">0.6</text><path class="p-grid" d="M346 14V268"/><text x="346" y="290" text-anchor="middle">0.8</text><path class="p-grid" d="M416 14V268"/><text x="416" y="290" text-anchor="middle">1</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">1.2</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 225.7H486"/><text x="57" y="231.7" text-anchor="end">1</text><path class="p-grid" d="M66 183.3H486"/><text x="57" y="189.3" text-anchor="end">2</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">3</text><path class="p-grid" d="M66 98.7H486"/><text x="57" y="104.7" text-anchor="end">4</text><path class="p-grid" d="M66 56.3H486"/><text x="57" y="62.3" text-anchor="end">5</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">6</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 266.7L71.3 263.8L76.5 260.9L81.8 258L87 255L92.3 252.1L97.5 249.2L102.8 246.3L108 243.4L113.3 240.4L118.5 237.5L123.8 234.6L129 231.7L134.3 228.8L139.5 225.8L144.8 222.9L150 220L155.3 217.1L160.5 214.2L165.8 211.2L171 208.3L176.3 205.4L181.5 202.5L186.8 199.5L192 196.6L197.3 193.7L202.5 190.8L207.8 187.9L213 184.9L218.3 182L223.5 179.1L228.8 176.2L234 173.3L239.3 170.3L244.5 167.4L249.8 164.5L255 161.6L260.3 158.7L265.5 155.7L270.8 152.8L276 149.9L281.3 147L286.5 144L291.8 141.1L297 138.2L302.3 135.3L307.5 132.4L312.8 129.4L318 126.5L323.3 123.6L328.5 120.7L333.8 117.8L339 114.8L344.3 111.9L349.5 109L354.8 106.1L360 103.2L365.2 100.2L370.5 97.3L375.8 94.4L381 91.5L386.3 88.5L391.5 85.6L396.8 82.7L402 79.8L407.3 76.9L412.5 73.9L417.7 71L423 68.1L428.3 65.2L433.5 62.3L438.8 59.3L444 56.4L449.3 53.5L454.5 50.6L459.8 47.7L465 44.7L470.2 41.8L475.5 38.9L480.8 36L486 33.1" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="136" cy="227.8" r="4" fill="#252f2d"/><circle cx="206" cy="189.3" r="4" fill="#252f2d"/><circle cx="276" cy="149" r="4" fill="#252f2d"/><circle cx="346" cy="111.4" r="4" fill="#252f2d"/><circle cx="416" cy="72" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Current I (A)">Corriente I (A)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Field B (mT)">Campo B (mT)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The slope is 4.60 mT/A, that is, \(4.60\times10^{-3}\) T/A. Since the slope is \(\mu_0N/L\):">La pendiente es 4.60 mT/A, es decir, \(4.60\times10^{-3}\) T/A. Como la pendiente es \(\mu_0N/L\):</p>
+<div class="nw-eq">\[\mu_0=\frac{(4.60\times10^{-3})(0.150)}{560}=1.232\times10^{-6}\ \mathrm{T\,m/A}\]</div>
+<p data-en="It is within 1.9 % of the accepted value, \(1.257\times10^{-6}\). It comes out slightly smaller because the formula assumes a very long solenoid, and this one is not that long.">Está a 1.9 % del valor aceptado, \(1.257\times10^{-6}\). Sale algo menor porque la fórmula supone un solenoide muy largo, y este no lo es tanto.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Using \(N\) instead of \(N/L\).">Usar \(N\) en vez de \(N/L\).</li>
+   <li data-en="Leaving the field in mT when calculating \(\mu_0\).">Dejar el campo en mT al calcular \(\mu_0\).</li>
+   <li data-en="Taking the length of the wire as the length of the solenoid.">Tomar el largo del alambre como el largo del solenoide.</li>
+   <li data-en="Measuring near the edge and applying the formula for the centre.">Medir cerca del borde y aplicar la fórmula del centro.</li>
+   <li data-en="Believing that field lines end at the poles: they are closed.">Creer que las líneas de campo terminan en los polos: son cerradas.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A solenoid with 400 turns is 20 cm long and carries 1.5 A. What is the field at the centre?"><b>1.</b> Un solenoide de 400 vueltas mide 20 cm y lleva 1.5 A. ¿Cuánto vale el campo en el centro?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\((4\pi\times10^{-7})(2000)(1.5)=3.8\times10^{-3}\ \mathrm T=3.8\) mT.">\((4\pi\times10^{-7})(2000)(1.5)=3.8\times10^{-3}\ \mathrm T=3.8\) mT.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> What current is needed for that solenoid to give 10 mT?"><b>2.</b> ¿Qué corriente hace falta para que ese solenoide dé 10 mT?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="4.0 A.">4.0 A.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> A graph of B against I has a slope of 6.1 mT/A for a 12 cm solenoid. How many turns does it have?"><b>3.</b> Una gráfica de B contra I tiene pendiente 6.1 mT/A para un solenoide de 12 cm. ¿Cuántas vueltas tiene?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="\(N=(6.1\times10^{-3})(0.12)/(4\pi\times10^{-7})=583\), about 580.">\(N=(6.1\times10^{-3})(0.12)/(4\pi\times10^{-7})=583\), unas 580.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> You stretch the solenoid to twice its length with the same turns and current. What happens to the field?"><b>4.</b> Estiras el solenoide hasta el doble de largo con las mismas vueltas y la misma corriente. ¿Qué pasa con el campo?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="It halves.">Baja a la mitad.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> You look at the end of a solenoid and see the current circulating counterclockwise. Which pole are you looking at?"><b>5.</b> Miras el extremo de un solenoide y ves la corriente girar en contra de las agujas del reloj. ¿Qué polo miras?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="The north pole: the field comes out towards you.">El norte: el campo sale hacia ti.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> The Earth’s field in Puerto Rico is about 0.04 mT. Does it matter in a 3 mT measurement?"><b>6.</b> El campo de la Tierra en Puerto Rico es de unos 0.04 mT. ¿Importa en una medida de 3 mT?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="It is about 1 %: it is worth removing by zeroing the sensor.">Es cerca del 1 %: conviene quitarlo poniendo el sensor en cero.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> Your line cuts at 0.15 mT. Does it affect the value of the permeability?"><b>7.</b> Tu recta corta en 0.15 mT. ¿Afecta al valor de la permeabilidad?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="No: the intercept comes from the sensor’s zero and the constant comes from the slope.">No: el intercepto viene del cero del sensor y la constante sale de la pendiente.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I zeroed the sensor away from magnets.">Puse el sensor en cero lejos de imanes.</li>
+   <li data-en="I recorded the number of turns and the length of the solenoid.">Anoté el número de vueltas y el largo del solenoide.</li>
+   <li data-en="The sensor is at the centre for the second part.">El sensor está en el centro para la segunda parte.</li>
+   <li data-en="I converted mT to T before calculating.">Convertí mT a T antes de calcular.</li>
+   <li data-en="My drawings of magnets have the poles labelled.">Mis dibujos de imanes llevan los polos rotulados.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-campo-magnetico"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-faraday.html&quot;>Faraday’s law&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-faraday.html">La ley de Faraday</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

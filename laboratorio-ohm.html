@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Ohm’s law | Newtonia">La ley de Ohm | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 3 de FISI 3174: voltaje contra corriente, y resistencia de un alambre según su largo, grosor y material.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="La ley de Ohm | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 3 de FISI 3174: voltaje contra corriente, y resistencia de un alambre según su largo, grosor y material.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-ohm.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 3">FISI 3174, experimento 3</span></p>
+         <h1 class="frsm-title" data-en="&lt;span>Ohm’s law&lt;/span> and resistivity">La <span>ley de Ohm</span> y la resistividad</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to measure a resistance from the slope of a graph and to find out what the resistance of a wire depends on.">Guía de preparación. Aprendes a medir una resistencia con la pendiente de una gráfica y a averiguar de qué depende la resistencia de un alambre.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-3-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-3-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px edge" style="--w:96;--h:72;--f:4;background-image:url(animaciones-newton/newton-paseo-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="Does a long wire let current through as easily as a short one? And a thick one? In this experiment you change the voltage across several wires, measure the current and get the resistance of each one. Then you compare lengths, thicknesses and metals.">¿Un cable largo deja pasar la corriente igual que uno corto? ¿Y uno grueso? En este experimento cambias el voltaje de varios alambres, mides la corriente y sacas la resistencia de cada uno. Después comparas largos, grosores y metales.</p>
+<p data-en="Before you arrive, review the area of a circle and linear fits.">Antes de llegar, repasa el área de un círculo y el ajuste lineal.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You double the &lt;b>diameter&lt;/b> of a wire, without changing its length or metal. What happens to its resistance?">Duplicas el <b>diámetro</b> de un alambre, sin cambiar el largo ni el metal. ¿Qué pasa con su resistencia?</legend>
+<button type="button" class="nw-opt" data-en="It halves">Baja a la mitad</button>
+<button type="button" class="nw-opt" data-en="It drops to a quarter">Baja a la cuarta parte</button>
+<button type="button" class="nw-opt" data-en="It doubles">Se duplica</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Voltage, current and resistance">Voltaje, corriente y resistencia</h2>
+<p data-en="The &lt;b>current&lt;/b> \(I\) is the charge passing per second, in amperes. The &lt;b>resistance&lt;/b> \(R\) says how much voltage is needed per ampere:">La <b>corriente</b> \(I\) es la carga que pasa por segundo, en amperios. La <b>resistencia</b> \(R\) dice cuánto voltaje hace falta por cada amperio:</p>
+<div class="nw-law">\[V=IR\qquad R=\rho\,\frac LA\]</div>
+<p data-en="\(R\) is measured in ohms: \(1\ \Omega=1\ \mathrm{V/A}\). On a graph of \(V\) against \(I\), the slope is \(R\).">\(R\) se mide en ohmios: \(1\ \Omega=1\ \mathrm{V/A}\). En una gráfica de \(V\) contra \(I\), la pendiente es \(R\).</p>
+<div class="nw-idea"><p data-en="&lt;b>Not every material obeys Ohm’s law.&lt;/b> A material is ohmic if the graph is a line through the origin. The filament of a light bulb is not: as it heats up, its resistance increases."><b>La ley de Ohm no la cumplen todos los materiales.</b> Un material es óhmico si la gráfica es una recta por el origen. El filamento de una bombilla no lo es: al calentarse, su resistencia aumenta.</p></div>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 420 180" style="max-width:420px" role="img" aria-label="Circuito: batería, amperímetro en serie y alambre; el voltímetro en paralelo con el alambre." data-en-aria-label="Circuit: battery, ammeter in series and wire; the voltmeter in parallel with the wire."><path d="M56 86L84 86" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M63 94L77 94" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="50" y="95" style="fill:#252f2d" text-anchor="end"><tspan font-style="italic">V</tspan></text><text x="88" y="84" style="fill:#252f2d" text-anchor="start">+</text><path d="M70 86L70 30L156 30" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><circle cx="170" cy="30" r="14" fill="none" stroke="#252f2d" stroke-width="2.2"/><text x="170" y="35" style="fill:#252f2d" text-anchor="middle">A</text><path d="M184 30L260 30L260 69" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M260 69L267 75L253 81L267 87L253 93L267 99L253 105L260 111" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><text x="274" y="95" style="fill:#252f2d" text-anchor="start"><tspan font-style="italic">R</tspan></text><path d="M260 111L260 150L70 150L70 94" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M260 50L350 50L350 76" fill="none" stroke="#2b6cb0" stroke-width="2.4" stroke-linejoin="round"/><circle cx="350" cy="90" r="14" fill="none" stroke="#2b6cb0" stroke-width="2.2"/><text x="350" y="95" style="fill:#2b6cb0" text-anchor="middle">V</text><path d="M350 104L350 130L260 130" fill="none" stroke="#2b6cb0" stroke-width="2.4" stroke-linejoin="round"/><path d="M200.0 20.0L232.0 20.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M240 20L228.0 15.0L228.0 25.0Z" fill="#bf2f40"/><text x="220" y="12" style="fill:#bf2f40" text-anchor="middle"><tspan font-style="italic">I</tspan></text></svg></figure>
+<h3 data-en="What the resistance of a wire depends on">De qué depende la resistencia de un alambre</h3>
+<ul>
+   <li data-en="On the &lt;b>length&lt;/b> \(L\): twice the length, twice the resistance.">Del <b>largo</b> \(L\): el doble de largo, el doble de resistencia.</li>
+   <li data-en="On the &lt;b>area&lt;/b> \(A=\pi d^2/4\): twice the area, half the resistance.">Del <b>área</b> \(A=\pi d^2/4\): el doble de área, la mitad de resistencia.</li>
+   <li data-en="On the &lt;b>material&lt;/b>, through its &lt;b>resistivity&lt;/b> \(\rho\), in \(\Omega\cdot\mathrm m\). It also changes with temperature.">Del <b>material</b>, por su <b>resistividad</b> \(\rho\), en \(\Omega\cdot\mathrm m\). También cambia con la temperatura.</li>
+</ul>
+<p data-en="On a graph of \(R\) against \(L\), the slope is \(\rho/A\). With the area known, \(\rho\) comes from there.">En una gráfica de \(R\) contra \(L\), la pendiente es \(\rho/A\). Con el área conocida, de ahí sale \(\rho\).</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="The ammeter goes &lt;b>in series&lt;/b>: the current passes through it. The voltmeter goes &lt;b>in parallel&lt;/b>. If you connect the ammeter in parallel, it can be damaged.">El amperímetro va <b>en serie</b>: la corriente pasa por él. El voltímetro va <b>en paralelo</b>. Si pones el amperímetro en paralelo, puede dañarse.</li>
+   <li data-en="Start with the voltage at zero and raise it slowly.">Empieza con el voltaje en cero y súbelo despacio.</li>
+   <li data-en="Do not let a large current flow for long: the wire heats up and its resistance changes.">No dejes pasar mucha corriente por mucho rato: el alambre se calienta y su resistencia cambia.</li>
+   <li data-en="Ask for three significant figures for the current.">Pide tres cifras significativas para la corriente.</li>
+   <li data-en="Open the switch whenever you change a connection.">Abre el interruptor cada vez que cambies una conexión.</li>
+   <li data-en="Gauge numbers go backwards: a &lt;b>larger&lt;/b> number is a &lt;b>thinner&lt;/b> wire.">El número de calibre (gauge) va al revés: uno <b>mayor</b> es un alambre más <b>fino</b>.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="The data are illustrative.">Los datos son ilustrativos.</p>
+<h3 data-en="Part 1. One wire">Parte 1. Un alambre</h3>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(I\) (A)</th><th scope="col">\(V\) (V)</th></tr></thead>
+<tbody>
+<tr><td>0.100</td><td>0.228</td></tr>
+<tr><td>0.200</td><td>0.449</td></tr>
+<tr><td>0.300</td><td>0.676</td></tr>
+<tr><td>0.400</td><td>0.895</td></tr>
+<tr><td>0.500</td><td>1.121</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Voltaje contra corriente: recta por el origen." data-en-aria-label="Voltage against current: line through the origin."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M136 14V268"/><text x="136" y="290" text-anchor="middle">0.1</text><path class="p-grid" d="M206 14V268"/><text x="206" y="290" text-anchor="middle">0.2</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">0.3</text><path class="p-grid" d="M346 14V268"/><text x="346" y="290" text-anchor="middle">0.4</text><path class="p-grid" d="M416 14V268"/><text x="416" y="290" text-anchor="middle">0.5</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">0.6</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 231.7H486"/><text x="57" y="237.7" text-anchor="end">0.2</text><path class="p-grid" d="M66 195.4H486"/><text x="57" y="201.4" text-anchor="end">0.4</text><path class="p-grid" d="M66 159.1H486"/><text x="57" y="165.1" text-anchor="end">0.6</text><path class="p-grid" d="M66 122.9H486"/><text x="57" y="128.9" text-anchor="end">0.8</text><path class="p-grid" d="M66 86.6H486"/><text x="57" y="92.6" text-anchor="end">1</text><path class="p-grid" d="M66 50.3H486"/><text x="57" y="56.3" text-anchor="end">1.2</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">1.4</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 267.2L71.3 264.2L76.5 261.2L81.8 258.1L87 255.1L92.3 252.1L97.5 249L102.8 246L108 242.9L113.3 239.9L118.5 236.9L123.8 233.8L129 230.8L134.3 227.8L139.5 224.7L144.8 221.7L150 218.6L155.3 215.6L160.5 212.6L165.8 209.5L171 206.5L176.3 203.5L181.5 200.4L186.8 197.4L192 194.3L197.3 191.3L202.5 188.3L207.8 185.2L213 182.2L218.3 179.2L223.5 176.1L228.8 173.1L234 170.1L239.3 167L244.5 164L249.8 160.9L255 157.9L260.3 154.9L265.5 151.8L270.8 148.8L276 145.8L281.3 142.7L286.5 139.7L291.8 136.6L297 133.6L302.3 130.6L307.5 127.5L312.8 124.5L318 121.5L323.3 118.4L328.5 115.4L333.8 112.3L339 109.3L344.3 106.3L349.5 103.2L354.8 100.2L360 97.2L365.2 94.1L370.5 91.1L375.8 88L381 85L386.3 82L391.5 78.9L396.8 75.9L402 72.9L407.3 69.8L412.5 66.8L417.7 63.8L423 60.7L428.3 57.7L433.5 54.6L438.8 51.6L444 48.6L449.3 45.5L454.5 42.5L459.8 39.5L465 36.4L470.2 33.4L475.5 30.3L480.8 27.3L486 24.3" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="136" cy="226.6" r="4" fill="#252f2d"/><circle cx="206" cy="186.5" r="4" fill="#252f2d"/><circle cx="276" cy="145.4" r="4" fill="#252f2d"/><circle cx="346" cy="105.6" r="4" fill="#252f2d"/><circle cx="416" cy="64.6" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Current I (A)">Corriente I (A)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Voltage V (V)">Voltaje V (V)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The slope gives \(R=2.23\ \Omega\) and the intercept, 0.004 V, is almost zero: the wire is ohmic.">La pendiente da \(R=2.23\ \Omega\) y el intercepto, 0.004 V, es casi cero: el alambre es óhmico.</p>
+<h3 data-en="Part 2. Several lengths">Parte 2. Varios largos</h3>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(L\) (m)</th><th scope="col">\(R\) (\(\Omega\))</th></tr></thead>
+<tbody>
+<tr><td>0.40</td><td>2.24</td></tr>
+<tr><td>0.80</td><td>4.45</td></tr>
+<tr><td>1.20</td><td>6.75</td></tr>
+<tr><td>1.60</td><td>8.93</td></tr>
+<tr><td>2.00</td><td>11.18</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Resistencia contra largo: recta por el origen." data-en-aria-label="Resistance against length: line through the origin."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">0.5</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">1</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">1.5</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">2</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">2.5</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 231.7H486"/><text x="57" y="237.7" text-anchor="end">2</text><path class="p-grid" d="M66 195.4H486"/><text x="57" y="201.4" text-anchor="end">4</text><path class="p-grid" d="M66 159.1H486"/><text x="57" y="165.1" text-anchor="end">6</text><path class="p-grid" d="M66 122.9H486"/><text x="57" y="128.9" text-anchor="end">8</text><path class="p-grid" d="M66 86.6H486"/><text x="57" y="92.6" text-anchor="end">10</text><path class="p-grid" d="M66 50.3H486"/><text x="57" y="56.3" text-anchor="end">12</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">14</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 268L71.3 264.8L76.5 261.6L81.8 258.5L87 255.3L92.3 252.1L97.5 248.9L102.8 245.8L108 242.6L113.3 239.4L118.5 236.3L123.8 233.1L129 229.9L134.3 226.8L139.5 223.6L144.8 220.4L150 217.3L155.3 214.1L160.5 210.9L165.8 207.7L171 204.6L176.3 201.4L181.5 198.2L186.8 195.1L192 191.9L197.3 188.7L202.5 185.6L207.8 182.4L213 179.2L218.3 176.1L223.5 172.9L228.8 169.7L234 166.5L239.3 163.4L244.5 160.2L249.8 157L255 153.9L260.3 150.7L265.5 147.5L270.8 144.4L276 141.2L281.3 138L286.5 134.9L291.8 131.7L297 128.5L302.3 125.3L307.5 122.2L312.8 119L318 115.8L323.3 112.7L328.5 109.5L333.8 106.3L339 103.2L344.3 100L349.5 96.8L354.8 93.7L360 90.5L365.3 87.3L370.5 84.1L375.8 81L381 77.8L386.3 74.6L391.5 71.5L396.8 68.3L402 65.1L407.3 62L412.5 58.8L417.8 55.6L423 52.4L428.3 49.3L433.5 46.1L438.8 42.9L444 39.8L449.3 36.6L454.5 33.4L459.8 30.3L465 27.1L470.3 23.9L475.5 20.8L480.8 17.6L486 14.4" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="133.2" cy="227.4" r="4" fill="#252f2d"/><circle cx="200.4" cy="187.3" r="4" fill="#252f2d"/><circle cx="267.6" cy="145.5" r="4" fill="#252f2d"/><circle cx="334.8" cy="106" r="4" fill="#252f2d"/><circle cx="402" cy="65.2" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Length L (m)">Largo L (m)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Resistance R (Ω)">Resistencia R (Ω)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The slope is 5.59 Ω/m. The wire is 30 gauge, with a diameter of 0.255 mm:">La pendiente es 5.59 Ω/m. El alambre es de calibre 30, con 0.255 mm de diámetro:</p>
+<div class="nw-eq">\[A=\tfrac{\pi}{4}(2.55\times10^{-4})^2=5.09\times10^{-8}\ \mathrm{m^2}\]</div>
+<div class="nw-eq">\[\rho=(5.59)(5.09\times10^{-8})=2.85\times10^{-7}\ \Omega\cdot\mathrm m\]</div>
+<p data-en="That is 28.5\(\ \mu\Omega\cdot\mathrm{cm}\), a typical value for the nickel-silver alloy, and about 17 times that of copper.">Eso son 28.5\(\ \mu\Omega\cdot\mathrm{cm}\), un valor típico de la aleación níquel-plata, y unas 17 veces la del cobre.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Using the diameter as the radius when calculating the area.">Usar el diámetro como radio al calcular el área.</li>
+   <li data-en="Mixing mm, cm and m. In \(\rho=RA/L\) everything must be in metres.">Mezclar mm, cm y m. En \(\rho=RA/L\) todo debe ir en metros.</li>
+   <li data-en="Confusing resistance with resistivity: the first belongs to the object; the second, to the material.">Confundir resistencia con resistividad: la primera es del objeto; la segunda, del material.</li>
+   <li data-en="Plotting \(I\) against \(V\) and taking the slope as \(R\): there the slope is \(1/R\).">Graficar \(I\) contra \(V\) y tomar la pendiente como \(R\): ahí la pendiente es \(1/R\).</li>
+   <li data-en="Saying that the current “is used up” as it passes through the wire.">Decir que la corriente “se gasta” al pasar por el alambre.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A current of 0.25 A flows in a wire at 1.5 V. What is its resistance? What current flows at 4.5 V, if it is ohmic?"><b>1.</b> Por un alambre pasan 0.25 A con 1.5 V. ¿Cuál es su resistencia? ¿Qué corriente pasa con 4.5 V, si es óhmico?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="6.0 Ω and 0.75 A.">6.0 Ω y 0.75 A.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> What is the resistance of 10 m of copper wire with a diameter of 0.255 mm? (\(\rho=1.7\times10^{-8}\ \Omega\cdot\mathrm m\))"><b>2.</b> ¿Cuál es la resistencia de 10 m de alambre de cobre de 0.255 mm de diámetro? (\(\rho=1.7\times10^{-8}\ \Omega\cdot\mathrm m\))</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="3.3 Ω.">3.3 Ω.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> A wire has 12 Ω. What would one of the same metal have with twice the length and twice the diameter?"><b>3.</b> Un alambre tiene 12 Ω. ¿Cuánto tendría uno del mismo metal con el doble de largo y el doble de diámetro?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="12 × 2/4 = 6 Ω.">12 × 2/4 = 6 Ω.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> You stretch a wire until its length doubles, without losing material. What happens to its resistance?"><b>4.</b> Estiras un alambre hasta duplicar su largo, sin perder material. ¿Qué pasa con su resistencia?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="It becomes four times larger: the length doubles and the area halves.">Se hace cuatro veces mayor: el largo se duplica y el área baja a la mitad.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> A light bulb carries 0.20 A at 1.0 V and 0.35 A at 3.0 V. Is it ohmic?"><b>5.</b> Una bombilla deja pasar 0.20 A con 1.0 V y 0.35 A con 3.0 V. ¿Es óhmica?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="No: its resistance goes from 5.0 to 8.6 Ω as it heats up.">No: su resistencia pasa de 5.0 a 8.6 Ω al calentarse.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> Your V against I graph is a line, but it cuts at 0.03 V. What could it be?"><b>6.</b> Tu gráfica de V contra I es recta, pero corta en 0.03 V. ¿Qué puede ser?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="A sensor that was not zeroed. It does not affect the slope or, therefore, the resistance.">Un sensor sin poner a cero. No afecta la pendiente ni, por tanto, la resistencia.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> How much power does a 6.0 Ω wire dissipate at 0.50 A?"><b>7.</b> ¿Cuánta potencia disipa un alambre de 6.0 Ω con 0.50 A?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="\(I^2R=1.5\) W.">\(I^2R=1.5\) W.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I know where the ammeter goes and where the voltmeter goes.">Sé dónde va el amperímetro y dónde el voltímetro.</li>
+   <li data-en="My instructor checked the circuit.">Mi instructor revisó el circuito.</li>
+   <li data-en="I recorded the length, gauge and metal of each wire.">Anoté largo, calibre y metal de cada alambre.</li>
+   <li data-en="I calculated the area in square metres.">Calculé el área en metros cuadrados.</li>
+   <li data-en="I compared the resistivity with that in a table.">Comparé la resistividad con la de una tabla.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-ohm"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-resistencias.html&quot;>Resistors in series and parallel&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-resistencias.html">Resistencias en serie y en paralelo</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

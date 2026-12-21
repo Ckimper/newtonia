@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Hydrostatics: Pascal’s principle | Newtonia">Hidrostática: el principio de Pascal | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 14 de FISI 3173: presión en una columna de agua en función de la profundidad.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Hidrostática: el principio de Pascal | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 14 de FISI 3173: presión en una columna de agua en función de la profundidad.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-presion.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 14">FISI 3173, experimento 14</span></p>
+         <h1 class="frsm-title" data-en="Pressure and &lt;span>depth&lt;/span>">Presión y <span>profundidad</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to obtain the density of a liquid and the atmospheric pressure from a single line.">Guía de preparación. Aprendes a obtener la densidad de un líquido y la presión atmosférica con una sola recta.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-14-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-14-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:116;--h:108;--f:12;background-image:url(animaciones-newton/newton-balde-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="When you dive in a pool, your ears notice that the pressure increases. How does it increase: in a straight line, faster and faster? In this experiment you lower a tube connected to a pressure sensor into a column of water and find out with a graph.">Al bajar en una piscina, los oídos notan que la presión aumenta. ¿Cómo aumenta: en línea recta, cada vez más rápido? En este experimento bajas un tubo conectado a un sensor de presión dentro de una columna de agua y lo averiguas con una gráfica.</p>
+<p data-en="Before you arrive, review linear fits and density (&lt;a href=&quot;laboratorio-densidad.html&quot;>density guide&lt;/a>).">Antes de llegar, repasa el ajuste lineal y la densidad (<a href="laboratorio-densidad.html">guía de densidad</a>).</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="At a depth of 10 cm you measure the pressure in a narrow tube and in a pool. Where is it larger?">A 10 cm de profundidad mides la presión en un tubo angosto y en una piscina. ¿Dónde es mayor?</legend>
+<button type="button" class="nw-opt" data-en="In the pool">En la piscina</button>
+<button type="button" class="nw-opt" data-en="In the tube">En el tubo</button>
+<button type="button" class="nw-opt" data-en="It is the same">Es igual</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="The weight of the column">El peso de la columna</h2>
+<p data-en="&lt;b>Pressure&lt;/b> is force per unit area, \(P=F/A\). It is measured in pascals: \(1\ \mathrm{Pa}=1\ \mathrm{N/m^2}\). The air around us exerts about 101 kPa.">La <b>presión</b> es la fuerza por unidad de área, \(P=F/A\). Se mide en pascales: \(1\ \mathrm{Pa}=1\ \mathrm{N/m^2}\). El aire que nos rodea hace unos 101 kPa.</p>
+<div class="nw-law">\[P=p_0+\rho gh\]</div>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 360 190" style="max-width:360px" role="img" aria-label="Columna de agua con un tubo sumergido hasta una profundidad h." data-en-aria-label="Water column with a tube submerged to a depth h."><rect x="120" y="50" width="90" height="130" fill="#d5d8d7"/><path d="M120 20L120 180L210 180L210 20" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M164 10L164 130" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M170 10L170 130" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><circle cx="167" cy="134" r="4" fill="#bf2f40"/><path d="M236.0 50.0L236.0 124.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M236 132L241.0 120.0L231.0 120.0Z" fill="#bf2f40"/><text x="246" y="96" style="fill:#bf2f40" text-anchor="start"><tspan font-style="italic">h</tspan></text><path d="M176 134L240 134" fill="none" stroke="#252f2d" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><path d="M210 50L240 50" fill="none" stroke="#252f2d" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><path d="M142.0 14.0L142.0 38.0" fill="none" stroke="#b5611a" stroke-width="2.8"/><path d="M142 46L147.0 34.0L137.0 34.0Z" fill="#b5611a"/><text x="112" y="34" style="fill:#b5611a" text-anchor="end"><tspan font-style="italic">p<tspan dy="4" font-size="11">0</tspan><tspan dy="-4">&#8203;</tspan></tspan></text><text x="112" y="120" style="fill:#252f2d" text-anchor="end"><tspan font-style="italic">ρ</tspan></text><text x="180" y="18" style="fill:#252f2d" text-anchor="start" data-en="to the sensor">al sensor</text></svg></figure>
+<h3 data-en="Where it comes from">De dónde sale</h3>
+<p data-en="A column of liquid of area \(A\) and height \(h\) weighs \(\rho Ahg\). Dividing by \(A\), the area cancels: only density and depth remain. Above the column is the air, which adds \(p_0\).">Una columna de líquido de área \(A\) y altura \(h\) pesa \(\rho Ahg\). Al dividir entre \(A\), el área se cancela: solo quedan la densidad y la profundidad. Encima de la columna está el aire, que añade \(p_0\).</p>
+<div class="nw-idea"><p data-en="&lt;b>The shape and width of the container do not matter&lt;/b>, only the vertical depth below the surface."><b>La forma y el ancho del recipiente no importan</b>, solo la profundidad vertical bajo la superficie.</p></div>
+<h3 data-en="The line">La recta</h3>
+<p data-en="On a graph of \(P\) against \(h\):">En una gráfica de \(P\) contra \(h\):</p>
+<ul>
+   <li data-en="the &lt;b>slope&lt;/b> is \(\rho g\), and it gives the density;">la <b>pendiente</b> es \(\rho g\), y de ella sale la densidad;</li>
+   <li data-en="the &lt;b>intercept&lt;/b> is \(p_0\), the pressure at the surface.">el <b>intercepto</b> es \(p_0\), la presión sobre la superficie.</li>
+</ul>
+<h3 data-en="Two ways of giving the pressure">Dos maneras de decir la presión</h3>
+<p data-en="The &lt;b>absolute&lt;/b> pressure includes that of the air. The &lt;b>gauge&lt;/b> pressure is only the excess, \(P-p_0=\rho gh\).">La <b>absoluta</b> incluye la del aire. La <b>manométrica</b> es solo el exceso, \(P-p_0=\rho gh\).</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Depth goes from the surface of the water to the &lt;b>mouth of the tube&lt;/b>, not to the bottom.">La profundidad va de la superficie del agua a la <b>boca del tubo</b>, no al fondo.</li>
+   <li data-en="As it goes down, the air in the tube is compressed and a little water enters. If it is noticeable, measure to the water level inside the tube.">Al bajar, el aire del tubo se comprime y entra un poco de agua. Si se nota, mide hasta el nivel del agua dentro del tubo.</li>
+   <li data-en="Fit the tube tightly to the sensor: a leak makes the reading drop.">Ajusta bien la conexión del tubo al sensor: una fuga hace bajar la lectura.</li>
+   <li data-en="Keep the tube vertical and wait a few seconds before reading.">Mantén el tubo vertical y espera unos segundos antes de leer.</li>
+   <li data-en="Take at least eight depths spread along the whole column, starting at zero.">Toma al menos ocho profundidades repartidas por toda la columna, empezando por cero.</li>
+   <li data-en="When you insert the tube, the level rises a little: read the surface again each time.">Al meter el tubo, el nivel sube un poco: vuelve a leer la superficie cada vez.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="Pressure measured in a column of water. The data are illustrative.">Presión medida en una columna de agua. Los datos son ilustrativos.</p>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(h\) (m)</th><th scope="col">\(P\) (kPa)</th></tr></thead>
+<tbody>
+<tr><td>0.00</td><td>101.18</td></tr>
+<tr><td>0.10</td><td>102.19</td></tr>
+<tr><td>0.20</td><td>103.12</td></tr>
+<tr><td>0.30</td><td>104.13</td></tr>
+<tr><td>0.40</td><td>105.06</td></tr>
+<tr><td>0.50</td><td>106.09</td></tr>
+<tr><td>0.60</td><td>107.02</td></tr>
+<tr><td>0.70</td><td>108.04</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Presión contra profundidad: una recta que empieza en 101.2 kilopascales." data-en-aria-label="Pressure against depth: a line that starts at 101.2 kilopascals."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M171 14V268"/><text x="171" y="290" text-anchor="middle">0.2</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">0.4</text><path class="p-grid" d="M381 14V268"/><text x="381" y="290" text-anchor="middle">0.6</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">0.8</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">100</text><path class="p-grid" d="M66 217.2H486"/><text x="57" y="223.2" text-anchor="end">102</text><path class="p-grid" d="M66 166.4H486"/><text x="57" y="172.4" text-anchor="end">104</text><path class="p-grid" d="M66 115.6H486"/><text x="57" y="121.6" text-anchor="end">106</text><path class="p-grid" d="M66 64.8H486"/><text x="57" y="70.8" text-anchor="end">108</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">110</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 237.9L71.3 235.4L76.5 232.9L81.8 230.4L87 227.9L92.3 225.5L97.5 223L102.8 220.5L108 218L113.3 215.5L118.5 213.1L123.8 210.6L129 208.1L134.3 205.6L139.5 203.1L144.8 200.7L150 198.2L155.3 195.7L160.5 193.2L165.8 190.7L171 188.3L176.3 185.8L181.5 183.3L186.8 180.8L192 178.3L197.3 175.9L202.5 173.4L207.8 170.9L213 168.4L218.3 165.9L223.5 163.5L228.7 161L234 158.5L239.3 156L244.5 153.5L249.7 151.1L255 148.6L260.3 146.1L265.5 143.6L270.8 141.1L276 138.7L281.3 136.2L286.5 133.7L291.8 131.2L297 128.7L302.3 126.3L307.5 123.8L312.8 121.3L318 118.8L323.3 116.3L328.5 113.9L333.8 111.4L339 108.9L344.3 106.4L349.5 103.9L354.8 101.5L360 99L365.3 96.5L370.5 94L375.8 91.5L381 89.1L386.3 86.6L391.5 84.1L396.8 81.6L402 79.1L407.3 76.7L412.5 74.2L417.8 71.7L423 69.2L428.3 66.8L433.5 64.3L438.8 61.8L444 59.3L449.3 56.8L454.5 54.4L459.8 51.9L465 49.4L470.3 46.9L475.5 44.4L480.8 42L486 39.5" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="66" cy="238" r="4" fill="#252f2d"/><circle cx="118.5" cy="212.4" r="4" fill="#252f2d"/><circle cx="171" cy="188.8" r="4" fill="#252f2d"/><circle cx="223.5" cy="163.1" r="4" fill="#252f2d"/><circle cx="276" cy="139.5" r="4" fill="#252f2d"/><circle cx="328.5" cy="113.3" r="4" fill="#252f2d"/><circle cx="381" cy="89.7" r="4" fill="#252f2d"/><circle cx="433.5" cy="63.8" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Depth h (m)">Profundidad h (m)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Pressure P (kPa)">Presión P (kPa)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The fit gives \(P=9.76\,h+101.19\) (in kPa and m).">El ajuste da \(P=9.76\,h+101.19\) (en kPa y m).</p>
+<p data-en="&lt;b>The density.&lt;/b> The slope is 9.76 kPa/m, that is, 9763 Pa/m:"><b>La densidad.</b> La pendiente es 9.76 kPa/m, o sea, 9763 Pa/m:</p>
+<div class="nw-eq">\[\rho=\frac{9763}{9.8}=996\ \mathrm{kg/m^3}\]</div>
+<p data-en="It is within 0.2 % of the \(998\ \mathrm{kg/m^3}\) of water at 20 °C.">Está a 0.2 % de los \(998\ \mathrm{kg/m^3}\) del agua a 20 °C.</p>
+<p data-en="&lt;b>The atmospheric pressure.&lt;/b> The intercept gives \(p_0=101.2\) kPa, very close to the normal 101.3 kPa at sea level."><b>La presión atmosférica.</b> El intercepto da \(p_0=101.2\) kPa, muy cerca de los 101.3 kPa normales al nivel del mar.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Calculating the density with the slope in kPa/m without converting to Pa/m.">Calcular la densidad con la pendiente en kPa/m sin convertir a Pa/m.</li>
+   <li data-en="Measuring depth from the rim of the container.">Medir la profundidad desde el borde del recipiente.</li>
+   <li data-en="Using centimetres on the depth axis and forgetting the factor of 100.">Usar centímetros en el eje de la profundidad y olvidar el factor de 100.</li>
+   <li data-en="Forcing the line through the origin: at \(h=0\) the pressure is that of the air, not zero.">Forzar la recta por el origen: a \(h=0\) la presión es la del aire, no cero.</li>
+   <li data-en="Comparing an absolute pressure with a gauge pressure.">Comparar una presión absoluta con una manométrica.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> How much does the pressure increase when you go down 2.0 m in fresh water?"><b>1.</b> ¿Cuánto aumenta la presión al bajar 2.0 m en agua dulce?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\((1000)(9.8)(2.0)=1.96\times10^4\ \mathrm{Pa}=19.6\) kPa.">\((1000)(9.8)(2.0)=1.96\times10^4\ \mathrm{Pa}=19.6\) kPa.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> At what depth is the absolute pressure twice the atmospheric pressure?"><b>2.</b> ¿A qué profundidad la presión absoluta es el doble de la atmosférica?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(h=1.013\times10^5/(1000\times9.8)=10.3\) m.">\(h=1.013\times10^5/(1000\times9.8)=10.3\) m.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> In an unknown liquid, the pressure rises 1.24 kPa every 16.0 cm. What is its density?"><b>3.</b> En un líquido desconocido, la presión sube 1.24 kPa cada 16.0 cm. ¿Cuál es su densidad?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="\(\rho=1240/(9.8\times0.160)=791\ \mathrm{kg/m^3}\), similar to that of alcohol.">\(\rho=1240/(9.8\times0.160)=791\ \mathrm{kg/m^3}\), parecida a la del alcohol.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> How do the slope and the intercept change if you use salt water instead of fresh water?"><b>4.</b> ¿Cómo cambian la pendiente y el intercepto si usas agua salada en vez de agua dulce?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="The slope increases because the density is larger. The intercept does not change.">La pendiente aumenta porque la densidad es mayor. El intercepto no cambia.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> And if you repeat the experiment on top of a mountain?"><b>5.</b> ¿Y si repites el experimento en la cima de una montaña?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="The intercept decreases, because there is less air above. The slope hardly changes.">El intercepto baja, porque hay menos aire encima. La pendiente casi no cambia.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> A window of \(0.040\ \mathrm{m^2}\) is 3.0 m deep in a pool, with air on the other side. What net force does it receive?"><b>6.</b> Una ventanilla de \(0.040\ \mathrm{m^2}\) está a 3.0 m de profundidad en una piscina, con aire al otro lado. ¿Qué fuerza neta recibe?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="Only the gauge pressure counts: \((1000)(9.8)(3.0)(0.040)=1.2\times10^3\) N.">Cuenta solo la presión manométrica: \((1000)(9.8)(3.0)(0.040)=1.2\times10^3\) N.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> All your depths are 1 cm too large because you misread the zero. What changes in the line?"><b>7.</b> Todas tus profundidades tienen 1 cm de más porque leíste mal el cero. ¿Qué cambia en la recta?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="The slope stays the same and the intercept drops by about 0.1 kPa. That is why the density comes out right.">La pendiente queda igual y el intercepto baja unos 0.1 kPa. Por eso la densidad sale bien.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="The tube is fitted tightly to the sensor.">El tubo está bien ajustado al sensor.</li>
+   <li data-en="I measure depth from the surface to the mouth of the tube.">Mido la profundidad desde la superficie hasta la boca del tubo.</li>
+   <li data-en="I have at least eight points, including zero depth.">Tengo al menos ocho puntos, incluido el de profundidad cero.</li>
+   <li data-en="I converted kPa to Pa before calculating the density.">Convertí kPa a Pa antes de calcular la densidad.</li>
+   <li data-en="I know what the slope and the intercept mean.">Sé qué significan la pendiente y el intercepto.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-presion"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-oscilaciones.html&quot;>Simple harmonic motion and Hooke’s law&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-oscilaciones.html">Movimiento armónico simple y ley de Hooke</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

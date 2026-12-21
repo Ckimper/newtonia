@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Simple harmonic motion and Hooke’s law | Newtonia">Movimiento armónico simple y ley de Hooke | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 15 de FISI 3173: constante de un resorte y periodo de una masa que oscila.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Movimiento armónico simple y ley de Hooke | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 15 de FISI 3173: constante de un resorte y periodo de una masa que oscila.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-oscilaciones.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 15">FISI 3173, experimento 15</span></p>
+         <h1 class="frsm-title" data-en="Simple &lt;span>harmonic&lt;/span> motion">Movimiento <span>armónico</span> simple</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to measure the constant of a spring in two ways: by stretching it and by making it oscillate.">Guía de preparación. Aprendes a medir la constante de un resorte de dos maneras: estirándolo y haciéndolo oscilar.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-15-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-15-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:128;--h:80;--f:4;background-image:url(animaciones-newton/newton-cuna-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="A mass hanging from a spring moves up and down with a rhythm of its own. What does that rhythm depend on? First you measure how much force it takes to stretch the spring. Then you make it oscillate with several masses, measure the period and check whether the two parts tell the same story.">Una masa colgada de un resorte sube y baja con un ritmo propio. ¿De qué depende ese ritmo? Primero mides cuánta fuerza hace falta para estirar el resorte. Después lo pones a oscilar con varias masas, mides el periodo y compruebas si las dos partes cuentan la misma historia.</p>
+<p data-en="Before you arrive, review the sine and cosine functions: amplitude, period and phase.">Antes de llegar, repasa las funciones seno y coseno: amplitud, periodo y fase.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You release the mass from twice the distance. What happens to the period?">Sueltas la masa desde el doble de distancia. ¿Qué pasa con el periodo?</legend>
+<button type="button" class="nw-opt" data-en="It doubles">Se duplica</button>
+<button type="button" class="nw-opt" data-en="It does not change">No cambia</button>
+<button type="button" class="nw-opt" data-en="It halves">Baja a la mitad</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="From the spring to the period">Del resorte al periodo</h2>
+<p data-en="A spring opposes being deformed with a force proportional to the deformation. It is &lt;b>Hooke’s law&lt;/b>:">Un resorte se opone a que lo deformen con una fuerza proporcional a la deformación. Es la <b>ley de Hooke</b>:</p>
+<div class="nw-law">\[F=-kx\qquad T=2\pi\sqrt{\frac{m}{k}}\]</div>
+<p data-en="\(k\) is the &lt;b>spring constant&lt;/b>, in N/m: a stiff spring has a large \(k\). The sign says that the force always points towards equilibrium.">\(k\) es la <b>constante del resorte</b>, en N/m: un resorte duro tiene \(k\) grande. El signo dice que la fuerza siempre apunta hacia el equilibrio.</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 420 200" style="max-width:420px" role="img" aria-label="Resorte sin carga, en equilibrio con una masa y estirado una distancia x." data-en-aria-label="Spring with no load, in equilibrium with a mass, and stretched a distance x."><path d="M40 14L390 14" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M90 14L81 20L99 23.4L81 26.8L99 30.2L81 33.6L99 37L81 40.4L99 43.8L81 47.2L99 50.6L81 54L90 60" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M210 14L201 20L219 26.4L201 32.8L219 39.2L201 45.6L219 52L201 58.4L219 64.8L201 71.2L219 77.6L201 84L210 90" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="195" y="90" width="30" height="24" fill="#2b6cb0"/><path d="M330 14L321 20L339 29.8L321 39.6L339 49.4L321 59.2L339 69L321 78.8L339 88.6L321 98.4L339 108.2L321 118L330 124" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="315" y="124" width="30" height="24" fill="#2b6cb0"/><path d="M226 102L396 102" fill="none" stroke="#252f2d" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><path d="M370.0 102.0L370.0 128.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M370 136L375.0 124.0L365.0 124.0Z" fill="#bf2f40"/><text x="380" y="124" style="fill:#bf2f40" text-anchor="start"><tspan font-style="italic">x</tspan></text><path d="M330.0 112.0L330.0 92.0" fill="none" stroke="#2c8453" stroke-width="2.8"/><path d="M330 84L325.0 96.0L335.0 96.0Z" fill="#2c8453"/><text x="344" y="88" style="fill:#2c8453" text-anchor="start"><tspan font-style="italic">F</tspan></text><text x="90" y="190" style="fill:#252f2d" text-anchor="middle" data-en="no load">sin carga</text><text x="210" y="190" style="fill:#252f2d" text-anchor="middle" data-en="equilibrium">equilibrio</text><text x="330" y="190" style="fill:#252f2d" text-anchor="middle" data-en="stretched">estirado</text></svg></figure>
+<h3 data-en="The motion">El movimiento</h3>
+<p data-en="Combining Hooke’s law with \(F=ma\) gives a position that follows a sine:">Al combinar la ley de Hooke con \(F=ma\) sale una posición que sigue un seno:</p>
+<div class="nw-eq" data-en="\[x=A\,\sin(\omega t+\varphi)\qquad\omega=\sqrt{\frac{k}{m}}=\frac{2\pi}{T}\]">\[x=A\,\operatorname{sen}(\omega t+\varphi)\qquad\omega=\sqrt{\frac{k}{m}}=\frac{2\pi}{T}\]</div>
+<div class="nw-idea"><p data-en="&lt;b>The period does not depend on the amplitude&lt;/b>, as long as the spring obeys Hooke’s law. More mass oscillates more slowly; a stiffer spring, faster."><b>El periodo no depende de la amplitud</b>, siempre que el resorte cumpla la ley de Hooke. Más masa oscila más lento; un resorte más duro, más rápido.</p></div>
+<h3 data-en="A line to find \(k\)">Una recta para hallar \(k\)</h3>
+<p data-en="Squaring the period gives a line:">Al elevar el periodo al cuadrado aparece una recta:</p>
+<div class="nw-eq">\[T^2=\frac{4\pi^2}{k}\,m\]</div>
+<p data-en="A graph of \(T^2\) against \(m\) has a slope of \(4\pi^2/k\). Since the spring itself also moves, the line cuts slightly above zero: it acts as if about a third of its mass were added.">Una gráfica de \(T^2\) contra \(m\) tiene pendiente \(4\pi^2/k\). Como el propio resorte también se mueve, la recta corta un poco por encima de cero: actúa como si se añadiera cerca de un tercio de su masa.</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Zero the force sensor with the spring attached and not stretched.">Pon en cero el sensor de fuerza con el resorte colgado y sin estirar.</li>
+   <li data-en="Do not overstretch the spring: if it is deformed, it no longer returns to its length and stops obeying Hooke’s law.">No estires demasiado el resorte: si se deforma, ya no vuelve a su largo y deja de cumplir la ley de Hooke.</li>
+   <li data-en="The mass must always stay more than 15 cm from the motion sensor, even at its lowest point.">La masa debe quedar siempre a más de 15 cm del sensor de movimiento, incluso en su punto más bajo.</li>
+   <li data-en="Pull a few centimetres and release straight, without swinging.">Hala unos pocos centímetros y suelta derecho, sin balancear.</li>
+   <li data-en="Get the period from a sine fit, or time ten oscillations and divide by ten.">Obtén el periodo del ajuste a un seno, o mide el tiempo de diez oscilaciones y divide entre diez.</li>
+   <li data-en="Include the mass of the hook in every value of \(m\).">Incluye la masa del gancho en cada valor de \(m\).</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="The data are illustrative.">Los datos son ilustrativos.</p>
+<h3 data-en="Part 1. Stretching the spring">Parte 1. Estirar el resorte</h3>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(x\) (m)</th><th scope="col">\(F\) (N)</th></tr></thead>
+<tbody>
+<tr><td>0.020</td><td>0.082</td></tr>
+<tr><td>0.040</td><td>0.160</td></tr>
+<tr><td>0.060</td><td>0.243</td></tr>
+<tr><td>0.080</td><td>0.321</td></tr>
+<tr><td>0.100</td><td>0.402</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Fuerza contra estiramiento: una recta." data-en-aria-label="Force against stretch: a line."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M136 14V268"/><text x="136" y="290" text-anchor="middle">0.02</text><path class="p-grid" d="M206 14V268"/><text x="206" y="290" text-anchor="middle">0.04</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">0.06</text><path class="p-grid" d="M346 14V268"/><text x="346" y="290" text-anchor="middle">0.08</text><path class="p-grid" d="M416 14V268"/><text x="416" y="290" text-anchor="middle">0.1</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">0.12</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 217.2H486"/><text x="57" y="223.2" text-anchor="end">0.1</text><path class="p-grid" d="M66 166.4H486"/><text x="57" y="172.4" text-anchor="end">0.2</text><path class="p-grid" d="M66 115.6H486"/><text x="57" y="121.6" text-anchor="end">0.3</text><path class="p-grid" d="M66 64.8H486"/><text x="57" y="70.8" text-anchor="end">0.4</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">0.5</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 267.3L71.3 264.3L76.5 261.2L81.8 258.2L87 255.1L92.3 252.1L97.5 249L102.8 246L108 242.9L113.3 239.9L118.5 236.8L123.8 233.8L129 230.7L134.3 227.7L139.5 224.6L144.8 221.6L150 218.5L155.3 215.5L160.5 212.4L165.8 209.4L171 206.3L176.3 203.3L181.5 200.2L186.8 197.1L192 194.1L197.3 191L202.5 188L207.8 184.9L213 181.9L218.3 178.8L223.5 175.8L228.8 172.7L234 169.7L239.3 166.6L244.5 163.6L249.8 160.5L255 157.5L260.3 154.4L265.5 151.4L270.8 148.3L276 145.3L281.3 142.2L286.5 139.2L291.8 136.1L297 133.1L302.2 130L307.5 127L312.8 123.9L318 120.9L323.3 117.8L328.5 114.7L333.8 111.7L339 108.6L344.2 105.6L349.5 102.5L354.7 99.5L360 96.4L365.2 93.4L370.5 90.3L375.8 87.3L381 84.2L386.3 81.2L391.5 78.1L396.8 75.1L402 72L407.3 69L412.5 65.9L417.7 62.9L423 59.8L428.3 56.8L433.5 53.7L438.8 50.7L444 47.6L449.3 44.6L454.5 41.5L459.8 38.5L465 35.4L470.3 32.4L475.5 29.3L480.8 26.2L486 23.2" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="136" cy="226.3" r="4" fill="#252f2d"/><circle cx="206" cy="186.7" r="4" fill="#252f2d"/><circle cx="276" cy="144.6" r="4" fill="#252f2d"/><circle cx="346" cy="104.9" r="4" fill="#252f2d"/><circle cx="416" cy="63.8" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Stretch x (m)">Estiramiento x (m)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Force F (N)">Fuerza F (N)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The slope is the constant: \(k=4.00\) N/m.">La pendiente es la constante: \(k=4.00\) N/m.</p>
+<h3 data-en="Part 2. Making it oscillate">Parte 2. Hacerlo oscilar</h3>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(m\) (kg)</th><th scope="col">\(T\) (s)</th><th scope="col">\(T^2\) (\(\mathrm{s^2}\))</th></tr></thead>
+<tbody>
+<tr><td>0.030</td><td>0.558</td><td>0.311</td></tr>
+<tr><td>0.040</td><td>0.640</td><td>0.410</td></tr>
+<tr><td>0.050</td><td>0.710</td><td>0.504</td></tr>
+<tr><td>0.060</td><td>0.776</td><td>0.602</td></tr>
+<tr><td>0.070</td><td>0.838</td><td>0.702</td></tr>
+<tr><td>0.080</td><td>0.893</td><td>0.797</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Periodo al cuadrado contra masa: una recta con un intercepto pequeño." data-en-aria-label="Period squared against mass: a line with a small intercept."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">0.02</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">0.04</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">0.06</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">0.08</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">0.1</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 217.2H486"/><text x="57" y="223.2" text-anchor="end">0.2</text><path class="p-grid" d="M66 166.4H486"/><text x="57" y="172.4" text-anchor="end">0.4</text><path class="p-grid" d="M66 115.6H486"/><text x="57" y="121.6" text-anchor="end">0.6</text><path class="p-grid" d="M66 64.8H486"/><text x="57" y="70.8" text-anchor="end">0.8</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">1</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 263.1L71.3 260L76.5 256.9L81.8 253.9L87 250.8L92.3 247.7L97.5 244.6L102.8 241.5L108 238.4L113.3 235.3L118.5 232.2L123.8 229.1L129 226L134.3 223L139.5 219.9L144.8 216.8L150 213.7L155.3 210.6L160.5 207.5L165.8 204.4L171 201.3L176.3 198.2L181.5 195.1L186.8 192.1L192 189L197.3 185.9L202.5 182.8L207.8 179.7L213 176.6L218.3 173.5L223.5 170.4L228.7 167.3L234 164.2L239.3 161.2L244.5 158.1L249.7 155L255 151.9L260.3 148.8L265.5 145.7L270.8 142.6L276 139.5L281.3 136.4L286.5 133.3L291.8 130.2L297 127.2L302.3 124.1L307.5 121L312.8 117.9L318 114.8L323.3 111.7L328.5 108.6L333.8 105.5L339 102.4L344.3 99.3L349.5 96.3L354.8 93.2L360 90.1L365.3 87L370.5 83.9L375.8 80.8L381 77.7L386.3 74.6L391.5 71.5L396.8 68.4L402 65.4L407.3 62.3L412.5 59.2L417.8 56.1L423 53L428.3 49.9L433.5 46.8L438.8 43.7L444 40.6L449.3 37.5L454.5 34.5L459.8 31.4L465 28.3L470.3 25.2L475.5 22.1L480.8 19L486 15.9" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="192" cy="188.9" r="4" fill="#252f2d"/><circle cx="234" cy="164" r="4" fill="#252f2d"/><circle cx="276" cy="140" r="4" fill="#252f2d"/><circle cx="318" cy="115" r="4" fill="#252f2d"/><circle cx="360" cy="89.6" r="4" fill="#252f2d"/><circle cx="402" cy="65.4" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Mass m (kg)">Masa m (kg)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="T² (s²)">T² (s²)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The slope is \(9.73\ \mathrm{s^2/kg}\), so">La pendiente es \(9.73\ \mathrm{s^2/kg}\), así que</p>
+<div class="nw-eq">\[k=\frac{4\pi^2}{9.73}=4.06\ \mathrm{N/m}\]</div>
+<p data-en="The two methods differ by 1.3 %. The intercept, 0.019 s², is equivalent to an extra mass of 2.0 g: it is what the spring contributes.">Los dos métodos difieren un 1.3 %. El intercepto, 0.019 s², equivale a una masa extra de 2.0 g: es lo que aporta el resorte.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Using the total length of the spring instead of how much it stretched.">Usar el largo total del resorte en vez de cuánto se estiró.</li>
+   <li data-en="Plotting \(T\) against \(m\) and fitting a line.">Graficar \(T\) contra \(m\) y ajustar una recta.</li>
+   <li data-en="Believing that \(k\) changes when the mass changes: it belongs to the spring.">Creer que \(k\) cambia al cambiar la masa: es propia del resorte.</li>
+   <li data-en="Counting each pass through equilibrium as a full oscillation: it passes twice per cycle.">Contar el paso por el equilibrio como una oscilación completa: pasa dos veces por ciclo.</li>
+   <li data-en="Reading the angular frequency from the fit as if it were the period.">Leer la frecuencia angular del ajuste como si fuera el periodo.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A spring stretches 6.0 cm with 0.90 N. What is its constant?"><b>1.</b> Un resorte se estira 6.0 cm con 0.90 N. ¿Cuál es su constante?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="0.90/0.060 = 15 N/m.">0.90/0.060 = 15 N/m.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> With what period does a 0.100 kg mass oscillate on that spring?"><b>2.</b> ¿Con qué periodo oscila una masa de 0.100 kg en ese resorte?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(T=2\pi\sqrt{0.100/15}=0.51\) s.">\(T=2\pi\sqrt{0.100/15}=0.51\) s.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> By what factor does the period change if you quadruple the mass?"><b>3.</b> ¿Por qué factor cambia el periodo si cuadruplicas la masa?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="By 2: the period grows with the square root.">Por 2: el periodo crece con la raíz cuadrada.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> A graph of \(T^2\) against \(m\) has a slope of \(2.6\ \mathrm{s^2/kg}\). What is \(k\)?"><b>4.</b> Una gráfica de \(T^2\) contra \(m\) tiene pendiente \(2.6\ \mathrm{s^2/kg}\). ¿Cuánto vale \(k\)?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="\(4\pi^2/2.6=15\) N/m.">\(4\pi^2/2.6=15\) N/m.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> A fit gives x = 0.031 sin(8.4t + 0.6), in metres and seconds. Find the amplitude and the period."><b>5.</b> Un ajuste da x = 0.031 sen(8.4t + 0.6), en metros y segundos. Halla la amplitud y el periodo.</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="3.1 cm; T = 2π/8.4 = 0.75 s.">3.1 cm; T = 2π/8.4 = 0.75 s.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> At what point of the oscillation is the speed greatest? And the acceleration?"><b>6.</b> ¿En qué punto de la oscilación es mayor la rapidez? ¿Y la aceleración?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="The speed, when passing through equilibrium. The acceleration, at the ends.">La rapidez, al pasar por el equilibrio. La aceleración, en los extremos.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> You take the spring and the mass to the Moon. What changes: the equilibrium position, the period or both?"><b>7.</b> Llevas el resorte y la masa a la Luna. ¿Qué cambia: la posición de equilibrio, el periodo o los dos?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="Only the equilibrium position: the spring stretches less. The period depends on the mass and the constant, not on gravity.">Solo la posición de equilibrio: el resorte se estira menos. El periodo depende de la masa y de la constante, no de la gravedad.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I measured the stretch from the natural length of the spring.">Medí el estiramiento desde el largo natural del resorte.</li>
+   <li data-en="I included the mass of the hook.">Incluí la masa del gancho.</li>
+   <li data-en="The mass does not get too close to the sensor.">La masa no se acerca demasiado al sensor.</li>
+   <li data-en="I converted the masses to kilograms before plotting.">Convertí las masas a kilogramos antes de graficar.</li>
+   <li data-en="I compared the two constants with a percent difference.">Comparé las dos constantes con un por ciento de diferencia.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-oscilaciones"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-ondas.html&quot;>Standing waves: the vibrating string&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-ondas.html">Ondas estacionarias: la cuerda vibrante</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Measurement and mathematical relations | Newtonia">Medición y relaciones matemáticas | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 1 de FISI 3173: incertidumbre, gráficas, ajuste lineal y comparación con la teoría.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Medición y relaciones matemáticas | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 1 de FISI 3173: incertidumbre, gráficas, ajuste lineal y comparación con la teoría.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-medicion.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#incertidumbre" data-en="Uncertainty">Incertidumbre</a>
+         <a href="#ecuacion" data-en="Table to equation">De la tabla a la ecuación</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 1">FISI 3173, experimento 1</span></p>
+         <h1 class="frsm-title" data-en="Measurement and &lt;span>mathematical relations&lt;/span>">Medición y <span>relaciones matemáticas</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to write a measurement with its uncertainty, to get an equation from a graph and to compare it with theory.">Guía de preparación. Aprendes a escribir una medida con su incertidumbre, a sacar una ecuación de una gráfica y a compararla con la teoría.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-1-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-1-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:144;--h:104;--f:12;background-image:url(animaciones-newton/newton-telescopio-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="When a figure grows, its dimensions grow with it. Do they follow a rule? In this experiment you measure several geometric figures, plot one dimension against another and look for the equation that relates them.">Cuando una figura crece, sus dimensiones crecen con ella. ¿Lo hacen siguiendo una regla? En este experimento mides varias figuras geométricas, graficas una dimensión contra otra y buscas la ecuación que las relaciona.</p>
+<p data-en="Before you arrive, review units and conversions, significant figures, the equation of a line \(y=mx+b\) and similar figures.">Antes de llegar, repasa unidades y conversiones, cifras significativas, la ecuación de la recta \(y=mx+b\) y la semejanza de figuras.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="An equilateral triangle grows until its side is twice as long. What happens to its height?">Un triángulo equilátero crece hasta que su lado mide el doble. ¿Qué pasa con su altura?</legend>
+<button type="button" class="nw-opt" data-en="It doubles">Se duplica</button>
+<button type="button" class="nw-opt" data-en="It becomes four times larger">Se cuadruplica</button>
+<button type="button" class="nw-opt" data-en="It grows, but less than twice">Aumenta, pero menos del doble</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#ejemplo&quot;>worked example&lt;/a>.">Guarda tu predicción y compárala con el <a href="#ejemplo">ejemplo resuelto</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="incertidumbre">
+<h2 data-en="Every measurement has uncertainty">Toda medida tiene incertidumbre</h2>
+<p data-en="No instrument gives the exact value. That is why a measurement is written with its uncertainty and its unit:">Ningún instrumento da el valor exacto. Por eso una medida se escribe con su incertidumbre y su unidad:</p>
+<div class="nw-law">\[L=(12.4\pm0.1)\ \mathrm{cm}\]</div>
+<p data-en="With few measurements and an instrument with a scale, the manual takes the &lt;b>smallest division&lt;/b> as the uncertainty: \(0.1\ \mathrm{cm}\) on a metre stick marked in millimetres. A Vernier caliper has a finer division; write down the one on yours.">Con pocas medidas y un instrumento de escala, el manual toma como incertidumbre la <b>división menor</b>: \(0.1\ \mathrm{cm}\) en un metro marcado en milímetros. El calibrador Vernier tiene una división más fina; anota la que aparezca en el tuyo.</p>
+<p data-en="The &lt;b>relative uncertainty&lt;/b> tells how good the measurement is compared with its size:">La <b>incertidumbre relativa</b> indica qué tan buena es la medida comparada con su tamaño:</p>
+<div class="nw-eq">\[\frac{\delta L}{L}\times100\%\]</div>
+<p data-en="The same \(\pm0.1\ \mathrm{cm}\) is 0.2 % of 50 cm but 10 % of 1 cm. That is why small lengths call for a finer instrument.">El mismo \(\pm0.1\ \mathrm{cm}\) es el 0.2 % de 50 cm, pero el 10 % de 1 cm. Por eso las longitudes pequeñas piden un instrumento más fino.</p>
+<div class="nw-idea"><p data-en="&lt;b>Accuracy and precision are not the same.&lt;/b> Precision describes how close the measurements are to one another. Accuracy, how close they are to the accepted value."><b>Exactitud y precisión no son lo mismo.</b> La precisión describe cuánto se parecen las medidas entre sí. La exactitud, cuán cerca están del valor aceptado.</p></div>
+<h3 data-en="If you repeat a measurement">Si repites una medida</h3>
+<p data-en="Report the mean and its standard error:">Reporta el promedio y su error estándar:</p>
+<div class="nw-eq">\[\bar x=\frac1N\sum x_i\qquad s=\sqrt{\frac{\sum(x_i-\bar x)^2}{N-1}}\qquad \delta\bar x=\frac{s}{\sqrt N}\]</div>
+<h3 data-en="If you calculate a ratio">Si calculas una razón</h3>
+<p data-en="For \(q=a/b\), with two independent measurements, the relative uncertainties combine like this:">Para \(q=a/b\), con dos medidas independientes, las incertidumbres relativas se combinan así:</p>
+<div class="nw-eq">\[\frac{\delta q}{q}=\sqrt{\left(\frac{\delta a}{a}\right)^2+\left(\frac{\delta b}{b}\right)^2}\]</div>
+<p data-en="Some courses use the simple sum \(\delta a/a+\delta b/b\). Follow what your instructor says.">Algunos cursos usan la suma simple \(\delta a/a+\delta b/b\). Sigue lo que indique tu instructor.</p>
+</section>
+
+<section id="ecuacion">
+<h2 data-en="From the table to the equation">De la tabla a la ecuación</h2>
+<p data-en="Put the dimension you choose on the horizontal axis and the one that results from it on the vertical axis. If the points follow a straight line, the model is">Pon en el eje horizontal la dimensión que escoges y en el vertical la que resulta de ella. Si los puntos siguen una línea recta, el modelo es</p>
+<div class="nw-law">\[y=mx+b\]</div>
+<ul>
+   <li data-en="&lt;b>The slope&lt;/b> \(m=\Delta y/\Delta x\) tells how much \(y\) changes for each unit that \(x\) changes. Its units are those of \(y\) divided by those of \(x\)."><b>La pendiente</b> \(m=\Delta y/\Delta x\) dice cuánto cambia \(y\) por cada unidad que cambia \(x\). Sus unidades son las de \(y\) divididas entre las de \(x\).</li>
+   <li data-en="&lt;b>The intercept&lt;/b> \(b\) is the value of \(y\) when \(x=0\). Ask yourself what it &lt;i>should&lt;/i> be: if a figure of zero size measures nothing, we expect \(b\approx0\)."><b>El intercepto</b> \(b\) es el valor de \(y\) cuando \(x=0\). Pregúntate cuánto <i>debería</i> valer: si una figura de tamaño cero no mide nada, se espera \(b\approx0\).</li>
+</ul>
+<p data-en="The program calculates the least-squares line. A coefficient \(r^2\) close to 1 means that the points stay near it, but it does not prove by itself that the model is right: always look at the graph.">El programa calcula la recta de mínimos cuadrados. Un coeficiente \(r^2\) cercano a 1 indica que los puntos se apartan poco de ella, pero no prueba por sí solo que el modelo sea correcto: mira siempre la gráfica.</p>
+<h3 data-en="Ratios in similar figures">Razones en figuras semejantes</h3>
+<p data-en="Two similar figures have the same shape and different sizes: all their lengths are multiplied by the same factor. When you calculate ratios of sides, ask yourself what changes and what does not from one figure to another, and compare the differences with the uncertainty before deciding whether two values are different.">Dos figuras semejantes tienen la misma forma y distinto tamaño: todas sus longitudes se multiplican por el mismo factor. Al calcular razones de lados, pregúntate qué cambia y qué no cambia de una figura a otra, y compara las diferencias con la incertidumbre antes de decidir si dos valores son distintos.</p>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="The side \(L\) and the height \(h\) of six equilateral triangles were measured with a metre stick. The data are illustrative.">Se midieron el lado \(L\) y la altura \(h\) de seis triángulos equiláteros con un metro. Los datos son ilustrativos.</p>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(L\) (cm)</th><th scope="col">\(h\) (cm)</th></tr></thead>
+<tbody>
+<tr><td>4.0</td><td>3.5</td></tr>
+<tr><td>6.0</td><td>5.2</td></tr>
+<tr><td>8.0</td><td>6.9</td></tr>
+<tr><td>10.0</td><td>8.6</td></tr>
+<tr><td>12.0</td><td>10.4</td></tr>
+<tr><td>15.0</td><td>13.0</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 370" role="img" aria-label="Altura contra lado de seis triángulos: los puntos siguen una recta que pasa casi por el origen." data-en-aria-label="Height against side for six triangles: the points follow a line that passes almost through the origin."><path class="p-grid" d="M66 14V308"/><text x="66" y="330" text-anchor="middle">0</text><path class="p-grid" d="M171 14V308"/><text x="171" y="330" text-anchor="middle">4</text><path class="p-grid" d="M276 14V308"/><text x="276" y="330" text-anchor="middle">8</text><path class="p-grid" d="M381 14V308"/><text x="381" y="330" text-anchor="middle">12</text><path class="p-grid" d="M486 14V308"/><text x="486" y="330" text-anchor="middle">16</text><path class="p-grid" d="M66 308H486"/><text x="57" y="314" text-anchor="end">0</text><path class="p-grid" d="M66 266H486"/><text x="57" y="272" text-anchor="end">2</text><path class="p-grid" d="M66 224H486"/><text x="57" y="230" text-anchor="end">4</text><path class="p-grid" d="M66 182H486"/><text x="57" y="188" text-anchor="end">6</text><path class="p-grid" d="M66 140H486"/><text x="57" y="146" text-anchor="end">8</text><path class="p-grid" d="M66 98H486"/><text x="57" y="104" text-anchor="end">10</text><path class="p-grid" d="M66 56H486"/><text x="57" y="62" text-anchor="end">12</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">14</text><path class="p-axis" d="M66 14V308H486"/><path d="M66 307.8L486 17.5" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="171" cy="234.5" r="5" fill="#252f2d"/><circle cx="223.5" cy="198.8" r="5" fill="#252f2d"/><circle cx="276" cy="163.1" r="5" fill="#252f2d"/><circle cx="328.5" cy="127.4" r="5" fill="#252f2d"/><circle cx="381" cy="89.6" r="5" fill="#252f2d"/><circle cx="459.8" cy="35" r="5" fill="#252f2d"/><text class="p-l" x="276" y="358" text-anchor="middle" data-en="Side L (cm)">Lado L (cm)</text><text class="p-l" transform="translate(18 161) rotate(-90)" text-anchor="middle" data-en="Height h (cm)">Altura h (cm)</text></svg><figcaption><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span><span><i style="background:#bf2f40"></i><span data-en="h = 0.864 L + 0.01">h = 0.864 L + 0.01</span></span></figcaption></figure></div>
+<h3 data-en="1. The model">1. El modelo</h3>
+<div class="nw-eq">\[h=0.864\,L+0.01\ \mathrm{cm}\qquad r^2=0.9999\]</div>
+<h3 data-en="2. The theory">2. La teoría</h3>
+<p data-en="The height splits the triangle into two right triangles. By the Pythagorean theorem:">La altura parte el triángulo en dos triángulos rectángulos. Por Pitágoras:</p>
+<div class="nw-eq">\[h^2+\left(\tfrac L2\right)^2=L^2\;\Rightarrow\;h=\tfrac{\sqrt3}{2}L\approx0.866\,L\]</div>
+<h3 data-en="3. The comparison">3. La comparación</h3>
+<div class="nw-eq" data-en="\[\frac{|\text{experimental}-\text{theoretical}|}{\text{theoretical}}\times100\%\]">\[\frac{|\text{experimental}-\text{teórico}|}{\text{teórico}}\times100\%\]</div>
+<div class="nw-eq">\[\frac{|0.864-0.866|}{0.866}\times100\%\approx0.2\%\]</div>
+<p data-en="The intercept, 0.01 cm, is smaller than the uncertainty of 0.1 cm: it is compatible with zero, as geometry requires.">El intercepto, 0.01 cm, es menor que la incertidumbre de 0.1 cm: es compatible con cero, como pide la geometría.</p>
+<p data-en="&lt;b>What if there is no theoretical value?&lt;/b> To compare two experimental results use the percent difference:"><b>¿Y si no hay valor teórico?</b> Para comparar dos resultados experimentales usa la diferencia porcentual:</p>
+<div class="nw-eq">\[\frac{|x_1-x_2|}{(x_1+x_2)/2}\times100\%\]</div>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Starting at the edge of the metre stick, which may be worn. Start at another mark and subtract.">Empezar a medir en el borde del metro, que puede estar gastado. Comienza en otra marca y resta.</li>
+   <li data-en="Reading the scale from the side (parallax error). Look at it straight on.">Leer la escala de lado (error de paralaje). Mira de frente.</li>
+   <li data-en="Mixing centimetres and millimetres in the same table.">Mezclar centímetros y milímetros en una misma tabla.</li>
+   <li data-en="Reporting more digits than the instrument allows.">Reportar más cifras que las que permite el instrumento.</li>
+   <li data-en="Joining the points with segments instead of drawing the best-fit line.">Unir los puntos con segmentos en vez de trazar la recta de mejor ajuste.</li>
+   <li data-en="Forcing the line through the origin without checking which intercept the data give.">Forzar la recta por el origen sin revisar qué intercepto dan los datos.</li>
+   <li data-en="Writing the slope without interpreting what it means.">Escribir la pendiente sin interpretar qué significa.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> A bar measures \((12.4\pm0.1)\ \mathrm{cm}\). Calculate the relative uncertainty in percent."><b>1.</b> Una barra mide \((12.4\pm0.1)\ \mathrm{cm}\). Calcula la incertidumbre relativa en porciento.</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\(0.1/12.4=0.0081\), that is, 0.81 %.">\(0.1/12.4=0.0081\), es decir, 0.81 %.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> Compare the relative uncertainty when measuring 1.2 cm with a metre stick (\(\delta=0.1\) cm) and with a Vernier caliper (\(\delta=0.005\) cm)."><b>2.</b> Compara la incertidumbre relativa al medir 1.2 cm con un metro (\(\delta=0.1\) cm) y con un Vernier (\(\delta=0.005\) cm).</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="Metre stick: 8.3 %. Vernier: 0.42 %, twenty times smaller.">Metro: 8.3 %. Vernier: 0.42 %, veinte veces menor.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> Four measurements of a diameter are 8.21, 8.25, 8.19 and 8.23 cm. Calculate the mean, the standard deviation and the standard error."><b>3.</b> Cuatro medidas de un diámetro son 8.21, 8.25, 8.19 y 8.23 cm. Calcula el promedio, la desviación estándar y el error estándar.</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="\(\bar x=8.22\) cm, \(s=0.026\) cm and \(\delta\bar x=0.026/\sqrt4=0.013\) cm.">\(\bar x=8.22\) cm, \(s=0.026\) cm y \(\delta\bar x=0.026/\sqrt4=0.013\) cm.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> With \(a=(14.2\pm0.1)\) cm and \(b=(8.2\pm0.1)\) cm, calculate \(a/b\) with its uncertainty."><b>4.</b> Con \(a=(14.2\pm0.1)\) cm y \(b=(8.2\pm0.1)\) cm, calcula \(a/b\) con su incertidumbre.</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="\(a/b=1.73\pm0.02\). With the simple sum of relative uncertainties, \(1.73\pm0.03\).">\(a/b=1.73\pm0.02\). Con la suma simple de incertidumbres relativas, \(1.73\pm0.03\).</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> The fit of the perimeter \(p\) of several regular hexagons against their side \(L\) is \(p=5.97\,L+0.08\) cm. Interpret the slope and the intercept, compare the slope with its theoretical value and predict \(p\) for \(L=20.0\) cm."><b>5.</b> El ajuste del perímetro \(p\) de varios hexágonos regulares contra su lado \(L\) es \(p=5.97\,L+0.08\) cm. Interpreta la pendiente y el intercepto, compara la pendiente con su valor teórico y predice \(p\) para \(L=20.0\) cm.</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="The slope tells how much the perimeter grows per unit of side; in theory it is 6, so the error is 0.50 %. The intercept, 0.08 cm, is smaller than 0.1 cm: compatible with zero. For \(L=20.0\) cm, \(p\approx119\) cm.">La pendiente dice cuánto crece el perímetro por cada unidad de lado; en teoría son 6, así que el error es de 0.50 %. El intercepto, 0.08 cm, es menor que 0.1 cm: compatible con cero. Para \(L=20.0\) cm, \(p\approx119\) cm.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> The metre stick is missing its first 3 mm and nobody notices: measurements start at the edge. Are the readings larger or smaller than the true values? In a graph of \(h\) against \(L\), with both measured this way, does the slope change, the intercept, or both?"><b>6.</b> Al metro le faltan los primeros 3 mm y nadie lo nota: se mide desde el borde. ¿Las lecturas salen mayores o menores que las verdaderas? En una gráfica de \(h\) contra \(L\), con ambas medidas así, ¿cambia la pendiente, el intercepto o ambos?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="They come out 0.3 cm larger. The slope \(m\) does not change; the intercept does, by \(0.3\,(1-m)\) cm.">Salen 0.3 cm mayores. La pendiente \(m\) no cambia; el intercepto sí, en \(0.3\,(1-m)\) cm.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> In a graph of mass (g) against volume (\(\mathrm{cm^3}\)), what are the units of the slope and what physical quantity does it represent?"><b>7.</b> En una gráfica de masa (g) contra volumen (\(\mathrm{cm^3}\)), ¿qué unidades tiene la pendiente y qué cantidad física representa?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="\(\mathrm{g/cm^3}\). It represents the density.">\(\mathrm{g/cm^3}\). Representa la densidad.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I wrote down the smallest division of each instrument.">Anoté la división menor de cada instrumento.</li>
+   <li data-en="My tables have units and uncertainty.">Mis tablas tienen unidades e incertidumbre.</li>
+   <li data-en="My graphs have a title, labelled axes with units, and the equation of the fit.">Mis gráficas tienen título, ejes con nombre y unidades, y la ecuación del ajuste.</li>
+   <li data-en="I interpreted the slope and the intercept.">Interpreté la pendiente y el intercepto.</li>
+   <li data-en="I compared with theory through a percent error.">Comparé con la teoría mediante un error porcentual.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-medicion"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-movimiento.html&quot;>one-dimensional motion&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-movimiento.html">movimiento en una dimensión</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

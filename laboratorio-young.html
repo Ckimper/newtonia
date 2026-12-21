@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Interference and diffraction: Young’s experiment | Newtonia">Interferencia y difracción: experimento de Young | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 14 de FISI 3174: patrones de una y dos rendijas, y longitud de onda de un láser.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Interferencia y difracción: experimento de Young | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 14 de FISI 3174: patrones de una y dos rendijas, y longitud de onda de un láser.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-young.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 14">FISI 3174, experimento 14</span></p>
+         <h1 class="frsm-title" data-en="Interference and &lt;span>diffraction&lt;/span>">Interferencia y <span>difracción</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to measure something much smaller than a hair, the wavelength of light, with a ruler and a pattern of fringes.">Guía de preparación. Aprendes a medir algo mucho más pequeño que un cabello, la longitud de onda de la luz, con una regla y un patrón de franjas.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-14-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-14-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:124;--h:104;--f:11;background-image:url(animaciones-newton/newton-vacio-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="If light were a stream of little balls, two slits would give two bright lines. What appears is many fringes, bright and dark. In this experiment you scan that pattern with a sensor, measure the spacing between fringes and calculate the wavelength of the laser.">Si la luz fuera un chorro de bolitas, dos rendijas darían dos rayas brillantes. Lo que aparece son muchas franjas, claras y oscuras. En este experimento recorres ese patrón con un sensor, mides la separación entre franjas y calculas la longitud de onda del láser.</p>
+<p data-en="Before you arrive, review wavelength (&lt;a href=&quot;laboratorio-ondas.html&quot;>waves on a string&lt;/a>) and scientific notation.">Antes de llegar, repasa la longitud de onda (<a href="laboratorio-ondas.html">ondas en una cuerda</a>) y la notación científica.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="You replace the two slits with others &lt;b>closer together&lt;/b>. What happens to the fringes?">Cambias las dos rendijas por otras <b>más juntas</b>. ¿Qué pasa con las franjas?</legend>
+<button type="button" class="nw-opt" data-en="They get closer">Se juntan</button>
+<button type="button" class="nw-opt" data-en="They spread out">Se separan</button>
+<button type="button" class="nw-opt" data-en="They do not change">No cambian</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="Waves that add up">Ondas que se suman</h2>
+<h3 data-en="Two slits: interference">Dos rendijas: interferencia</h3>
+<p data-en="The waves leaving the two slits travel different distances. If the difference is a whole number of wavelengths, they reinforce each other and there is light. If it is an odd number of halves, they cancel.">Las ondas que salen de las dos rendijas recorren distancias distintas. Si la diferencia es un número entero de longitudes de onda, se refuerzan y hay luz. Si es medio número impar, se cancelan.</p>
+<div class="nw-law" data-en="\[d\,\sin\theta=n\lambda\qquad\Delta x=\frac{n\lambda L}{d}\]">\[d\,\operatorname{sen}\theta=n\lambda\qquad\Delta x=\frac{n\lambda L}{d}\]</div>
+<p data-en="\(d\) is the separation between the slits, \(L\) the distance to the sensor and \(n\) the number of the fringe counted from the centre. The second form holds for small angles.">\(d\) es la separación entre las rendijas, \(L\) la distancia al sensor y \(n\) el número de la franja contada desde el centro. La segunda forma vale para ángulos pequeños.</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 170" style="max-width:440px" role="img" aria-label="Láser que atraviesa dos rendijas separadas una distancia d y forma franjas en un sensor a distancia L." data-en-aria-label="Laser passing through two slits a distance d apart and forming fringes on a sensor at distance L."><path d="M16.0 80.0L82.0 80.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M90 80L78.0 75.0L78.0 85.0Z" fill="#bf2f40"/><text x="50" y="68" style="fill:#bf2f40" text-anchor="middle" data-en="laser">láser</text><path d="M100 14L100 66" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M100 74L100 86" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M100 94L100 146" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M100 70L370 44" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M100 90L370 44" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M100 80L370 80" fill="none" stroke="#252f2d" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><path d="M370 14L370 146" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="372" y="75" width="10" height="10" fill="#bf2f40"/><rect x="372" y="39" width="10" height="10" fill="#bf2f40"/><rect x="372" y="111" width="10" height="10" fill="#bf2f40"/><path d="M394.0 80.0L394.0 54.0" fill="none" stroke="#252f2d" stroke-width="2.8"/><path d="M394 46L389.0 58.0L399.0 58.0Z" fill="#252f2d"/><text x="400" y="66" style="fill:#252f2d" text-anchor="start"><tspan font-style="italic">Δx</tspan></text><text x="90" y="104" style="fill:#252f2d" text-anchor="end"><tspan font-style="italic">d</tspan></text><path d="M240.0 158.0L362.0 158.0" fill="none" stroke="#252f2d" stroke-width="2.8"/><path d="M370 158L358.0 153.0L358.0 163.0Z" fill="#252f2d"/><path d="M230.0 158.0L110.0 158.0" fill="none" stroke="#252f2d" stroke-width="2.8"/><path d="M102 158L114.0 163.0L114.0 153.0Z" fill="#252f2d"/><text x="235" y="152" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">L</tspan></text></svg></figure>
+<h3 data-en="One slit: diffraction">Una rendija: difracción</h3>
+<p data-en="A single slit also spreads light: a wide central maximum and weaker side ones. The &lt;b>minima&lt;/b> are at">Una sola rendija también abre la luz: un máximo central ancho y otros laterales más débiles. Los <b>mínimos</b> están en</p>
+<div class="nw-eq">\[\Delta x=\frac{m\lambda L}{a}\qquad m=1,2,3\ldots\]</div>
+<p data-en="where \(a\) is the width of the slit.">donde \(a\) es el ancho de la rendija.</p>
+<div class="nw-idea"><p data-en="&lt;b>They look alike, but they are not the same.&lt;/b> The first formula locates &lt;b>maxima&lt;/b> and uses the separation \(d\); the second locates &lt;b>minima&lt;/b> and uses the width \(a\)."><b>Se parecen, pero no son lo mismo.</b> La primera fórmula localiza <b>máximos</b> y usa la separación \(d\); la segunda localiza <b>mínimos</b> y usa el ancho \(a\).</p></div>
+<p data-en="The narrower the opening, the more the light spreads. The two-slit pattern shows both: fine fringes inside a wide envelope.">Cuanto más estrecho es el paso, más se abre la luz. En el patrón de dos rendijas se ven las dos cosas: franjas finas dentro de una envoltura ancha.</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="&lt;b>Safety:&lt;/b> do not look into the laser or its reflection, and do not put your eyes at beam height."><b>Seguridad:</b> no mires al láser ni a su reflejo, y no te pongas a la altura del haz.</li>
+   <li data-en="Centre the laser on the slits until the pattern is symmetrical.">Centra el láser en las rendijas hasta que el patrón sea simétrico.</li>
+   <li data-en="Move the sensor &lt;b>very slowly&lt;/b> and always in the same direction: the pulley has some play.">Mueve el sensor <b>muy despacio</b> y siempre en el mismo sentido: la polea tiene holgura.</li>
+   <li data-en="Use a narrow aperture on the sensor: a wide one mixes neighbouring fringes.">Usa una abertura estrecha en el sensor: una ancha mezcla franjas vecinas.</li>
+   <li data-en="Measure on both sides of the centre and average: that way the error in locating the centre cancels.">Mide a los dos lados del centro y promedia: así el error al ubicar el centro se cancela.</li>
+   <li data-en="\(L\) goes from the slits to the sensor aperture. The holders may not line up with the marks on the bench.">\(L\) va de las rendijas a la abertura del sensor. Los soportes pueden no coincidir con las marcas del banco.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A 650 nm laser, with the sensor at 0.800 m. The data are illustrative.">Un láser de 650 nm, con el sensor a 0.800 m. Los datos son ilustrativos.</p>
+<h3 data-en="Two slits 0.250 mm apart">Dos rendijas separadas 0.250 mm</h3>
+<figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Intensidad contra posición: franjas estrechas dentro de una envoltura ancha." data-en-aria-label="Intensity against position: narrow fringes inside a wide envelope."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">−20</text><path class="p-grid" d="M118.5 14V268"/><text x="118.5" y="290" text-anchor="middle">−15</text><path class="p-grid" d="M171 14V268"/><text x="171" y="290" text-anchor="middle">−10</text><path class="p-grid" d="M223.5 14V268"/><text x="223.5" y="290" text-anchor="middle">−5</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">0</text><path class="p-grid" d="M328.5 14V268"/><text x="328.5" y="290" text-anchor="middle">5</text><path class="p-grid" d="M381 14V268"/><text x="381" y="290" text-anchor="middle">10</text><path class="p-grid" d="M433.5 14V268"/><text x="433.5" y="290" text-anchor="middle">15</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">20</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 217.2H486"/><text x="57" y="223.2" text-anchor="end">20</text><path class="p-grid" d="M66 166.4H486"/><text x="57" y="172.4" text-anchor="end">40</text><path class="p-grid" d="M66 115.6H486"/><text x="57" y="121.6" text-anchor="end">60</text><path class="p-grid" d="M66 64.8H486"/><text x="57" y="70.8" text-anchor="end">80</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">100</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 266.7L66.7 267.3L67.4 267.7L68.1 268L68.8 268L69.5 267.8L70.2 267.4L70.9 266.7L71.6 265.9L72.3 264.9L73 263.8L73.7 262.6L74.4 261.4L75.1 260.2L75.8 259.1L76.5 258.1L77.2 257.3L77.9 256.6L78.6 256.2L79.3 256L80 256.1L80.7 256.4L81.4 256.9L82.1 257.7L82.8 258.6L83.5 259.7L84.2 260.9L84.9 262.1L85.6 263.3L86.3 264.4L87 265.5L87.7 266.4L88.4 267.1L89.1 267.6L89.8 267.9L90.5 268L91.2 267.8L91.9 267.5L92.6 266.9L93.3 266.2L94 265.3L94.7 264.3L95.4 263.3L96.1 262.3L96.8 261.4L97.5 260.5L98.2 259.8L98.9 259.2L99.6 258.8L100.3 258.6L101 258.6L101.7 258.8L102.4 259.2L103.1 259.7L103.8 260.4L104.5 261.2L105.2 262.1L105.9 263L106.6 263.9L107.3 264.8L108 265.6L108.7 266.3L109.4 266.9L110.1 267.4L110.8 267.7L111.5 267.9L112.2 268L112.9 267.9L113.6 267.8L114.3 267.5L115 267.2L115.7 266.8L116.4 266.4L117.1 266.1L117.8 265.7L118.5 265.4L119.2 265.2L119.9 265L120.6 264.9L121.3 264.9L122 265L122.7 265.1L123.4 265.3L124.1 265.5L124.8 265.8L125.5 266.1L126.2 266.4L126.9 266.7L127.6 267L128.3 267.2L129 267.4L129.7 267.6L130.4 267.8L131.1 267.9L131.8 267.9L132.5 268L133.2 268L133.9 268L134.6 268L135.3 268L136 268L136.7 268L137.4 268L138.1 268L138.8 268L139.5 268L140.2 268L140.9 268L141.6 268L142.3 267.9L143 267.8L143.7 267.8L144.4 267.7L145.1 267.5L145.8 267.4L146.5 267.3L147.2 267.2L147.9 267.1L148.6 267L149.3 267L150 267L150.7 267.1L151.4 267.2L152.1 267.3L152.8 267.5L153.5 267.6L154.2 267.8L154.9 267.9L155.6 268L156.3 268L157 267.9L157.7 267.6L158.4 267.2L159.1 266.7L159.8 265.9L160.5 265L161.2 264L161.9 262.8L162.6 261.5L163.3 260.1L164 258.8L164.7 257.4L165.4 256.1L166.1 255L166.8 254.1L167.5 253.4L168.2 253.1L168.9 253.1L169.6 253.4L170.3 254L171 255L171.7 256.3L172.4 257.9L173.1 259.6L173.8 261.4L174.5 263.2L175.2 264.8L175.9 266.2L176.6 267.3L177.3 267.9L178 268L178.7 267.4L179.4 266.1L180.1 264.2L180.8 261.6L181.5 258.3L182.2 254.4L182.9 250L183.6 245.3L184.3 240.4L185 235.4L185.7 230.6L186.4 226.2L187.1 222.3L187.8 219.2L188.5 216.9L189.2 215.6L189.9 215.4L190.6 216.3L191.3 218.3L192 221.4L192.7 225.4L193.4 230.3L194.1 235.7L194.8 241.4L195.5 247.2L196.2 252.9L196.9 258L197.6 262.3L198.3 265.5L199 267.5L199.7 268L200.4 266.8L201.1 264L201.8 259.4L202.5 253.3L203.2 245.6L203.9 236.7L204.6 226.9L205.3 216.3L206 205.6L206.7 194.9L207.4 184.8L208.1 175.7L208.8 168L209.5 161.9L210.2 157.8L210.9 155.9L211.6 156.2L212.3 158.9L213 163.9L213.7 171L214.4 179.8L215.1 190.2L215.8 201.5L216.5 213.4L217.2 225.3L217.9 236.7L218.6 247L219.3 255.7L220 262.4L220.7 266.6L221.4 268L222.1 266.5L222.8 262L223.5 254.5L224.2 244.3L224.9 231.6L225.6 216.8L226.3 200.5L227 183.2L227.7 165.7L228.4 148.5L229.1 132.4L229.8 118L230.5 105.9L231.2 96.7L231.9 90.7L232.6 88.3L233.3 89.5L234 94.4L234.7 102.8L235.4 114.4L236.1 128.7L236.8 145.2L237.5 163.1L238.2 181.8L238.9 200.4L239.6 218L240.3 234L241 247.6L241.7 258.1L242.4 265L243.1 267.9L243.8 266.6L244.5 261.1L245.2 251.4L245.9 237.9L246.6 221L247.3 201.4L248 179.7L248.7 156.9L249.4 133.7L250.1 111.2L250.8 90.2L251.5 71.6L252.2 56.2L252.9 44.6L253.6 37.2L254.3 34.5L255 36.6L255.7 43.3L256.4 54.6L257.1 69.8L257.8 88.4L258.5 109.6L259.2 132.6L259.9 156.5L260.6 180.1L261.3 202.6L262 222.9L262.7 240.3L263.4 253.9L264.1 263.1L264.8 267.6L265.5 267.1L266.2 261.6L266.9 251.2L267.6 236.5L268.3 217.8L269 196.1L269.7 172.1L270.4 146.8L271.1 121.3L271.8 96.5L272.5 73.5L273.2 53.3L273.9 36.7L274.6 24.2L275.3 16.6L276 14L276.7 16.6L277.4 24.2L278.1 36.7L278.8 53.3L279.5 73.5L280.2 96.5L280.9 121.3L281.6 146.8L282.3 172.1L283 196.1L283.7 217.8L284.4 236.5L285.1 251.2L285.8 261.6L286.5 267.1L287.2 267.6L287.9 263.1L288.6 253.9L289.3 240.3L290 222.9L290.7 202.6L291.4 180.1L292.1 156.5L292.8 132.6L293.5 109.6L294.2 88.4L294.9 69.8L295.6 54.6L296.3 43.3L297 36.6L297.7 34.5L298.4 37.2L299.1 44.6L299.8 56.2L300.5 71.6L301.2 90.2L301.9 111.2L302.6 133.7L303.3 156.9L304 179.7L304.7 201.4L305.4 221L306.1 237.9L306.8 251.4L307.5 261.1L308.2 266.6L308.9 267.9L309.6 265L310.3 258.1L311 247.6L311.7 234L312.4 218L313.1 200.4L313.8 181.8L314.5 163.1L315.2 145.2L315.9 128.7L316.6 114.4L317.3 102.8L318 94.4L318.7 89.5L319.4 88.3L320.1 90.7L320.8 96.7L321.5 105.9L322.2 118L322.9 132.4L323.6 148.5L324.3 165.7L325 183.2L325.7 200.5L326.4 216.8L327.1 231.6L327.8 244.3L328.5 254.5L329.2 262L329.9 266.5L330.6 268L331.3 266.6L332 262.4L332.7 255.7L333.4 247L334.1 236.7L334.8 225.3L335.5 213.4L336.2 201.5L336.9 190.2L337.6 179.8L338.3 171L339 163.9L339.7 158.9L340.4 156.2L341.1 155.9L341.8 157.8L342.5 161.9L343.2 168L343.9 175.7L344.6 184.8L345.3 194.9L346 205.6L346.7 216.3L347.4 226.9L348.1 236.7L348.8 245.6L349.5 253.3L350.2 259.4L350.9 264L351.6 266.8L352.3 268L353 267.5L353.7 265.5L354.4 262.3L355.1 258L355.8 252.9L356.5 247.2L357.2 241.4L357.9 235.7L358.6 230.3L359.3 225.4L360 221.4L360.7 218.3L361.4 216.3L362.1 215.4L362.8 215.6L363.5 216.9L364.2 219.2L364.9 222.3L365.6 226.2L366.3 230.6L367 235.4L367.7 240.4L368.4 245.3L369.1 250L369.8 254.4L370.5 258.3L371.2 261.6L371.9 264.2L372.6 266.1L373.3 267.4L374 268L374.7 267.9L375.4 267.3L376.1 266.2L376.8 264.8L377.5 263.2L378.2 261.4L378.9 259.6L379.6 257.9L380.3 256.3L381 255L381.7 254L382.4 253.4L383.1 253.1L383.8 253.1L384.5 253.4L385.2 254.1L385.9 255L386.6 256.1L387.3 257.4L388 258.8L388.7 260.1L389.4 261.5L390.1 262.8L390.8 264L391.5 265L392.2 265.9L392.9 266.7L393.6 267.2L394.3 267.6L395 267.9L395.7 268L396.4 268L397.1 267.9L397.8 267.8L398.5 267.6L399.2 267.5L399.9 267.3L400.6 267.2L401.3 267.1L402 267L402.7 267L403.4 267L404.1 267.1L404.8 267.2L405.5 267.3L406.2 267.4L406.9 267.5L407.6 267.7L408.3 267.8L409 267.8L409.7 267.9L410.4 268L411.1 268L411.8 268L412.5 268L413.2 268L413.9 268L414.6 268L415.3 268L416 268L416.7 268L417.4 268L418.1 268L418.8 268L419.5 268L420.2 267.9L420.9 267.9L421.6 267.8L422.3 267.6L423 267.4L423.7 267.2L424.4 267L425.1 266.7L425.8 266.4L426.5 266.1L427.2 265.8L427.9 265.5L428.6 265.3L429.3 265.1L430 265L430.7 264.9L431.4 264.9L432.1 265L432.8 265.2L433.5 265.4L434.2 265.7L434.9 266.1L435.6 266.4L436.3 266.8L437 267.2L437.7 267.5L438.4 267.8L439.1 267.9L439.8 268L440.5 267.9L441.2 267.7L441.9 267.4L442.6 266.9L443.3 266.3L444 265.6L444.7 264.8L445.4 263.9L446.1 263L446.8 262.1L447.5 261.2L448.2 260.4L448.9 259.7L449.6 259.2L450.3 258.8L451 258.6L451.7 258.6L452.4 258.8L453.1 259.2L453.8 259.8L454.5 260.5L455.2 261.4L455.9 262.3L456.6 263.3L457.3 264.3L458 265.3L458.7 266.2L459.4 266.9L460.1 267.5L460.8 267.8L461.5 268L462.2 267.9L462.9 267.6L463.6 267.1L464.3 266.4L465 265.5L465.7 264.4L466.4 263.3L467.1 262.1L467.8 260.9L468.5 259.7L469.2 258.6L469.9 257.7L470.6 256.9L471.3 256.4L472 256.1L472.7 256L473.4 256.2L474.1 256.6L474.8 257.3L475.5 258.1L476.2 259.1L476.9 260.2L477.6 261.4L478.3 262.6L479 263.8L479.7 264.9L480.4 265.9L481.1 266.7L481.8 267.4L482.5 267.8L483.2 268L483.9 268L484.6 267.7L485.3 267.3L486 266.7" fill="none" stroke="#bf2f40" stroke-width="3"/><path d="M66 257.3L68.6 256.9L71.3 256.6L73.9 256.3L76.5 256.1L79.1 256L81.8 256L84.4 256.1L87 256.3L89.6 256.5L92.3 256.9L94.9 257.3L97.5 257.8L100.1 258.4L102.8 259L105.4 259.8L108 260.5L110.6 261.3L113.3 262.2L115.9 263L118.5 263.8L121.1 264.6L123.8 265.4L126.4 266.1L129 266.7L131.6 267.3L134.3 267.7L136.9 267.9L139.5 268L142.1 267.9L144.8 267.6L147.4 267.1L150 266.3L152.6 265.2L155.3 263.9L157.9 262.2L160.5 260.2L163.1 257.9L165.8 255.3L168.4 252.3L171 248.9L173.6 245.1L176.3 241L178.9 236.5L181.5 231.6L184.1 226.4L186.8 220.8L189.4 214.9L192 208.6L194.6 202L197.3 195.1L199.9 187.9L202.5 180.5L205.1 172.9L207.8 165.1L210.4 157.1L213 148.9L215.6 140.7L218.3 132.5L220.9 124.2L223.5 115.9L226.1 107.7L228.8 99.6L231.4 91.7L234 83.9L236.6 76.3L239.3 69.1L241.9 62.1L244.5 55.5L247.1 49.3L249.8 43.4L252.4 38.1L255 33.2L257.6 28.8L260.3 24.9L262.9 21.6L265.5 18.9L268.1 16.8L270.8 15.2L273.4 14.3L276 14L278.6 14.3L281.3 15.2L283.9 16.8L286.5 18.9L289.1 21.6L291.8 24.9L294.4 28.8L297 33.2L299.6 38.1L302.3 43.4L304.9 49.3L307.5 55.5L310.1 62.1L312.8 69.1L315.4 76.3L318 83.9L320.6 91.7L323.3 99.6L325.9 107.7L328.5 115.9L331.1 124.2L333.8 132.5L336.4 140.7L339 148.9L341.6 157.1L344.3 165.1L346.9 172.9L349.5 180.5L352.1 187.9L354.8 195.1L357.4 202L360 208.6L362.6 214.9L365.3 220.8L367.9 226.4L370.5 231.6L373.1 236.5L375.8 241L378.4 245.1L381 248.9L383.6 252.3L386.3 255.3L388.9 257.9L391.5 260.2L394.1 262.2L396.8 263.9L399.4 265.2L402 266.3L404.6 267.1L407.3 267.6L409.9 267.9L412.5 268L415.1 267.9L417.8 267.7L420.4 267.3L423 266.7L425.6 266.1L428.3 265.4L430.9 264.6L433.5 263.8L436.1 263L438.8 262.2L441.4 261.3L444 260.5L446.6 259.8L449.3 259L451.9 258.4L454.5 257.8L457.1 257.3L459.8 256.9L462.4 256.5L465 256.3L467.6 256.1L470.3 256L472.9 256L475.5 256.1L478.1 256.3L480.8 256.6L483.4 256.9L486 257.3" fill="none" stroke="#2b6cb0" stroke-width="3" stroke-dasharray="6 6"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Position (mm)">Posición (mm)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Intensity (%)">Intensidad (%)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Two slits">Dos rendijas</span></span><span><i style="background:#2b6cb0"></i><span data-en="One slit">Una rendija</span></span></figcaption></figure>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(n\)</th><th scope="col">\(x\) (mm)</th></tr></thead>
+<tbody>
+<tr><td>−3</td><td>−6.29</td></tr>
+<tr><td>−2</td><td>−4.15</td></tr>
+<tr><td>−1</td><td>−2.12</td></tr>
+<tr><td>0</td><td>0.02</td></tr>
+<tr><td>1</td><td>2.07</td></tr>
+<tr><td>2</td><td>4.20</td></tr>
+<tr><td>3</td><td>6.26</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Posición contra número de franja: una recta." data-en-aria-label="Position against fringe number: a line."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">−3</text><path class="p-grid" d="M136 14V268"/><text x="136" y="290" text-anchor="middle">−2</text><path class="p-grid" d="M206 14V268"/><text x="206" y="290" text-anchor="middle">−1</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">0</text><path class="p-grid" d="M346 14V268"/><text x="346" y="290" text-anchor="middle">1</text><path class="p-grid" d="M416 14V268"/><text x="416" y="290" text-anchor="middle">2</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">3</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">−8</text><path class="p-grid" d="M66 204.5H486"/><text x="57" y="210.5" text-anchor="end">−4</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">0</text><path class="p-grid" d="M66 77.5H486"/><text x="57" y="83.5" text-anchor="end">4</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">8</text><path class="p-axis" d="M66 14V268H486"/><path class="p-axis" d="M66 141H486"/><path d="M66 240.6L71.3 238.1L76.5 235.6L81.8 233.1L87 230.6L92.3 228.1L97.5 225.7L102.8 223.2L108 220.7L113.3 218.2L118.5 215.7L123.8 213.2L129 210.7L134.3 208.2L139.5 205.7L144.8 203.3L150 200.8L155.3 198.3L160.5 195.8L165.8 193.3L171 190.8L176.3 188.3L181.5 185.8L186.8 183.3L192 180.9L197.3 178.4L202.5 175.9L207.8 173.4L213 170.9L218.3 168.4L223.5 165.9L228.8 163.4L234 160.9L239.3 158.4L244.5 156L249.8 153.5L255 151L260.3 148.5L265.5 146L270.8 143.5L276 141L281.3 138.5L286.5 136L291.8 133.6L297 131.1L302.3 128.6L307.5 126.1L312.8 123.6L318 121.1L323.3 118.6L328.5 116.1L333.8 113.6L339 111.2L344.3 108.7L349.5 106.2L354.8 103.7L360 101.2L365.3 98.7L370.5 96.2L375.8 93.7L381 91.2L386.3 88.7L391.5 86.3L396.8 83.8L402 81.3L407.3 78.8L412.5 76.3L417.8 73.8L423 71.3L428.3 68.8L433.5 66.3L438.8 63.9L444 61.4L449.3 58.9L454.5 56.4L459.8 53.9L465 51.4L470.3 48.9L475.5 46.4L480.8 43.9L486 41.5" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="66" cy="240.9" r="4" fill="#252f2d"/><circle cx="136" cy="206.9" r="4" fill="#252f2d"/><circle cx="206" cy="174.7" r="4" fill="#252f2d"/><circle cx="276" cy="140.7" r="4" fill="#252f2d"/><circle cx="346" cy="108.1" r="4" fill="#252f2d"/><circle cx="416" cy="74.3" r="4" fill="#252f2d"/><circle cx="486" cy="41.6" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Fringe number n">Número de la franja n</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Position x (mm)">Posición x (mm)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="The slope is 2.091 mm per fringe. Since the slope is \(\lambda L/d\):">La pendiente es 2.091 mm por franja. Como la pendiente es \(\lambda L/d\):</p>
+<div class="nw-eq">\[\lambda=\frac{(2.091\times10^{-3})(2.50\times10^{-4})}{0.800}=653\ \mathrm{nm}\]</div>
+<p data-en="It is within 0.5 % of 650 nm.">Está a 0.5 % de los 650 nm.</p>
+<h3 data-en="One slit of 0.040 mm">Una rendija de 0.040 mm</h3>
+<p data-en="The first minima are 13.3 mm and 13.1 mm from the centre; the average is 13.2 mm.">Los primeros mínimos están a 13.3 mm y 13.1 mm del centro; el promedio es 13.2 mm.</p>
+<div class="nw-eq">\[\lambda=\frac{(0.0132)(4.0\times10^{-5})}{0.800}=660\ \mathrm{nm}\]</div>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Using the separation \(d\) where the width \(a\) belongs, or the other way round.">Usar la separación \(d\) donde va el ancho \(a\), o al revés.</li>
+   <li data-en="Counting the central maximum as \(n=1\): it is \(n=0\).">Contar el máximo central como \(n=1\): es \(n=0\).</li>
+   <li data-en="Confusing the fine maxima with those of the envelope.">Confundir los máximos finos con los de la envoltura.</li>
+   <li data-en="Mixing millimetres, metres and nanometres.">Mezclar milímetros, metros y nanómetros.</li>
+   <li data-en="Giving the full width of the central spot as the distance to the first minimum: it is twice as much.">Dar el ancho completo de la mancha central como distancia al primer mínimo: es el doble.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> Two slits 0.50 mm apart are lit with 633 nm light. What is the fringe spacing at 2.0 m?"><b>1.</b> Dos rendijas separadas 0.50 mm se iluminan con luz de 633 nm. ¿Qué separación tienen las franjas a 2.0 m?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="2.5 mm.">2.5 mm.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> What happens to the spacing if you change to a 532 nm green laser?"><b>2.</b> ¿Qué le pasa a la separación si cambias a un láser verde de 532 nm?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="It drops to 2.1 mm: shorter wavelength, closer fringes.">Se reduce a 2.1 mm: menor longitud de onda, franjas más juntas.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> The fourth bright fringe is 9.6 mm from the centre, with L = 1.2 m and d = 0.30 mm. What is the wavelength?"><b>3.</b> La cuarta franja brillante está a 9.6 mm del centro, con L = 1.2 m y d = 0.30 mm. ¿Cuál es la longitud de onda?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="\((9.6\times10^{-3})(3.0\times10^{-4})/(4\times1.2)=6.0\times10^{-7}\) m, or 600 nm.">\((9.6\times10^{-3})(3.0\times10^{-4})/(4\times1.2)=6.0\times10^{-7}\) m, o 600 nm.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> A 0.080 mm slit is lit with 650 nm. How wide is the central maximum at 1.0 m?"><b>4.</b> Una rendija de 0.080 mm se ilumina con 650 nm. ¿Qué ancho tiene el máximo central a 1.0 m?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="The first minimum is at 8.1 mm, so the width is 16 mm.">El primer mínimo está a 8.1 mm, así que el ancho es de 16 mm.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> You cover one of the two slits. What changes in the pattern?"><b>5.</b> Tapas una de las dos rendijas. ¿Qué cambia en el patrón?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="The fine fringes disappear and only the wide single-slit envelope remains.">Desaparecen las franjas finas y queda solo la envoltura ancha de una rendija.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> You hear someone around a corner, but you cannot see them. Why?"><b>6.</b> Oyes a alguien detrás de una esquina, pero no lo ves. ¿Por qué?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="Sound has wavelengths of about a metre and diffracts around the corner. That of light is a million times smaller.">El sonido tiene longitudes de onda de cerca de un metro y se difracta en la esquina. La de la luz es un millón de veces menor.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> You light the slits with white light. What do you see in the centre and at the sides?"><b>7.</b> Iluminas las rendijas con luz blanca. ¿Qué ves en el centro y a los lados?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="The centre is white, because all wavelengths reinforce there. At the sides each colour lands at a different place and the fringes are coloured.">El centro es blanco, porque allí todas las longitudes de onda se refuerzan. A los lados cada color cae en un sitio y las franjas salen con colores.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I know the laser safety rules.">Conozco las normas de seguridad del láser.</li>
+   <li data-en="I recorded \(d\), \(a\) and \(L\) with their units.">Anoté \(d\), \(a\) y \(L\) con sus unidades.</li>
+   <li data-en="The pattern is symmetrical before measuring.">El patrón es simétrico antes de medir.</li>
+   <li data-en="I numbered the fringes on both sides of the centre.">Numeré las franjas a los dos lados del centro.</li>
+   <li data-en="I compared the two wavelengths with that of the laser.">Comparé las dos longitudes de onda con la del láser.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-young"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-espectros.html&quot;>Spectral lines&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-espectros.html">Líneas espectrales</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

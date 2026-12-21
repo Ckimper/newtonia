@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Motion with constant acceleration | Newtonia">Movimiento con aceleración constante | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 4 de FISI 3173: aceleración con el sensor de movimiento, ajuste cuadrático y medida de g en un plano inclinado.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Movimiento con aceleración constante | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 4 de FISI 3173: aceleración con el sensor de movimiento, ajuste cuadrático y medida de g en un plano inclinado.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-aceleracion.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 4">FISI 3173, experimento 4</span></p>
+         <h1 class="frsm-title" data-en="Constant &lt;span>acceleration&lt;/span>">Aceleración <span>constante</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to get the acceleration from a position graph and to measure g with a slightly tilted track.">Guía de preparación. Aprendes a sacar la aceleración de una gráfica de posición y a medir g con una pista apenas inclinada.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-4-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-4-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:128;--h:112;--f:8;background-image:url(animaciones-newton/newton-manzana-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="A cart pushed by a fan and another rolling downhill have something in common: their velocity changes at the same rate all the time. In this experiment you measure their position, fit a curve and get the acceleration. With the tilted track, that acceleration takes you to the value of \(g\).">Un carrito empujado por un ventilador y otro que rueda cuesta abajo tienen algo en común: su velocidad cambia al mismo ritmo todo el tiempo. En este experimento mides su posición, ajustas una curva y obtienes la aceleración. Con la pista inclinada, esa aceleración te lleva al valor de \(g\).</p>
+<p data-en="Before you arrive, review the &lt;a href=&quot;laboratorio-movimiento.html&quot;>motion guide&lt;/a> and the quadratic function.">Antes de llegar, repasa la <a href="laboratorio-movimiento.html">guía de movimiento</a> y la función cuadrática.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="A cart rolls down the track from rest. What shape is its position against time graph?">Un carrito baja por la pista desde el reposo. ¿Qué forma tiene su gráfica de posición contra tiempo?</legend>
+<button type="button" class="nw-opt" data-en="A straight line">Una recta</button>
+<button type="button" class="nw-opt" data-en="A curve that gets steeper">Una curva cada vez más empinada</button>
+<button type="button" class="nw-opt" data-en="A curve that flattens out">Una curva cada vez más plana</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#ejemplo&quot;>worked example&lt;/a>.">Guarda tu predicción y compárala con el <a href="#ejemplo">ejemplo resuelto</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="From the curve to the acceleration">De la curva a la aceleración</h2>
+<p data-en="If the acceleration \(a\) is constant,">Si la aceleración \(a\) es constante,</p>
+<div class="nw-law">\[x=x_0+v_0t+\tfrac12at^2\qquad v=v_0+at\]</div>
+<p data-en="The velocity graph is a line of slope \(a\), and the position graph is a parabola. The program fits \(x=At^2+Bt+C\). Comparing term by term:">La gráfica de velocidad es una recta de pendiente \(a\), y la de posición es una parábola. El programa ajusta \(x=At^2+Bt+C\). Al comparar término a término:</p>
+<div class="nw-eq">\[a=2A\qquad v_0=B\qquad x_0=C\]</div>
+<div class="nw-idea"><p data-en="&lt;b>Do not forget the 2.&lt;/b> The coefficient \(A\) is half of the acceleration."><b>No olvides el 2.</b> El coeficiente \(A\) es la mitad de la aceleración.</p></div>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 420 190" style="max-width:420px" role="img" aria-label="Pista de largo l con un extremo levantado una altura h y un carrito que baja." data-en-aria-label="Track of length l with one end raised a height h and a cart rolling down."><path d="M20 160L400 160" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M40 70L400 160" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M40 70L40 160" fill="none" stroke="#252f2d" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><path d="M130 74L182 87L176 103L124 90Z" fill="#2b6cb0"/><path d="M190.0 88.0L254.2 104.1" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M262 106L251.6 98.2L249.1 107.9Z" fill="#bf2f40"/><text x="236" y="90" style="fill:#bf2f40" text-anchor="middle"><tspan font-style="italic">a</tspan></text><text x="26" y="120" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">h</tspan></text><text x="250" y="145" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">l</tspan></text><path d="M332.1 143.1A70 70 0 0 0 330.0 160.0" fill="none" stroke="#252f2d" stroke-width="2"/><text x="316" y="154" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">θ</tspan></text></svg></figure>
+<h3 data-en="The tilted track">La pista inclinada</h3>
+<p data-en="Only the part of the weight along the track accelerates the cart:">Solo la parte del peso que va a lo largo de la pista acelera al carrito:</p>
+<div class="nw-eq" data-en="\[a=g\,\sin\theta=g\,\frac{h}{l}\qquad\Rightarrow\qquad g=\frac{a\,l}{h}\]">\[a=g\,\operatorname{sen}\theta=g\,\frac{h}{l}\qquad\Rightarrow\qquad g=\frac{a\,l}{h}\]</div>
+<p data-en="This “slows down” free fall: with a small tilt the cart takes seconds instead of tenths, and it is easier to measure.">Así se “frena” la caída libre: con una inclinación pequeña, el carrito tarda segundos en vez de décimas, y es más fácil medirlo.</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Place the cart 15 cm or more from the sensor: too close, it does not read well.">Coloca el carrito a 15 cm del sensor o más: muy cerca, el sensor no lee bien.</li>
+   <li data-en="Start taking data just before you release it, and release it without pushing.">Empieza a tomar datos justo antes de soltarlo, y suéltalo sin empujar.</li>
+   <li data-en="Fit the curve only over the stretch where the cart accelerates: leave out the rest at the beginning and the bump at the end.">Ajusta la curva solo en el tramo en que el carrito acelera: quita el reposo del principio y el choque del final.</li>
+   <li data-en="Measure the height \(h\) at the same two points between which you measure the length \(l\). Since \(h\) is small, its uncertainty matters the most.">Mide la altura \(h\) en los mismos dos puntos entre los que mides el largo \(l\). Como \(h\) es pequeña, su incertidumbre es la que más pesa.</li>
+   <li data-en="Stop the cart by hand before it crashes or falls.">Detén el carrito con la mano antes de que choque o se caiga.</li>
+   <li data-en="Repeat each case at least three times.">Repite cada caso al menos tres veces.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A 1.20 m track has one end 6.0 cm higher. The cart starts from rest 15 cm from the sensor. The data are illustrative.">Una pista de 1.20 m tiene un extremo 6.0 cm más alto. El carrito parte del reposo a 15 cm del sensor. Los datos son ilustrativos.</p>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(t\) (s)</th><th scope="col">\(x\) (m)</th></tr></thead>
+<tbody>
+<tr><td>0.0</td><td>0.151</td></tr>
+<tr><td>0.4</td><td>0.186</td></tr>
+<tr><td>0.8</td><td>0.305</td></tr>
+<tr><td>1.2</td><td>0.495</td></tr>
+<tr><td>1.6</td><td>0.760</td></tr>
+<tr><td>2.0</td><td>1.107</td></tr>
+<tr><td>2.4</td><td>1.528</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Posición contra tiempo: parábola que se hace más empinada." data-en-aria-label="Position against time: a parabola that gets steeper."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M150 14V268"/><text x="150" y="290" text-anchor="middle">0.5</text><path class="p-grid" d="M234 14V268"/><text x="234" y="290" text-anchor="middle">1</text><path class="p-grid" d="M318 14V268"/><text x="318" y="290" text-anchor="middle">1.5</text><path class="p-grid" d="M402 14V268"/><text x="402" y="290" text-anchor="middle">2</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">2.5</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 225.7H486"/><text x="57" y="231.7" text-anchor="end">0.3</text><path class="p-grid" d="M66 183.3H486"/><text x="57" y="189.3" text-anchor="end">0.6</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">0.9</text><path class="p-grid" d="M66 98.7H486"/><text x="57" y="104.7" text-anchor="end">1.2</text><path class="p-grid" d="M66 56.3H486"/><text x="57" y="62.3" text-anchor="end">1.5</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">1.8</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 246.8L71.1 246.8L76.3 246.7L81.4 246.5L86.6 246.3L91.7 246L96.9 245.7L102 245.3L107.2 244.8L112.3 244.3L117.5 243.7L122.6 243L127.7 242.3L132.9 241.5L138 240.6L143.2 239.7L148.3 238.7L153.5 237.7L158.6 236.6L163.8 235.4L168.9 234.2L174 232.9L179.2 231.5L184.3 230.1L189.5 228.6L194.6 227.1L199.8 225.5L204.9 223.8L210.1 222.1L215.2 220.2L220.3 218.4L225.5 216.5L230.6 214.5L235.8 212.4L240.9 210.3L246.1 208.1L251.2 205.9L256.4 203.5L261.5 201.2L266.7 198.7L271.8 196.2L276.9 193.7L282.1 191L287.2 188.4L292.4 185.6L297.5 182.8L302.7 179.9L307.8 177L313 173.9L318.1 170.9L323.3 167.7L328.4 164.5L333.5 161.3L338.7 158L343.8 154.6L349 151.1L354.1 147.6L359.3 144L364.4 140.4L369.6 136.7L374.7 132.9L379.8 129.1L385 125.2L390.1 121.2L395.3 117.2L400.4 113.1L405.6 109L410.7 104.8L415.9 100.5L421 96.1L426.1 91.7L431.3 87.3L436.4 82.7L441.6 78.1L446.7 73.5L451.9 68.8L457 64L462.2 59.1L467.3 54.2L472.5 49.3L477.6 44.2" fill="none" stroke="#bf2f40" stroke-width="3"/><circle cx="66" cy="246.7" r="4" fill="#252f2d"/><circle cx="133.2" cy="241.8" r="4" fill="#252f2d"/><circle cx="200.4" cy="225" r="4" fill="#252f2d"/><circle cx="267.6" cy="198.2" r="4" fill="#252f2d"/><circle cx="334.8" cy="160.8" r="4" fill="#252f2d"/><circle cx="402" cy="111.8" r="4" fill="#252f2d"/><circle cx="469.2" cy="52.4" r="4" fill="#252f2d"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Position x (m)">Posición x (m)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Fit">Ajuste</span></span><span><i style="background:#252f2d" class="dot"></i><span data-en="Data">Medidas</span></span></figcaption></figure></div>
+<p data-en="&lt;b>The fit&lt;/b> gives \(x=0.240\,t^2-0.001\,t+0.150\)."><b>El ajuste</b> da \(x=0.240\,t^2-0.001\,t+0.150\).</p>
+<p data-en="&lt;b>The acceleration&lt;/b> is \(a=2(0.240)=0.479\ \mathrm{m/s^2}\). The term in \(t\) is almost zero, as it should be for a cart that starts from rest."><b>La aceleración</b> es \(a=2(0.240)=0.479\ \mathrm{m/s^2}\). El término en \(t\) es casi cero, como corresponde a un carrito que parte del reposo.</p>
+<p data-en="&lt;b>The value of&lt;/b> \(g\):"><b>El valor de</b> \(g\):</p>
+<div class="nw-eq">\[g=\frac{(0.479)(1.20)}{0.060}=9.6\ \mathrm{m/s^2}\]</div>
+<p data-en="It is within 2.2 % of \(9.8\ \mathrm{m/s^2}\). A reading of \(h\) with ±1 mm already changes the result by \(1/60=1.7\) %. A slightly small value also makes sense: friction slows the cart.">Está a 2.2 % de \(9.8\ \mathrm{m/s^2}\). Una lectura de \(h\) con ±1 mm ya cambia el resultado en \(1/60=1.7\) %. Que salga un poco menor también tiene sentido: la fricción frena al carrito.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Taking the coefficient of \(t^2\) as the acceleration, without multiplying by 2.">Tomar el coeficiente de \(t^2\) como la aceleración, sin multiplicar por 2.</li>
+   <li data-en="Including in the fit the data of the cart at rest or after the bump.">Incluir en el ajuste los datos del carrito en reposo o después del choque.</li>
+   <li data-en="Using \(x=\tfrac12at^2\) when \(x_0\) is not zero.">Usar \(x=\tfrac12at^2\) cuando \(x_0\) no es cero.</li>
+   <li data-en="Confusing the length of the track with the distance the cart travels.">Confundir el largo de la pista con la distancia que recorre el carrito.</li>
+   <li data-en="Expecting an acceleration of 9.8 m/s² on the tilted track.">Esperar una aceleración de 9.8 m/s² en la pista inclinada.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> The fit for a cart is \(x=0.31t^2+0.12t+0.20\), in metres and seconds. Find the acceleration, the initial velocity and the initial position."><b>1.</b> El ajuste de un carrito es \(x=0.31t^2+0.12t+0.20\), en metros y segundos. Halla la aceleración, la velocidad inicial y la posición inicial.</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\(a=0.62\ \mathrm{m/s^2}\), \(v_0=0.12\) m/s and \(x_0=0.20\) m.">\(a=0.62\ \mathrm{m/s^2}\), \(v_0=0.12\) m/s y \(x_0=0.20\) m.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> A cart starts from rest and travels 1.0 m in 2.5 s. What is its acceleration, and how fast is it going at the end?"><b>2.</b> Un carrito parte del reposo y recorre 1.0 m en 2.5 s. ¿Cuál es su aceleración y con qué rapidez llega?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(a=2(1.0)/2.5^2=0.32\ \mathrm{m/s^2}\) and \(v=(0.32)(2.5)=0.80\) m/s.">\(a=2(1.0)/2.5^2=0.32\ \mathrm{m/s^2}\) y \(v=(0.32)(2.5)=0.80\) m/s.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> A 2.00 m track has one end 8.0 cm higher. What acceleration do you expect without friction?"><b>3.</b> Una pista de 2.00 m tiene un extremo 8.0 cm más alto. ¿Qué aceleración esperas sin fricción?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="\(a=9.8(0.080/2.00)=0.39\ \mathrm{m/s^2}\).">\(a=9.8(0.080/2.00)=0.39\ \mathrm{m/s^2}\).</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> With that same track you measure \(a=0.37\ \mathrm{m/s^2}\). What value of \(g\) do you get, and what is the percent error?"><b>4.</b> Con esa misma pista mides \(a=0.37\ \mathrm{m/s^2}\). ¿Qué valor de \(g\) obtienes y cuál es el error porcentual?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="\(g=(0.37)(2.00)/0.080=9.25\ \mathrm{m/s^2}\); error of 5.6 %.">\(g=(0.37)(2.00)/0.080=9.25\ \mathrm{m/s^2}\); error de 5.6 %.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> The fan cart is pushed towards the sensor, so that the fan slows it, stops it and sends it back. Does the acceleration change at the instant it stops?"><b>5.</b> El carrito con ventilador se empuja hacia el sensor, de modo que el ventilador lo frena, lo detiene y lo devuelve. ¿Cambia la aceleración en el instante en que se detiene?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="No. The force of the fan is the same all the time, so the acceleration is constant. What is zero at that instant is the velocity.">No. La fuerza del ventilador es la misma todo el tiempo, así que la aceleración es constante. Lo que vale cero en ese instante es la velocidad.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> The velocity graph of a cart is a line through (0.5 s, 0.30 m/s) and (2.0 s, 0.84 m/s). Find the acceleration and the velocity at t = 0."><b>6.</b> La gráfica de velocidad de un carrito es una recta que pasa por (0.5 s, 0.30 m/s) y (2.0 s, 0.84 m/s). Halla la aceleración y la velocidad en t = 0.</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="\(a=0.54/1.5=0.36\ \mathrm{m/s^2}\) and \(v_0=0.30-(0.36)(0.5)=0.12\) m/s.">\(a=0.54/1.5=0.36\ \mathrm{m/s^2}\) y \(v_0=0.30-(0.36)(0.5)=0.12\) m/s.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> If \(h=5.0\) cm is measured to ±1 mm and so is \(l=1.200\) m, which uncertainty affects \(g\) more? What would you do to reduce it?"><b>7.</b> Si \(h=5.0\) cm se mide con ±1 mm y \(l=1.200\) m también, ¿cuál de las dos incertidumbres afecta más a \(g\)? ¿Qué harías para reducirla?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="That of \(h\): 2 % against 0.08 %. It is reduced by measuring \(h\) with a caliper or by raising the track more.">La de \(h\): 2 % contra 0.08 %. Se reduce midiendo \(h\) con un Vernier o levantando más la pista.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I know which coefficient of the fit gives the acceleration.">Sé qué coeficiente del ajuste da la aceleración.</li>
+   <li data-en="I measured \(h\) and \(l\) with their uncertainty.">Medí \(h\) y \(l\) con su incertidumbre.</li>
+   <li data-en="The cart starts 15 cm from the sensor.">El carrito empieza a 15 cm del sensor.</li>
+   <li data-en="I fitted only the part of the curve where it accelerates.">Ajusté solo la parte de la curva en que acelera.</li>
+   <li data-en="I compared my value of \(g\) with the accepted one.">Comparé mi valor de \(g\) con el aceptado.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-aceleracion"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-proyectiles.html&quot;>Two-dimensional motion: projectiles&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-proyectiles.html">Movimiento en dos dimensiones: proyectiles</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

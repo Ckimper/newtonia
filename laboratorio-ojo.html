@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="The human eye | Newtonia">El ojo humano | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 12 de FISI 3174: modelo del ojo, acomodación, miopía, hipermetropía y astigmatismo.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="El ojo humano | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 12 de FISI 3174: modelo del ojo, acomodación, miopía, hipermetropía y astigmatismo.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-ojo.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3174, experiment 12">FISI 3174, experimento 12</span></p>
+         <h1 class="frsm-title" data-en="The optics of the human &lt;span>eye&lt;/span>">La óptica del <span>ojo</span> humano</h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn how the eye forms images, why some people see blurry and which lens corrects each case.">Guía de preparación. Aprendes cómo forma imágenes el ojo, por qué algunas personas ven borroso y qué lente corrige cada caso.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/fisica2-laboratorio-12-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/fisica2-laboratorio-12-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:144;--h:104;--f:12;background-image:url(animaciones-newton/newton-telescopio-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="Your eye is a camera that focuses by itself. In this experiment you use a model filled with water, with interchangeable lenses and a retina that moves. With it you imitate a healthy eye, a nearsighted one, a farsighted one and one with astigmatism, and look for the lens that restores sharpness.">Tu ojo es una cámara que enfoca sola. En este experimento usas un modelo lleno de agua, con lentes intercambiables y una retina que se mueve. Con él imitas un ojo sano, uno miope, uno hipermétrope y uno con astigmatismo, y buscas la lente que devuelve la nitidez.</p>
+<p data-en="Before you arrive, review the equation for &lt;a href=&quot;laboratorio-lentes.html&quot;>lenses&lt;/a>.">Antes de llegar, repasa la ecuación de las <a href="laboratorio-lentes.html">lentes</a>.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="A person sees well up close but blurry far away. What lens do they need?">Una persona ve bien de cerca pero borroso de lejos. ¿Qué lente necesita?</legend>
+<button type="button" class="nw-opt" data-en="Converging (+)">Convergente (+)</button>
+<button type="button" class="nw-opt" data-en="Diverging (−)">Divergente (−)</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="A camera that adjusts itself">Una cámara que se ajusta</h2>
+<p data-en="Light is refracted mostly on entering through the &lt;b>cornea&lt;/b>, where the change of index is largest: from air (1.00) to cornea (1.38). The &lt;b>lens&lt;/b> makes the fine adjustment. The &lt;b>retina&lt;/b> receives a real, inverted image, which the brain turns upright.">La luz se refracta sobre todo al entrar por la <b>córnea</b>, donde el cambio de índice es mayor: del aire (1.00) a la córnea (1.38). El <b>cristalino</b> hace el ajuste fino. La <b>retina</b> recibe una imagen real e invertida, que el cerebro endereza.</p>
+<h3 data-en="The power of a lens">La potencia de una lente</h3>
+<div class="nw-law">\[P=\frac1f\qquad P=\frac1{d_o}+\frac1{d_i}\]</div>
+<p data-en="With \(f\) in &lt;b>metres&lt;/b>, \(P\) comes out in &lt;b>dioptres&lt;/b> (D). A +2.00 D lens focuses at 50 cm. If you put thin lenses together, their powers add up.">Con \(f\) en <b>metros</b>, \(P\) sale en <b>dioptrías</b> (D). Una lente de +2.00 D enfoca a 50 cm. Si juntas lentes delgadas, sus potencias se suman.</p>
+<h3 data-en="Accommodation">La acomodación</h3>
+<p data-en="In a camera the lens moves. In the eye the distance to the retina is fixed, so the power changes: to see up close, the muscles thicken the lens.">En una cámara se mueve la lente. En el ojo la distancia a la retina es fija, así que cambia la potencia: para ver de cerca, los músculos engrosan el cristalino.</p>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 180" style="max-width:440px" role="img" aria-label="Izquierda: ojo miope, la luz se enfoca antes de la retina. Derecha: ojo hipermétrope, la luz se enfocaría detrás." data-en-aria-label="Left: nearsighted eye, the light focuses in front of the retina. Right: farsighted eye, the light would focus behind it."><circle cx="120" cy="100" r="50" fill="none" stroke="#252f2d" stroke-width="2.2"/><rect x="77" y="72" width="6" height="56" fill="#2b6cb0"/><path d="M20 74L80 74L169 109.1" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M20 126L80 126L169 90.9" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M162 74L169 90L170 100L169 110L162 126" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><circle cx="146" cy="100" r="2.5" fill="#252f2d"/><circle cx="330" cy="100" r="50" fill="none" stroke="#252f2d" stroke-width="2.2"/><rect x="287" y="72" width="6" height="56" fill="#2b6cb0"/><path d="M230 74L290 74L379 93.9" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M230 126L290 126L379 106.1" fill="none" stroke="#bf2f40" stroke-width="2.4" stroke-linejoin="round"/><path d="M372 74L379 90L380 100L379 110L372 126" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M379 93.9L406 100" fill="none" stroke="#bf2f40" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><path d="M379 106.1L406 100" fill="none" stroke="#bf2f40" stroke-width="1.6" stroke-dasharray="5 5" stroke-linejoin="round"/><circle cx="406" cy="100" r="2.5" fill="#252f2d"/><text x="110" y="30" style="fill:#252f2d" text-anchor="middle" data-en="nearsighted">miopía</text><text x="320" y="30" style="fill:#252f2d" text-anchor="middle" data-en="farsighted">hipermetropía</text><text x="110" y="174" style="fill:#252f2d" text-anchor="middle" data-en="focuses in front">enfoca antes</text><text x="326" y="174" style="fill:#252f2d" text-anchor="middle" data-en="would focus behind">enfocaría detrás</text></svg></figure>
+<h3 data-en="Three defects and their correction">Tres defectos y su corrección</h3>
+<div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col" data-en="Defect">Defecto</th><th scope="col" data-en="What happens">Qué pasa</th><th scope="col" data-en="Lens">Lente</th></tr></thead>
+<tbody>
+<tr><td data-en="Nearsightedness">Miopía</td><td data-en="image falls in front of the retina">la imagen cae antes de la retina</td><td data-en="diverging (−)">divergente (−)</td></tr>
+<tr><td data-en="Farsightedness">Hipermetropía</td><td data-en="image falls behind it">la imagen cae detrás</td><td data-en="converging (+)">convergente (+)</td></tr>
+<tr><td data-en="Astigmatism">Astigmatismo</td><td data-en="focuses differently in each direction">enfoca distinto en cada dirección</td><td data-en="cylindrical">cilíndrica</td></tr>
+</tbody></table></div>
+<div class="nw-idea"><p data-en="&lt;b>The pupil helps too.&lt;/b> A small opening lets through only rays near the axis and the image looks sharper, though darker. That is why we squint to see far away."><b>La pupila también ayuda.</b> Una abertura pequeña deja pasar solo rayos cercanos al eje y la imagen se ve más nítida, aunque más oscura. Por eso entrecerramos los ojos para ver de lejos.</p></div>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Fill the model with water to the indicated level and remove the bubbles from the lenses.">Llena el modelo con agua hasta el nivel indicado y quita las burbujas de las lentes.</li>
+   <li data-en="Hold the lenses by the edge and dry them when you finish.">Toma las lentes por el borde y sécalas al terminar.</li>
+   <li data-en="Measure the 35 cm of the object from the front of the model and do not change them between trials.">Mide los 35 cm del objeto desde el frente del modelo y no los cambies entre pruebas.</li>
+   <li data-en="Describe each image with the same words: sharp or blurry, upright or inverted, larger or smaller.">Describe cada imagen con las mismas palabras: nítida o borrosa, derecha o invertida, mayor o menor.</li>
+   <li data-en="For the distant object, point at a window or at the far end of the room.">Para el objeto lejano, apunta a una ventana o al otro extremo del salón.</li>
+   <li data-en="Record the power &lt;b>with its sign&lt;/b> and the slot you used.">Anota la potencia <b>con su signo</b> y la ranura que usaste.</li>
+   <li data-en="With the cylindrical lens, also record the direction of its axis.">Con la lente cilíndrica, anota también la dirección de su eje.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="We treat the eye as a single lens 1.70 cm from the retina. It is a simple model and the data are illustrative.">Tratamos el ojo como una sola lente a 1.70 cm de la retina. Es un modelo sencillo y los datos son ilustrativos.</p>
+<h3 data-en="A healthy eye">Un ojo sano</h3>
+<p data-en="For a very distant object, \(1/d_o=0\). For one at 25 cm you must add \(1/0.25\):">Para un objeto muy lejano, \(1/d_o=0\). Para uno a 25 cm hay que sumar \(1/0.25\):</p>
+<div class="nw-eq" data-en="\[P_{\text{far}}=\frac1{0.0170}=58.8\ \mathrm D\qquad P_{\text{near}}=58.8+4.0=62.8\ \mathrm D\]">\[P_{\text{lejos}}=\frac1{0.0170}=58.8\ \mathrm D\qquad P_{\text{cerca}}=58.8+4.0=62.8\ \mathrm D\]</div>
+<p data-en="The lens must increase its power by 4 dioptres.">El cristalino debe aumentar su potencia 4 dioptrías.</p>
+<h3 data-en="A nearsighted person">Una persona miope</h3>
+<p data-en="They see sharply only up to 40 cm. The lens must take a distant object and form a virtual image at 40 cm:">Solo ve nítido hasta 40 cm. La lente debe tomar un objeto lejano y formar una imagen virtual a 40 cm:</p>
+<div class="nw-eq">\[P=0+\frac1{-0.40}=-2.5\ \mathrm D\]</div>
+<h3 data-en="A farsighted person">Una persona hipermétrope</h3>
+<p data-en="They cannot focus closer than 1.0 m and want to read at 25 cm. The virtual image must be at 1.0 m:">No enfoca más cerca de 1.0 m y quiere leer a 25 cm. La imagen virtual debe quedar a 1.0 m:</p>
+<div class="nw-eq">\[P=\frac1{0.25}+\frac1{-1.0}=+3.0\ \mathrm D\]</div>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Calculating dioptres with the focal length in centimetres.">Calcular dioptrías con la distancia focal en centímetros.</li>
+   <li data-en="Swapping the corrections: nearsightedness takes a negative lens.">Cruzar las correcciones: la miopía lleva lente negativa.</li>
+   <li data-en="Believing that the lens does almost all the refraction: the cornea does.">Creer que el cristalino hace casi toda la refracción: la hace la córnea.</li>
+   <li data-en="Thinking that the image on the retina is upright.">Pensar que la imagen en la retina está derecha.</li>
+   <li data-en="Moving the object and changing the lens at the same time.">Mover el objeto y cambiar la lente a la vez.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> What is the focal length of a +7.00 D lens? And of a +20.0 D one?"><b>1.</b> ¿Qué distancia focal tiene una lente de +7.00 D? ¿Y una de +20.0 D?</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="14.3 cm and 5.00 cm.">14.3 cm y 5.00 cm.</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> A pair of glasses has −1.75 D. What defect do they correct? How far does that person see sharply without them?"><b>2.</b> Unos espejuelos tienen −1.75 D. ¿Qué defecto corrigen? ¿Hasta dónde ve nítido esa persona sin ellos?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="Nearsightedness. Up to 1/1.75 = 0.57 m.">Miopía. Hasta 1/1.75 = 0.57 m.</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> Someone cannot focus closer than 60 cm and wants to read at 30 cm. What power do they need?"><b>3.</b> Alguien no enfoca más cerca de 60 cm y quiere leer a 30 cm. ¿Qué potencia necesita?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="1/0.30 − 1/0.60 = +1.7 D.">1/0.30 − 1/0.60 = +1.7 D.</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> You put together a +7.00 D lens and a −2.50 D lens. What is the total power? And the focal length?"><b>4.</b> Pones juntas una lente de +7.00 D y una de −2.50 D. ¿Cuál es la potencia total? ¿Y la distancia focal?</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="+4.50 D; 22.2 cm.">+4.50 D; 22.2 cm.</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> Why do you see blurry with your eyes open under water, and clearly with a diving mask?"><b>5.</b> ¿Por qué ves borroso al abrir los ojos bajo el agua y bien con una careta de buceo?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="The index of water is similar to that of the cornea and there is almost no refraction. The mask puts air back in front of the eye.">El índice del agua se parece al de la córnea y casi no hay refracción. La careta devuelve el aire delante del ojo.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> With age the lens loses flexibility. What becomes harder, seeing near or far?"><b>6.</b> Con los años el cristalino pierde flexibilidad. ¿Qué cuesta más, ver de cerca o de lejos?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="Near, because the power must increase. It is corrected with positive reading lenses.">De cerca, porque hace falta aumentar la potencia. Se corrige con lentes positivas para leer.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> A person looks at a clock without glasses and sees the marks at 12 and 6 sharply, but those at 3 and 9 blurry. What defect does it suggest?"><b>7.</b> Una persona mira un reloj sin espejuelos y ve nítidas las rayas de las 12 y las 6, pero borrosas las de las 3 y las 9. ¿Qué defecto sugiere?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="Astigmatism: the eye focuses differently in each direction.">Astigmatismo: el ojo enfoca distinto en cada dirección.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I recorded the power and slot of each lens.">Anoté la potencia y la ranura de cada lente.</li>
+   <li data-en="The near object is always at 35 cm.">El objeto cercano está siempre a 35 cm.</li>
+   <li data-en="I drew the rays for nearsightedness and farsightedness.">Dibujé los rayos para la miopía y la hipermetropía.</li>
+   <li data-en="I can say which sign of lens corrects each defect.">Sé decir qué signo de lente corrige cada defecto.</li>
+   <li data-en="I also tried the case of two defects at once.">Probé también el caso de dos defectos a la vez.</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-ojo"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-malus.html&quot;>Polarization: Malus’s law&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-malus.html">Polarización: la ley de Malus</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>

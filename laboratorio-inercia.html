@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Rotational inertia | Newtonia">Inercia rotacional | Newtonia</title>
+   <meta name="description" content="Guía de preparación del Experimento 12 de FISI 3173: inercia rotacional de un disco y de un anillo medida con una pesa que cae.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Inercia rotacional | Newtonia">
+   <meta property="og:description" content="Guía de preparación del Experimento 12 de FISI 3173: inercia rotacional de un disco y de un anillo medida con una pesa que cae.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/laboratorio-inercia.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.1">
+   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta guía" data-en-aria-label="In this guide">
+      <div class="container">
+         <a href="#averiguar" data-en="The question">Qué se averigua</a>
+         <a href="#teoria" data-en="The theory">La teoría</a>
+         <a href="#medir" data-en="Measuring">Medición</a>
+         <a href="#ejemplo" data-en="Worked example">Ejemplo resuelto</a>
+         <a href="#errores" data-en="Common mistakes">Errores comunes</a>
+         <a href="#practica" data-en="Practice">Práctica</a>
+         <a href="#lista" data-en="Checklist">Lista</a>
+      </div>
+   </nav>
+   <main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container">
+         <div class="nw-head-text">
+         <p class="nw-crumb no-print"><a href="laboratorios.html" data-en="Labs">Laboratorios</a> <span aria-hidden="true">/</span> <span data-en="FISI 3173, experiment 12">FISI 3173, experimento 12</span></p>
+         <h1 class="frsm-title" data-en="The &lt;span>moment of inertia&lt;/span>">El <span>momento de inercia</span></h1>
+         <p class="frsm-lead" data-en="Preparation guide. You learn to measure how much a body resists turning, from the angular acceleration given to it by a hanging mass.">Guía de preparación. Aprendes a medir cuánto se resiste un cuerpo a girar, a partir de la aceleración angular que le da una pesa colgante.</p>
+         <div class="nw-files no-print"><a class="pub-btn" href="guias/laboratorio-12-guia.pdf" target="_blank" rel="noopener" data-en="Download the guide (PDF, in Spanish)">Descargar la guía (PDF)</a>
+         <a class="pub-btn ghost" href="guias/laboratorio-12-respuestas.pdf" target="_blank" rel="noopener" data-en="Practice answers (PDF, in Spanish)">Respuestas de práctica (PDF)</a></div>
+         </div>
+         <div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:120;--h:84;--f:12;background-image:url(animaciones-newton/newton-disco-sprites.png)"></div></div>
+      </div></header>
+      <div class="container nw-lesson">
+         <div class="nw-body">
+<section id="averiguar">
+<h2 data-en="What do we want to find out?">¿Qué se quiere averiguar?</h2>
+<p data-en="Mass measures the resistance to a change in velocity. In rotation, &lt;b>where&lt;/b> that mass is also matters: far from the axis it resists more. In this experiment a falling mass spins a disk, you measure its angular acceleration and calculate its moment of inertia. Then you add a ring and find its own by difference.">La masa mide la resistencia a cambiar de velocidad. En la rotación también importa <b>dónde</b> está esa masa: lejos del eje se resiste más. En este experimento una pesa que cae hace girar un disco, mides su aceleración angular y calculas su momento de inercia. Luego añades un anillo y hallas el suyo por diferencia.</p>
+<p data-en="Before you arrive, review &lt;a href=&quot;laboratorio-torque.html&quot;>torque&lt;/a> and the quadratic fit from the &lt;a href=&quot;laboratorio-aceleracion.html&quot;>acceleration guide&lt;/a>.">Antes de llegar, repasa el <a href="laboratorio-torque.html">torque</a> y el ajuste cuadrático de la <a href="laboratorio-aceleracion.html">guía de aceleración</a>.</p>
+<fieldset class="nw-q" data-predict>
+<legend data-en="A disk and a ring have the same mass and the same outer radius. Which one is harder to spin?">Un disco y un anillo tienen la misma masa y el mismo radio exterior. ¿Cuál cuesta más hacer girar?</legend>
+<button type="button" class="nw-opt" data-en="The disk">El disco</button>
+<button type="button" class="nw-opt" data-en="The ring">El anillo</button>
+<button type="button" class="nw-opt" data-en="Both the same">Los dos igual</button>
+<div role="status"><p class="nw-why" hidden data-en="Keep your prediction and compare it with the &lt;a href=&quot;#teoria&quot;>theory&lt;/a>.">Guarda tu predicción y compárala con la <a href="#teoria">teoría</a>.</p></div>
+</fieldset>
+</section>
+
+<section id="teoria">
+<h2 data-en="The second law, spinning">La segunda ley, girando</h2>
+<div class="nw-law">\[\sum\tau=I\alpha\qquad I=\sum m_ir_i^2\]</div>
+<p data-en="The &lt;b>moment of inertia&lt;/b> \(I\) plays the role of mass in rotation. It is measured in \(\mathrm{kg\,m^2}\) and depends on the shape and on the axis.">El <b>momento de inercia</b> \(I\) hace en la rotación el papel de la masa. Se mide en \(\mathrm{kg\,m^2}\) y depende de la forma y del eje.</p>
+<div class="nw-eq" data-en="\[I_{\text{disk}}=\tfrac12MR^2\qquad I_{\text{ring}}=\tfrac12M(R_1^2+R_2^2)\]">\[I_{\text{disco}}=\tfrac12MR^2\qquad I_{\text{anillo}}=\tfrac12M(R_1^2+R_2^2)\]</div>
+<figure class="nw-fig nw-dib"><svg viewBox="0 0 440 190" style="max-width:440px" role="img" aria-label="Disco sobre una polea; un hilo enrollado en la polea baja hasta una pesa." data-en-aria-label="Disk on a pulley; a string wound on the pulley goes down to a hanging mass."><rect x="60" y="40" width="180" height="16" fill="#2b6cb0"/><text x="150" y="30" style="fill:#252f2d" text-anchor="middle" data-en="disk">disco</text><rect x="126" y="56" width="48" height="16" fill="#f5c729"/><path d="M150 72L150 150" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M110 150L190 150" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><path d="M174 64L340 64" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><circle cx="340" cy="76" r="12" fill="none" stroke="#252f2d" stroke-width="2.2"/><path d="M352 76L352 120" fill="none" stroke="#252f2d" stroke-width="2.4" stroke-linejoin="round"/><rect x="340" y="120" width="24" height="24" fill="#2c8453"/><text x="372" y="138" style="fill:#252f2d" text-anchor="start"><tspan font-style="italic">m</tspan></text><path d="M352.0 118.0L352.0 100.0" fill="none" stroke="#bf2f40" stroke-width="2.8"/><path d="M352 92L347.0 104.0L357.0 104.0Z" fill="#bf2f40"/><text x="362" y="106" style="fill:#bf2f40" text-anchor="start"><tspan font-style="italic">T</tspan></text><path d="M352.0 144.0L352.0 170.0" fill="none" stroke="#b5611a" stroke-width="2.8"/><path d="M352 178L357.0 166.0L347.0 166.0Z" fill="#b5611a"/><text x="362" y="172" style="fill:#b5611a" text-anchor="start"><tspan font-style="italic">mg</tspan></text><path d="M150.0 64.0L166.0 64.0" fill="none" stroke="#252f2d" stroke-width="2.8"/><path d="M174 64L162.0 59.0L162.0 69.0Z" fill="#252f2d"/><text x="186" y="82" style="fill:#252f2d" text-anchor="middle"><tspan font-style="italic">r</tspan></text></svg></figure>
+<h3 data-en="From acceleration to moment of inertia">De la aceleración al momento de inercia</h3>
+<p data-en="The mass falls with acceleration \(a\) and the string does not slip, so \(a=\alpha r\). For the mass and for the disk:">La pesa baja con aceleración \(a\) y el hilo no resbala, así que \(a=\alpha r\). Para la pesa y para el disco:</p>
+<div class="nw-eq">\[mg-T=m\alpha r\qquad Tr=I\alpha\]</div>
+<p data-en="Eliminating the tension gives">Al eliminar la tensión queda</p>
+<div class="nw-eq">\[I=mr^2\left(\frac{g}{\alpha r}-1\right)\]</div>
+<div class="nw-idea"><p data-en="&lt;b>Mind the radius.&lt;/b> Here \(r\) is that of the pulley on which the string is wound, not that of the disk."><b>Atención al radio.</b> Aquí \(r\) es el de la polea donde se enrolla el hilo, no el del disco.</p></div>
+<h3 data-en="The angular acceleration">La aceleración angular</h3>
+<p data-en="If it starts from rest, \(\theta=\tfrac12\alpha t^2\). In the fit \(\theta=At^2+Bt+C\), the acceleration is \(\alpha=2A\).">Si parte del reposo, \(\theta=\tfrac12\alpha t^2\). En el ajuste \(\theta=At^2+Bt+C\), la aceleración es \(\alpha=2A\).</p>
+<h3 data-en="The ring">El anillo</h3>
+<p data-en="Moments of inertia about the same axis add up. You measure the disk alone, then the disk with the ring, and subtract.">Los momentos de inercia alrededor de un mismo eje se suman. Mides el disco solo, luego el disco con el anillo, y restas.</p>
+</section>
+
+<section id="medir">
+<h2 data-en="How to take good data">Cómo tomar buenos datos</h2>
+<ul>
+   <li data-en="Measure the diameter of the pulley you use and divide it by two: it is the most important error, because \(r\) appears almost squared.">Mide el diámetro de la polea que usas y divídelo entre dos: es el error más importante, porque \(r\) aparece casi al cuadrado.</li>
+   <li data-en="Wind the string in a single layer, without crossing it.">Enrolla el hilo en una sola capa, sin cruzarlo.</li>
+   <li data-en="The string must leave the pulley horizontally and along the tangent.">El hilo debe salir horizontal y tangente a la polea.</li>
+   <li data-en="Release the mass from rest and stop the disk before the mass reaches the floor.">Suelta la pesa desde el reposo y detén el disco antes de que llegue al piso.</li>
+   <li data-en="Fit only the stretch during which the mass is falling.">Haz el ajuste solo con el tramo en que la pesa baja.</li>
+   <li data-en="Centre the ring in its groove; measure its two diameters with the caliper.">Centra bien el anillo en su ranura; mide sus dos diámetros con el Vernier.</li>
+</ul>
+</section>
+
+<section id="ejemplo">
+<h2 data-en="Worked example">Ejemplo resuelto</h2>
+<p data-en="A 40.0 g mass pulls a string wound on a pulley of radius 1.44 cm. The data are illustrative.">Una pesa de 40.0 g tira de un hilo enrollado en una polea de radio 1.44 cm. Los datos son ilustrativos.</p>
+<div class="nw-two nw-data"><div class="nw-tablewrap"><table class="nw-table">
+<thead><tr><th scope="col">\(t\) (s)</th><th scope="col">\(\theta\) (rad)</th></tr></thead>
+<tbody>
+<tr><td>0.0</td><td>0.00</td></tr>
+<tr><td>0.4</td><td>2.26</td></tr>
+<tr><td>0.8</td><td>9.11</td></tr>
+<tr><td>1.2</td><td>20.42</td></tr>
+<tr><td>1.6</td><td>36.38</td></tr>
+</tbody></table></div><figure class="nw-fig"><svg viewBox="0 0 500 330" role="img" aria-label="Ángulo contra tiempo: dos parábolas; la del disco solo sube más rápido." data-en-aria-label="Angle against time: two parabolas; the disk alone rises faster."><path class="p-grid" d="M66 14V268"/><text x="66" y="290" text-anchor="middle">0</text><path class="p-grid" d="M171 14V268"/><text x="171" y="290" text-anchor="middle">0.4</text><path class="p-grid" d="M276 14V268"/><text x="276" y="290" text-anchor="middle">0.8</text><path class="p-grid" d="M381 14V268"/><text x="381" y="290" text-anchor="middle">1.2</text><path class="p-grid" d="M486 14V268"/><text x="486" y="290" text-anchor="middle">1.6</text><path class="p-grid" d="M66 268H486"/><text x="57" y="274" text-anchor="end">0</text><path class="p-grid" d="M66 204.5H486"/><text x="57" y="210.5" text-anchor="end">10</text><path class="p-grid" d="M66 141H486"/><text x="57" y="147" text-anchor="end">20</text><path class="p-grid" d="M66 77.5H486"/><text x="57" y="83.5" text-anchor="end">30</text><path class="p-grid" d="M66 14H486"/><text x="57" y="20" text-anchor="end">40</text><path class="p-axis" d="M66 14V268H486"/><path d="M66 268L71.3 268L76.5 267.9L81.8 267.7L87 267.4L92.3 267.1L97.5 266.7L102.8 266.2L108 265.7L113.3 265.1L118.5 264.4L123.8 263.6L129 262.8L134.3 261.9L139.5 260.9L144.8 259.9L150 258.8L155.3 257.6L160.5 256.3L165.8 255L171 253.6L176.3 252.1L181.5 250.5L186.8 248.9L192 247.2L197.3 245.5L202.5 243.6L207.8 241.7L213 239.7L218.3 237.7L223.5 235.5L228.7 233.3L234 231.1L239.3 228.7L244.5 226.3L249.7 223.8L255 221.3L260.3 218.6L265.5 215.9L270.8 213.1L276 210.3L281.3 207.4L286.5 204.4L291.8 201.3L297 198.2L302.3 195L307.5 191.7L312.8 188.3L318 184.9L323.3 181.4L328.5 177.8L333.8 174.2L339 170.5L344.3 166.7L349.5 162.8L354.8 158.9L360 154.9L365.3 150.8L370.5 146.7L375.8 142.4L381 138.2L386.3 133.8L391.5 129.4L396.8 124.8L402 120.3L407.3 115.6L412.5 110.9L417.8 106.1L423 101.2L428.3 96.3L433.5 91.3L438.8 86.2L444 81L449.3 75.8L454.5 70.5L459.8 65.1L465 59.7L470.3 54.2L475.5 48.6L480.8 42.9L486 37.2" fill="none" stroke="#bf2f40" stroke-width="3"/><path d="M66 268L71.3 268L76.5 268L81.8 267.9L87 267.8L92.3 267.8L97.5 267.6L102.8 267.5L108 267.4L113.3 267.2L118.5 267L123.8 266.8L129 266.6L134.3 266.3L139.5 266L144.8 265.8L150 265.4L155.3 265.1L160.5 264.8L165.8 264.4L171 264L176.3 263.6L181.5 263.2L186.8 262.7L192 262.3L197.3 261.8L202.5 261.3L207.8 260.7L213 260.2L218.3 259.6L223.5 259L228.7 258.4L234 257.8L239.3 257.1L244.5 256.5L249.7 255.8L255 255.1L260.3 254.3L265.5 253.6L270.8 252.8L276 252L281.3 251.2L286.5 250.4L291.8 249.5L297 248.7L302.3 247.8L307.5 246.9L312.8 245.9L318 245L323.3 244L328.5 243L333.8 242L339 241L344.3 240L349.5 238.9L354.8 237.8L360 236.7L365.3 235.6L370.5 234.4L375.8 233.3L381 232.1L386.3 230.9L391.5 229.6L396.8 228.4L402 227.1L407.3 225.8L412.5 224.5L417.8 223.2L423 221.8L428.3 220.5L433.5 219.1L438.8 217.7L444 216.3L449.3 214.8L454.5 213.3L459.8 211.9L465 210.3L470.3 208.8L475.5 207.3L480.8 205.7L486 204.1" fill="none" stroke="#2b6cb0" stroke-width="3"/><text class="p-l" x="276" y="318" text-anchor="middle" data-en="Time t (s)">Tiempo t (s)</text><text class="p-l" transform="translate(18 141) rotate(-90)" text-anchor="middle" data-en="Angle θ (rad)">Ángulo θ (rad)</text></svg><figcaption><span><i style="background:#bf2f40"></i><span data-en="Disk">Disco</span></span><span><i style="background:#2b6cb0"></i><span data-en="Disk and ring">Disco y anillo</span></span></figcaption></figure></div>
+<p data-en="&lt;b>The disk.&lt;/b> The fit gives \(A=14.2\), so \(\alpha=28.4\ \mathrm{rad/s^2}\) and"><b>El disco.</b> El ajuste da \(A=14.2\), así que \(\alpha=28.4\ \mathrm{rad/s^2}\) y</p>
+<div class="nw-eq">\[I=(0.0400)(0.0144)^2\left(\frac{9.8}{(28.4)(0.0144)}-1\right)=1.90\times10^{-4}\ \mathrm{kg\,m^2}\]</div>
+<p data-en="&lt;b>With the ring.&lt;/b> \(\alpha=7.86\ \mathrm{rad/s^2}\) and \(I=7.10\times10^{-4}\ \mathrm{kg\,m^2}\). The ring alone contributes \(5.19\times10^{-4}\ \mathrm{kg\,m^2}\)."><b>Con el anillo.</b> \(\alpha=7.86\ \mathrm{rad/s^2}\) e \(I=7.10\times10^{-4}\ \mathrm{kg\,m^2}\). El anillo solo aporta \(5.19\times10^{-4}\ \mathrm{kg\,m^2}\).</p>
+<p data-en="&lt;b>The theory.&lt;/b> The ring has 468 g and radii of 2.69 and 3.82 cm:"><b>La teoría.</b> El anillo tiene 468 g y radios de 2.69 y 3.82 cm:</p>
+<div class="nw-eq">\[I=\tfrac12(0.468)(0.0269^2+0.0382^2)=5.11\times10^{-4}\ \mathrm{kg\,m^2}\]</div>
+<p data-en="The difference is 1.7 %.">La diferencia es de 1.7 %.</p>
+</section>
+
+<section id="errores">
+<h2 data-en="Common mistakes">Errores comunes</h2>
+<ul>
+   <li data-en="Using the diameter instead of the radius.">Usar el diámetro en vez del radio.</li>
+   <li data-en="Using the radius of the disk instead of that of the pulley.">Usar el radio del disco en lugar del de la polea.</li>
+   <li data-en="Taking \(A\) as the acceleration, without multiplying by 2.">Tomar \(A\) como la aceleración, sin multiplicar por 2.</li>
+   <li data-en="Assuming that the tension is \(mg\).">Suponer que la tensión es \(mg\).</li>
+   <li data-en="Subtracting the accelerations to find the ring: what you subtract is the moments of inertia.">Restar las aceleraciones para hallar el anillo: se restan los momentos de inercia.</li>
+</ul>
+</section>
+
+<section id="practica">
+<h2 data-en="Practice questions">Preguntas de práctica</h2>
+<p data-en="Try each one before opening the solution.">Intenta cada una antes de abrir la solución.</p>
+<p data-en="&lt;b>1.&lt;/b> Find the moment of inertia of a 0.120 kg disk of radius 4.8 cm about its centre."><b>1.</b> Halla el momento de inercia de un disco de 0.120 kg y 4.8 cm de radio alrededor de su centro.</p>
+<details class="last"><summary data-en="Solution to question 1">Solución de la pregunta 1</summary>
+<div><div data-en="\(\tfrac12(0.120)(0.048)^2=1.38\times10^{-4}\ \mathrm{kg\,m^2}\).">\(\tfrac12(0.120)(0.048)^2=1.38\times10^{-4}\ \mathrm{kg\,m^2}\).</div></div></details>
+<p data-en="&lt;b>2.&lt;/b> A very thin ring has the same mass and radius. What is its moment of inertia?"><b>2.</b> Un anillo muy delgado tiene la misma masa y el mismo radio. ¿Cuánto vale su momento de inercia?</p>
+<details class="last"><summary data-en="Solution to question 2">Solución de la pregunta 2</summary>
+<div><div data-en="\(MR^2\), twice that of the disk: \(2.76\times10^{-4}\ \mathrm{kg\,m^2}\).">\(MR^2\), el doble que el disco: \(2.76\times10^{-4}\ \mathrm{kg\,m^2}\).</div></div></details>
+<p data-en="&lt;b>3.&lt;/b> A fit gives \(\theta=6.2t^2+0.1t\). What is the angular acceleration?"><b>3.</b> Un ajuste da \(\theta=6.2t^2+0.1t\). ¿Cuál es la aceleración angular?</p>
+<details class="last"><summary data-en="Solution to question 3">Solución de la pregunta 3</summary>
+<div><div data-en="12.4 rad/s².">12.4 rad/s².</div></div></details>
+<p data-en="&lt;b>4.&lt;/b> A 30 g mass hangs from a pulley of radius 2.0 cm and produces \(\alpha=15\ \mathrm{rad/s^2}\). Find the tension and the moment of inertia."><b>4.</b> Una pesa de 30 g cuelga de una polea de 2.0 cm de radio y produce \(\alpha=15\ \mathrm{rad/s^2}\). Halla la tensión y el momento de inercia.</p>
+<details class="last"><summary data-en="Solution to question 4">Solución de la pregunta 4</summary>
+<div><div data-en="\(a=0.30\ \mathrm{m/s^2}\); \(T=(0.030)(9.8-0.30)=0.285\) N; \(I=Tr/\alpha=3.80\times10^{-4}\ \mathrm{kg\,m^2}\).">\(a=0.30\ \mathrm{m/s^2}\); \(T=(0.030)(9.8-0.30)=0.285\) N; \(I=Tr/\alpha=3.80\times10^{-4}\ \mathrm{kg\,m^2}\).</div></div></details>
+<p data-en="&lt;b>5.&lt;/b> If you hang twice the mass, does the moment of inertia of the disk change? What does change?"><b>5.</b> Si cuelgas el doble de masa, ¿cambia el momento de inercia del disco? ¿Qué cambia?</p>
+<details class="last"><summary data-en="Solution to question 5">Solución de la pregunta 5</summary>
+<div><div data-en="It does not change: it depends only on the disk and the axis. The tension and the angular acceleration change.">No cambia: depende solo del disco y del eje. Cambian la tensión y la aceleración angular.</div></div></details>
+<p data-en="&lt;b>6.&lt;/b> Friction in the axle reduces the angular acceleration. Is the calculated moment of inertia larger or smaller than the real one?"><b>6.</b> La fricción del eje reduce la aceleración angular. ¿El momento de inercia calculado sale mayor o menor que el real?</p>
+<details class="last"><summary data-en="Solution to question 6">Solución de la pregunta 6</summary>
+<div><div data-en="Larger, because \(\alpha\) is in the denominator.">Mayor, porque \(\alpha\) está en el denominador.</div></div></details>
+<p data-en="&lt;b>7.&lt;/b> A spinning skater pulls in her arms. What happens to her moment of inertia and to her rate of spin?"><b>7.</b> Una patinadora que gira recoge los brazos. ¿Qué le pasa a su momento de inercia y a su rapidez de giro?</p>
+<details class="last"><summary data-en="Solution to question 7">Solución de la pregunta 7</summary>
+<div><div data-en="The moment of inertia decreases, because the mass is closer to the axis, and she spins faster.">El momento de inercia baja, porque la masa queda más cerca del eje, y gira más rápido.</div></div></details>
+</section>
+
+<section id="lista">
+<h2 data-en="Checklist for the lab day">Lista para el día del laboratorio</h2>
+<ul>
+   <li data-en="I measured the radius of the pulley that carries the string.">Medí el radio de la polea donde va el hilo.</li>
+   <li data-en="The string is wound without crossings.">El hilo está enrollado sin cruces.</li>
+   <li data-en="I use \(\alpha=2A\).">Uso \(\alpha=2A\).</li>
+   <li data-en="I measured the mass and the two radii of the ring.">Medí la masa y los dos radios del anillo.</li>
+   <li data-en="My units are kg·m².">Mis unidades son kg·m².</li>
+</ul>
+</section>
+
+         <div class="no-print">
+            <div class="nw-actions">
+               <button type="button" class="pub-btn" data-mark="lab-inercia"></button>
+               <button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button>
+            </div>
+            <p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p>
+            <p data-en="&lt;b>Next guide:&lt;/b> &lt;a href=&quot;laboratorio-densidad.html&quot;>Density and Archimedes’ principle&lt;/a>."><b>Siguiente guía:</b> <a href="laboratorio-densidad.html">Densidad y principio de Arquímedes</a>.</p>
+         </div>
+         </div>
+      </div>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.1"></script>
+   <script src="js/frsm.js?v=2.1"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+   <script src="js/newtonia.js?v=2.1"></script>
+</body>
+</html>
