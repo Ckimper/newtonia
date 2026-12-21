@@ -389,3 +389,10 @@ html[data-ver="ing"] [data-for="fis"], html[data-ver="fis"] [data-for="ing"] { d
    .nw-law, .nw-eq, .nw-q, .nw-table tr { break-inside: avoid; }
    h2, h3 { break-after: avoid; }
 }
+
+/* PDF de repaso (ingeniería) */
+.nw-pdfs { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 8px; font-size: 14px; }
+.nw-pdfs-l { color: #5b6470; font-weight: 600; margin-right: 2px; }
+.nw-pdf { display: inline-block; padding: 3px 10px; border: 1px solid #c9b46a; border-radius: 14px; background: #fff; color: var(--frsm-dark); text-decoration: none; line-height: 1.3; }
+.nw-pdf:hover, .nw-pdf:focus { background: var(--frsm-yellow); border-color: var(--frsm-yellow); color: var(--frsm-dark); text-decoration: none; }
+.nw-pdf:focus-visible { outline: 2px solid var(--frsm-dark); outline-offset: 2px; }
