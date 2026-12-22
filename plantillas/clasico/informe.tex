@@ -1,0 +1,123 @@
+% ============================================================
+%  Plantilla de informe de laboratorio de física, modelo 3. Clásico
+%  Newtonia: https://ckimper.github.io/newtonia/informes-latex.html
+%  Compila con pdfLaTeX, el compilador por omisión de Overleaf.
+%  Máximo 5 páginas. Antes de entregar cambie \guiastrue por \guiasfalse.
+% ============================================================
+\documentclass[11pt]{article}
+\usepackage{mathpazo}
+\usepackage[letterpaper,margin=2.5cm]{geometry}
+\usepackage{titlesec}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{amsmath,graphicx,booktabs,caption,xcolor,needspace}
+\usepackage{pgfplots}\pgfplotsset{compat=1.16}
+\captionsetup{font=small,labelfont=bf}
+\newcommand{\un}[1]{\,\mathrm{#1}}
+% Guías en color: cámbielo a \guiasfalse antes de entregar
+\newif\ifguias \guiastrue
+\newcommand{\guia}[1]{\ifguias\par\noindent{\color{orange!55!black}\small\itshape Guía: #1}\par\fi}
+\usepackage[hidelinks]{hyperref}
+\titleformat{\section}{\large\scshape\centering}{\Roman{section}.}{0.6em}{}
+\pagestyle{plain}
+% ============ DATOS DEL INFORME: complete aquí ============
+\newcommand{\titulo}{Determinación de la aceleración gravitacional con un péndulo simple}
+\newcommand{\autores}{Nombre Apellido, Nombre Apellido y Nombre Apellido}
+\newcommand{\curso}{Laboratorio de Física I (FISI 3173)}
+\newcommand{\seccion}{000}
+\newcommand{\experimento}{1}
+\newcommand{\instructor}{Nombre del instructor}
+\newcommand{\entidad}{Departamento de Física, Universidad de Puerto Rico, Recinto Universitario de Mayagüez}
+\newcommand{\fecha}{día de mes de año}      % fecha en que se hizo el experimento
+\newcommand{\entrega}{día de mes de año}    % fecha de entrega
+\newcommand{\claves}{péndulo simple, periodo, aceleración gravitacional, ajuste lineal}
+% Resumen: 8 a 10 líneas, en pasado. Escríbalo al final.
+\newcommand{\resumen}{Se determinó la aceleración gravitacional midiendo el periodo de un péndulo simple para cinco longitudes entre 0.20 y 1.00~m. Para cada longitud se cronometraron diez oscilaciones con amplitud menor de $10^\circ$. Del ajuste lineal de $T^2$ contra $L$ se obtuvo una pendiente de $(4.03\pm0.03)\un{s^2/m}$, de la que resulta $g=(9.81\pm0.06)\un{m/s^2}$. El valor es compatible con el de referencia, $9.80\un{m/s^2}$. El intercepto fue compatible con cero, como predice el modelo de oscilaciones pequeñas. (Datos ilustrativos: sustitúyalos por los suyos.)}
+% ===========================================================
+\begin{document}
+\begin{center}
+{\LARGE\scshape \titulo\par}\vspace{14pt}
+{\large \autores\par}\vspace{6pt}
+{\itshape \curso, sección \seccion\par \entidad\par}\vspace{4pt}
+{Instructor: \instructor\par}\vspace{4pt}
+{\small Realizado el \fecha; entregado el \entrega\par}\vspace{12pt}
+\end{center}
+\noindent\rule{\textwidth}{0.6pt}\par\vspace{4pt}
+\begin{list}{}{\leftmargin=1.2cm\rightmargin=1.2cm}\item[]\small\textsc{Resumen.} \resumen\par\vspace{4pt}\textit{Palabras clave:} \claves\end{list}
+\noindent\rule{\textwidth}{0.6pt}\par\vspace{6pt}
+
+\section{Introducción}
+\guia{¿Qué pregunta contesta el experimento? Solo la teoría que se pone a prueba, con ecuaciones numeradas, variables definidas y condiciones de validez. Cierre con el objetivo y la predicción. Cite con números [1].}
+El péndulo simple permite medir la aceleración gravitacional porque, para amplitudes pequeñas, su periodo depende solo de la longitud y de $g$~\cite{serway}:
+\begin{equation}
+  T = 2\pi\sqrt{\frac{L}{g}} . \label{eq:periodo}
+\end{equation}
+Al elevar al cuadrado la ecuación~\eqref{eq:periodo} se obtiene una relación lineal,
+\begin{equation}
+  T^2 = \frac{4\pi^2}{g}\,L , \label{eq:lineal}
+\end{equation}
+por lo que la pendiente de $T^2$ contra $L$ es $m=4\pi^2/g$ y se espera un intercepto nulo. El objetivo fue medir esa pendiente y obtener $g$ con su incertidumbre.
+
+\section{Datos y cómputos}
+\guia{Cómo se midió, en pocas líneas y sin copiar el manual. Toda tabla lleva número, título, unidades e incertidumbre. Muestre un solo ejemplo de cada cómputo.}
+Se midió el tiempo de diez oscilaciones, $t_{10}$, para cinco longitudes (tabla~\ref{tab:datos}). La incertidumbre fue $\delta L=0.001\un{m}$ y $\delta t_{10}=0.2\un{s}$, dominada por el tiempo de reacción.
+
+\begin{table}[htbp]\centering
+\caption{Longitud, tiempo de diez oscilaciones y periodo.}\label{tab:datos}
+\small
+\begin{tabular}{cccc}
+\toprule
+$L$ (m) & $t_{10}$ (s) & $T$ (s) & $T^2$ (s$^2$)\\
+$\pm0.001$ & $\pm0.2$ & $\pm0.02$ & \\
+\midrule
+0.200 & 9.0  & 0.90 & $0.81\pm0.04$\\
+0.400 & 12.7 & 1.27 & $1.61\pm0.05$\\
+0.600 & 15.6 & 1.56 & $2.43\pm0.06$\\
+0.800 & 17.9 & 1.79 & $3.20\pm0.07$\\
+1.000 & 20.1 & 2.01 & $4.04\pm0.08$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent\textbf{Ejemplo de cómputo} (primera fila):
+\begin{gather*}
+  T=\frac{t_{10}}{10}=\frac{9.0\un{s}}{10}=0.90\un{s},\\
+  \delta(T^2)=2T\,\delta T=2(0.90)(0.02)\un{s^2}=0.04\un{s^2}.
+\end{gather*}
+
+\begin{figure}[htbp]\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.95\linewidth,height=5.2cm,xmin=0,xmax=1.1,ymin=0,ymax=4.6,
+  xlabel={Longitud $L$ (m)},ylabel={$T^2$ (s$^2$)},grid=major,legend pos=north west,legend style={font=\footnotesize},tick label style={font=\footnotesize}]
+  \addplot[only marks,mark=*,blue!70!black,error bars/.cd,y dir=both,y explicit]
+    coordinates {(0.2,0.81)+-(0,0.04) (0.4,1.61)+-(0,0.05) (0.6,2.43)+-(0,0.06) (0.8,3.20)+-(0,0.07) (1.0,4.04)+-(0,0.08)};
+  \addplot[red!70!black,thick,domain=0:1.1]{4.026*x+0.005};
+  \legend{Medidas,{$T^2=4.03\,L+0.00$}}
+\end{axis}
+\end{tikzpicture}
+\caption{Cuadrado del periodo en función de la longitud, con el ajuste lineal.}\label{fig:ajuste}
+\end{figure}
+
+\section{Análisis de resultados}
+\guia{La sección de mayor peso (35\,\%). Resultado principal con incertidumbre; significado físico de la pendiente y del intercepto; comparación con el valor de referencia usando las incertidumbres, no solo el porciento de error; fuentes de error concretas (evite «error humano»).}
+El ajuste de la figura~\ref{fig:ajuste} dio $m=(4.03\pm0.03)\un{s^2/m}$ y $b=(0.00\pm0.02)\un{s^2}$. El intercepto compatible con cero concuerda con la ecuación~\eqref{eq:lineal}. De la pendiente,
+\begin{equation}
+  g=\frac{4\pi^2}{m}=(9.81\pm0.06)\un{m/s^2},
+\end{equation}
+con $\delta g = g\,\delta m/m$. La diferencia con $9.80\un{m/s^2}$ fue $0.01\un{m/s^2}$, menor que la incertidumbre, por lo que ambos valores son compatibles. La incertidumbre dominante provino del tiempo de reacción; medir más oscilaciones la reduciría.
+
+\section{Conclusiones}
+\guia{Responda el objetivo con las cifras principales, sin ideas nuevas. Termine con una mejora concreta al método. Máximo dos párrafos.}
+Se obtuvo $g=(9.81\pm0.06)\un{m/s^2}$, compatible con el valor de referencia, y se confirmó la relación lineal entre $T^2$ y $L$ para oscilaciones pequeñas. Cronometrar veinte oscilaciones reduciría a la mitad la incertidumbre del periodo.
+
+\paragraph{Uso de inteligencia artificial.} Declare aquí si usó IA y para qué (por ejemplo, revisar la ortografía o preparar el pre-lab). La IA no escribe el texto ni hace el análisis.
+
+\needspace{8\baselineskip}
+\guia{Formato IEEE; al menos tres fuentes confiables, todas citadas en el texto.}
+\begin{thebibliography}{9}\small
+\bibitem{serway} R. A. Serway y J. W. Jewett, \emph{Física para ciencias e ingeniería}, vol.~1. Ciudad: Editorial, año, pp.~xx--xx.
+\bibitem{manual} J. R. López, P. J. Marrero y E. A. Roura, \emph{Manual de experimentos de física I}. Hoboken, NJ: Wiley, 2008, pp.~xx--xx.
+\bibitem{web} N. Apellido, «Título de la página», \emph{Nombre del sitio}. Accedido: día mes año. [En línea]. Disponible: \url{https://...}
+\end{thebibliography}
+\end{document}

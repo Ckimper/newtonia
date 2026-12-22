@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title data-en="Reports in LaTeX | Newtonia">Informes en LaTeX | Newtonia</title>
+   <meta name="description" content="Seis plantillas de informe de laboratorio de física para Overleaf, una guía de redacción tipo revista y una lista para revisar antes de entregar.">
+   <!-- preview when the link is shared; og:image needs the full address of the site -->
+   <meta property="og:type" content="website">
+   <meta property="og:site_name" content="Newtonia">
+   <meta property="og:locale" content="es_PR">
+   <meta property="og:title" content="Informes en LaTeX | Newtonia">
+   <meta property="og:description" content="Seis plantillas de informe de laboratorio de física para Overleaf, una guía de redacción tipo revista y una lista para revisar antes de entregar.">
+   <meta property="og:url" content="https://ckimper.github.io/newtonia/informes-latex.html">
+   <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Newton sostiene un prisma que separa la luz blanca en siete colores">
+   <meta name="twitter:card" content="summary_large_image">
+   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+   <link rel="stylesheet" href="css/style.css?v=2.2">
+   <link rel="stylesheet" href="css/responsive.css?v=2.2">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.2">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.2">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+   <div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="index.html"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="tutoria.html">TutorIA</a></li>
+                  <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <main class="nw-main">
+      <header class="nw-head"><div class="container">
+         <div class="nw-head-text">
+         <h1 class="frsm-title" data-en="Reports in &lt;span>LaTeX&lt;/span>">Informes en <span>LaTeX</span></h1>
+         <p class="frsm-lead" data-en="Write your lab report like a scientific paper: six templates that open in Overleaf with one click, a writing guide for reports of up to five pages and a checklist before you submit.">Escribe tu informe de laboratorio como un artículo científico: seis plantillas que se abren en Overleaf con un clic, una guía de redacción para informes de hasta cinco páginas y una lista para revisar antes de entregar.</p>
+         <p class="nw-jump no-print"><a href="#overleaf" data-en="Overleaf in 5 steps">Overleaf en 5 pasos</a> <a href="#plantillas" data-en="Templates">Plantillas</a> <a href="#guia" data-en="Writing guide">Guía de redacción</a> <a href="#revisa" data-en="Before you submit">Antes de entregar</a></p>
+         </div>
+         <div class="nw-scene nw-long" aria-hidden="true"><div class="nw-px" style="--w:112;--h:72;--f:8;background-image:url(animaciones-newton/tutor-lab-sprites.png)"></div></div>
+      </div></header>
+
+      <section class="nw-section lt-sec" id="overleaf"><div class="container">
+         <h2 data-en="Overleaf in 5 steps">Overleaf en 5 pasos</h2>
+         <p class="tu-intro" data-en="Overleaf is a free online LaTeX editor: nothing to install, and the whole group can write in the same document.">Overleaf es un editor de LaTeX en línea y gratuito: no instalas nada y todo el grupo puede escribir en el mismo documento.</p>
+         <ol class="lt-steps">
+            <li data-en="&lt;b>Create your account&lt;/b> at overleaf.com with your university email."><b>Crea tu cuenta</b> en overleaf.com con tu correo de la universidad.</li>
+            <li data-en="&lt;b>Pick a template&lt;/b> below and press «Open in Overleaf». A project with the file &lt;code>informe.tex&lt;/code> opens."><b>Elige una plantilla</b> abajo y pulsa «Abrir en Overleaf». Se abre un proyecto con el archivo <code>informe.tex</code>.</li>
+            <li data-en="&lt;b>Fill in the data&lt;/b> at the top of the file: title, authors, course, section, instructor and dates. The example text shows what goes in each section."><b>Llena los datos</b> al principio del archivo: título, autores, curso, sección, instructor y fechas. El texto de ejemplo muestra qué va en cada sección.</li>
+            <li data-en="&lt;b>Share it&lt;/b> with your lab partners with the Share button, and upload your graphs with the Upload button."><b>Compártelo</b> con tus compañeros de mesa con el botón Share, y sube tus gráficas con el botón Upload.</li>
+            <li data-en="&lt;b>Compile and download&lt;/b> the PDF with Recompile and the download icon. Before submitting, change &lt;code>\guiastrue&lt;/code> to &lt;code>\guiasfalse&lt;/code> to hide the guides."><b>Compila y descarga</b> el PDF con Recompile y el ícono de descarga. Antes de entregar, cambia <code>\guiastrue</code> por <code>\guiasfalse</code> para ocultar las guías.</li>
+         </ol>
+      </div></section>
+
+      <section class="nw-section lt-sec nw-alt" id="plantillas"><div class="container">
+         <h2 data-en="Six templates">Seis plantillas</h2>
+         <p class="tu-intro" data-en="All six have the sections of the RUM format: abstract, I Introduction, II Data and calculations, III Analysis of results, IV Conclusions and references. They only change the look. The example (a simple pendulum) uses illustrative data.">Las seis tienen las secciones del formato del RUM: resumen, I Introducción, II Datos y cómputos, III Análisis de resultados, IV Conclusiones y referencias. Solo cambia el aspecto. El ejemplo (un péndulo simple) usa datos ilustrativos.</p>
+         <div class="lt-cards">
+            <article class="lt-card lab-panel">
+               <a class="lt-thumb" href="plantillas/carta/informe.pdf" target="_blank" rel="noopener"><img src="plantillas/carta/vista.png" width="510" height="660" loading="lazy" alt="Primera página de la plantilla Carta" data-en-alt="First page of the Letter template"></a>
+               <h3 data-en="1. Letter">1. Carta</h3>
+               <p data-en="Two serif columns, like physics letters journals.">Dos columnas con serifa, como las revistas de cartas breves de física.</p>
+               <p class="lt-btns"><a class="pub-btn" href="https://www.overleaf.com/docs?snip_uri=https://ckimper.github.io/newtonia/plantillas/carta.zip" target="_blank" rel="noopener" data-en="Open in Overleaf">Abrir en Overleaf</a> <a class="nw-pdf" href="plantillas/carta/informe.pdf" target="_blank" rel="noopener">PDF</a> <a class="nw-pdf" href="plantillas/carta.zip" download>.zip</a></p>
+            </article>
+            <article class="lt-card lab-panel">
+               <a class="lt-thumb" href="plantillas/destacado/informe.pdf" target="_blank" rel="noopener"><img src="plantillas/destacado/vista.png" width="510" height="660" loading="lazy" alt="Primera página de la plantilla Destacado" data-en-alt="First page of the Highlight template"></a>
+               <h3 data-en="2. Highlight">2. Destacado</h3>
+               <p data-en="Large sans-serif title and bold abstract, like high-impact journals.">Título grande sin serifa y resumen en negrita, como las revistas de alto impacto.</p>
+               <p class="lt-btns"><a class="pub-btn" href="https://www.overleaf.com/docs?snip_uri=https://ckimper.github.io/newtonia/plantillas/destacado.zip" target="_blank" rel="noopener" data-en="Open in Overleaf">Abrir en Overleaf</a> <a class="nw-pdf" href="plantillas/destacado/informe.pdf" target="_blank" rel="noopener">PDF</a> <a class="nw-pdf" href="plantillas/destacado.zip" download>.zip</a></p>
+            </article>
+            <article class="lt-card lab-panel">
+               <a class="lt-thumb" href="plantillas/clasico/informe.pdf" target="_blank" rel="noopener"><img src="plantillas/clasico/vista.png" width="510" height="660" loading="lazy" alt="Primera página de la plantilla Clásico" data-en-alt="First page of the Classic template"></a>
+               <h3 data-en="3. Classic">3. Clásico</h3>
+               <p data-en="One serif column, small-caps title and an abstract between rules.">Una columna con serifa, título en versalitas y resumen entre filetes.</p>
+               <p class="lt-btns"><a class="pub-btn" href="https://www.overleaf.com/docs?snip_uri=https://ckimper.github.io/newtonia/plantillas/clasico.zip" target="_blank" rel="noopener" data-en="Open in Overleaf">Abrir en Overleaf</a> <a class="nw-pdf" href="plantillas/clasico/informe.pdf" target="_blank" rel="noopener">PDF</a> <a class="nw-pdf" href="plantillas/clasico.zip" download>.zip</a></p>
+            </article>
+            <article class="lt-card lab-panel">
+               <a class="lt-thumb" href="plantillas/lateral/informe.pdf" target="_blank" rel="noopener"><img src="plantillas/lateral/vista.png" width="510" height="660" loading="lazy" alt="Primera página de la plantilla Columna lateral" data-en-alt="First page of the Side column template"></a>
+               <h3 data-en="4. Side column">4. Columna lateral</h3>
+               <p data-en="Course details in a strip to the left of the title.">Los datos del curso en una franja a la izquierda del título.</p>
+               <p class="lt-btns"><a class="pub-btn" href="https://www.overleaf.com/docs?snip_uri=https://ckimper.github.io/newtonia/plantillas/lateral.zip" target="_blank" rel="noopener" data-en="Open in Overleaf">Abrir en Overleaf</a> <a class="nw-pdf" href="plantillas/lateral/informe.pdf" target="_blank" rel="noopener">PDF</a> <a class="nw-pdf" href="plantillas/lateral.zip" download>.zip</a></p>
+            </article>
+            <article class="lt-card lab-panel">
+               <a class="lt-thumb" href="plantillas/newtonia/informe.pdf" target="_blank" rel="noopener"><img src="plantillas/newtonia/vista.png" width="510" height="660" loading="lazy" alt="Primera página de la plantilla Newtonia" data-en-alt="First page of the Newtonia template"></a>
+               <h3 data-en="5. Newtonia">5. Newtonia</h3>
+               <p data-en="Dark band, yellow rule and abstract in a light box.">Banda oscura, filete amarillo y resumen en recuadro claro.</p>
+               <p class="lt-btns"><a class="pub-btn" href="https://www.overleaf.com/docs?snip_uri=https://ckimper.github.io/newtonia/plantillas/newtonia.zip" target="_blank" rel="noopener" data-en="Open in Overleaf">Abrir en Overleaf</a> <a class="nw-pdf" href="plantillas/newtonia/informe.pdf" target="_blank" rel="noopener">PDF</a> <a class="nw-pdf" href="plantillas/newtonia.zip" download>.zip</a></p>
+            </article>
+            <article class="lt-card lab-panel">
+               <a class="lt-thumb" href="plantillas/margen/informe.pdf" target="_blank" rel="noopener"><img src="plantillas/margen/vista.png" width="510" height="660" loading="lazy" alt="Primera página de la plantilla Margen amplio" data-en-alt="First page of the Wide margin template"></a>
+               <h3 data-en="6. Wide margin">6. Margen amplio</h3>
+               <p data-en="Wide left margin with the report details beside it, like open-access journals.">Margen izquierdo amplio con los datos del informe al costado, como las revistas de acceso abierto.</p>
+               <p class="lt-btns"><a class="pub-btn" href="https://www.overleaf.com/docs?snip_uri=https://ckimper.github.io/newtonia/plantillas/margen.zip" target="_blank" rel="noopener" data-en="Open in Overleaf">Abrir en Overleaf</a> <a class="nw-pdf" href="plantillas/margen/informe.pdf" target="_blank" rel="noopener">PDF</a> <a class="nw-pdf" href="plantillas/margen.zip" download>.zip</a></p>
+            </article>
+         </div>
+         <p class="lt-note" data-en="If your instructor gives you another template, use theirs. The templates compile with pdfLaTeX, Overleaf’s default compiler.">Si tu profesor te da otra plantilla, usa la suya. Las plantillas compilan con pdfLaTeX, el compilador que Overleaf usa por omisión.</p>
+      </div></section>
+
+      <section class="nw-section lt-sec" id="guia"><div class="container">
+         <h2 data-en="Write it like a journal article">Escríbelo como un artículo de revista</h2>
+         <p class="tu-intro" data-en="A report is read by someone who did not do the experiment. Everything has to be there, and nothing extra.">Un informe lo lee alguien que no hizo el experimento. Tiene que estar todo, y nada de más.</p>
+         <div class="lt-guide">
+            <div>
+               <h3 data-en="Length and form">Extensión y forma</h3>
+               <ul class="nw-plain">
+                  <li data-en="&lt;b>Five pages at most,&lt;/b> counting figures and tables. Raw data can go in an appendix."><b>Cinco páginas como máximo,</b> contando figuras y tablas. Los datos crudos pueden ir en un apéndice.</li>
+                  <li data-en="&lt;b>An informative title:&lt;/b> it states what was measured and how, not «Lab 4»."><b>Título informativo:</b> dice qué se midió y cómo, no «Laboratorio 4».</li>
+                  <li data-en="&lt;b>Past tense and impersonal:&lt;/b> «the period was measured». No gerunds and no informal language."><b>En pasado e impersonal:</b> «se midió el periodo». Sin gerundios ni lenguaje coloquial.</li>
+                  <li data-en="&lt;b>Every table and figure&lt;/b> has a number, a caption and units, and is cited in the text."><b>Toda tabla y figura</b> lleva número, título y unidades, y se cita en el texto.</li>
+                  <li data-en="&lt;b>Results with uncertainty:&lt;/b> &lt;i>g&lt;/i> = (9.81 ± 0.06) m/s², with correct significant figures."><b>Resultados con incertidumbre:</b> <i>g</i> = (9.81 ± 0.06) m/s², con las cifras significativas correctas.</li>
+               </ul>
+            </div>
+            <div>
+               <h3 data-en="Section by section">Sección por sección</h3>
+               <ul class="nw-plain">
+                  <li data-en="&lt;b>Abstract (10%):&lt;/b> 8 to 10 lines with the goal, the method, the main result with uncertainty and the conclusion. Write it last."><b>Resumen (10 %):</b> de 8 a 10 líneas con el objetivo, el método, el resultado principal con incertidumbre y la conclusión. Se escribe al final.</li>
+                  <li data-en="&lt;b>Introduction (10%):&lt;/b> only the theory being tested, numbered equations, and the prediction."><b>Introducción (10 %):</b> solo la teoría que se pone a prueba, ecuaciones numeradas y la predicción.</li>
+                  <li data-en="&lt;b>Data and calculations (15%):&lt;/b> how you measured, the tables and one example of each calculation."><b>Datos y cómputos (15 %):</b> cómo se midió, las tablas y un solo ejemplo de cada cómputo.</li>
+                  <li data-en="&lt;b>Analysis (35%):&lt;/b> compare with the reference value using the uncertainties, explain the physical meaning of slope and intercept and name concrete sources of error, never «human error»."><b>Análisis (35 %):</b> compara con el valor de referencia usando las incertidumbres, explica el significado físico de la pendiente y del intercepto y nombra fuentes de error concretas, nunca «error humano».</li>
+                  <li data-en="&lt;b>Conclusions (10%):&lt;/b> answer the goal with numbers, with no new ideas, and propose one improvement."><b>Conclusiones (10 %):</b> responde el objetivo con cifras, sin ideas nuevas, y propone una mejora.</li>
+                  <li data-en="&lt;b>References (10%):&lt;/b> IEEE format, numbered [1], all cited in the text. The manual counts."><b>Referencias (10 %):</b> formato IEEE, numeradas [1] y todas citadas en el texto. El manual cuenta.</li>
+               </ul>
+            </div>
+         </div>
+         <p class="lt-note" data-en="The remaining 10% is format, grammar and writing. Weights from the RUM physics lab report rubric.">El 10 % restante es formato, gramática y redacción. Pesos de la rúbrica de informes de los laboratorios de física del RUM.</p>
+      </div></section>
+
+      <section class="nw-section lt-sec nw-alt" id="revisa"><div class="container">
+         <h2 data-en="Before you submit">Antes de entregar</h2>
+         <ul class="lt-check">
+            <li data-en="It has five pages or fewer and the guides are hidden (&lt;code>\guiasfalse&lt;/code>).">Tiene cinco páginas o menos y las guías están ocultas (<code>\guiasfalse</code>).</li>
+            <li data-en="The abstract has the main result with its uncertainty and units.">El resumen tiene el resultado principal con su incertidumbre y unidades.</li>
+            <li data-en="Every equation is numbered and every variable is defined.">Toda ecuación está numerada y toda variable está definida.</li>
+            <li data-en="Graphs have axis labels with units, error bars and the fit equation.">Las gráficas tienen ejes con nombre y unidades, barras de error y la ecuación del ajuste.</li>
+            <li data-en="The comparison with the reference value uses the uncertainty.">La comparación con el valor de referencia usa la incertidumbre.</li>
+            <li data-en="Every reference is cited, and every citation is in the list.">Toda referencia está citada, y toda cita está en la lista.</li>
+            <li data-en="You stated how you used AI, if you used it.">Declaraste cómo usaste la IA, si la usaste.</li>
+            <li data-en="The whole group read the report before submitting it.">Todo el grupo leyó el informe antes de entregarlo.</li>
+         </ul>
+         <p class="lt-note" data-en="For help without having the AI write for you, use the &lt;a href=&quot;tutoria.html#prompts&quot;>lab prompts in TutorIA&lt;/a>: pre-lab, uncertainty propagation and writing review.">Para recibir ayuda sin que la IA escriba por ti, usa los <a href="tutoria.html#prompts">prompts de laboratorio de TutorIA</a>: pre-lab, propagación de incertidumbre y revisión de la redacción.</p>
+      </div></section>
+   </main>
+
+   <footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="index.html" class="nw-logo"><img src="images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="tutoria.html">TutorIA</a></li>
+                  <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="js/jquery.min.js"></script>
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/i18n.js?v=2.2"></script>
+   <script src="js/frsm.js?v=2.2"></script>
+   <script src="js/newtonia.js?v=2.2"></script>
+</body>
+</html>

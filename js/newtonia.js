@@ -17,6 +17,7 @@
    /* building the fixed header cancels the browser's own jump to #section, so do it once the page is ready */
    window.addEventListener('load', function () {
       var el = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+      if (el && el.tagName === 'DETAILS') el.open = true;
       if (el) setTimeout(function () { el.scrollIntoView({ behavior: 'instant' }); }, 60);
    });
 
@@ -57,7 +58,7 @@
    var hashVer = function () { var m = /^#([if])\d+$/.exec(location.hash); return m && (m[1] === 'i' ? 'ing' : 'fis'); };
    window.addEventListener('hashchange', function () {
       var v = hashVer(); if (!v) return;
-      setVer(v, true); document.querySelector(location.hash).scrollIntoView();
+      setVer(v, true); var el = document.querySelector(location.hash); if (el.tagName === 'DETAILS') el.open = true; el.scrollIntoView();
    });
    setVer(root.getAttribute('data-ver') || 'ing', !!hashVer());
 
@@ -65,8 +66,11 @@
    var q = document.getElementById('buscar');
    if (q) {
       var plain = function (s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
+      var before = null;
       var filter = function () {
          var v = plain(q.value.trim()), any = false;
+         if (v && !before) before = $$('details.nw-area').map(function (d) { return d.open; });
+         if (!v && before) { $$('details.nw-area').forEach(function (d, i) { d.open = before[i]; }); before = null; }
          $$('.nw-areas[data-for="' + root.getAttribute('data-ver') + '"] .nw-area').forEach(function (a) {
             var whole = plain(a.querySelector('h2').textContent).indexOf(v) >= 0, hit = whole;
             $$('.nw-topics li', a).forEach(function (li) {
@@ -74,9 +78,22 @@
                li.hidden = !ok; hit = hit || ok;
             });
             a.hidden = !hit; any = any || hit;
+            if (v && a.tagName === 'DETAILS') a.open = hit;
             var inIndex = document.querySelector('.nw-index a[href="#' + a.id + '"]'); if (inIndex) inIndex.parentNode.hidden = !hit;
          });
          document.getElementById('sin-resultados').hidden = any;
+         /* títulos de bloque: ocultos si no queda ningún módulo suyo */
+         $$('.nw-block').forEach(function (h) {
+            var n = h.nextElementSibling, vis = false;
+            while (n && !n.classList.contains('nw-block')) { if (!n.hidden) vis = true; n = n.nextElementSibling; }
+            h.hidden = !vis;
+         });
+         $$('.nw-index .nw-block-i').forEach(function (h) {
+            var n = h.nextElementSibling, vis = false;
+            while (n && !n.classList.contains('nw-block-i')) { if (!n.hidden) vis = true; n = n.nextElementSibling; }
+            h.hidden = !vis;
+         });
+         if (window.nwFoldLabel) window.nwFoldLabel();
       };
       q.addEventListener('input', filter);
       window.frsmI18n.onChange(filter); onVer.push(filter);
@@ -88,7 +105,10 @@
       var wide = window.matchMedia('(min-width: 992px)'), fold = index.querySelector('details');
       var setFold = function () { fold.open = wide.matches; };
       setFold(); if (wide.addEventListener) wide.addEventListener('change', setFold);
-      $$('nav a', index).forEach(function (a) { a.addEventListener('click', function () { if (!wide.matches) fold.open = false; }); });
+      $$('nav a', index).forEach(function (a) { a.addEventListener('click', function () {
+         if (!wide.matches) fold.open = false;
+         var d = document.getElementById(a.getAttribute('href').slice(1)); if (d && d.tagName === 'DETAILS') d.open = true;
+      }); });
       var here = function () {
          var cur = null;
          $$('.nw-area').forEach(function (s) { if (s.offsetParent && s.getBoundingClientRect().top < 220) cur = s.id; });
@@ -99,6 +119,21 @@
          });
       };
       window.addEventListener('scroll', here, { passive: true }); onVer.push(here); here();
+   }
+
+   /* ---------- cursos.html: abrir o cerrar todos los módulos ---------- */
+   var all = document.querySelector('[data-foldall]');
+   if (all) {
+      var shown = function () { return $$('.nw-areas[data-for="' + root.getAttribute('data-ver') + '"] details.nw-area').filter(function (d) { return !d.hidden; }); };
+      window.nwFoldLabel = function () {
+         var open = shown().every(function (d) { return d.open; });
+         all.textContent = open ? T('Close all', 'Cerrar todo') : T('Open all', 'Abrir todo');
+         all.setAttribute('aria-expanded', open);
+      };
+      all.addEventListener('click', function () { var open = shown().every(function (d) { return d.open; }); shown().forEach(function (d) { d.open = !open; }); window.nwFoldLabel(); });
+      $$('details.nw-area').forEach(function (d) { d.addEventListener('toggle', window.nwFoldLabel); });
+      onVer.push(window.nwFoldLabel); window.frsmI18n.onChange(window.nwFoldLabel); window.nwFoldLabel();
+      window.addEventListener('beforeprint', function () { $$('details.nw-area').forEach(function (d) { d.open = true; }); });
    }
 
    /* ---------- lesson: current section in the tools menu ---------- */

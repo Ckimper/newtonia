@@ -41,17 +41,31 @@ El detalle, tema por tema, está en CHECKLIST.md.
 
 3. DÓNDE ESTÁ CADA COSA
 
-Versión de trabajo:
-  D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia\Newtonia 2.1
+Versión de trabajo (en preparación, no publicada):
+  D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia\Newtonia 2.2
 Versiones anteriores, se conservan sin cambios:
+  D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia\Newtonia 2.1  (publicada)
   D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia\Newtonia 1.4
   D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia\Newtonia 1.3
   D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia\Newtonia 1.2
   D:\ClaudeLand\01-Desarrollo-Web\Web_Manager\Newtonia\Newtonia 1.0
 
+Cambios de la 2.2 (22 dic 2026):
+  - «Ingeniería» pasa a llamarse «Física General» en todo el sitio; el
+    código interno sigue siendo ing / #i1..#i10. «Física» no cambia.
+  - cursos.html compacta: cada módulo es un <details> plegable con su
+    número de lecciones; botón Abrir todo; la búsqueda y el índice abren
+    el módulo. Física agrupada en 5 bloques (.nw-block). Sin «Disponible»
+    (solo «Lección web» donde la hay) y PDF con nombre corto (Resp.).
+  - Se quitó la sección de códigos del RUM (#codigos) y sus enlaces.
+  - El módulo F1 se llama «Repaso de física con cálculo».
+  - OJO: enlaza_cursos.js y build.js escriben en la 2.1. No correrlos
+    sobre la 2.2 sin adaptarlos: deshacen el formato compacto. El script
+    de la transformación es generador\compacta22.js (y js22.js para el JS).
+
 Archivos de la versión 2.1:
   index.html                  portada: animaciones, prisma y las tres entradas
-  cursos.html                 módulos, lecciones, buscador y códigos del RUM
+  cursos.html                 módulos, lecciones y buscador
   laboratorios.html           experimentos de Física I y II
   laboratorio-<tema>.html     34 guías de laboratorio, en los dos idiomas
   guias\                      PDF que descarga el estudiante. Se copian de
@@ -235,3 +249,10 @@ Carpetas para FISI 3151, junto a las actuales:
   3. Compilar y revisar el PDF página por página.
   4. Marcar la casilla en CHECKLIST.md y actualizar este archivo si cambia
      alguna decisión.
+
+2.2, 22 dic 2026 (segunda parte)
+- tutoria.html + js/tutoria.js: TutorIA (métodos con evidencia, sesión de 45 min, plan del curso y 18 prompts para llenar; el del plan añade el índice leído de cursos.html). Enlazada en el menú y el pie de todas las páginas y con un aviso en la portada.
+- animaciones-newton/tutor-*.gif y tutor-*-sprites.png: 10 escenas de Newton profesor. Fuente: animaciones-newton/fuente/escenas3.js; exportar con "node exportar3.js .." desde fuente.
+- informes-latex.html: 6 plantillas de informe para Overleaf en plantillas/<nombre>/ (informe.tex, informe.pdf, vista.png) y plantillas/<nombre>.zip. El botón "Abrir en Overleaf" usa snip_uri con la dirección publicada del zip: solo funciona después de subir el sitio.
+  Generador: Libros/Laboratorios/Version_Mejorada/Plantillas_Overleaf/generar.js (escribe los .tex; luego compilar con pdflatex, hacer vista.png con pdftoppm -r 60 y los zip).
+- laboratorios.html: recuadro "Escribe tu informe en LaTeX" y enlace en la barra de saltos.

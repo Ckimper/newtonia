@@ -19,6 +19,8 @@ Cada tema tiene tres espacios por llenar, en este orden:
 
 Al terminar un documento, cambia ☐ por ☑ en su fila y actualiza este resumen.
 
+**Estado al 22 dic 2026:** los grupos B, C y D están completos y publicados en la versión 2.1 (subida a GitHub). Lo único pendiente es el grupo A: los temas 1 a 13, 16 y 17 completos, y la teoría de los temas 18 a 34.
+
 Los grupos A y B se solapan. En el B, la columna «Temas FISI 3151» dice qué material del grupo A sirve para esa lección, completo o en parte. Una lección de Ingeniería se marca solo cuando su material la cubre entera.
 
 ## A. FISI 3151
@@ -102,6 +104,8 @@ Los temas 18 a 34 son los de tus repasos. **Los temas 1 a 17 son una lista provi
 ## B. Newtonia, versión Ingeniería
 
 CP es *College Physics 2e* (OpenStax).
+
+**En la web (versión 2.1):** las 53 lecciones, enlazadas en `cursos.html`, con sus 4 PDF (teoría, básicos, práctica y respuestas) en `repasos\ing-01` a `repasos\ing-05` (12 lecciones y 48 PDF por carpeta, para subirlas a GitHub en tandas de menos de 50).
 
 ### 1. Medición y herramientas (FISI 3171)
 
@@ -209,6 +213,8 @@ CP es *College Physics 2e* (OpenStax).
 ## C. Newtonia, versión Física
 
 UP3 es *University Physics, volumen 3* (OpenStax). Las demás fuentes están en `Seccionamiento.md`.
+
+**En la web (versión 2.1):** las 126 lecciones, enlazadas en `cursos.html`, con sus 4 PDF en `repasos\fis-01` a `repasos\fis-11`. Las fuentes `.tex` están en `Repasos-UPR6\Newtonia_Fisica_Repasos\Lecciones`.
 
 ### 1. Física general, repaso con cálculo (FISI 3161, 3162)
 

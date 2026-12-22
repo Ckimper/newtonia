@@ -4,13 +4,13 @@
    <meta charset="utf-8">
    <meta name="viewport" content="width=device-width, initial-scale=1">
    <title data-en="Mechanics | Newtonia">Mecánica | Newtonia</title>
-   <meta name="description" content="Mecánica universitaria en dos versiones, Ingeniería y Física: lecciones en orden de estudio.">
+   <meta name="description" content="Mecánica universitaria en dos versiones, Física General y Física: lecciones en orden de estudio.">
    <!-- preview when the link is shared; og:image needs the full address of the site -->
    <meta property="og:type" content="website">
    <meta property="og:site_name" content="Newtonia">
    <meta property="og:locale" content="es_PR">
    <meta property="og:title" content="Mecánica | Newtonia">
-   <meta property="og:description" content="Mecánica universitaria en dos versiones, Ingeniería y Física: lecciones en orden de estudio.">
+   <meta property="og:description" content="Mecánica universitaria en dos versiones, Física General y Física: lecciones en orden de estudio.">
    <meta property="og:url" content="https://ckimper.github.io/newtonia/mecanica.html">
    <meta property="og:image" content="https://ckimper.github.io/newtonia/images/og-newtonia.png">
    <meta property="og:image:width" content="1200">
@@ -19,11 +19,11 @@
    <meta name="twitter:card" content="summary_large_image">
    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
    <link rel="stylesheet" href="css/bootstrap.min.css">
-   <link rel="stylesheet" href="css/style.css?v=2.1">
-   <link rel="stylesheet" href="css/responsive.css?v=2.1">
+   <link rel="stylesheet" href="css/style.css?v=2.2">
+   <link rel="stylesheet" href="css/responsive.css?v=2.2">
    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
-   <link rel="stylesheet" href="css/frsm2.css?v=2.1">
-   <link rel="stylesheet" href="css/newtonia.css?v=2.1">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.2">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.2">
    <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
    <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
 </head>
@@ -37,6 +37,7 @@
                <ul class="navbar-nav ml-auto">
                   <li class="nav-item"><a class="nav-link" href="cursos.html" data-en="Courses">Cursos</a></li>
                   <li class="nav-item"><a class="nav-link" href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="tutoria.html">TutorIA</a></li>
                   <li class="nav-item"><a class="nav-link" href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
                </ul>
             </div>
@@ -49,11 +50,11 @@
          <div class="nw-head-text">
          <p class="nw-crumb"><a class="nw-link" href="cursos.html" data-en="Courses">Cursos</a></p>
          <div data-for="ing"><h1 class="frsm-title" data-en="Motion &lt;span>and forces&lt;/span>">Movimiento <span>y fuerzas</span></h1>
-         <p class="frsm-lead" data-en="Engineering module 2. How bodies move and which forces change their motion. You need vectors and basic derivatives and integrals.">Módulo 2 de Ingeniería. Cómo se mueven los cuerpos y qué fuerzas cambian su movimiento. Necesitas vectores, derivadas e integrales básicas.</p></div>
+         <p class="frsm-lead" data-en="General Physics module 2. How bodies move and which forces change their motion. You need vectors and basic derivatives and integrals.">Módulo 2 de Física General. Cómo se mueven los cuerpos y qué fuerzas cambian su movimiento. Necesitas vectores, derivadas e integrales básicas.</p></div>
          <div data-for="fis"><h1 class="frsm-title" data-en="Newtonian &lt;span>mechanics&lt;/span>">Mecánica <span>newtoniana</span></h1>
          <p class="frsm-lead" data-en="Physics module 3. Newton’s laws as differential equations, up to orbits and scattering. You need vector calculus and ordinary differential equations.">Módulo 3 de Física. Las leyes de Newton como ecuaciones diferenciales, hasta órbitas y dispersión. Necesitas cálculo vectorial y ecuaciones diferenciales ordinarias.</p></div>
          <div class="nw-ver no-print" role="group" aria-label="Versión del curso" data-en-aria-label="Course version">
-            <button type="button" data-set-ver="ing" data-en="Engineering">Ingeniería</button>
+            <button type="button" data-set-ver="ing" data-en="General Physics">Física General</button>
             <button type="button" data-set-ver="fis" data-en="Physics">Física</button>
          </div>
          </div>
@@ -161,8 +162,8 @@
                <ul class="sf-links">
                   <li><a href="cursos.html" data-en="Courses">Cursos</a></li>
                   <li><a href="laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="tutoria.html">TutorIA</a></li>
                   <li><a href="mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
-                  <li><a href="cursos.html#codigos" data-en="RUM course codes">Códigos de cursos del RUM</a></li>
                </ul>
             </div>
          </div>
@@ -176,8 +177,8 @@
 
    <script src="js/jquery.min.js"></script>
    <script src="js/bootstrap.bundle.min.js"></script>
-   <script src="js/i18n.js?v=2.1"></script>
-   <script src="js/frsm.js?v=2.1"></script>
-   <script src="js/newtonia.js?v=2.1"></script>
+   <script src="js/i18n.js?v=2.2"></script>
+   <script src="js/frsm.js?v=2.2"></script>
+   <script src="js/newtonia.js?v=2.2"></script>
 </body>
 </html>
