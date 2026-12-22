@@ -19,11 +19,11 @@
    <meta name="twitter:card" content="summary_large_image">
    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
    <link rel="stylesheet" href="css/bootstrap.min.css">
-   <link rel="stylesheet" href="css/style.css?v=2.2">
-   <link rel="stylesheet" href="css/responsive.css?v=2.2">
+   <link rel="stylesheet" href="css/style.css?v=2.3">
+   <link rel="stylesheet" href="css/responsive.css?v=2.3">
    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
-   <link rel="stylesheet" href="css/frsm2.css?v=2.2">
-   <link rel="stylesheet" href="css/newtonia.css?v=2.2">
+   <link rel="stylesheet" href="css/frsm2.css?v=2.3">
+   <link rel="stylesheet" href="css/newtonia.css?v=2.3">
    <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
    <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
 </head>
@@ -50,7 +50,7 @@
          <div class="nw-head-text">
          <h1 class="frsm-title">Tutor<b class="tu-ia">IA</b></h1>
          <p class="frsm-lead" data-en="Use AI as a tutor, not as an answer key. You do the work; the AI asks, gives hints and checks. Here are the methods that work, a 45-minute study session and prompts ready to fill in and copy.">Usa la IA como tutor, no como solucionario. Tú haces el esfuerzo; la IA pregunta, da pistas y revisa. Aquí tienes los métodos que funcionan, una sesión de estudio de 45 minutos y prompts listos para llenar y copiar.</p>
-         <p class="nw-jump no-print"><a href="#metodos" data-en="Methods">Métodos</a> <a href="#sesion" data-en="45-minute session">Sesión de 45 min</a> <a href="#plan" data-en="Plan your course">Planifica tu curso</a> <a href="#prompts">Prompts</a> <a href="#reglas" data-en="Rules">Reglas</a></p>
+         <p class="nw-jump no-print"><a href="#metodos" data-en="Methods">Métodos</a> <a href="#sesion" data-en="45-minute session">Sesión de 45 min</a> <a href="#plan" data-en="Plan your course">Planifica tu curso</a> <a href="#informe" data-en="Your lab report">Tu informe</a> <a href="#prompts">Prompts</a> <a href="#reglas" data-en="Rules">Reglas</a></p>
          </div>
          <div class="nw-scene nw-long" aria-hidden="true"><div class="nw-px" style="--w:112;--h:72;--f:6;background-image:url(animaciones-newton/tutor-saludo-sprites.png)"></div></div>
       </div></header>
@@ -168,6 +168,38 @@
          </div>
       </div></section>
 
+      <section class="nw-section tu-informe" id="informe"><div class="container">
+         <div class="inf-head">
+            <div class="nw-scene nw-still" aria-hidden="true"><div class="nw-px" style="--w:112;--h:72;--f:8;--at:63;background-image:url(animaciones-newton/tutor-informe-sprites.png)"></div></div>
+            <div>
+               <h2 data-en="Your lab report, step by step">Tu informe, paso a paso</h2>
+               <p data-en="The AI works as an instructor who asks and checks, never as the writer. You write each part; for each step you get questions to ask yourself and a prompt that reviews your text against the RUM rubric without rewriting it.">La IA hace de instructor que pregunta y revisa, nunca de redactor. Tú escribes cada parte; en cada paso tienes preguntas para hacerte y un prompt que revisa tu texto con la rúbrica del RUM sin reescribirlo.</p>
+               <p data-en="The steps follow the order of the work, not of the document: the abstract and the introduction come last. Your text and your progress stay in this browser.">Los pasos siguen el orden del trabajo, no el del documento: el resumen y la introducción van al final. Tu texto y tu avance se quedan en este navegador.</p>
+            </div>
+         </div>
+         <ul class="inf-reglas">
+            <li data-en="&lt;b>One part at a time.&lt;/b> Never paste the whole report."><b>Una parte a la vez.</b> Nunca pegues el informe completo.</li>
+            <li data-en="&lt;b>The numbers are yours.&lt;/b> The AI doesn’t invent data or fill in tables."><b>Los números son tuyos.</b> La IA no inventa datos ni completa tablas.</li>
+            <li data-en="&lt;b>Say you used AI&lt;/b> if your course asks for it: there is a statement to copy at the end."><b>Declara el uso de IA</b> si tu curso lo pide: al final hay una declaración para copiar.</li>
+         </ul>
+         <div class="tu-builder inf-pasos" id="inf-pasos">
+            <noscript><p data-en="This guide needs JavaScript.">Esta guía necesita JavaScript.</p></noscript>
+         </div>
+         <div class="inf-extra">
+            <div>
+               <h3 data-en="LaTeX skeleton for Overleaf">Esqueleto LaTeX para Overleaf</h3>
+               <p data-en="Your report details and an empty data table with your columns, ready to paste into any of the six &lt;a href=&quot;informes-latex.html&quot;>templates&lt;/a>.">Los datos de tu informe y una tabla vacía con tus columnas, listos para pegar en cualquiera de las seis <a href="informes-latex.html">plantillas</a>.</p>
+               <div id="inf-esqueleto"></div>
+            </div>
+            <div>
+               <h3 data-en="AI use statement">Declaración de uso de IA</h3>
+               <p data-en="If your instructor asks for it, add it as a note at the end of the report.">Si tu instructor lo pide, añádela como nota al final del informe.</p>
+               <div id="inf-declara"></div>
+               <p class="inf-borrar"><button type="button" class="tu-clear" id="inf-borrar" data-en="Erase this report and start another">Borrar este informe y empezar otro</button></p>
+            </div>
+         </div>
+      </div></section>
+
       <section class="nw-section tu-prompts" id="prompts"><div class="container">
          <h2 data-en="Prompts to fill in">Prompts para llenar</h2>
          <p class="tu-intro" data-en="Pick what you need, fill in the blanks and copy. They work in ChatGPT, Claude, Gemini or Copilot; paste them into a new chat. What you type stays in your browser.">Elige lo que necesitas, llena los espacios y copia. Sirven en ChatGPT, Claude, Gemini o Copilot; pégalos en una conversación nueva. Lo que escribes se queda en tu navegador.</p>
@@ -231,9 +263,10 @@
 
    <script src="js/jquery.min.js"></script>
    <script src="js/bootstrap.bundle.min.js"></script>
-   <script src="js/i18n.js?v=2.2"></script>
-   <script src="js/frsm.js?v=2.2"></script>
-   <script src="js/newtonia.js?v=2.2"></script>
-   <script src="js/tutoria.js?v=2.2"></script>
+   <script src="js/i18n.js?v=2.3"></script>
+   <script src="js/frsm.js?v=2.3"></script>
+   <script src="js/newtonia.js?v=2.3"></script>
+   <script src="js/tutoria.js?v=2.3"></script>
+   <script src="js/tutoria-informe.js?v=2.3"></script>
 </body>
 </html>

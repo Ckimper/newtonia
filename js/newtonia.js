@@ -290,4 +290,30 @@
       });
       draw(); window.addEventListener('resize', draw); window.addEventListener('load', draw); onVer.push(draw);
    }
+
+   /* ---------- 2.3: the Simulator menu opens a «coming soon» window ---------- */
+   (function () {
+      var links = $$('a[href="mecanica-segunda-ley.html#simulador"]').filter(function (a) { return a.closest('.navbar, .site-footer'); });
+      if (!links.length || !window.HTMLDialogElement) return;
+      var dlg, back;
+      function text() {
+         dlg.querySelector('h2').textContent = T('Simulators: coming soon', 'Simuladores: próximamente');
+         dlg.querySelector('p').textContent = T('We are building a simulator for each area of physics, where you change the data and watch what happens. Meanwhile, try the inclined-plane simulator in the Newton’s second law lesson.',
+            'Estamos construyendo un simulador para cada área de la física, donde cambias los datos y ves qué pasa. Mientras tanto, prueba el simulador del plano inclinado en la lección de la segunda ley de Newton.');
+         dlg.querySelector('a').textContent = T('Try the inclined plane', 'Probar el plano inclinado');
+         dlg.querySelector('button').textContent = T('Close', 'Cerrar');
+      }
+      function build() {
+         dlg = document.createElement('dialog'); dlg.className = 'nw-soon'; dlg.setAttribute('aria-labelledby', 'nw-soon-h');
+         dlg.innerHTML = '<div class="nw-scene" aria-hidden="true"><div class="nw-px" style="--w:144;--h:104;--f:12;background-image:url(animaciones-newton/newton-telescopio-sprites.png)"></div></div>' +
+            '<div class="nw-soon-body"><h2 id="nw-soon-h"></h2><p></p><p class="nw-soon-go"><a class="pub-btn" href="mecanica-segunda-ley.html#simulador"></a><button type="button" class="pub-btn ghost"></button></p></div>';
+         dlg.querySelector('button').addEventListener('click', function () { dlg.close(); });
+         dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+         dlg.addEventListener('close', function () { if (back) back.focus(); });
+         document.body.appendChild(dlg); text(); window.frsmI18n.onChange(text);
+      }
+      links.forEach(function (a) {
+         a.addEventListener('click', function (e) { e.preventDefault(); back = a; if (!dlg) build(); dlg.showModal(); });
+      });
+   })();
 })();

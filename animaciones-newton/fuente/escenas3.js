@@ -50,7 +50,8 @@ function profe(c, o = {}) {
   if (o.T) {
     const [tx, ty] = o.T, dx = tx - HOMBRO[0], dy = ty - HOMBRO[1], n = Math.hypot(dx, dy) || 1, ux = dx / n, uy = dy / n;
     const m = [HOMBRO[0] + ux * 9, HOMBRO[1] + uy * 9];
-    c.capa(l => l.line(m[0] + ux * 3, m[1] + uy * 3, tx - ux * 2, ty - uy * 2, 'O', 1), false);
+    c.capa(l => l.line(m[0] + ux * 3, m[1] + uy * 3, tx - ux * 2, ty - uy * 2, o.k || 'O', 1), false);
+    if (o.k) c.px(tx - ux * 2, ty - uy * 2, 'K');   // punta del lápiz
     cerca = [HOMBRO, [HOMBRO[0] + ux * 4 + 2, HOMBRO[1] + uy * 4 + 3], m];
   }
   N.dePie(c, NX, NY, { lejos: o.lejos || REPOSO, cerca, ojos: o.ojos || 'der', boca: o.boca || 'normal', cabezaY: o.cy || 0 });
@@ -248,5 +249,35 @@ function intenta() {
   return cs;
 }
 
+
+/* 11. Tu informe: tú escribes; Newton marca con lápiz rojo y tú corriges */
+function informe() {
+  const cs = [], sx = BX + 6, sy = BY + 11, sw = 48, sh = 31, fy = i => sy + 4 + i * 6, ancho0 = [38, 30, 40, 11, 34];
+  for (let f = 0; f < 64; f++) {
+    const c = aula(), esc = lim(f / 14), q1 = f >= 16, ok1 = f >= 30, q2 = f >= 36, ok2 = f >= 50;
+    txt(c, 'MI INFORME', BX + 6, BY + 4, 'Y');
+    c.rect(sx, sy, sw, sh, 'X').rect(sx, sy, sw, 1, 'x');
+    ancho0.forEach((w, i) => {
+      let k = 'M', ww = w;
+      if (i === 1 && ok1) { k = 'm'; ww = R(lim((f - 30) / 5) * 22); }
+      const v = lim(esc * 5 - i, 0, 1); if (v > 0 && ww > 0) c.rect(sx + 4, fy(i), R(ww * v), 2, k);
+    });
+    if (q1) {  // frase vaga: interrogación roja en el margen, luego visto
+      if (ok1) marca(c, VISTO, sx + sw + 3, fy(1) - 1, 'e'); else txt(c, '?', sx + sw + 4, fy(1) - 2, 'A');
+      if (!ok1) c.rect(sx + 4, fy(1) + 3, 28, 1, 'A');
+    }
+    if (q2) {  // número sin unidades: círculo rojo; luego aparecen las unidades
+      txt(c, '9.8', sx + 18, fy(3) - 1, 'K');
+      if (!ok2) { for (let a = 0; a < 40; a++) { const t = a / 40 * 6.283; c.px(sx + 22 + 8 * Math.cos(t), fy(3) + 1 + 5 * Math.sin(t), 'A'); } txt(c, '?', sx + sw + 4, fy(3) - 2, 'A'); }
+      else { txt(c, 'M/S²', sx + 29, fy(3) - 1, 'n', R((f - 50) * 0.6)); marca(c, VISTO, sx + sw + 3, fy(3) - 1, 'e'); }
+    }
+    const T = f < 16 ? [sx + 4 + R(esc * 30), fy(Math.min(4, esc * 5 | 0)) + 1] : !ok1 ? [sx + sw + 5, fy(1)] : !q2 ? [sx + 20, fy(1) + 1] : !ok2 ? [sx + 22, fy(3) + 1] : [sx + sw + 5, fy(3)];
+    const lee = f < 16 || (ok1 && !q2) || ok2;
+    profe(c, { T: f >= 52 ? null : T, brazo: f >= 52 ? [HOMBRO, [HOMBRO[0] + 3, HOMBRO[1] + 6], [HOMBRO[0] + 3, HOMBRO[1] + 9]] : null, k: 'A', ojos: f >= 58 ? 'feliz' : parpadeo(f, 19) ? 'cerrados' : (f >= 16 && f < 20) || (f >= 36 && f < 40) ? 'sorpresa' : 'der', boca: f >= 58 || (lee && f >= 30) ? 'sonrisa' : 'normal' });
+    cs.push(c);
+  }
+  return cs;
+}
+
 module.exports = [['tutor-saludo', saludo], ['tutor-pasos', pasos], ['tutor-explica', explica], ['tutor-quiz', quiz], ['tutor-revisa', revisa],
-  ['tutor-variantes', variantes], ['tutor-unidades', unidades], ['tutor-lab', lab], ['tutor-plan', plan], ['tutor-intenta', intenta]];
+  ['tutor-variantes', variantes], ['tutor-unidades', unidades], ['tutor-lab', lab], ['tutor-plan', plan], ['tutor-intenta', intenta], ['tutor-informe', informe]];

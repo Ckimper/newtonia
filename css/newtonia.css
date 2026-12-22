@@ -566,3 +566,50 @@ html[data-ver="ing"] [data-for="fis"], html[data-ver="fis"] [data-for="ing"] { d
 /* 2.2: «IA» de TutorIA en el amarillo del logo */
 .tu-ia { font-weight: inherit; color: var(--frsm-yellow); }
 .lab-panel .tu-ia { color: #b8860b; }
+/* 2.3: ventana «Próximamente» del Simulador */
+.nw-soon { border: 0; border-radius: 14px; padding: 0; width: min(560px, calc(100% - 32px)); background: #fff; color: var(--frsm-ink); box-shadow: 0 24px 60px rgba(0,0,0,.35); overflow: hidden; }
+.nw-soon::backdrop { background: rgba(20, 24, 22, .6); }
+.nw-soon .nw-scene { --e: 2; margin: 0; background: var(--frsm-dark); display: flex; justify-content: center; padding: 14px 0 0; height: auto; }
+.nw-soon-body { padding: 22px 26px 24px; }
+.nw-soon h2 { font-size: 22px; margin: 0 0 8px; }
+.nw-soon p { margin: 0 0 16px; }
+.nw-soon .nw-soon-go { margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.nw-soon .pub-btn { margin: 0; border: 0; cursor: pointer; }
+/* ---------- 2.3: TutorIA, tu informe paso a paso ---------- */
+.tu-informe { padding: 56px 0; }
+.inf-head { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 36px; align-items: center; padding: 28px 32px; background: #fdecea; border-radius: 14px; }
+.inf-head .nw-scene { --e: 3; margin: 0; height: auto; background: var(--frsm-dark); border-radius: 10px; padding: 12px 16px 0; display: flex; }
+.inf-head:hover .nw-px, .inf-head:focus-within .nw-px { animation-play-state: running; }
+.inf-head p { max-width: 66ch; }
+.inf-head p:last-child { margin-bottom: 0; }
+.inf-reglas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 28px; padding-left: 1.1em; margin: 24px 0 28px; }
+.inf-reglas li { list-style: disc; } .inf-reglas li::marker { color: #a33a45; }
+.inf-comun { margin-bottom: 18px; }
+.nw-main .inf-sub { font-size: 14px; color: var(--frsm-muted); margin: 0 0 8px; }
+.tu-fields.inf-4 { grid-template-columns: minmax(0, 1.45fr) repeat(3, minmax(0, 1fr)); }
+.inf-avance { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; font-size: 14px; font-weight: 600; color: var(--frsm-ink); }
+.inf-barra { flex: 1; max-width: 360px; height: 10px; background: #dfe4e2; border-radius: 5px; overflow: hidden; }
+.inf-barra i { display: block; height: 100%; background: #3f9a5b; transition: width .3s; }
+.inf-lista .inf-n { display: inline-grid; place-items: center; width: 22px; height: 22px; margin-right: 8px; border-radius: 50%; background: #e6eae8; font-size: 12.5px; vertical-align: 1px; }
+.inf-lista .inf-ok .inf-n { background: #3f9a5b; color: #fff; }
+.nw-main .inf-tu { margin: 0 0 12px; }
+.nw-main .inf-qh { margin: 0 0 4px; font-size: 14px; font-weight: 600; color: var(--frsm-ink); }
+.inf-q { padding-left: 1.1em; margin: 0 0 12px; } .inf-q li { list-style: disc; }
+.nw-main .inf-no { margin: 0 0 14px; font-size: 14.5px; padding: 8px 12px; border-left: 4px solid #a33a45; background: #fdf3f2; }
+.inf-hecho { margin: 0; }
+.inf-extra { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 28px; margin-top: 32px; align-items: start; }
+.inf-extra > div { background: #fff; border: 1px solid var(--frsm-line); border-radius: 14px; padding: 22px 24px; }
+.inf-extra h3 { font-size: 20px; margin: 0 0 6px; }
+.inf-extra a:not(.pub-btn) { text-decoration: underline !important; text-underline-offset: 3px; }
+.nw-main .inf-extra .inf-sub { margin-top: 14px; }
+.inf-tex { font: 13px/1.5 Consolas, 'Courier New', monospace; white-space: pre; max-height: 300px; margin: 0; }
+.nw-main .inf-dec { margin: 14px 0 0; }
+.nw-main .inf-borrar { margin: 18px 0 0; }
+@media (max-width: 991px) { .tu-fields.inf-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .inf-extra { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 767px) {
+   .inf-head { grid-template-columns: minmax(0, 1fr); padding: 22px; }
+   .inf-head .nw-scene { --e: 2; justify-self: center; }
+   .inf-reglas, .tu-fields.inf-4 { grid-template-columns: minmax(0, 1fr); }
+   .inf-extra > div { padding: 18px; }
+}
+@media print { .tu-informe { display: none; } }

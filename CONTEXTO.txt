@@ -261,3 +261,14 @@ Carpetas para FISI 3151, junto a las actuales:
 - «IA» de TutorIA en amarillo del logo: <b class="tu-ia"> en menú, pie, banner del index y h1 de tutoria.html (en .lab-panel usa #b8860b).
 - Prisma del index: sin «Primera lección disponible»; cada área dice módulos y número de lecciones. Física sigue los bloques de cursos.html (Bases, Mecánica, Relatividad, EM y óptica, Moderna y cuántica, Térmica, Materia y partículas).
 - Informes en LaTeX: enlace en el pie de todas las páginas y en la tarjeta Laboratorios del index (además del banner en laboratorios.html).
+
+===== Newtonia 2.3 (22 dic 2026) =====
+Copia de la 2.2 con ?v=2.3. Se sirve en local con serve23.js (puerto 8783). La 2.2 queda igual.
+- Simulador: el enlace del menú y del pie (mecanica-segunda-ley.html#simulador) abre una ventana <dialog class="nw-soon"> «Simuladores: próximamente» con Newton y el telescopio, y un botón al plano inclinado. Código al final de js/newtonia.js.
+- TutorIA, sección #informe «Tu informe, paso a paso» (js/tutoria-informe.js, CSS «2.3: TutorIA, tu informe»):
+  · 7 pasos en orden de trabajo: antes de medir, datos (15 %), análisis (35 %), discusión de errores, conclusiones (10 %), introducción y resumen (10+10 %), revisión final (10 %).
+  · Cada paso: lo haces tú, 3 preguntas guía, «Límite» (lo que la IA no hace), tu texto y un prompt con encabezado fijo que prohíbe escribir o reescribir.
+  · Campos comunes: laboratorio (FISI 3173/3174), experimento, magnitud, valor de referencia. Todo en localStorage «newtonia-informe» (v, hecho, paso).
+  · Fase 2: barra de avance n/7 con «Terminé este paso»; esqueleto LaTeX (bloque DATOS idéntico al de las 6 plantillas + tabla vacía con columnas «nombre (unidad) ± incertidumbre»; copiar o descargar datos-informe.tex; probado: compila en la plantilla margen); declaración de uso de IA para copiar; botón para borrar el informe.
+  · Animación nueva tutor-informe (escena 11 en escenas3.js; profe() acepta k para el color del puntero: lápiz rojo).
+- informes-latex.html: enlace a tutoria.html#informe en la guía de redacción.
