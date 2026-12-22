@@ -93,9 +93,14 @@ Repasos:
   D:\ClaudeLand\02-Academico\Repasos-UPR6\FISI3151_Repasos
   FISI3171_Repasos (I1.1-I7.5) y FISI3172_Repasos (I8.1-I10.5): las 53
   lecciones de Ingeniería, 4 PDF cada una (Teoria, Basicos, Practica,
-  Respuestas). Se publican en repasos\ (212 PDF) con nombres como
-  Teoria_I2-1.pdf. Todo sale de FISI3171_Repasos\generador (también las
-  de 3172; el campo curso:'3172' elige la carpeta):
+  Respuestas). Newtonia_Fisica_Repasos\Lecciones: las 126 lecciones de
+  Física (F1.1-F17.3, curso:'fis'), mismo formato.
+  Los PDF se publican en repasos\ (716 PDF) en carpetas de 12 lecciones
+  (48 archivos, menos de 50 para subir a GitHub): ing-01..ing-05 y
+  fis-01..fis-11, con nombres como repasos\fis-03\Teoria_F4-2.pdf.
+  partes.js decide la carpeta de cada lección; mueve_repasos.js reparte
+  los PDF que estén sueltos. Todo sale de FISI3171_Repasos\generador
+  (el campo curso elige la carpeta: '3171', '3172' o 'fis'):
     node gen.js I9.3        genera y compila una lección y copia sus PDF
     node marca.js I9.3      la marca en CHECKLIST.md
     node enlaza_cursos.js   pone los 4 enlaces de cada lección en
