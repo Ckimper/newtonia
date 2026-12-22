@@ -272,3 +272,10 @@ Copia de la 2.2 con ?v=2.3. Se sirve en local con serve23.js (puerto 8783). La 2
   · Fase 2: barra de avance n/7 con «Terminé este paso»; esqueleto LaTeX (bloque DATOS idéntico al de las 6 plantillas + tabla vacía con columnas «nombre (unidad) ± incertidumbre»; copiar o descargar datos-informe.tex; probado: compila en la plantilla margen); declaración de uso de IA para copiar; botón para borrar el informe.
   · Animación nueva tutor-informe (escena 11 en escenas3.js; profe() acepta k para el color del puntero: lápiz rojo).
 - informes-latex.html: enlace a tutoria.html#informe en la guía de redacción.
+- TutorIA compactada en 3 pestañas (de ~8 250 px a ~2 300 px a 1024 px de ancho):
+  · Encabezado corto; la evidencia (Harvard y PNAS) en <details> «Ver la evidencia».
+  · Pestañas Estudiar (#estudiar), Planificar curso (#planificar) y Escribir informe (#informe). La elegida se guarda en localStorage «newtonia-tutoria-tab». Los enlaces antiguos #metodos, #sesion, #prompts y #plan abren su pestaña. Sin JavaScript o al imprimir se ve todo seguido.
+  · Estudiar: sesión de 45 min en una franja y el generador (id «prompts»). Grupos: Métodos (los 8, con su animación, descripción y «Con Newtonia» en el panel), Entender y practicar, Examen y laboratorio. Se quitó el prompt «Revisa la redacción» (lo cubre Escribir informe) y las 8 tarjetas grandes.
+  · Planificar: el prompt del plan en su propio generador (#tu-plan-builder). tutoria.js crea un generador por contenedor con crea(box, grupos, inicial).
+  · Informe: reglas como etiquetas, prompt plegado («Ver el prompt»; Copiar funciona sin abrirlo), esqueleto LaTeX y declaración en dos bloques plegables.
+  · Reglas: seis frases cortas en 3 columnas; fuentes en un desplegable.

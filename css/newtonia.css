@@ -457,7 +457,7 @@ html[data-ver="ing"] [data-for="fis"], html[data-ver="fis"] [data-for="ing"] { d
 @media (max-width: 767px) { .nw-area .nw-topics li > .nw-pdfs { grid-row: 2; } }
 
 /* ---------- 2.2: TutorIA ---------- */
-.tu-why, .tu-methods, .tu-session, .tu-plan, .tu-prompts, .tu-rules { padding: 56px 0; }
+.tu-rules { padding: 44px 0 52px; background: var(--frsm-soft); }
 .tu-methods, .tu-prompts { background: var(--frsm-soft); }
 .nw-main .tu-intro { max-width: 68ch; margin: -4px 0 28px; }
 .nw-main section > .container > h2 { font-size: clamp(24px, 2.2vw, 30px); margin: 0 0 14px; }
@@ -576,14 +576,14 @@ html[data-ver="ing"] [data-for="fis"], html[data-ver="fis"] [data-for="ing"] { d
 .nw-soon .nw-soon-go { margin: 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .nw-soon .pub-btn { margin: 0; border: 0; cursor: pointer; }
 /* ---------- 2.3: TutorIA, tu informe paso a paso ---------- */
-.tu-informe { padding: 56px 0; }
+
 .inf-head { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 36px; align-items: center; padding: 28px 32px; background: #fdecea; border-radius: 14px; }
 .inf-head .nw-scene { --e: 3; margin: 0; height: auto; background: var(--frsm-dark); border-radius: 10px; padding: 12px 16px 0; display: flex; }
 .inf-head:hover .nw-px, .inf-head:focus-within .nw-px { animation-play-state: running; }
 .inf-head p { max-width: 66ch; }
 .inf-head p:last-child { margin-bottom: 0; }
-.inf-reglas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 28px; padding-left: 1.1em; margin: 24px 0 28px; }
-.inf-reglas li { list-style: disc; } .inf-reglas li::marker { color: #a33a45; }
+.inf-reglas { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 12px 0 0; }
+.inf-reglas li { list-style: none; font-size: 14px; font-weight: 600; padding: 3px 12px; border-radius: 14px; background: #fff; color: #7a2630; border: 1px solid #efc6c2; }
 .inf-comun { margin-bottom: 18px; }
 .nw-main .inf-sub { font-size: 14px; color: var(--frsm-muted); margin: 0 0 8px; }
 .tu-fields.inf-4 { grid-template-columns: minmax(0, 1.45fr) repeat(3, minmax(0, 1fr)); }
@@ -612,4 +612,76 @@ html[data-ver="ing"] [data-for="fis"], html[data-ver="fis"] [data-for="ing"] { d
    .inf-reglas, .tu-fields.inf-4 { grid-template-columns: minmax(0, 1fr); }
    .inf-extra > div { padding: 18px; }
 }
-@media print { .tu-informe { display: none; } }
+/* ---------- 2.3: TutorIA en tres pestañas ---------- */
+.tu-why { padding: 22px 0 18px; }
+.nw-main .tu-why .tu-rule { font-size: 17px; max-width: 80ch; margin: 0 0 6px; }
+.tu-more summary { cursor: pointer; font-size: 15px; font-weight: 600; color: var(--frsm-text); text-decoration: underline; text-underline-offset: 3px; width: max-content; }
+.tu-more[open] summary { margin-bottom: 12px; }
+.tu-more .tu-evidence { margin: 0; }
+.tu-tabbar { border-bottom: 1px solid var(--frsm-line); background: #fff; }
+.tu-modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding-top: 4px; }
+.tu-modes button { font: inherit; text-align: left; padding: 14px 18px 12px; border: 1px solid var(--frsm-line); border-bottom: 0; border-radius: 12px 12px 0 0; background: var(--frsm-soft); color: var(--frsm-ink); cursor: pointer; position: relative; top: 1px; }
+.tu-modes button b { display: block; font-size: 18px; }
+.tu-modes button span { display: block; font-size: 13.5px; color: var(--frsm-muted); line-height: 1.35; }
+.tu-modes button[aria-selected="true"] { background: #fff; box-shadow: inset 0 4px 0 var(--frsm-yellow); }
+.tu-modes button:hover { box-shadow: inset 0 4px 0 #e9d27e; }
+.tu-modes button[aria-selected="true"]:hover { box-shadow: inset 0 4px 0 var(--frsm-yellow); }
+.tu-modes button:focus-visible { outline: 3px solid var(--frsm-dark); outline-offset: -3px; }
+.tu-pane { padding: 30px 0 48px; }
+.tu-pane + .tu-pane { border-top: 1px solid var(--frsm-line); }   /* sin JavaScript se ven seguidas */
+.tu-js .tu-pane + .tu-pane { border-top: 0; }
+.nw-main .tu-pane-h { font-size: clamp(22px, 2vw, 27px); margin: 0 0 10px; }
+.tu-session { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 22px; padding: 14px 18px; margin: 0 0 18px; background: var(--frsm-soft); border-radius: 12px; }
+.nw-main .tu-session > p:first-child { margin: 0; flex: 0 0 auto; max-width: 15em; font-size: 15px; line-height: 1.4; }
+.tu-session .tu-steps { flex: 1 1 420px; }
+.tu-session .tu-steps li { padding-top: 6px; border-top-width: 7px; font-size: 13.5px; }
+.tu-session .tu-steps li b { font-size: 14.5px; }
+.nw-main .tu-session .tu-legend { margin: 0; font-size: 13px; }
+.nw-main .tu-pane .tu-intro { margin: 0 0 16px; }
+.tu-metodo { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 18px; align-items: center; margin: 0 0 14px; padding: 0 0 14px; border-bottom: 1px solid var(--frsm-line); }
+.tu-metodo .nw-scene { --e: 1.5; margin: 0; height: auto; background: var(--frsm-dark); border-radius: 8px; padding: 4px 6px 0; display: flex; }
+.tu-metodo h3 { margin: 0 0 4px; }
+.nw-main .tu-metodo p { margin: 0 0 4px; font-size: 15px; line-height: 1.5; }
+.nw-main .tu-metodo .tu-with { margin: 0; font-size: 14px; color: var(--frsm-muted); }
+.nw-main .tu-prompt-h { margin: 0 0 10px; font-size: 14px; font-weight: 600; color: var(--frsm-muted); }
+.tu-solo .tu-b-body { grid-template-columns: minmax(0, 1fr); }
+.tu-pane .tu-plan-box { padding: 18px 24px; gap: 24px; margin-bottom: 18px; }
+.tu-pane .tu-plan-box .nw-scene { --e: 2; }
+.nw-main .tu-pane .tu-plan-box p { margin: 0; }
+.tu-pane .inf-head { padding: 18px 24px; gap: 24px; margin-bottom: 18px; }
+.tu-pane .inf-head .nw-scene { --e: 2; }
+.nw-main .tu-pane .inf-head p { margin: 0; }
+.inf-ver { margin-top: 14px; }
+.inf-ver summary, .inf-plegable summary { cursor: pointer; font-size: 14.5px; font-weight: 600; color: var(--frsm-ink); }
+.inf-ver[open] summary { margin-bottom: 8px; }
+.inf-ver + .tu-actions { margin-top: 10px; }
+.inf-plegable { margin-top: 14px; background: #fff; border: 1px solid var(--frsm-line); border-radius: 12px; padding: 14px 20px; }
+.inf-plegable summary b { font-size: 17px; margin-right: 6px; }
+.inf-plegable summary span { font-weight: 400; color: var(--frsm-muted); }
+.inf-plegable[open] summary { margin-bottom: 10px; }
+.nw-main .inf-plegable > p { margin: 0 0 10px; }
+.inf-plegable a:not(.pub-btn) { text-decoration: underline !important; text-underline-offset: 3px; }
+.nw-main .tu-pane .inf-borrar { margin: 14px 0 0; }
+.tu-rules h2 { font-size: 22px !important; }
+.tu-rules .tu-rule-list { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 16px; font-size: 15px; }
+@media (max-width: 991px) { .tu-rules .tu-rule-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px) {
+   .tu-modes { gap: 6px; }
+   .tu-modes button { padding: 10px 10px 8px; }
+   .tu-modes button b { font-size: 15px; }
+   .tu-modes button span { display: none; }
+   .tu-metodo { grid-template-columns: minmax(0, 1fr); }
+   .tu-metodo .nw-scene { justify-self: start; }
+   .tu-rules .tu-rule-list { grid-template-columns: minmax(0, 1fr); }
+   .tu-session .tu-steps { flex-basis: 100%; }
+}
+@media print { .tu-tabbar, .tu-builder, .inf-plegable, .inf-borrar { display: none !important; } .tu-pane[hidden] { display: block !important; } }
+@media (max-width: 767px) {
+   .tu-session .tu-steps { flex-direction: row; gap: 3px; }
+   .tu-session .tu-steps li { border-left: 0; border-top: 6px solid #d9dedc; padding: 4px 0 0; font-size: 12px; line-height: 1.3; }
+   .tu-session .tu-steps li.tu-ai { border-top-color: var(--frsm-yellow); }
+   .tu-session .tu-steps li b { font-size: 12.5px; }
+   .tu-session .tu-steps li span { padding-right: 4px; }
+   .nw-main .tu-session > p:first-child { max-width: none; flex: 1 1 100%; }
+   .tu-session .tu-steps li { flex: 1 1 0; }
+}

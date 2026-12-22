@@ -129,7 +129,7 @@
          '<p class="inf-qh">' + esc(T('Ask yourself first', 'Pregúntate primero')) + '</p><ul class="inf-q">' + p.q[l].map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
          '<p class="inf-no"><b>' + esc(T('Limit: ', 'Límite: ')) + '</b>' + esc(p.no[l]) + '</p>' +
          '<div class="tu-fields"><div class="tu-field tu-wide"><label for="inf-texto">' + esc(p.campo[l]) + '</label><textarea id="inf-texto" data-k="texto" rows="4" placeholder="' + esc(T('Paste only this part of your report', 'Pega solo esta parte de tu informe')) + '">' + esc(st.v['texto' + st.paso] || '') + '</textarea></div></div>' +
-         '<p class="tu-out-h">' + esc(T('Your prompt', 'Tu prompt')) + '</p><div class="tu-out" aria-live="polite"></div>' +
+         '<details class="inf-ver"' + (verPrompt ? ' open' : '') + '><summary>' + esc(T('See the prompt', 'Ver el prompt')) + '</summary><div class="tu-out" aria-live="polite"></div></details>' +
          '<div class="tu-actions"><button type="button" class="pub-btn" data-copy>' + esc(T('Copy prompt', 'Copiar prompt')) + '</button>' +
          '<label class="tu-check inf-hecho"><input type="checkbox" data-hecho' + (hecho ? ' checked' : '') + '> ' + esc(T('I finished this step', 'Terminé este paso')) + '</label>' +
          (st.paso < 6 ? '<button type="button" class="tu-clear" data-paso="' + (st.paso + 1) + '">' + esc(T('Next step', 'Paso siguiente')) + '</button>' : '') +
@@ -138,6 +138,8 @@
       salida();
       if (foco) { var b = box.querySelector(foco); if (b) b.focus(); }
    }
+   var verPrompt = false;
+   box.addEventListener('toggle', function (e) { if (e.target.classList && e.target.classList.contains('inf-ver')) verPrompt = e.target.open; }, true);
    function salida() { var o = box.querySelector('.tu-out'); if (o) o.innerHTML = arma().html; }
 
    box.addEventListener('input', function (e) {
