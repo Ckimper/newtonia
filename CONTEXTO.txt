@@ -256,3 +256,8 @@ Carpetas para FISI 3151, junto a las actuales:
 - informes-latex.html: 6 plantillas de informe para Overleaf en plantillas/<nombre>/ (informe.tex, informe.pdf, vista.png) y plantillas/<nombre>.zip. El botón "Abrir en Overleaf" usa snip_uri con la dirección publicada del zip: solo funciona después de subir el sitio.
   Generador: Libros/Laboratorios/Version_Mejorada/Plantillas_Overleaf/generar.js (escribe los .tex; luego compilar con pdflatex, hacer vista.png con pdftoppm -r 60 y los zip).
 - laboratorios.html: recuadro "Escribe tu informe en LaTeX" y enlace en la barra de saltos.
+
+2.2, ajustes (22 dic 2026):
+- «IA» de TutorIA en amarillo del logo: <b class="tu-ia"> en menú, pie, banner del index y h1 de tutoria.html (en .lab-panel usa #b8860b).
+- Prisma del index: sin «Primera lección disponible»; cada área dice módulos y número de lecciones. Física sigue los bloques de cursos.html (Bases, Mecánica, Relatividad, EM y óptica, Moderna y cuántica, Térmica, Materia y partículas).
+- Informes en LaTeX: enlace en el pie de todas las páginas y en la tarjeta Laboratorios del index (además del banner en laboratorios.html).

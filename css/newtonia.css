@@ -563,3 +563,6 @@ html[data-ver="ing"] [data-for="fis"], html[data-ver="fis"] [data-for="ing"] { d
 @media (max-width: 991px) { .lt-steps { grid-template-columns: minmax(0, 1fr); gap: 14px; } .lt-steps li { padding: 6px 0 0 56px; min-height: 40px; } .lt-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 767px) { .lt-cards, .lt-guide, .lt-check { grid-template-columns: minmax(0, 1fr); } }
 @media print { .lt-cards { display: none; } }
+/* 2.2: «IA» de TutorIA en el amarillo del logo */
+.tu-ia { font-weight: inherit; color: var(--frsm-yellow); }
+.lab-panel .tu-ia { color: #b8860b; }
