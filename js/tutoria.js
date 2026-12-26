@@ -129,6 +129,10 @@
       prelab: { s: 'tutor-lab', f: 8, at: 56, t: ['Prepara el laboratorio', 'Prepare the lab'], d: ['Preguntas de pre-lab antes de llegar. Para el informe, usa la pestaña Escribir informe.', 'Pre-lab questions before you arrive. For the report, use the Write the report tab.'], c: ['la guía de cada experimento.', 'the guide for each experiment.'] }
    };
 
+
+   /* en móvil la lista se desplaza de lado: deja visible el elemento activo */
+   function alActivo(box) { var l = box.querySelector('.tu-list'), b = l && l.querySelector('[aria-pressed="true"]'); if (l && b && l.scrollWidth > l.clientWidth) l.scrollLeft = b.parentNode.offsetLeft - l.offsetLeft - 8; }
+
    /* ---------- un generador: en Estudiar (grupos de prompts) y en Planificar (solo el plan) ---------- */
    function crea(box, grupos, inicial) {
       var cur = inicial, solo = grupos.length === 1 && ids(grupos[0]).length === 1;
@@ -187,6 +191,7 @@
             '<div class="tu-actions"><button type="button" class="pub-btn" data-copy>' + esc(T('Copy prompt', 'Copiar prompt')) + '</button>' +
             '<button type="button" class="tu-clear" data-clear>' + esc(T('Clear the fields', 'Borrar los campos')) + '</button><span class="tu-status" role="status"></span></div></div></div>';
          box.innerHTML = h;
+         alActivo(box);
          salida();
          if (foco) { var b = box.querySelector(foco); if (b) b.focus(); }
       }

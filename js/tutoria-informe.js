@@ -115,6 +115,10 @@
       if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(t).then(ok, plan); else plan();
    }
 
+
+   /* en móvil la lista se desplaza de lado: deja visible el elemento activo */
+   function alActivo(box) { var l = box.querySelector('.tu-list'), b = l && l.querySelector('[aria-pressed="true"]'); if (l && b && l.scrollWidth > l.clientWidth) l.scrollLeft = b.parentNode.offsetLeft - l.offsetLeft - 8; }
+
    /* ---------- los siete pasos ---------- */
    function pinta(foco) {
       var l = L(), p = P[st.paso], n = st.hecho.length, hecho = st.hecho.indexOf(st.paso) >= 0;
@@ -128,13 +132,14 @@
          '<p class="inf-tu"><b>' + esc(T('You do: ', 'Lo haces tú: ')) + '</b>' + esc(p.tu[l]) + '</p>' +
          '<p class="inf-qh">' + esc(T('Ask yourself first', 'Pregúntate primero')) + '</p><ul class="inf-q">' + p.q[l].map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' +
          '<p class="inf-no"><b>' + esc(T('Limit: ', 'Límite: ')) + '</b>' + esc(p.no[l]) + '</p>' +
-         '<div class="tu-fields"><div class="tu-field tu-wide"><label for="inf-texto">' + esc(p.campo[l]) + '</label><textarea id="inf-texto" data-k="texto" rows="4" placeholder="' + esc(T('Paste only this part of your report', 'Pega solo esta parte de tu informe')) + '">' + esc(st.v['texto' + st.paso] || '') + '</textarea></div></div>' +
+         '<div class="tu-fields"><div class="tu-field tu-wide"><label for="inf-texto">' + esc(p.campo[l]) + '</label><textarea id="inf-texto" data-k="texto" rows="4" placeholder="' + esc(T('Write or paste only this part', 'Escribe o pega solo esta parte')) + '">' + esc(st.v['texto' + st.paso] || '') + '</textarea></div></div>' +
          '<details class="inf-ver"' + (verPrompt ? ' open' : '') + '><summary>' + esc(T('See the prompt', 'Ver el prompt')) + '</summary><div class="tu-out" aria-live="polite"></div></details>' +
          '<div class="tu-actions"><button type="button" class="pub-btn" data-copy>' + esc(T('Copy prompt', 'Copiar prompt')) + '</button>' +
          '<label class="tu-check inf-hecho"><input type="checkbox" data-hecho' + (hecho ? ' checked' : '') + '> ' + esc(T('I finished this step', 'Terminé este paso')) + '</label>' +
          (st.paso < 6 ? '<button type="button" class="tu-clear" data-paso="' + (st.paso + 1) + '">' + esc(T('Next step', 'Paso siguiente')) + '</button>' : '') +
          '<span class="tu-status" role="status"></span></div></div></div>';
       box.innerHTML = h;
+      alActivo(box);
       salida();
       if (foco) { var b = box.querySelector(foco); if (b) b.focus(); }
    }

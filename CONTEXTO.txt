@@ -279,3 +279,15 @@ Copia de la 2.2 con ?v=2.3. Se sirve en local con serve23.js (puerto 8783). La 2
   · Planificar: el prompt del plan en su propio generador (#tu-plan-builder). tutoria.js crea un generador por contenedor con crea(box, grupos, inicial).
   · Informe: reglas como etiquetas, prompt plegado («Ver el prompt»; Copiar funciona sin abrirlo), esqueleto LaTeX y declaración en dos bloques plegables.
   · Reglas: seis frases cortas en 3 columnas; fuentes en un desplegable.
+- Revisión de TutorIA (2.3): la escena del encabezado termina en el cuadro 44 (clase .nw-rest con --rx/--ry; las keyframes nw-col/nw-row tienen ahora «from» explícito); en móvil la lista de pasos/métodos se desplaza hasta el elemento activo; citas con versión en inglés; marcador del texto del informe «Escribe o pega solo esta parte».
+
+===== Newtonia 3.1 (26 dic 2026) =====
+Copia de la 2.3 con ?v=3.1. Se sirve en local con node herramientas/serve.js (puerto 8784). La 2.3 queda igual.
+- profesores.html: profesores particulares, con WhatsApp y correo. Enlace «Profesores» en el menú y el pie.
+- js/profesores-datos.js: la lista. El primero recibe las solicitudes. WhatsApp de Frank: puesto.
+- Registro sin servidor: el formulario recorta la foto (JPG, hasta 432 px), descarga ficha-profesor.json y abre un correo.
+  Para publicar una ficha revisada: node herramientas/agregar-profesor.js ficha.json
+- Todos los profesores usan foto real (JPG cuadrado, hasta 432 px). El retrato en pixeles quedó sin usar en herramientas/.
+- No publicar la carpeta herramientas\ (junto con los demás archivos internos).
+- Arreglado: en la portada (ancho >= 992 px) el título «Elige tu tema» tapaba el selector Física General / Física (z-index en .nw-spectrum .nw-ver).
+- herramientas/revisa-botones.js: comprueba que ningún botón o enlace esté tapado (42 páginas, sin fallos).

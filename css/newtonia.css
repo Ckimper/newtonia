@@ -70,7 +70,7 @@ body.lab-stuck .lab-top .navbar-nav .nav-link:hover { color: var(--frsm-yellow);
 .nw-hero .hero-focus { color: #dfe5e3; margin: 0 0 26px; max-width: 38ch; }
 .nw-spectrum { display: grid; grid-template-columns: minmax(0, 1fr) 276px; }
 /* the selector sits over the list; the drawing takes the full height on the left */
-.nw-spectrum .nw-ver { grid-column: 2; grid-row: 1; margin: 0 0 18px; }
+.nw-spectrum .nw-ver { grid-column: 2; grid-row: 1; margin: 0 0 18px; position: relative; z-index: 2; }   /* 3.1: el título no debe tapar el selector */
 .nw-spectrum nav { grid-column: 2; grid-row: 2; }
 .nw-spectrum svg { grid-column: 1; grid-row: 1 / 3; display: block; width: 100%; height: 0; min-height: 100%; }
 .nw-spectrum ul { list-style: none; margin: 0; padding: 0; }
@@ -105,8 +105,8 @@ body.lab-stuck .lab-top .navbar-nav .nav-link:hover { color: var(--frsm-yellow);
    animation: nw-col .64s steps(8) infinite, nw-row calc(var(--f) * .64s) steps(var(--f)) infinite; }
 .nw-px.edge { -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
 .nw-px.out { opacity: 0; }
-@keyframes nw-col { to { background-position-x: calc(var(--w) * 8 * var(--e) * -1px); } }
-@keyframes nw-row { to { background-position-y: calc(var(--h) * var(--f) * var(--e) * -1px); } }
+@keyframes nw-col { from { background-position-x: 0; } to { background-position-x: calc(var(--w) * 8 * var(--e) * -1px); } }
+@keyframes nw-row { from { background-position-y: 0; } to { background-position-y: calc(var(--h) * var(--f) * var(--e) * -1px); } }
 .nw-paused .nw-px { animation-play-state: paused; }
 /* scenes outside the home show: in page headers they play twice and rest; in cards they stay on frame --at until pointed at */
 .nw-scene { --e: 3; }
@@ -685,3 +685,29 @@ html[data-ver="ing"] [data-for="fis"], html[data-ver="fis"] [data-for="ing"] { d
    .nw-main .tu-session > p:first-child { max-width: none; flex: 1 1 100%; }
    .tu-session .tu-steps li { flex: 1 1 0; }
 }
+/* 2.3: la escena del encabezado de TutorIA descansa en el cuadro 44 (pizarra escrita) al terminar */
+.nw-rest { background-position: calc(var(--w) * var(--e) * var(--rx) * -1px) calc(var(--h) * var(--e) * var(--ry) * -1px); }
+@media (prefers-reduced-motion: reduce) { .nw-rest { animation: none; } }
+
+/* ---------- 3.1: profesores particulares ---------- */
+.pf-sec { padding: 40px 0 8px; }
+.pf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; margin: 20px 0 0; }
+.pf-card { border: 1px solid #dfe3e2; border-top: 5px solid var(--frsm-yellow); border-radius: 10px; background: #fff; padding: 22px 20px; text-align: center; overflow-wrap: anywhere; }
+.pf-foto { width: 144px; height: 144px; object-fit: cover; border-radius: 10px; border: 3px solid var(--frsm-dark); }
+.nw-main .pf-nombre { font-size: 19px; margin: 14px 0 4px; }
+.nw-main .pf-detalle, .nw-main .pf-modo { font-size: 14.5px; margin: 0 0 8px; }
+.nw-main .pf-cursos { list-style: none; padding: 0; margin: 10px 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.nw-main .pf-cursos li { font-size: 13px; line-height: 1.5; background: #f1f3f2; border-radius: 20px; padding: 2px 12px; }
+.pf-acciones { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 14px 0 8px; }
+.nw-main .pf-correo { font-size: 13.5px; margin: 0; }
+.pf-reg { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: start; margin: 20px 0 48px; }
+.pf-form label, .pf-form legend { display: block; font-size: 14.5px; font-weight: 700; color: var(--frsm-ink); margin: 0 0 14px; }
+.pf-form legend { margin-bottom: 6px; }
+.pf-form input:not([type=checkbox]), .pf-form select { display: block; width: 100%; margin-top: 4px; padding: 8px 10px; font: inherit; font-weight: 400; border: 1px solid #c5cbca; border-radius: 6px; background: #fff; }
+.pf-form fieldset { margin: 0 0 14px; }
+.pf-form .pf-check { display: inline-flex; align-items: flex-start; gap: 8px; margin: 0 18px 8px 0; font-weight: 400; }
+.pf-check input { margin-top: 6px; }
+.pf-form button { border: 0; cursor: pointer; }
+.nw-main .pf-aviso { font-weight: 700; margin: 12px 0 0; }
+@media (max-width: 767px) { .pf-reg { grid-template-columns: minmax(0, 1fr); } }
+@media print { .pf-reg { display: none; } }
