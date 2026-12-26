@@ -1,9 +1,10 @@
 // Añade a js/profesores-datos.js una ficha descargada desde profesores.html
 // uso: node herramientas/agregar-profesor.js ficha.json
+// ficha.json: el texto del campo «ficha» del correo (o el archivo descargado si falló el envío)
 const fs = require('fs'), path = require('path');
 const datos = path.join(__dirname, '..', 'js', 'profesores-datos.js');
 const falla = m => { console.error(m); process.exit(1); };
-const f = JSON.parse(fs.readFileSync(process.argv[2] || falla('Falta el archivo de la ficha.'), 'utf8'));
+const f = JSON.parse(fs.readFileSync(process.argv[2] || falla('Falta el archivo de la ficha.'), 'utf8').replace(/^\uFEFF/, '').replace(/[\r\n]+/g, ''));   // el correo puede partir la línea
 const t = fs.readFileSync(datos, 'utf8'), i = t.indexOf('window.NW_PROFESORES =');
 const ini = t.indexOf('[', i), lista = JSON.parse(t.slice(ini, t.lastIndexOf(']') + 1));
 if (!f.nombre || !/^\S+@\S+\.\S+$/.test(f.correo || '')) falla('La ficha necesita nombre y correo válido.');
