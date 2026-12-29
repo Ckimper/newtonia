@@ -3,7 +3,7 @@
    'use strict';
    if (!document.getElementById('prompts') && !document.getElementById('tu-plan-builder')) return;
    var I = window.frsmI18n, T = function (en, es) { return I ? I.t(en, es) : es; };
-   var KEY = 'newtonia-tutoria', SITE = 'https://ckimper.github.io/newtonia/cursos.html';
+   var KEY = 'newtonia-tutoria', SITE = 'https://newtoniaf.com/cursos.html';
 
    /* campos: [es, en] para etiqueta y ejemplo; vacio: texto que va si se deja en blanco */
    var F = {
