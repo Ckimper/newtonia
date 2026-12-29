@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Hilbert spaces and orthogonal polynomials | Newtonia">Espacios de Hilbert y polinomios ortogonales | Newtonia</title>
+<meta name="description" content="Lección F2.2 de Newtonia: Espacios de Hilbert y polinomios ortogonales. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#f2" data-en="2. Mathematical methods">2. Métodos matemáticos</a></p><h1 class="frsm-title" data-en="Hilbert spaces and orthogonal polynomials">Espacios de Hilbert y polinomios ortogonales</h1><p class="frsm-lead"><span data-en="Lesson F2.2">Lección F2.2</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>¿Cómo se escribe cualquier función como suma de funciones «base», igual que un vector con sus componentes? Las soluciones del átomo de hidrógeno, del oscilador cuántico o del potencial de una esfera se expresan con familias de funciones ortogonales: Legendre, Hermite, Laguerre.</p><h3>Ideas fundamentales</h3><p>Un <b>espacio de Hilbert</b> es un espacio vectorial con producto interno, completo (las sucesiones de Cauchy convergen). Las funciones de cuadrado integrable \(L^{2}(a,b)\) son el ejemplo central: el «vector» es la función y el producto interno es una integral. Una base ortonormal \(\{\phi_n\}\) permite escribir</p><div class="nw-eq">\[f=\sum_n c_n\phi_n,\qquad c_n=\langle\phi_n|f\rangle,\qquad \|f\|^{2}=\sum_n|c_n|^{2}\ \text{(Parseval)}.\]</div><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193" height="110" role="img" aria-label="Figura" viewBox="0 0 128.88 73.63">
+<defs>
+<g>
+<g id="fF2-2-3-glyph-0-0">
+<path d="M 4.17 -1.14 C 4.17 -1.22 4.11 -1.23 4.05 -1.23 C 3.95 -1.23 3.94 -1.19 3.91 -1.11 C 3.75 -0.58 3.3 -0.14 2.84 -0.14 C 2.58 -0.14 2.39 -0.31 2.39 -0.66 C 2.39 -0.81 2.44 -0.98 2.55 -1.44 L 2.81 -2.53 C 2.92 -2.94 3.2 -3.28 3.56 -3.28 C 3.61 -3.28 3.81 -3.28 3.98 -3.17 C 3.63 -3.08 3.61 -2.77 3.61 -2.73 C 3.61 -2.56 3.75 -2.44 3.92 -2.44 C 4.09 -2.44 4.36 -2.58 4.36 -2.92 C 4.36 -3.37 3.86 -3.5 3.58 -3.5 C 3.2 -3.5 2.89 -3.23 2.72 -2.92 C 2.55 -3.34 2.13 -3.5 1.8 -3.5 C 0.94 -3.5 0.45 -2.52 0.45 -2.28 C 0.45 -2.22 0.52 -2.19 0.58 -2.19 C 0.67 -2.19 0.69 -2.22 0.7 -2.31 C 0.89 -2.89 1.36 -3.28 1.78 -3.28 C 2.09 -3.28 2.23 -3.06 2.23 -2.77 C 2.23 -2.61 2.14 -2.25 2.08 -2 L 1.81 -0.91 C 1.7 -0.47 1.41 -0.14 1.06 -0.14 C 1.03 -0.14 0.81 -0.14 0.66 -0.25 C 1.02 -0.34 1.02 -0.69 1.02 -0.69 C 1.02 -0.86 0.88 -0.97 0.7 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.47 0.08 1.77 -0.23 1.91 -0.48 C 2.08 -0.11 2.44 0.08 2.83 0.08 C 3.69 0.08 4.17 -0.91 4.17 -1.14 Z M 4.17 -1.14 "/>
+</g>
+<g id="fF2-2-3-glyph-0-1">
+<path d="M 6.28 -4.2 C 6.28 -4.87 5.64 -5.42 4.63 -5.42 L 1.94 -5.42 C 1.8 -5.42 1.7 -5.42 1.7 -5.27 C 1.7 -5.16 1.8 -5.16 1.92 -5.16 C 2.19 -5.16 2.42 -5.16 2.42 -5.03 C 2.42 -5 2.41 -5 2.39 -4.89 L 1.33 -0.62 C 1.25 -0.33 1.23 -0.27 0.67 -0.27 C 0.48 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.69 0 0.88 -0.02 1.03 -0.03 L 1.53 -0.03 C 2.3 -0.03 2.5 0 2.56 0 C 2.61 0 2.72 0 2.72 -0.16 C 2.72 -0.27 2.61 -0.27 2.47 -0.27 C 2.45 -0.27 2.31 -0.27 2.17 -0.28 C 2.02 -0.3 2 -0.31 2 -0.39 C 2 -0.42 2.02 -0.47 2.02 -0.52 L 2.5 -2.47 L 3.94 -2.47 C 5.09 -2.47 6.28 -3.27 6.28 -4.2 Z M 5.52 -4.37 C 5.52 -4.28 5.47 -3.58 5.03 -3.14 C 4.91 -3.02 4.53 -2.72 3.75 -2.72 L 2.55 -2.72 L 3.08 -4.86 C 3.16 -5.14 3.16 -5.16 3.48 -5.16 L 4.36 -5.16 C 5.02 -5.16 5.52 -4.97 5.52 -4.37 Z M 5.52 -4.37 "/>
+</g>
+<g id="fF2-2-3-glyph-1-0">
+<path d="M 3.28 -1.91 C 3.28 -2.33 3.28 -3.95 1.81 -3.95 C 0.36 -3.95 0.36 -2.33 0.36 -1.91 C 0.36 -1.47 0.36 0.13 1.81 0.13 C 3.28 0.13 3.28 -1.47 3.28 -1.91 Z M 2.7 -1.97 C 2.7 -1.59 2.7 -1 2.61 -0.66 C 2.44 -0.14 2.02 -0.06 1.81 -0.06 C 1.56 -0.06 1.16 -0.19 1.02 -0.67 C 0.92 -1.03 0.92 -1.61 0.92 -1.97 C 0.92 -2.37 0.92 -2.83 1 -3.16 C 1.16 -3.69 1.61 -3.77 1.81 -3.77 C 2.09 -3.77 2.48 -3.64 2.61 -3.19 C 2.7 -2.87 2.7 -2.44 2.7 -1.97 Z M 2.7 -1.97 "/>
+</g>
+<g id="fF2-2-3-glyph-1-1">
+<path d="M 3 0 L 3 -0.23 L 2.75 -0.23 C 2.14 -0.23 2.14 -0.31 2.14 -0.5 L 2.14 -3.78 C 2.14 -3.95 2.11 -3.95 1.94 -3.95 C 1.55 -3.58 0.94 -3.58 0.72 -3.58 L 0.72 -3.34 C 0.88 -3.34 1.27 -3.34 1.63 -3.52 L 1.63 -0.5 C 1.63 -0.31 1.63 -0.23 1.02 -0.23 L 0.75 -0.23 L 0.75 0 C 1.08 -0.03 1.55 -0.03 1.88 -0.03 C 2.22 -0.03 2.67 -0.03 3 0 Z M 3 0 "/>
+</g>
+<g id="fF2-2-3-glyph-1-2">
+<path d="M 3.2 -1.11 L 2.98 -1.11 C 2.97 -1.03 2.91 -0.64 2.83 -0.58 C 2.78 -0.53 2.3 -0.53 2.22 -0.53 L 1.09 -0.53 L 1.86 -1.16 C 2.06 -1.31 2.59 -1.7 2.78 -1.87 C 2.95 -2.05 3.2 -2.36 3.2 -2.78 C 3.2 -3.53 2.53 -3.95 1.73 -3.95 C 0.97 -3.95 0.42 -3.45 0.42 -2.89 C 0.42 -2.59 0.69 -2.55 0.75 -2.55 C 0.91 -2.55 1.08 -2.66 1.08 -2.87 C 1.08 -3 1 -3.2 0.73 -3.2 C 0.88 -3.5 1.23 -3.73 1.64 -3.73 C 2.27 -3.73 2.59 -3.27 2.59 -2.78 C 2.59 -2.36 2.33 -1.92 1.91 -1.55 L 0.5 -0.25 C 0.44 -0.19 0.42 -0.19 0.42 0 L 3.02 0 Z M 3.2 -1.11 "/>
+</g>
+<g id="fF2-2-3-glyph-2-0">
+<path d="M 5.84 -1.98 C 5.84 -2.17 5.67 -2.17 5.56 -2.17 L 0.98 -2.17 C 0.88 -2.17 0.7 -2.17 0.7 -1.98 C 0.7 -1.8 0.88 -1.8 0.98 -1.8 L 5.56 -1.8 C 5.67 -1.8 5.84 -1.8 5.84 -1.98 Z M 5.84 -1.98 "/>
+</g>
+<g id="fF2-2-3-glyph-3-0">
+<path d="M 3.55 0 L 3.55 -0.27 L 3.27 -0.27 C 2.52 -0.27 2.5 -0.36 2.5 -0.66 L 2.5 -5.06 C 2.5 -5.27 2.47 -5.28 2.27 -5.28 C 1.94 -4.95 1.52 -4.77 0.77 -4.77 L 0.77 -4.52 C 0.97 -4.52 1.41 -4.52 1.86 -4.72 L 1.86 -0.66 C 1.86 -0.36 1.84 -0.27 1.09 -0.27 L 0.81 -0.27 L 0.81 0 C 1.14 -0.03 1.81 -0.03 2.17 -0.03 C 2.53 -0.03 3.22 -0.03 3.55 0 Z M 3.55 0 "/>
+</g>
+</g>
+<clipPath id="fF2-2-3-clip-0">
+<path clip-rule="nonzero" d="M 0.27 4 L 119 4 L 119 73.25 L 0.27 73.25 Z M 0.27 4 "/>
+</clipPath>
+<clipPath id="fF2-2-3-clip-1">
+<path clip-rule="nonzero" d="M 0.27 4 L 119 4 L 119 64 L 0.27 64 Z M 0.27 4 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -53.01 0 L 55.02 0 " transform="matrix(0.99, 0, 0, -0.99, 59.19, 39.91)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 114.13, 39.91)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-2-3-glyph-0-0" x="118.15" y="41.62"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -31.32 L 0 33.33 " transform="matrix(0.99, 0, 0, -0.99, 59.19, 39.91)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 59.19, 6.54)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -48.19 24.1 L 48.19 24.1 " transform="matrix(0.99, 0, 0, -0.99, 59.19, 39.91)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-2-3-glyph-0-1" x="23.29" y="11.02"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-2-3-glyph-1-0" x="28.63" y="12.12"/>
+</g>
+<g clip-path="url(#fF2-2-3-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -48.19 -24.1 L 48.19 24.1 " transform="matrix(0.99, 0, 0, -0.99, 59.19, 39.91)"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-2-3-glyph-0-1" x="86.82" y="34.87"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-2-3-glyph-1-1" x="92.16" y="35.98"/>
+</g>
+<g clip-path="url(#fF2-2-3-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 43.14%, 23.53%)" stroke-opacity="1" stroke-miterlimit="10" d="M -48.19 24.1 L -46.56 21.69 L -44.92 19.36 L -43.29 17.12 L -41.66 14.96 L -40.02 12.88 L -38.39 10.89 L -36.75 8.98 L -35.12 7.15 L -33.49 5.4 L -31.85 3.74 L -30.22 2.17 L -28.59 0.67 L -26.95 -0.74 L -25.32 -2.07 L -23.69 -3.32 L -22.05 -4.48 L -20.42 -5.56 L -18.79 -6.55 L -17.15 -7.47 L -15.52 -8.3 L -13.89 -9.05 L -12.25 -9.71 L -10.62 -10.29 L -8.98 -10.79 L -7.35 -11.21 L -5.72 -11.54 L -4.08 -11.79 L -2.45 -11.95 L -0.82 -12.04 L 0.82 -12.04 L 2.45 -11.95 L 4.08 -11.79 L 5.72 -11.54 L 7.35 -11.21 L 8.98 -10.79 L 10.61 -10.29 L 12.25 -9.71 L 13.89 -9.05 L 15.52 -8.3 L 17.15 -7.47 L 18.79 -6.55 L 20.42 -5.56 L 22.05 -4.48 L 23.68 -3.32 L 25.32 -2.07 L 26.95 -0.74 L 28.58 0.67 L 30.22 2.17 L 31.85 3.74 L 33.48 5.4 L 35.12 7.15 L 36.75 8.97 L 38.38 10.89 L 40.02 12.88 L 41.65 14.95 L 43.29 17.12 L 44.92 19.35 L 46.55 21.68 L 48.19 24.09 " transform="matrix(0.99, 0, 0, -0.99, 59.19, 39.91)"/>
+</g>
+<g fill="rgb(0%, 43.14%, 23.53%)" fill-opacity="1">
+<use xlink:href="#fF2-2-3-glyph-0-1" x="61.65" y="61.13"/>
+</g>
+<g fill="rgb(0%, 43.14%, 23.53%)" fill-opacity="1">
+<use xlink:href="#fF2-2-3-glyph-1-2" x="66.99" y="62.23"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-2-3-glyph-2-0" x="5.86" y="48.83"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-2-3-glyph-3-0" x="12.42" y="48.83"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-2-3-glyph-3-0" x="105.03" y="50.03"/>
+</g>
+</svg>
+</div></div><p>Ortogonalizando \(1,x,x^{2},\dots\) con distintos pesos aparecen los <b>polinomios ortogonales clásicos</b>. Todos tienen fórmula de Rodrigues, relación de recurrencia y una ecuación diferencial de la que son solución. Los de Legendre cumplen \(\int_{-1}^{1}P_mP_n\,dx=\dfrac{2}{2n+1}\delta_{mn}\).</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>Expande en base ortonormal: \(c_n=\langle\phi_n|f\rangle\). Legendre: \(P_0=1\), \(P_1=x\), \(P_2=\tfrac12(3x^{2}-1)\), \(\langle P_m|P_n\rangle=\tfrac{2}{2n+1}\delta_{mn}\).</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Familia</b></td><td><b>Intervalo</b></td><td><b>Peso</b></td><td><b>Primeros</b></td></tr><tr><td>Legendre \(P_n\)</td><td>\([-1,1]\)</td><td>\(1\)</td><td>\(1\), \(x\), \(\tfrac12(3x^{2}-1)\)</td></tr><tr><td>Hermite \(H_n\)</td><td>\((-\infty,\infty)\)</td><td>\(e^{-x^{2}}\)</td><td>\(1\), \(2x\), \(4x^{2}-2\)</td></tr><tr><td>Laguerre \(L_n\)</td><td>\([0,\infty)\)</td><td>\(e^{-x}\)</td><td>\(1\), \(1-x\), \(1-2x+\tfrac12x^{2}\)</td></tr><tr><td>Chebyshev \(T_n\)</td><td>\([-1,1]\)</td><td>\((1-x^{2})^{-1/2}\)</td><td>\(1\), \(x\), \(2x^{2}-1\)</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>Desarrollo en una base ortogonal (no normalizada): \(c_n=\dfrac{\langle\phi_n|f\rangle}{\langle\phi_n|\phi_n\rangle}\).</li><li>Rodrigues de Legendre: \(P_n(x)=\dfrac{1}{2^{n}n!}\dfrac{d^{n}}{dx^{n}}(x^{2}-1)^{n}\).</li><li>Recurrencia de Legendre: \((n+1)P_{n+1}=(2n+1)xP_n-nP_{n-1}\).</li><li>Ecuación de Legendre: \((1-x^{2})y''-2xy'+n(n+1)y=0\). Hermite: \(y''-2xy'+2ny=0\).</li><li>Desigualdad de Schwarz: \(|\langle f|g\rangle|^{2}\le\langle f|f\rangle\langle g|g\rangle\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: desarrollo en Legendre</h4><p>Escribe \(f(x)=x^{2}\) en la base de Legendre.</p><p><b>Solución.</b> De \(P_2=\tfrac12(3x^{2}-1)\) se despeja \(x^{2}=\tfrac23P_2+\tfrac13P_0\).</p><p><b>Verificación.</b> Con la fórmula: \(c_0=\tfrac12\int_{-1}^{1}x^{2}dx=\tfrac13\) y \(c_2=\tfrac52\int_{-1}^{1}x^{2}P_2\,dx=\tfrac52\cdot\tfrac{4}{15}=\tfrac23\).</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Olvidar dividir por \(\langle\phi_n|\phi_n\rangle\) cuando la base no está normalizada.</li><li>Omitir la función peso en el producto interno.</li><li>Confundir la normalización de los físicos y la de los probabilistas en los polinomios de Hermite.</li><li>Suponer que una suma infinita converge en cada punto (en \(L^{2}\) converge en norma).</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lección F2.1 (espacios vectoriales).</p><p><b>Sigue con:</b> lección F2.3, series y transformada de Fourier.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(\langle f|g\rangle=\int f^{*}g\,w\,dx\)</td><td>\(c_n=\dfrac{\langle\phi_n|f\rangle}{\langle\phi_n|\phi_n\rangle}\)</td></tr><tr><td>\(\int_{-1}^{1}P_mP_n\,dx=\dfrac{2\delta_{mn}}{2n+1}\)</td><td>\((n+1)P_{n+1}=(2n+1)xP_n-nP_{n-1}\)</td></tr><tr><td>\(P_n=\dfrac{1}{2^{n}n!}\dfrac{d^{n}}{dx^{n}}(x^{2}-1)^{n}\)</td><td>\(\int_{-\infty}^{\infty}H_n^{2}e^{-x^{2}}dx=2^{n}n!\sqrt\pi\)</td></tr></table></div><p><b>Idea clave:</b> una función se expande en una base ortogonal igual que un vector: cada coeficiente es una proyección.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> ¿En qué se parece la serie \(f=\sum c_n\phi_n\) a escribir un vector como \(\boldsymbol{v}=v_x\hat x+v_y\hat y+v_z\hat z\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(c_n=\langle\phi_n|f\rangle\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Igual que \(v_x=\hat x\cdot\boldsymbol{v}\), cada coeficiente es la proyección de \(f\) sobre una función base: \(c_n=\langle\phi_n|f\rangle\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Calcula \(\langle f|g\rangle\) para \(f=x\) y \(g=x^{2}\) en \([-1,1]\) con peso \(1\). ¿Son ortogonales?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\langle f|g\rangle=\int_{-1}^{1}fg\,dx\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0\); sí, son ortogonales (el integrando es impar)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Calcula la norma de \(f(x)=x\) en \([0,1]\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\|f\|=\sqrt{\int_0^{1}f^{2}dx}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1/\sqrt3=\) \(0.577\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Verifica que \(P_1\) y \(P_2\) son ortogonales en \([-1,1]\).</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="166" height="96" role="img" aria-label="Figura" viewBox="0 0 110.59 63.85">
+<defs>
+<g>
+<g id="fF2-2-1-glyph-0-0">
+<path d="M 4.17 -1.14 C 4.17 -1.22 4.11 -1.23 4.05 -1.23 C 3.95 -1.23 3.94 -1.19 3.91 -1.11 C 3.75 -0.58 3.3 -0.14 2.84 -0.14 C 2.58 -0.14 2.39 -0.31 2.39 -0.66 C 2.39 -0.81 2.44 -0.98 2.55 -1.44 L 2.81 -2.53 C 2.92 -2.94 3.2 -3.28 3.56 -3.28 C 3.61 -3.28 3.81 -3.28 3.98 -3.17 C 3.63 -3.08 3.61 -2.77 3.61 -2.73 C 3.61 -2.56 3.75 -2.44 3.92 -2.44 C 4.09 -2.44 4.36 -2.58 4.36 -2.92 C 4.36 -3.37 3.86 -3.5 3.58 -3.5 C 3.2 -3.5 2.89 -3.23 2.72 -2.92 C 2.55 -3.34 2.13 -3.5 1.8 -3.5 C 0.94 -3.5 0.45 -2.52 0.45 -2.28 C 0.45 -2.22 0.52 -2.19 0.58 -2.19 C 0.67 -2.19 0.69 -2.22 0.7 -2.31 C 0.89 -2.89 1.36 -3.28 1.78 -3.28 C 2.09 -3.28 2.23 -3.06 2.23 -2.77 C 2.23 -2.61 2.14 -2.25 2.08 -2 L 1.81 -0.91 C 1.7 -0.47 1.41 -0.14 1.06 -0.14 C 1.03 -0.14 0.81 -0.14 0.66 -0.25 C 1.02 -0.34 1.02 -0.69 1.02 -0.69 C 1.02 -0.86 0.88 -0.97 0.7 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.47 0.08 1.77 -0.23 1.91 -0.48 C 2.08 -0.11 2.44 0.08 2.83 0.08 C 3.69 0.08 4.17 -0.91 4.17 -1.14 Z M 4.17 -1.14 "/>
+</g>
+<g id="fF2-2-1-glyph-0-1">
+<path d="M 6.28 -4.2 C 6.28 -4.87 5.64 -5.42 4.63 -5.42 L 1.94 -5.42 C 1.8 -5.42 1.7 -5.42 1.7 -5.27 C 1.7 -5.16 1.8 -5.16 1.92 -5.16 C 2.19 -5.16 2.42 -5.16 2.42 -5.03 C 2.42 -5 2.41 -5 2.39 -4.89 L 1.33 -0.62 C 1.25 -0.33 1.23 -0.27 0.67 -0.27 C 0.48 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.69 0 0.88 -0.02 1.03 -0.03 L 1.53 -0.03 C 2.3 -0.03 2.5 0 2.56 0 C 2.61 0 2.72 0 2.72 -0.16 C 2.72 -0.27 2.61 -0.27 2.47 -0.27 C 2.45 -0.27 2.31 -0.27 2.17 -0.28 C 2.02 -0.3 2 -0.31 2 -0.39 C 2 -0.42 2.02 -0.47 2.02 -0.52 L 2.5 -2.47 L 3.94 -2.47 C 5.09 -2.47 6.28 -3.27 6.28 -4.2 Z M 5.52 -4.37 C 5.52 -4.28 5.47 -3.58 5.03 -3.14 C 4.91 -3.02 4.53 -2.72 3.75 -2.72 L 2.55 -2.72 L 3.08 -4.86 C 3.16 -5.14 3.16 -5.16 3.48 -5.16 L 4.36 -5.16 C 5.02 -5.16 5.52 -4.97 5.52 -4.37 Z M 5.52 -4.37 "/>
+</g>
+<g id="fF2-2-1-glyph-1-0">
+<path d="M 3.28 -1.91 C 3.28 -2.33 3.28 -3.95 1.81 -3.95 C 0.36 -3.95 0.36 -2.33 0.36 -1.91 C 0.36 -1.47 0.36 0.13 1.81 0.13 C 3.28 0.13 3.28 -1.47 3.28 -1.91 Z M 2.7 -1.97 C 2.7 -1.59 2.7 -1 2.61 -0.66 C 2.44 -0.14 2.02 -0.06 1.81 -0.06 C 1.56 -0.06 1.16 -0.19 1.02 -0.67 C 0.92 -1.03 0.92 -1.61 0.92 -1.97 C 0.92 -2.37 0.92 -2.83 1 -3.16 C 1.16 -3.69 1.61 -3.77 1.81 -3.77 C 2.09 -3.77 2.48 -3.64 2.61 -3.19 C 2.7 -2.87 2.7 -2.44 2.7 -1.97 Z M 2.7 -1.97 "/>
+</g>
+<g id="fF2-2-1-glyph-1-1">
+<path d="M 3 0 L 3 -0.23 L 2.75 -0.23 C 2.14 -0.23 2.14 -0.31 2.14 -0.5 L 2.14 -3.78 C 2.14 -3.95 2.11 -3.95 1.94 -3.95 C 1.55 -3.58 0.94 -3.58 0.72 -3.58 L 0.72 -3.34 C 0.88 -3.34 1.27 -3.34 1.63 -3.52 L 1.63 -0.5 C 1.63 -0.31 1.63 -0.23 1.02 -0.23 L 0.75 -0.23 L 0.75 0 C 1.08 -0.03 1.55 -0.03 1.88 -0.03 C 2.22 -0.03 2.67 -0.03 3 0 Z M 3 0 "/>
+</g>
+<g id="fF2-2-1-glyph-1-2">
+<path d="M 3.2 -1.11 L 2.98 -1.11 C 2.97 -1.03 2.91 -0.64 2.83 -0.58 C 2.78 -0.53 2.3 -0.53 2.22 -0.53 L 1.09 -0.53 L 1.86 -1.16 C 2.06 -1.31 2.59 -1.7 2.78 -1.87 C 2.95 -2.05 3.2 -2.36 3.2 -2.78 C 3.2 -3.53 2.53 -3.95 1.73 -3.95 C 0.97 -3.95 0.42 -3.45 0.42 -2.89 C 0.42 -2.59 0.69 -2.55 0.75 -2.55 C 0.91 -2.55 1.08 -2.66 1.08 -2.87 C 1.08 -3 1 -3.2 0.73 -3.2 C 0.88 -3.5 1.23 -3.73 1.64 -3.73 C 2.27 -3.73 2.59 -3.27 2.59 -2.78 C 2.59 -2.36 2.33 -1.92 1.91 -1.55 L 0.5 -0.25 C 0.44 -0.19 0.42 -0.19 0.42 0 L 3.02 0 Z M 3.2 -1.11 "/>
+</g>
+<g id="fF2-2-1-glyph-2-0">
+<path d="M 5.84 -1.98 C 5.84 -2.17 5.67 -2.17 5.56 -2.17 L 0.98 -2.17 C 0.88 -2.17 0.7 -2.17 0.7 -1.98 C 0.7 -1.8 0.88 -1.8 0.98 -1.8 L 5.56 -1.8 C 5.67 -1.8 5.84 -1.8 5.84 -1.98 Z M 5.84 -1.98 "/>
+</g>
+<g id="fF2-2-1-glyph-3-0">
+<path d="M 3.55 0 L 3.55 -0.27 L 3.27 -0.27 C 2.52 -0.27 2.5 -0.36 2.5 -0.66 L 2.5 -5.06 C 2.5 -5.27 2.47 -5.28 2.27 -5.28 C 1.94 -4.95 1.52 -4.77 0.77 -4.77 L 0.77 -4.52 C 0.97 -4.52 1.41 -4.52 1.86 -4.72 L 1.86 -0.66 C 1.86 -0.36 1.84 -0.27 1.09 -0.27 L 0.81 -0.27 L 0.81 0 C 1.14 -0.03 1.81 -0.03 2.17 -0.03 C 2.53 -0.03 3.22 -0.03 3.55 0 Z M 3.55 0 "/>
+</g>
+</g>
+<clipPath id="fF2-2-1-clip-0">
+<path clip-rule="nonzero" d="M 0 4 L 102 4 L 102 63.65 L 0 63.65 Z M 0 4 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -43.66 0 L 45.24 0 " transform="matrix(1, 0, 0, -1, 50.54, 35.77)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(1, 0, 0, -1, 95.81, 35.77)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-2-1-glyph-0-0" x="99.83" y="37.48"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -25.8 L 0 27.38 " transform="matrix(1, 0, 0, -1, 50.54, 35.77)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -1, -1, 0, 50.54, 8.29)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -39.68 19.84 L 39.69 19.84 " transform="matrix(1, 0, 0, -1, 50.54, 35.77)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-2-1-glyph-0-1" x="20.09" y="11.07"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-2-1-glyph-1-0" x="25.44" y="12.18"/>
+</g>
+<g clip-path="url(#fF2-2-1-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -39.68 -19.84 L 39.69 19.84 " transform="matrix(1, 0, 0, -1, 50.54, 35.77)"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-2-1-glyph-0-1" x="72.48" y="32"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-2-1-glyph-1-1" x="77.83" y="33.1"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 43.14%, 23.53%)" stroke-opacity="1" stroke-miterlimit="10" d="M -39.68 19.84 L -38.34 17.86 L -36.99 15.94 L -35.65 14.1 L -34.3 12.32 L -32.96 10.61 L -31.61 8.96 L -30.27 7.39 L -28.92 5.89 L -27.58 4.45 L -26.23 3.08 L -24.89 1.79 L -23.54 0.55 L -22.2 -0.61 L -20.85 -1.7 L -19.51 -2.73 L -18.16 -3.69 L -16.82 -4.58 L -15.47 -5.4 L -14.12 -6.15 L -12.78 -6.84 L -11.44 -7.45 L -10.09 -8 L -8.75 -8.47 L -7.4 -8.89 L -6.06 -9.23 L -4.71 -9.5 L -3.36 -9.71 L -2.02 -9.84 L -0.67 -9.91 L 0.67 -9.91 L 2.02 -9.84 L 3.36 -9.71 L 4.71 -9.5 L 6.05 -9.23 L 7.4 -8.89 L 8.74 -8.48 L 10.09 -8 L 11.43 -7.45 L 12.78 -6.84 L 14.12 -6.15 L 15.47 -5.4 L 16.81 -4.58 L 18.16 -3.69 L 19.5 -2.73 L 20.85 -1.71 L 22.2 -0.61 L 23.54 0.55 L 24.89 1.78 L 26.23 3.08 L 27.58 4.45 L 28.92 5.89 L 30.27 7.39 L 31.61 8.96 L 32.96 10.6 L 34.3 12.31 L 35.65 14.09 L 36.99 15.94 L 38.34 17.86 L 39.68 19.84 " transform="matrix(1, 0, 0, -1, 50.54, 35.77)"/>
+<g fill="rgb(0%, 43.14%, 23.53%)" fill-opacity="1">
+<use xlink:href="#fF2-2-1-glyph-0-1" x="51.73" y="54.9"/>
+</g>
+<g fill="rgb(0%, 43.14%, 23.53%)" fill-opacity="1">
+<use xlink:href="#fF2-2-1-glyph-1-2" x="57.07" y="56"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-2-1-glyph-2-0" x="5.61" y="44.71"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-2-1-glyph-3-0" x="12.17" y="44.71"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-2-1-glyph-3-0" x="87.97" y="45.7"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\int_{-1}^{1}P_1P_2\,dx\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\int_{-1}^{1}\tfrac12x(3x^{2}-1)dx=0\) (integrando impar)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Calcula \(\int_{-1}^{1}P_2^{2}\,dx\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\int_{-1}^{1}P_n^{2}dx=\dfrac{2}{2n+1}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2/5\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Usa la recurrencia para obtener \(P_3\) a partir de \(P_1\) y \(P_2\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\((n+1)P_{n+1}=(2n+1)xP_n-nP_{n-1}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(P_3=\tfrac12(5x^{3}-3x)\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Obtén \(P_2\) con la fórmula de Rodrigues.</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(P_n=\dfrac{1}{2^{n}n!}\dfrac{d^{n}}{dx^{n}}(x^{2}-1)^{n}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tfrac18\dfrac{d^{2}}{dx^{2}}(x^{4}-2x^{2}+1)=\tfrac12(3x^{2}-1)\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Escribe \(f(x)=3x^{2}+2x\) como combinación de \(P_0\), \(P_1\) y \(P_2\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(x^{2}=\tfrac23P_2+\tfrac13P_0\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(f=P_0+2P_1+2P_2\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>¿Cuánto valen \(P_n(1)\) y \(P_n(-1)\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(P_n(\pm1)=(\pm1)^{n}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(P_n(1)=1\), \(P_n(-1)=(-1)^{n}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Verifica que \(H_2=4x^{2}-2\) resuelve \(y''-2xy'+2ny=0\) con \(n=2\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Sustituir \(y\), \(y'\), \(y''\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(8-2x(8x)+4(4x^{2}-2)=0\) (se cumple)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Calcula \(\int_{-\infty}^{\infty}H_1^{2}e^{-x^{2}}dx\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\int H_n^{2}e^{-x^{2}}dx=2^{n}n!\sqrt\pi\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2\sqrt\pi=\) \(3.54\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Comprueba la desigualdad de Schwarz para \(f=1\) y \(g=x\) en \([0,1]\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(|\langle f|g\rangle|^{2}\le\langle f|f\rangle\langle g|g\rangle\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(|\tfrac12|^{2}=0.25\le1\cdot\tfrac13=0.333\) (se cumple)</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> ¿Por qué en mecánica cuántica se exige que la función de onda pertenezca a \(L^{2}\)? ¿Qué significa físicamente \(\sum|c_n|^{2}=1\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(L^{2}\) garantiza que \(\int|\psi|^{2}dx\) sea finita y se pueda normalizar a 1. \(|c_n|^{2}\) es la probabilidad de obtener el resultado \(n\); la suma da 1 porque algún resultado ocurre.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Aplica Gram-Schmidt a \(1\), \(x\), \(x^{2}\) en \([-1,1]\) con peso 1 y compara con los polinomios de Legendre.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1\), \(x\), \(x^{2}-\tfrac13\): proporcionales a \(P_0\), \(P_1\), \(P_2\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Desarrolla \(f(x)=|x|\) en \([-1,1]\) hasta \(P_2\). Calcula \(c_0\) y \(c_2\).</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175" height="101" role="img" aria-label="Figura" viewBox="0 0 116.69 67.11">
+<defs>
+<g>
+<g id="fF2-2-2-glyph-0-0">
+<path d="M 4.13 -1.12 C 4.13 -1.2 4.06 -1.22 4.02 -1.22 C 3.91 -1.22 3.89 -1.17 3.88 -1.09 C 3.72 -0.56 3.27 -0.14 2.81 -0.14 C 2.55 -0.14 2.36 -0.31 2.36 -0.64 C 2.36 -0.8 2.41 -0.98 2.52 -1.42 L 2.8 -2.5 C 2.91 -2.91 3.17 -3.25 3.53 -3.25 C 3.56 -3.25 3.77 -3.25 3.94 -3.14 C 3.59 -3.05 3.58 -2.75 3.58 -2.72 C 3.58 -2.53 3.7 -2.42 3.88 -2.42 C 4.06 -2.42 4.33 -2.55 4.33 -2.89 C 4.33 -3.34 3.83 -3.47 3.53 -3.47 C 3.17 -3.47 2.88 -3.2 2.69 -2.91 C 2.52 -3.31 2.11 -3.47 1.78 -3.47 C 0.92 -3.47 0.45 -2.48 0.45 -2.27 C 0.45 -2.19 0.5 -2.16 0.56 -2.16 C 0.66 -2.16 0.67 -2.2 0.7 -2.3 C 0.88 -2.87 1.36 -3.25 1.77 -3.25 C 2.06 -3.25 2.22 -3.03 2.22 -2.75 C 2.22 -2.58 2.13 -2.22 2.06 -1.97 L 1.8 -0.89 C 1.69 -0.47 1.41 -0.14 1.05 -0.14 C 1.02 -0.14 0.81 -0.14 0.64 -0.25 C 1 -0.34 1 -0.67 1 -0.67 C 1 -0.86 0.86 -0.97 0.69 -0.97 C 0.48 -0.97 0.25 -0.78 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.03 0.08 C 1.45 0.08 1.75 -0.23 1.89 -0.48 C 2.06 -0.11 2.42 0.08 2.8 0.08 C 3.66 0.08 4.13 -0.91 4.13 -1.12 Z M 4.13 -1.12 "/>
+</g>
+<g id="fF2-2-2-glyph-0-1">
+<path d="M 6.22 -4.17 C 6.22 -4.83 5.59 -5.37 4.58 -5.37 L 1.92 -5.37 C 1.78 -5.37 1.69 -5.37 1.69 -5.22 C 1.69 -5.11 1.78 -5.11 1.91 -5.11 C 2.17 -5.11 2.39 -5.11 2.39 -4.98 C 2.39 -4.95 2.39 -4.94 2.36 -4.84 L 1.31 -0.62 C 1.23 -0.33 1.22 -0.27 0.67 -0.27 C 0.48 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.67 0 0.86 -0.02 1.02 -0.03 L 1.52 -0.03 C 2.27 -0.03 2.47 0 2.53 0 C 2.58 0 2.69 0 2.69 -0.16 C 2.69 -0.27 2.58 -0.27 2.45 -0.27 C 2.42 -0.27 2.28 -0.27 2.16 -0.28 C 1.98 -0.3 1.97 -0.31 1.97 -0.39 C 1.97 -0.42 1.98 -0.47 2 -0.52 L 2.47 -2.45 L 3.91 -2.45 C 5.03 -2.45 6.22 -3.23 6.22 -4.17 Z M 5.45 -4.34 C 5.45 -4.23 5.42 -3.53 4.97 -3.11 C 4.86 -2.98 4.48 -2.69 3.7 -2.69 L 2.52 -2.69 L 3.05 -4.81 C 3.13 -5.08 3.13 -5.11 3.45 -5.11 L 4.31 -5.11 C 4.95 -5.11 5.45 -4.92 5.45 -4.34 Z M 5.45 -4.34 "/>
+</g>
+<g id="fF2-2-2-glyph-1-0">
+<path d="M 3.25 -1.89 C 3.25 -2.31 3.25 -3.92 1.8 -3.92 C 0.36 -3.92 0.36 -2.31 0.36 -1.89 C 0.36 -1.45 0.36 0.13 1.8 0.13 C 3.25 0.13 3.25 -1.45 3.25 -1.89 Z M 2.69 -1.95 C 2.69 -1.58 2.69 -0.98 2.59 -0.66 C 2.42 -0.14 2 -0.06 1.8 -0.06 C 1.55 -0.06 1.16 -0.19 1.02 -0.67 C 0.92 -1.02 0.92 -1.59 0.92 -1.95 C 0.92 -2.36 0.92 -2.81 1 -3.12 C 1.14 -3.66 1.59 -3.73 1.8 -3.73 C 2.08 -3.73 2.47 -3.61 2.59 -3.16 C 2.69 -2.84 2.69 -2.42 2.69 -1.95 Z M 2.69 -1.95 "/>
+</g>
+<g id="fF2-2-2-glyph-1-1">
+<path d="M 2.98 0 L 2.98 -0.23 L 2.73 -0.23 C 2.13 -0.23 2.13 -0.31 2.13 -0.5 L 2.13 -3.75 C 2.13 -3.92 2.09 -3.92 1.92 -3.92 C 1.53 -3.55 0.92 -3.55 0.72 -3.55 L 0.72 -3.31 C 0.88 -3.31 1.27 -3.31 1.61 -3.48 L 1.61 -0.5 C 1.61 -0.31 1.61 -0.23 1 -0.23 L 0.75 -0.23 L 0.75 0 C 1.08 -0.03 1.53 -0.03 1.86 -0.03 C 2.2 -0.03 2.66 -0.03 2.98 0 Z M 2.98 0 "/>
+</g>
+<g id="fF2-2-2-glyph-1-2">
+<path d="M 3.17 -1.11 L 2.95 -1.11 C 2.95 -1.02 2.89 -0.62 2.8 -0.56 C 2.77 -0.53 2.28 -0.53 2.2 -0.53 L 1.09 -0.53 L 1.84 -1.14 C 2.05 -1.31 2.58 -1.69 2.77 -1.86 C 2.94 -2.03 3.17 -2.34 3.17 -2.77 C 3.17 -3.5 2.52 -3.92 1.72 -3.92 C 0.95 -3.92 0.42 -3.42 0.42 -2.87 C 0.42 -2.56 0.67 -2.53 0.75 -2.53 C 0.89 -2.53 1.06 -2.64 1.06 -2.86 C 1.06 -2.98 0.98 -3.17 0.72 -3.17 C 0.86 -3.47 1.22 -3.7 1.63 -3.7 C 2.25 -3.7 2.58 -3.23 2.58 -2.77 C 2.58 -2.34 2.3 -1.91 1.89 -1.53 L 0.48 -0.25 C 0.44 -0.19 0.42 -0.19 0.42 0 L 3 0 Z M 3.17 -1.11 "/>
+</g>
+<g id="fF2-2-2-glyph-2-0">
+<path d="M 5.78 -1.97 C 5.78 -2.14 5.61 -2.14 5.5 -2.14 L 0.98 -2.14 C 0.88 -2.14 0.7 -2.14 0.7 -1.97 C 0.7 -1.78 0.88 -1.78 0.98 -1.78 L 5.5 -1.78 C 5.61 -1.78 5.78 -1.78 5.78 -1.97 Z M 5.78 -1.97 "/>
+</g>
+<g id="fF2-2-2-glyph-3-0">
+<path d="M 3.52 0 L 3.52 -0.27 L 3.23 -0.27 C 2.48 -0.27 2.47 -0.36 2.47 -0.64 L 2.47 -5 C 2.47 -5.22 2.45 -5.22 2.23 -5.22 C 1.92 -4.91 1.5 -4.72 0.75 -4.72 L 0.75 -4.47 C 0.97 -4.47 1.39 -4.47 1.84 -4.67 L 1.84 -0.64 C 1.84 -0.36 1.83 -0.27 1.08 -0.27 L 0.8 -0.27 L 0.8 0 C 1.13 -0.03 1.8 -0.03 2.16 -0.03 C 2.5 -0.03 3.19 -0.03 3.52 0 Z M 3.52 0 "/>
+</g>
+</g>
+<clipPath id="fF2-2-2-clip-0">
+<path clip-rule="nonzero" d="M 0.61 4 L 107 4 L 107 66.22 L 0.61 66.22 Z M 0.61 4 "/>
+</clipPath>
+<clipPath id="fF2-2-2-clip-1">
+<path clip-rule="nonzero" d="M 0.61 4 L 107 4 L 107 59 L 0.61 59 Z M 0.61 4 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -46.77 0 L 48.5 0 " transform="matrix(0.99, 0, 0, -0.99, 53.47, 36.79)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 101.52, 36.79)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-2-2-glyph-0-0" x="105.51" y="38.48"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -27.64 L 0 29.36 " transform="matrix(0.99, 0, 0, -0.99, 53.47, 36.79)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 53.47, 7.61)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -42.52 21.26 L 42.52 21.26 " transform="matrix(0.99, 0, 0, -0.99, 53.47, 36.79)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-2-2-glyph-0-1" x="21.5" y="10.93"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-2-2-glyph-1-0" x="26.79" y="12.02"/>
+</g>
+<g clip-path="url(#fF2-2-2-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -42.52 -21.26 L 42.52 21.26 " transform="matrix(0.99, 0, 0, -0.99, 53.47, 36.79)"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-2-2-glyph-0-1" x="77.09" y="32.63"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-2-2-glyph-1-1" x="82.39" y="33.73"/>
+</g>
+<g clip-path="url(#fF2-2-2-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 43.14%, 23.53%)" stroke-opacity="1" stroke-miterlimit="10" d="M -42.52 21.26 L -41.08 19.14 L -39.64 17.08 L -38.2 15.1 L -36.75 13.2 L -35.31 11.37 L -33.87 9.61 L -32.43 7.92 L -30.99 6.31 L -29.55 4.77 L -28.11 3.31 L -26.66 1.91 L -25.22 0.59 L -23.78 -0.65 L -22.34 -1.82 L -20.9 -2.92 L -19.46 -3.95 L -18.02 -4.9 L -16.58 -5.78 L -15.13 -6.59 L -13.69 -7.32 L -12.25 -7.98 L -10.81 -8.57 L -9.37 -9.08 L -7.93 -9.52 L -6.49 -9.89 L -5.04 -10.18 L -3.6 -10.4 L -2.16 -10.55 L -0.72 -10.62 L 0.72 -10.62 L 2.16 -10.55 L 3.6 -10.4 L 5.05 -10.18 L 6.49 -9.89 L 7.93 -9.52 L 9.37 -9.08 L 10.81 -8.57 L 12.25 -7.98 L 13.69 -7.32 L 15.13 -6.59 L 16.58 -5.79 L 18.02 -4.91 L 19.46 -3.95 L 20.9 -2.93 L 22.34 -1.83 L 23.78 -0.66 L 25.22 0.59 L 26.66 1.91 L 28.11 3.3 L 29.55 4.77 L 30.99 6.31 L 32.43 7.92 L 33.87 9.6 L 35.31 11.36 L 36.75 13.19 L 38.19 15.1 L 39.64 17.08 L 41.08 19.13 L 42.52 21.26 " transform="matrix(0.99, 0, 0, -0.99, 53.47, 36.79)"/>
+</g>
+<g fill="rgb(0%, 43.14%, 23.53%)" fill-opacity="1">
+<use xlink:href="#fF2-2-2-glyph-0-1" x="55.06" y="56.44"/>
+</g>
+<g fill="rgb(0%, 43.14%, 23.53%)" fill-opacity="1">
+<use xlink:href="#fF2-2-2-glyph-1-2" x="60.36" y="57.53"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-2-2-glyph-2-0" x="6.17" y="45.64"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-2-2-glyph-3-0" x="12.67" y="45.64"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-2-2-glyph-3-0" x="93.34" y="46.69"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(c_0=\tfrac12\), \(c_2=\tfrac58\) (los impares son cero)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Desarrolla \(f(x)=x^{3}\) en polinomios de Legendre.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(x^{3}=\tfrac35P_1+\tfrac25P_3\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Calcula \(P_4\) con la recurrencia y evalúa \(P_4(0)\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(P_4=\tfrac18(35x^{4}-30x^{2}+3)\); \(P_4(0)=3/8\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>La función generatriz es \(\dfrac{1}{\sqrt{1-2xt+t^{2}}}=\sum_n P_n(x)t^{n}\). Úsala con \(x=1\) para comprobar que \(P_n(1)=1\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Con \(x=1\): \(1/(1-t)=\sum t^{n}\), así que todos los \(P_n(1)=1\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>El potencial de una carga \(q\) en \(\boldsymbol{r}\,{}'\) a lo largo del eje \(z\) es \(\dfrac{1}{|\boldsymbol{r}-\boldsymbol{r}\,{}'|}=\sum_n\dfrac{r'^{n}}{r^{n+1}}P_n(\cos\theta)\) para \(r&gt;r'\). Escribe los tres primeros términos y di qué representa cada uno.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\dfrac1r+\dfrac{r'}{r^{2}}\cos\theta+\dfrac{r'^{2}}{r^{3}}P_2(\cos\theta)\): monopolo, dipolo y cuadrupolo</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Obtén \(H_3\) con la recurrencia \(H_{n+1}=2xH_n-2nH_{n-1}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(H_3=8x^{3}-12x\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Normaliza la función de onda \(\psi_1(x)=N\,H_1(x)e^{-x^{2}/2}\) del oscilador (en unidades adimensionales).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(N=(2\sqrt\pi)^{-1/2}\), es decir, \(0.531\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Verifica que \(L_1=1-x\) y \(L_0=1\) son ortogonales en \([0,\infty)\) con peso \(e^{-x}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\int_0^{\infty}(1-x)e^{-x}dx=1-1=0\) (se cumple)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>¿Cuál es la mejor aproximación lineal \(a+bx\) a \(e^{x}\) en \([-1,1]\) en el sentido de mínimos cuadrados? (Proyecta sobre \(P_0\) y \(P_1\).)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(a=\sinh1=\) \(1.18\), \(b=3e^{-1}=\) \(1.10\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Comprueba que \(T_2=2x^{2}-1\) cumple \(T_n(\cos\theta)=\cos n\theta\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2\cos^{2}\theta-1=\cos2\theta\) (se cumple)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>Calcula \(\int_{-1}^{1}xP_n(x)P_{n+1}(x)\,dx\) para \(n=1\) usando la recurrencia.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(4/15\) (de \(xP_1=\tfrac23P_2+\tfrac13P_0\) y \(\int P_2^{2}=2/5\))</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>Muestra que \(\{\sin(n\pi x)\}\) es ortogonal en \([0,1]\) y halla la constante de normalización.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\int_0^{1}\sin m\pi x\sin n\pi x\,dx=\tfrac12\delta_{mn}\); normalización \(\sqrt2\)</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra que los polinomios ortogonales de una familia son ortogonales a todo polinomio de grado menor.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Un polinomio de grado \(m&lt;n\) es combinación de \(\phi_0,\dots,\phi_m\), cada uno ortogonal a \(\phi_n\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Demuestra que \(P_n\) tiene paridad \((-1)^{n}\) a partir de la fórmula de Rodrigues.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\((x^{2}-1)^{n}\) es par; derivarlo \(n\) veces da paridad \((-1)^{n}\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Usa Parseval con el desarrollo \(x^{2}=\tfrac13P_0+\tfrac23P_2\) para calcular \(\int_{-1}^{1}x^{4}dx\) y compara con el valor directo.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tfrac19\cdot2+\tfrac49\cdot\tfrac25=\tfrac25\); directo: \(\int x^{4}=2/5\) (se cumple)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>Muestra que el operador \(L=\dfrac{d}{dx}\left[(1-x^{2})\dfrac{d}{dx}\right]\) es hermítico en \([-1,1]\) (integra por partes) y deduce por qué los \(P_n\) son ortogonales.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Integrando por partes, los términos de borde se anulan porque \((1-x^{2})=0\) en \(\pm1\): \(\langle f|Lg\rangle=\langle Lf|g\rangle\). Funciones propias de un operador hermítico con valores distintos \(-n(n+1)\) son ortogonales.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>Calcula \(\langle x^{2}\rangle=\int x^{2}|\psi_0|^{2}dx\) para \(\psi_0=\pi^{-1/4}e^{-x^{2}/2}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1/2\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>Halla los dos primeros coeficientes del desarrollo de \(f(x)=1\) para \(0&lt;x&lt;1\) y \(f=-1\) para \(-1&lt;x&lt;0\) en Legendre.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(c_1=\tfrac32\), \(c_3=-\tfrac78\) (los pares son cero)</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="F2-2"><a class="nw-pdf" href="../../repasos/fis-01/Teoria_F2-2.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/fis-01/Basicos_F2-2.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/fis-01/Practica_F2-2.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/fis-01/Respuestas_F2-2.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="F2-2"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../fis-01/F2-1.html">← <span data-en="Vector spaces, matrices and eigenvalues">Espacios vectoriales, matrices y valores propios</span></a><a href="../fis-01/F2-3.html"><span data-en="Fourier series and transform">Series y transformada de Fourier</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Tensors and groups | Newtonia">Tensores y grupos | Newtonia</title>
+<meta name="description" content="Lección F2.7 de Newtonia: Tensores y grupos. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#f2" data-en="2. Mathematical methods">2. Métodos matemáticos</a></p><h1 class="frsm-title" data-en="Tensors and groups">Tensores y grupos</h1><p class="frsm-lead"><span data-en="Lesson F2.7">Lección F2.7</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>¿Qué tienen en común el tensor de inercia, el de esfuerzos y el campo electromagnético? Todos son <b>tensores</b>: objetos cuyas componentes cambian de una forma fija al rotar los ejes, de modo que las leyes físicas se ven iguales en cualquier sistema. Las simetrías que dejan algo invariante forman <b>grupos</b>.</p><h3>Ideas fundamentales</h3><p>Bajo una rotación \(x'_i=R_{ij}x_j\), un vector cambia como \(v'_i=R_{ij}v_j\) y un tensor de rango 2 como \(T'_{ij}=R_{ik}R_{jl}T_{kl}\). Un escalar no cambia. Si una ecuación entre tensores vale en un sistema, vale en todos.</p><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175" height="122" role="img" aria-label="Figura" viewBox="0 0 116.34 81.27">
+<defs>
+<g>
+<g id="fF2-7-3-glyph-0-0">
+<path d="M 4.16 -1.12 C 4.16 -1.2 4.09 -1.23 4.03 -1.23 C 3.94 -1.23 3.92 -1.17 3.89 -1.09 C 3.73 -0.56 3.28 -0.14 2.83 -0.14 C 2.56 -0.14 2.38 -0.31 2.38 -0.64 C 2.38 -0.81 2.42 -0.98 2.53 -1.44 L 2.81 -2.52 C 2.92 -2.92 3.19 -3.27 3.55 -3.27 C 3.59 -3.27 3.8 -3.27 3.97 -3.16 C 3.61 -3.06 3.59 -2.77 3.59 -2.73 C 3.59 -2.55 3.73 -2.44 3.91 -2.44 C 4.08 -2.44 4.34 -2.56 4.34 -2.91 C 4.34 -3.36 3.84 -3.48 3.56 -3.48 C 3.19 -3.48 2.89 -3.22 2.7 -2.92 C 2.53 -3.34 2.13 -3.48 1.8 -3.48 C 0.94 -3.48 0.45 -2.5 0.45 -2.28 C 0.45 -2.2 0.5 -2.17 0.56 -2.17 C 0.67 -2.17 0.69 -2.22 0.7 -2.31 C 0.89 -2.89 1.36 -3.27 1.77 -3.27 C 2.08 -3.27 2.23 -3.05 2.23 -2.77 C 2.23 -2.59 2.14 -2.23 2.08 -1.98 L 1.8 -0.91 C 1.69 -0.47 1.41 -0.14 1.05 -0.14 C 1.02 -0.14 0.81 -0.14 0.64 -0.25 C 1.02 -0.34 1.02 -0.69 1.02 -0.69 C 1.02 -0.86 0.88 -0.97 0.7 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.47 0.08 1.75 -0.23 1.89 -0.48 C 2.08 -0.11 2.44 0.08 2.81 0.08 C 3.67 0.08 4.16 -0.91 4.16 -1.12 Z M 4.16 -1.12 "/>
+</g>
+<g id="fF2-7-3-glyph-0-1">
+<path d="M 4.09 -2.98 C 4.13 -3.09 4.13 -3.11 4.13 -3.16 C 4.13 -3.36 3.97 -3.41 3.88 -3.41 C 3.83 -3.41 3.66 -3.41 3.55 -3.19 C 3.53 -3.16 3.47 -2.87 3.42 -2.7 L 2.95 -0.81 C 2.94 -0.78 2.59 -0.14 2.03 -0.14 C 1.64 -0.14 1.5 -0.42 1.5 -0.78 C 1.5 -1.23 1.77 -1.94 1.95 -2.41 C 2.03 -2.59 2.06 -2.67 2.06 -2.81 C 2.06 -3.25 1.7 -3.48 1.34 -3.48 C 0.56 -3.48 0.23 -2.37 0.23 -2.28 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.22 0.48 -2.3 C 0.7 -2.98 1.03 -3.27 1.33 -3.27 C 1.44 -3.27 1.52 -3.19 1.52 -3 C 1.52 -2.84 1.45 -2.66 1.39 -2.52 C 1.06 -1.67 0.94 -1.27 0.94 -0.91 C 0.94 -0.12 1.52 0.08 1.98 0.08 C 2.36 0.08 2.63 -0.09 2.81 -0.27 C 2.7 0.17 2.63 0.48 2.33 0.86 C 2.06 1.19 1.75 1.39 1.39 1.39 C 1.25 1.39 0.95 1.38 0.8 1.13 C 1.22 1.09 1.25 0.75 1.25 0.7 C 1.25 0.5 1.11 0.41 0.94 0.41 C 0.77 0.41 0.48 0.53 0.48 0.92 C 0.48 1.3 0.83 1.61 1.39 1.61 C 2.2 1.61 3.11 0.97 3.34 0.02 Z M 4.09 -2.98 "/>
+</g>
+<g id="fF2-7-3-glyph-0-2">
+<path d="M 3.78 -3.87 C 3.78 -4.87 3.41 -5.56 2.75 -5.56 C 1.58 -5.56 0.34 -3.37 0.34 -1.61 C 0.34 -0.84 0.61 0.08 1.39 0.08 C 2.55 0.08 3.78 -2.06 3.78 -3.87 Z M 2.98 -2.87 L 1.23 -2.87 C 1.61 -4.47 2.25 -5.34 2.75 -5.34 C 3.22 -5.34 3.22 -4.5 3.22 -4.34 C 3.22 -3.91 3.08 -3.27 2.98 -2.87 Z M 2.91 -2.61 C 2.53 -1.02 1.89 -0.14 1.41 -0.14 C 0.97 -0.14 0.92 -0.78 0.92 -1.14 C 0.92 -1.64 1.08 -2.28 1.16 -2.61 Z M 2.91 -2.61 "/>
+</g>
+<g id="fF2-7-3-glyph-1-0">
+<path d="M 1.91 -2.97 C 1.91 -3.17 1.73 -3.31 1.56 -3.31 C 1.36 -3.31 1.27 -3.17 1.22 -3.05 L 0.39 -0.47 C 0.36 -0.39 0.36 -0.37 0.36 -0.37 C 0.36 -0.3 0.55 -0.23 0.61 -0.23 C 0.66 -0.23 0.69 -0.28 0.7 -0.33 L 1.86 -2.78 C 1.89 -2.86 1.91 -2.91 1.91 -2.97 Z M 1.91 -2.97 "/>
+</g>
+<g id="fF2-7-3-glyph-2-0">
+<path d="M 4.28 -2.86 C 4.28 -3.58 3.73 -3.58 3.73 -3.58 C 3.42 -3.58 3.14 -3.25 3.14 -2.98 C 3.14 -2.77 3.31 -2.67 3.38 -2.62 C 3.7 -2.42 3.77 -2.28 3.77 -2.12 C 3.77 -1.95 3.31 -0.22 2.39 -0.22 C 1.81 -0.22 1.81 -0.7 1.81 -0.84 C 1.81 -1.3 2.05 -1.87 2.3 -2.5 C 2.36 -2.67 2.38 -2.73 2.38 -2.86 C 2.38 -3.33 1.92 -3.58 1.48 -3.58 C 0.64 -3.58 0.25 -2.5 0.25 -2.34 C 0.25 -2.23 0.38 -2.23 0.44 -2.23 C 0.53 -2.23 0.59 -2.23 0.63 -2.33 C 0.88 -3.19 1.3 -3.28 1.44 -3.28 C 1.5 -3.28 1.58 -3.28 1.58 -3.12 C 1.58 -2.94 1.48 -2.72 1.45 -2.66 C 1.09 -1.73 0.97 -1.37 0.97 -1 C 0.97 -0.16 1.66 0.06 2.34 0.06 C 3.7 0.06 4.28 -2.19 4.28 -2.86 Z M 4.28 -2.86 "/>
+</g>
+</g>
+<clipPath id="fF2-7-3-clip-0">
+<path clip-rule="nonzero" d="M 26 22 L 86 22 L 86 80.54 L 26 80.54 Z M 26 22 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -5.39 0 L 64.23 0 " transform="matrix(0.99, 0, 0, -0.99, 37.34, 73.03)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 101.19, 73.03)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-7-3-glyph-0-0" x="105.19" y="74.73"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -5.39 L 0 58.84 " transform="matrix(0.99, 0, 0, -0.99, 37.34, 73.03)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 37.34, 14.51)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-7-3-glyph-0-1" x="35.13" y="8.98"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 53.29 30.77 " transform="matrix(0.99, 0, 0, -0.99, 37.34, 73.03)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.86, -0.5, -0.5, -0.86, 90.33, 42.44)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-7-3-glyph-0-0" x="94.3" y="45.38"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-7-3-glyph-1-0" x="99.03" y="42.59"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L -28.08 48.63 " transform="matrix(0.99, 0, 0, -0.99, 37.34, 73.03)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(-0.5, -0.86, -0.86, 0.5, 9.42, 24.66)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-7-3-glyph-0-1" x="5.77" y="19.16"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-7-3-glyph-1-0" x="10.2" y="16.37"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 18.85 0 C 18.85 3.31 17.98 6.56 16.32 9.43 " transform="matrix(0.99, 0, 0, -0.99, 37.34, 73.03)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-7-3-glyph-0-2" x="60.62" y="69.9"/>
+</g>
+<g clip-path="url(#fF2-7-3-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 43.14%, 23.53%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 37.48 39.98 " transform="matrix(0.99, 0, 0, -0.99, 37.34, 73.03)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(0%, 43.14%, 23.53%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 43.14%, 23.53%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.68, -0.72, -0.72, -0.68, 72.76, 35.25)"/>
+<g fill="rgb(0%, 43.14%, 23.53%)" fill-opacity="1">
+<use xlink:href="#fF2-7-3-glyph-2-0" x="81.37" y="26.33"/>
+</g>
+</svg>
+</div></div><p>Dos tensores especiales: \(\delta_{ij}\) y \(\varepsilon_{ijk}\) (vale \(+1\) en permutaciones pares de \(123\), \(-1\) en impares y \(0\) si se repite un índice). Con ellos: \(\boldsymbol{a}\cdot\boldsymbol{b}=a_ib_i\), \((\boldsymbol{a}\times\boldsymbol{b})_i=\varepsilon_{ijk}a_jb_k\) y \(\varepsilon_{ijk}\varepsilon_{ilm}=\delta_{jl}\delta_{km}-\delta_{jm}\delta_{kl}\).</p><p>Un <b>grupo</b> es un conjunto con una operación asociativa, un neutro e inversos. Las rotaciones forman \(SO(3)\); sus generadores \(L_i\) cumplen \([L_i,L_j]=i\varepsilon_{ijk}L_k\), la misma álgebra que el momento angular cuántico. Por el teorema de Noether, cada simetría continua da una cantidad conservada.</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>\(T'_{ij}=R_{ik}R_{jl}T_{kl}\); \((\boldsymbol{a}\times\boldsymbol{b})_i=\varepsilon_{ijk}a_jb_k\); \(\varepsilon_{ijk}\varepsilon_{ilm}=\delta_{jl}\delta_{km}-\delta_{jm}\delta_{kl}\); simetría continua \(\Rightarrow\) conservación.</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Objeto</b></td><td><b>Componentes en 3D</b></td><td><b>Ejemplo</b></td></tr><tr><td>Escalar (rango 0)</td><td>1</td><td>masa, energía</td></tr><tr><td>Vector (rango 1)</td><td>3</td><td>\(\boldsymbol{F}\), \(\boldsymbol{p}\)</td></tr><tr><td>Tensor de rango 2</td><td>9</td><td>inercia \(I_{ij}\), esfuerzos \(\sigma_{ij}\)</td></tr><tr><td>Grupo \(SO(3)\)</td><td>3 parámetros</td><td>rotaciones</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>Matriz de rotación: \(R^{T}R=I\), \(\det R=1\). En el plano: \(R=\begin{pmatrix}\cos\theta&amp;\sin\theta\\-\sin\theta&amp;\cos\theta\end{pmatrix}\) (rotación de ejes).</li><li>Traza y contracción: \(T_{ii}\) es un escalar; \(T_{ij}v_j\) es un vector.</li><li>Simétrico y antisimétrico: \(T_{ij}=S_{ij}+A_{ij}\); un antisimétrico 3D equivale a un vector.</li><li>Tensor métrico: \(ds^{2}=g_{\mu\nu}dx^{\mu}dx^{\nu}\); índices arriba y abajo con \(g\).</li><li>Grupos: orden de un grupo finito; subgrupo; representación \(D(g_1g_2)=D(g_1)D(g_2)\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: identidad vectorial con índices</h4><p>Demuestra \(\boldsymbol{a}\times(\boldsymbol{b}\times\boldsymbol{c})=\boldsymbol{b}(\boldsymbol{a}\cdot\boldsymbol{c})-\boldsymbol{c}(\boldsymbol{a}\cdot\boldsymbol{b})\).</p><p><b>Solución.</b> \(\varepsilon_{ijk}a_j\varepsilon_{klm}b_lc_m=(\delta_{il}\delta_{jm}-\delta_{im}\delta_{jl})a_jb_lc_m=b_i(a_jc_j)-c_i(a_jb_j)\).</p><p><b>Verificación.</b> Con \(\boldsymbol{a}=\boldsymbol{b}=\hat x\), \(\boldsymbol{c}=\hat y\): izquierda \(\hat x\times\hat z=-\hat y\); derecha \(\hat x\cdot0-\hat y\cdot1=-\hat y\).</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Repetir un índice más de dos veces en un término.</li><li>Confundir rotar el vector con rotar los ejes (cambia el signo de \(\theta\)).</li><li>Pensar que toda matriz de \(3\times3\) es un tensor (debe transformar bien).</li><li>Olvidar que en relatividad \(g_{\mu\nu}\) tiene signos distintos en tiempo y espacio.</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lección F2.1 (matrices).</p><p><b>Sigue con:</b> módulo 3, mecánica clásica (F3.1).</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(v'_i=R_{ij}v_j\),  \(T'_{ij}=R_{ik}R_{jl}T_{kl}\)</td><td>\(R^{T}R=I\),  \(\det R=1\)</td></tr><tr><td>\((\boldsymbol{a}\times\boldsymbol{b})_i=\varepsilon_{ijk}a_jb_k\)</td><td>\(\varepsilon_{ijk}\varepsilon_{ilm}=\delta_{jl}\delta_{km}-\delta_{jm}\delta_{kl}\)</td></tr><tr><td>\(\delta_{ii}=3\),  \(\varepsilon_{ijk}\varepsilon_{ijk}=6\)</td><td>\([L_i,L_j]=i\varepsilon_{ijk}L_k\)</td></tr></table></div><p><b>Idea clave:</b> un tensor es un objeto cuyas componentes cambian de forma fija al rotar; así las leyes no dependen de los ejes.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> ¿Por qué una ley física escrita como igualdad entre tensores vale en cualquier sistema de ejes rotados?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(T'_{ij}=R_{ik}R_{jl}T_{kl}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Ambos lados transforman igual: si \(A_{ij}=B_{ij}\) en un sistema, \(R_{ik}R_{jl}A_{kl}=R_{ik}R_{jl}B_{kl}\) en el otro.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Calcula \(\delta_{ii}\) en 3D.</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\delta_{ii}=\delta_{11}+\delta_{22}+\delta_{33}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>¿Cuánto valen \(\varepsilon_{123}\), \(\varepsilon_{213}\) y \(\varepsilon_{112}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Permutación par \(+1\), impar \(-1\), repetido \(0\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(+1\), \(-1\) y \(0\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Escribe \((\boldsymbol{a}\times\boldsymbol{b})_3\) con \(\varepsilon_{ijk}\) y simplifícalo.</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\((\boldsymbol{a}\times\boldsymbol{b})_i=\varepsilon_{ijk}a_jb_k\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\varepsilon_{3jk}a_jb_k=a_1b_2-a_2b_1\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Los ejes giran \(\theta=30^\circ\). Halla las componentes nuevas de \(\boldsymbol{v}=(2,0)\).</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="145" height="103" role="img" aria-label="Figura" viewBox="0 0 96.78 68.56">
+<defs>
+<g>
+<g id="fF2-7-1-glyph-0-0">
+<path d="M 4.16 -1.14 C 4.16 -1.22 4.09 -1.23 4.05 -1.23 C 3.94 -1.23 3.92 -1.19 3.91 -1.09 C 3.75 -0.58 3.3 -0.14 2.84 -0.14 C 2.58 -0.14 2.39 -0.31 2.39 -0.66 C 2.39 -0.81 2.44 -0.98 2.55 -1.44 L 2.81 -2.52 C 2.92 -2.94 3.2 -3.27 3.56 -3.27 C 3.59 -3.27 3.8 -3.27 3.97 -3.16 C 3.63 -3.08 3.61 -2.77 3.61 -2.73 C 3.61 -2.56 3.73 -2.44 3.91 -2.44 C 4.09 -2.44 4.36 -2.58 4.36 -2.92 C 4.36 -3.36 3.86 -3.5 3.56 -3.5 C 3.19 -3.5 2.89 -3.23 2.7 -2.92 C 2.53 -3.34 2.13 -3.5 1.8 -3.5 C 0.94 -3.5 0.45 -2.5 0.45 -2.28 C 0.45 -2.2 0.5 -2.17 0.58 -2.17 C 0.67 -2.17 0.69 -2.22 0.7 -2.31 C 0.89 -2.89 1.36 -3.27 1.78 -3.27 C 2.08 -3.27 2.23 -3.05 2.23 -2.77 C 2.23 -2.61 2.14 -2.23 2.08 -1.98 L 1.81 -0.91 C 1.69 -0.47 1.41 -0.14 1.05 -0.14 C 1.02 -0.14 0.81 -0.14 0.66 -0.25 C 1.02 -0.34 1.02 -0.69 1.02 -0.69 C 1.02 -0.86 0.88 -0.97 0.7 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.47 0.08 1.77 -0.23 1.91 -0.48 C 2.08 -0.11 2.44 0.08 2.81 0.08 C 3.69 0.08 4.16 -0.91 4.16 -1.14 Z M 4.16 -1.14 "/>
+</g>
+<g id="fF2-7-1-glyph-0-1">
+<path d="M 4.11 -2.98 C 4.14 -3.09 4.14 -3.11 4.14 -3.17 C 4.14 -3.36 3.98 -3.42 3.88 -3.42 C 3.84 -3.42 3.66 -3.41 3.56 -3.2 C 3.55 -3.16 3.47 -2.87 3.44 -2.7 L 2.95 -0.81 C 2.95 -0.78 2.61 -0.14 2.03 -0.14 C 1.64 -0.14 1.5 -0.42 1.5 -0.78 C 1.5 -1.25 1.78 -1.95 1.95 -2.41 C 2.03 -2.61 2.06 -2.67 2.06 -2.81 C 2.06 -3.25 1.72 -3.5 1.34 -3.5 C 0.56 -3.5 0.23 -2.37 0.23 -2.28 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.22 0.48 -2.31 C 0.7 -3 1.03 -3.27 1.33 -3.27 C 1.44 -3.27 1.52 -3.19 1.52 -3.02 C 1.52 -2.84 1.45 -2.66 1.39 -2.52 C 1.06 -1.67 0.94 -1.28 0.94 -0.91 C 0.94 -0.12 1.52 0.08 1.98 0.08 C 2.36 0.08 2.63 -0.09 2.81 -0.27 C 2.7 0.17 2.63 0.48 2.33 0.86 C 2.06 1.19 1.75 1.39 1.39 1.39 C 1.27 1.39 0.95 1.38 0.8 1.14 C 1.22 1.09 1.25 0.75 1.25 0.7 C 1.25 0.5 1.11 0.41 0.94 0.41 C 0.77 0.41 0.48 0.53 0.48 0.92 C 0.48 1.3 0.83 1.61 1.39 1.61 C 2.2 1.61 3.11 0.97 3.34 0.02 Z M 4.11 -2.98 "/>
+</g>
+<g id="fF2-7-1-glyph-0-2">
+<path d="M 3.8 -3.89 C 3.8 -4.87 3.42 -5.58 2.75 -5.58 C 1.58 -5.58 0.34 -3.37 0.34 -1.61 C 0.34 -0.84 0.61 0.08 1.39 0.08 C 2.55 0.08 3.8 -2.06 3.8 -3.89 Z M 2.98 -2.89 L 1.23 -2.89 C 1.61 -4.48 2.25 -5.36 2.75 -5.36 C 3.22 -5.36 3.22 -4.5 3.22 -4.36 C 3.22 -3.91 3.08 -3.27 2.98 -2.89 Z M 2.92 -2.61 C 2.55 -1.02 1.89 -0.14 1.41 -0.14 C 0.97 -0.14 0.92 -0.78 0.92 -1.14 C 0.92 -1.64 1.08 -2.28 1.17 -2.61 Z M 2.92 -2.61 "/>
+</g>
+<g id="fF2-7-1-glyph-1-0">
+<path d="M 1.92 -2.98 C 1.92 -3.19 1.73 -3.31 1.56 -3.31 C 1.36 -3.31 1.27 -3.19 1.23 -3.06 L 0.39 -0.47 C 0.36 -0.39 0.36 -0.37 0.36 -0.37 C 0.36 -0.3 0.55 -0.23 0.61 -0.23 C 0.66 -0.23 0.69 -0.28 0.7 -0.33 L 1.86 -2.78 C 1.91 -2.87 1.92 -2.91 1.92 -2.98 Z M 1.92 -2.98 "/>
+</g>
+<g id="fF2-7-1-glyph-2-0">
+<path d="M 4.28 -2.87 C 4.28 -3.59 3.75 -3.59 3.75 -3.59 C 3.44 -3.59 3.14 -3.25 3.14 -2.98 C 3.14 -2.77 3.31 -2.67 3.38 -2.62 C 3.72 -2.44 3.78 -2.3 3.78 -2.12 C 3.78 -1.95 3.31 -0.22 2.39 -0.22 C 1.83 -0.22 1.83 -0.7 1.83 -0.84 C 1.83 -1.3 2.05 -1.87 2.3 -2.52 C 2.36 -2.67 2.39 -2.73 2.39 -2.87 C 2.39 -3.33 1.92 -3.58 1.48 -3.58 C 0.66 -3.58 0.25 -2.5 0.25 -2.34 C 0.25 -2.23 0.38 -2.23 0.44 -2.23 C 0.53 -2.23 0.59 -2.23 0.63 -2.34 C 0.88 -3.19 1.3 -3.3 1.44 -3.3 C 1.5 -3.3 1.58 -3.3 1.58 -3.12 C 1.58 -2.95 1.48 -2.72 1.45 -2.66 C 1.09 -1.73 0.97 -1.37 0.97 -1 C 0.97 -0.16 1.66 0.06 2.34 0.06 C 3.7 0.06 4.28 -2.19 4.28 -2.87 Z M 4.28 -2.87 "/>
+</g>
+</g>
+<clipPath id="fF2-7-1-clip-0">
+<path clip-rule="nonzero" d="M 20 18 L 72 18 L 72 68.13 L 20 68.13 Z M 20 18 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -4.25 0 L 50.63 0 " transform="matrix(0.99, 0, 0, -0.99, 31.53, 60.83)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 82.03, 60.83)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-7-1-glyph-0-0" x="86.04" y="62.53"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -4.25 L 0 46.37 " transform="matrix(0.99, 0, 0, -0.99, 31.53, 60.83)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 31.53, 14.55)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-7-1-glyph-0-1" x="29.31" y="9"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 42 24.25 " transform="matrix(0.99, 0, 0, -0.99, 31.53, 60.83)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.86, -0.5, -0.5, -0.86, 73.43, 36.63)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-7-1-glyph-0-0" x="77.42" y="39.58"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-7-1-glyph-1-0" x="82.15" y="36.79"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L -22.12 38.32 " transform="matrix(0.99, 0, 0, -0.99, 31.53, 60.83)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.5, -0.86, -0.86, 0.5, 9.45, 22.58)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-7-1-glyph-0-1" x="5.79" y="17.06"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-7-1-glyph-1-0" x="10.24" y="14.26"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 14.88 0 C 14.88 2.61 14.19 5.18 12.89 7.44 " transform="matrix(0.99, 0, 0, -0.99, 31.53, 60.83)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-7-1-glyph-0-2" x="49.52" y="58.93"/>
+</g>
+<g clip-path="url(#fF2-7-1-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 43.14%, 23.53%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 28.97 30.91 " transform="matrix(0.99, 0, 0, -0.99, 31.53, 60.83)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(0%, 43.14%, 23.53%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 43.14%, 23.53%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.68, -0.72, -0.72, -0.68, 58.59, 31.96)"/>
+<g fill="rgb(0%, 43.14%, 23.53%)" fill-opacity="1">
+<use xlink:href="#fF2-7-1-glyph-2-0" x="67.22" y="23.02"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(v'_x=v_x\cos\theta+v_y\sin\theta\),  \(v'_y=-v_x\sin\theta+v_y\cos\theta\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(v'=(\sqrt3,\,-1)\), es decir, \((1.73,\,-1)\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Comprueba que \(|\boldsymbol{v}|\) no cambia en el ejercicio anterior.</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(|\boldsymbol{v}'|^{2}=v'_iv'_i\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3+1=4=2^{2}\): no cambia</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>¿Cuántas componentes independientes tiene un tensor simétrico de rango 2 en 3D? ¿Y uno antisimétrico?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Simétrico: \(n(n+1)/2\); antisimétrico: \(n(n-1)/2\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>6 y 3</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Calcula la traza del tensor \(T=\begin{pmatrix}1&amp;2&amp;0\\2&amp;3&amp;1\\0&amp;1&amp;5\end{pmatrix}\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(T_{ii}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(9\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Separa \(T=\begin{pmatrix}1&amp;4\\2&amp;3\end{pmatrix}\) en parte simétrica y antisimétrica.</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(S=\tfrac12(T+T^{T})\),  \(A=\tfrac12(T-T^{T})\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(S=\begin{pmatrix}1&amp;3\\3&amp;3\end{pmatrix}\), \(A=\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>¿Es un grupo el conjunto \(\{1,-1,i,-i\}\) con la multiplicación? ¿Qué orden tiene?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Cerradura, neutro, inversos</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Sí; orden 4 (neutro \(1\); inversos \(i\leftrightarrow-i\), \(-1\leftrightarrow-1\))</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Calcula \(\varepsilon_{ijk}\varepsilon_{ijk}\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\varepsilon_{ijk}\varepsilon_{ilm}=\delta_{jl}\delta_{km}-\delta_{jm}\delta_{kl}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(6\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>¿Es ortogonal la matriz \(\begin{pmatrix}0&amp;1\\-1&amp;0\end{pmatrix}\)? ¿Qué rotación representa?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(R^{T}R=I\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Sí (\(R^{T}R=I\), \(\det=1\)): rotación de \(90^\circ\) (de ejes, o del vector en \(-90^\circ\))</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Según el teorema de Noether, ¿qué cantidad se conserva si un sistema es invariante bajo rotaciones? ¿Y bajo traslaciones en el tiempo?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Rotaciones: el momento angular. Traslaciones en el tiempo: la energía.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Demuestra con índices que \(\nabla\cdot(\nabla\times\boldsymbol{A})=0\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\partial_i\varepsilon_{ijk}\partial_jA_k=0\) porque \(\varepsilon\) es antisimétrico en \(i,j\) y \(\partial_i\partial_j\) es simétrico.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Demuestra con índices que \((\boldsymbol{a}\times\boldsymbol{b})\cdot(\boldsymbol{c}\times\boldsymbol{d})=(\boldsymbol{a}\cdot\boldsymbol{c})(\boldsymbol{b}\cdot\boldsymbol{d})-(\boldsymbol{a}\cdot\boldsymbol{d})(\boldsymbol{b}\cdot\boldsymbol{c})\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\varepsilon_{ijk}a_jb_k\varepsilon_{ilm}c_ld_m=(\delta_{jl}\delta_{km}-\delta_{jm}\delta_{kl})a_jb_kc_ld_m\), que da el resultado.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Usa \(\varepsilon\varepsilon\) para obtener \(\nabla\times(\nabla\times\boldsymbol{A})=\nabla(\nabla\cdot\boldsymbol{A})-\nabla^{2}\boldsymbol{A}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\varepsilon_{ijk}\partial_j\varepsilon_{klm}\partial_lA_m=(\delta_{il}\delta_{jm}-\delta_{im}\delta_{jl})\partial_j\partial_lA_m=\partial_i(\partial_mA_m)-\partial^{2}A_i\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Ejes rotados \(45^\circ\) en el plano. El tensor \(T=\begin{pmatrix}3&amp;1\\1&amp;3\end{pmatrix}\), ¿qué componentes tiene en los ejes nuevos?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="153" height="108" role="img" aria-label="Figura" viewBox="0 0 101.67 71.68">
+<defs>
+<g>
+<g id="fF2-7-2-glyph-0-0">
+<path d="M 4.17 -1.14 C 4.17 -1.22 4.11 -1.23 4.05 -1.23 C 3.95 -1.23 3.94 -1.19 3.91 -1.11 C 3.75 -0.58 3.3 -0.14 2.84 -0.14 C 2.58 -0.14 2.39 -0.31 2.39 -0.66 C 2.39 -0.81 2.44 -0.98 2.55 -1.44 L 2.81 -2.53 C 2.92 -2.94 3.2 -3.28 3.56 -3.28 C 3.61 -3.28 3.81 -3.28 3.98 -3.17 C 3.63 -3.08 3.61 -2.77 3.61 -2.73 C 3.61 -2.56 3.75 -2.44 3.92 -2.44 C 4.09 -2.44 4.36 -2.58 4.36 -2.92 C 4.36 -3.37 3.86 -3.5 3.58 -3.5 C 3.2 -3.5 2.89 -3.23 2.72 -2.92 C 2.55 -3.34 2.13 -3.5 1.8 -3.5 C 0.94 -3.5 0.45 -2.52 0.45 -2.28 C 0.45 -2.22 0.52 -2.19 0.58 -2.19 C 0.67 -2.19 0.69 -2.22 0.7 -2.31 C 0.89 -2.89 1.36 -3.28 1.78 -3.28 C 2.09 -3.28 2.23 -3.06 2.23 -2.77 C 2.23 -2.61 2.14 -2.25 2.08 -2 L 1.81 -0.91 C 1.7 -0.47 1.41 -0.14 1.06 -0.14 C 1.03 -0.14 0.81 -0.14 0.66 -0.25 C 1.02 -0.34 1.02 -0.69 1.02 -0.69 C 1.02 -0.86 0.88 -0.97 0.7 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.47 0.08 1.77 -0.23 1.91 -0.48 C 2.08 -0.11 2.44 0.08 2.83 0.08 C 3.69 0.08 4.17 -0.91 4.17 -1.14 Z M 4.17 -1.14 "/>
+</g>
+<g id="fF2-7-2-glyph-0-1">
+<path d="M 4.11 -3 C 4.14 -3.11 4.14 -3.12 4.14 -3.17 C 4.14 -3.37 3.98 -3.42 3.89 -3.42 C 3.84 -3.42 3.67 -3.41 3.56 -3.2 C 3.55 -3.17 3.48 -2.87 3.44 -2.72 L 2.95 -0.81 C 2.95 -0.78 2.61 -0.14 2.03 -0.14 C 1.64 -0.14 1.52 -0.42 1.52 -0.78 C 1.52 -1.25 1.78 -1.95 1.95 -2.41 C 2.05 -2.61 2.06 -2.69 2.06 -2.83 C 2.06 -3.27 1.72 -3.5 1.34 -3.5 C 0.56 -3.5 0.23 -2.37 0.23 -2.28 C 0.23 -2.22 0.3 -2.19 0.36 -2.19 C 0.45 -2.19 0.47 -2.23 0.48 -2.31 C 0.7 -3 1.05 -3.28 1.33 -3.28 C 1.44 -3.28 1.52 -3.2 1.52 -3.02 C 1.52 -2.84 1.45 -2.67 1.39 -2.53 C 1.08 -1.69 0.94 -1.28 0.94 -0.91 C 0.94 -0.12 1.53 0.08 2 0.08 C 2.36 0.08 2.64 -0.09 2.83 -0.27 C 2.72 0.17 2.64 0.48 2.33 0.86 C 2.08 1.19 1.75 1.39 1.39 1.39 C 1.27 1.39 0.95 1.38 0.8 1.14 C 1.22 1.11 1.25 0.75 1.25 0.7 C 1.25 0.52 1.11 0.41 0.94 0.41 C 0.77 0.41 0.48 0.55 0.48 0.92 C 0.48 1.3 0.83 1.63 1.39 1.63 C 2.2 1.63 3.13 0.97 3.36 0.02 Z M 4.11 -3 "/>
+</g>
+<g id="fF2-7-2-glyph-0-2">
+<path d="M 3.8 -3.89 C 3.8 -4.89 3.42 -5.59 2.77 -5.59 C 1.58 -5.59 0.34 -3.37 0.34 -1.61 C 0.34 -0.84 0.61 0.08 1.39 0.08 C 2.56 0.08 3.8 -2.08 3.8 -3.89 Z M 3 -2.89 L 1.23 -2.89 C 1.61 -4.5 2.27 -5.36 2.75 -5.36 C 3.23 -5.36 3.23 -4.52 3.23 -4.36 C 3.23 -3.92 3.09 -3.28 3 -2.89 Z M 2.92 -2.62 C 2.55 -1.03 1.89 -0.14 1.41 -0.14 C 0.97 -0.14 0.92 -0.78 0.92 -1.14 C 0.92 -1.64 1.08 -2.28 1.17 -2.62 Z M 2.92 -2.62 "/>
+</g>
+<g id="fF2-7-2-glyph-1-0">
+<path d="M 1.92 -2.98 C 1.92 -3.19 1.73 -3.33 1.56 -3.33 C 1.38 -3.33 1.28 -3.19 1.23 -3.06 L 0.39 -0.47 C 0.36 -0.41 0.36 -0.37 0.36 -0.37 C 0.36 -0.3 0.55 -0.23 0.61 -0.23 C 0.66 -0.23 0.69 -0.28 0.7 -0.33 L 1.86 -2.8 C 1.91 -2.87 1.92 -2.92 1.92 -2.98 Z M 1.92 -2.98 "/>
+</g>
+<g id="fF2-7-2-glyph-2-0">
+<path d="M 4.3 -2.87 C 4.3 -3.59 3.75 -3.59 3.75 -3.59 C 3.44 -3.59 3.16 -3.27 3.16 -3 C 3.16 -2.77 3.31 -2.67 3.39 -2.64 C 3.72 -2.44 3.78 -2.3 3.78 -2.14 C 3.78 -1.95 3.33 -0.22 2.39 -0.22 C 1.83 -0.22 1.83 -0.7 1.83 -0.84 C 1.83 -1.3 2.05 -1.87 2.3 -2.52 C 2.36 -2.67 2.39 -2.75 2.39 -2.87 C 2.39 -3.33 1.92 -3.59 1.5 -3.59 C 0.66 -3.59 0.25 -2.52 0.25 -2.34 C 0.25 -2.23 0.38 -2.23 0.44 -2.23 C 0.55 -2.23 0.59 -2.23 0.63 -2.34 C 0.88 -3.2 1.3 -3.3 1.44 -3.3 C 1.5 -3.3 1.58 -3.3 1.58 -3.14 C 1.58 -2.95 1.48 -2.72 1.45 -2.66 C 1.09 -1.73 0.97 -1.37 0.97 -1 C 0.97 -0.16 1.66 0.06 2.34 0.06 C 3.72 0.06 4.3 -2.19 4.3 -2.87 Z M 4.3 -2.87 "/>
+</g>
+</g>
+<clipPath id="fF2-7-2-clip-0">
+<path clip-rule="nonzero" d="M 21 19 L 76 19 L 76 71.36 L 21 71.36 Z M 21 19 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -4.53 0 L 54.03 0 " transform="matrix(1, 0, 0, -1, 32.94, 64.05)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(1, 0, 0, -1, 86.92, 64.05)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-7-2-glyph-0-0" x="90.94" y="65.76"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -4.53 L 0 49.49 " transform="matrix(1, 0, 0, -1, 32.94, 64.05)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -1, -1, 0, 32.94, 14.58)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-7-2-glyph-0-1" x="30.71" y="9.02"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 44.82 25.88 " transform="matrix(1, 0, 0, -1, 32.94, 64.05)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0.86, -0.5, -0.5, -0.86, 77.73, 38.18)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-7-2-glyph-0-0" x="81.72" y="41.14"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-7-2-glyph-1-0" x="86.47" y="38.34"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L -23.61 40.9 " transform="matrix(1, 0, 0, -1, 32.94, 64.05)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.5, -0.86, -0.86, 0.5, 9.33, 23.16)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-7-2-glyph-0-1" x="5.67" y="17.63"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-7-2-glyph-1-0" x="10.12" y="14.83"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 15.87 0 C 15.87 2.79 15.14 5.53 13.75 7.94 " transform="matrix(1, 0, 0, -1, 32.94, 64.05)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-7-2-glyph-0-2" x="52.3" y="61.84"/>
+</g>
+<g clip-path="url(#fF2-7-2-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 43.14%, 23.53%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 31.1 33.17 " transform="matrix(1, 0, 0, -1, 32.94, 64.05)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(0%, 43.14%, 23.53%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 43.14%, 23.53%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.65 Z M 5.67 0 " transform="matrix(0.68, -0.73, -0.73, -0.68, 62.17, 32.87)"/>
+<g fill="rgb(0%, 43.14%, 23.53%)" fill-opacity="1">
+<use xlink:href="#fF2-7-2-glyph-2-0" x="70.82" y="23.91"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(T'=\operatorname{diag}(4,2)\) (los ejes nuevos son los principales)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>El tensor de esfuerzos en un punto es \(\sigma=\begin{pmatrix}50&amp;20\\20&amp;10\end{pmatrix}\,\mathrm{MPa}\). Halla los esfuerzos principales.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\sigma_1=\) \(58.3\,\mathrm{MPa}\); \(\sigma_2=\) \(1.72\,\mathrm{MPa}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>El tensor de inercia de un cubo uniforme de masa \(M\) y lado \(a\) respecto a una esquina tiene \(I_{xx}=\tfrac23Ma^{2}\) e \(I_{xy}=-\tfrac14Ma^{2}\). Halla el momento principal mayor (eje de la diagonal es el menor, \(\tfrac16Ma^{2}\)).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tfrac{11}{12}Ma^{2}\) (doble; la traza \(2Ma^{2}=\tfrac16+2\cdot\tfrac{11}{12}\))</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Muestra que \(L_i=-i\varepsilon_{ijk}x_j\partial_k\) cumple \([L_x,L_y]=iL_z\) (en unidades con \(\hbar=1\)).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Con \([x_i,\partial_j]=-\delta_{ij}\), desarrollando \(L_xL_y-L_yL_x=-(y\partial_x-x\partial_y)=iL_z\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Un tensor antisimétrico \(A_{ij}\) en 3D equivale a un vector \(w_k=\tfrac12\varepsilon_{kij}A_{ij}\). Halla \(\boldsymbol{w}\) si \(A_{12}=3\), \(A_{13}=-1\), \(A_{23}=2\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\boldsymbol{w}=(A_{23},A_{31},A_{12})=(2,\,1,\,3)\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>En relatividad especial, con \(g=\operatorname{diag}(-1,1,1,1)\) y \(c=1\), calcula el intervalo \(ds^{2}\) entre dos eventos separados por \(dt=5\), \(dx=3\). ¿Es temporal o espacial?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(ds^{2}=-25+9=-16\): temporal</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Escribe la tabla de multiplicar del grupo \(C_3\) de rotaciones de un triángulo (0°, 120°, 240°). ¿Es abeliano?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(e,r,r^{2}\) con \(r^{3}=e\); \(r\cdot r=r^{2}\), \(r\cdot r^{2}=e\), \(r^{2}\cdot r^{2}=r\). Es abeliano.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>El grupo \(S_3\) de permutaciones de 3 objetos tiene 6 elementos. ¿Es abeliano? Da un ejemplo de dos permutaciones que no conmutan.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>No es abeliano: por ejemplo, \((12)(13)=(132)\) pero \((13)(12)=(123)\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>Muestra que las matrices \(\begin{pmatrix}\cos\theta&amp;-\sin\theta\\\sin\theta&amp;\cos\theta\end{pmatrix}\) forman un grupo y que \(R(\alpha)R(\beta)=R(\alpha+\beta)\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Cerradura y neutro con identidades de suma de ángulos; inverso \(R(-\theta)\); \(R(\alpha)R(\beta)=R(\alpha+\beta)\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>Halla el generador \(J\) de las rotaciones en el plano: \(R(\theta)=e^{-i\theta J}\). Comprueba con la serie hasta segundo orden.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(J=\begin{pmatrix}0&amp;-i\\i&amp;0\end{pmatrix}\); \(I-i\theta J-\tfrac12\theta^{2}I\) coincide con \(\cos\theta\approx1-\tfrac12\theta^{2}\), \(\sin\theta\approx\theta\)</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra que la contracción \(T_{ii}\) de un tensor de rango 2 es invariante bajo rotaciones.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(T'_{ii}=R_{ik}R_{il}T_{kl}=\delta_{kl}T_{kl}=T_{kk}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Demuestra que si \(T_{ij}\) es simétrico en un sistema de ejes, lo es en todos.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(T'_{ji}=R_{jk}R_{il}T_{kl}=R_{jk}R_{il}T_{lk}=T'_{ij}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Usa Noether: una partícula se mueve en un potencial \(V(x,y)\) que solo depende de \(y\). ¿Qué componente del momento se conserva? ¿Y si \(V\) depende solo de \(r\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Solo \(V(y)\): se conserva \(p_x\). Solo \(V(r)\): se conserva \(L_z\) (en 3D, todo \(\boldsymbol{L}\)).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>El tensor electromagnético \(F_{\mu\nu}\) es antisimétrico en 4D. ¿Cuántas componentes independientes tiene y qué campos contiene?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>6 componentes: las 3 de \(\boldsymbol{E}\) y las 3 de \(\boldsymbol{B}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>Muestra que las matrices de Pauli divididas por 2 cumplen la misma álgebra que \(L_i\): \([\tfrac{\sigma_x}2,\tfrac{\sigma_y}2]=i\tfrac{\sigma_z}2\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tfrac14[\sigma_x,\sigma_y]=\tfrac14(2i\sigma_z)=i\tfrac{\sigma_z}2\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>Una transformación de Lorentz en \(x\) con \(v=0.6\) (\(c=1\)). Escribe su matriz \(\Lambda\) en \((t,x)\) y comprueba que conserva \(-t^{2}+x^{2}\) para el evento \((t,x)=(5,3)\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\Lambda=\gamma\begin{pmatrix}1&amp;-v\\-v&amp;1\end{pmatrix}\), \(\gamma=1.25\); \((t',x')=(4.0,\,0.0)\) y \(-16=-16\)</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="F2-7"><a class="nw-pdf" href="../../repasos/fis-01/Teoria_F2-7.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/fis-01/Basicos_F2-7.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/fis-01/Practica_F2-7.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/fis-01/Respuestas_F2-7.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="F2-7"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../fis-01/F2-6.html">← <span data-en="Green’s functions">Funciones de Green</span></a><a href="../../mecanica-segunda-ley.html"><span data-en="Newton’s laws and polar coordinates">Leyes de Newton y coordenadas polares</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

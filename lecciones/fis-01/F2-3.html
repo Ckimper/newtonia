@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Fourier series and transform | Newtonia">Series y transformada de Fourier | Newtonia</title>
+<meta name="description" content="Lección F2.3 de Newtonia: Series y transformada de Fourier. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#f2" data-en="2. Mathematical methods">2. Métodos matemáticos</a></p><h1 class="frsm-title" data-en="Fourier series and transform">Series y transformada de Fourier</h1><p class="frsm-lead"><span data-en="Lesson F2.3">Lección F2.3</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>¿Qué notas componen el sonido de un violín? ¿Cómo se resuelve la ecuación del calor en una barra? ¿Por qué una partícula bien localizada tiene un momento muy incierto? Todo se responde descomponiendo una función en ondas senoidales: series de Fourier para funciones periódicas y transformada de Fourier para las demás.</p><h3>Ideas fundamentales</h3><p>Las funciones \(\{1,\cos\tfrac{n\pi x}{L},\sin\tfrac{n\pi x}{L}\}\) son una base ortogonal en \((-L,L)\). Proyectando:</p><div class="nw-eq">\[a_n=\frac1L\int_{-L}^{L}f(x)\cos\frac{n\pi x}{L}dx,\qquad b_n=\frac1L\int_{-L}^{L}f(x)\sin\frac{n\pi x}{L}dx.\]</div><p>Una función par solo tiene cosenos; una impar, solo senos. En una discontinuidad la serie converge al promedio y cerca de ella aparece un sobrepaso de un \(9\%\) (fenómeno de Gibbs).</p><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="408" height="101" role="img" aria-label="Figura" viewBox="0 0 271.99 67.05">
+<defs>
+<g>
+<g id="fF2-3-4-glyph-0-0">
+<path d="M 4.13 -1.12 C 4.13 -1.2 4.06 -1.22 4.02 -1.22 C 3.91 -1.22 3.89 -1.17 3.88 -1.09 C 3.72 -0.56 3.27 -0.14 2.81 -0.14 C 2.55 -0.14 2.36 -0.31 2.36 -0.64 C 2.36 -0.8 2.41 -0.98 2.52 -1.42 L 2.8 -2.5 C 2.91 -2.91 3.17 -3.25 3.53 -3.25 C 3.56 -3.25 3.77 -3.25 3.94 -3.14 C 3.59 -3.05 3.58 -2.75 3.58 -2.72 C 3.58 -2.53 3.7 -2.42 3.88 -2.42 C 4.06 -2.42 4.33 -2.55 4.33 -2.89 C 4.33 -3.34 3.83 -3.47 3.53 -3.47 C 3.17 -3.47 2.88 -3.2 2.69 -2.91 C 2.52 -3.31 2.11 -3.47 1.78 -3.47 C 0.92 -3.47 0.45 -2.48 0.45 -2.27 C 0.45 -2.19 0.5 -2.16 0.56 -2.16 C 0.66 -2.16 0.67 -2.2 0.7 -2.3 C 0.88 -2.87 1.36 -3.25 1.77 -3.25 C 2.06 -3.25 2.22 -3.03 2.22 -2.75 C 2.22 -2.58 2.13 -2.22 2.06 -1.97 L 1.8 -0.89 C 1.69 -0.47 1.41 -0.14 1.05 -0.14 C 1.02 -0.14 0.81 -0.14 0.64 -0.25 C 1 -0.34 1 -0.67 1 -0.67 C 1 -0.86 0.86 -0.97 0.69 -0.97 C 0.48 -0.97 0.25 -0.78 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.03 0.08 C 1.45 0.08 1.75 -0.23 1.89 -0.48 C 2.06 -0.11 2.42 0.08 2.8 0.08 C 3.66 0.08 4.13 -0.91 4.13 -1.12 Z M 4.13 -1.12 "/>
+</g>
+<g id="fF2-3-4-glyph-0-1">
+<path d="M 5.34 -1.94 C 5.34 -2 5.28 -2.05 5.22 -2.05 C 5.14 -2.05 5.13 -1.98 5.06 -1.87 C 4.78 -1.14 4.45 -0.27 3.05 -0.27 L 2.05 -0.27 C 1.97 -0.28 1.95 -0.28 1.95 -0.33 C 1.95 -0.39 1.97 -0.45 1.98 -0.5 L 3.05 -4.75 C 3.13 -5.02 3.14 -5.11 3.86 -5.11 C 4.08 -5.11 4.16 -5.11 4.16 -5.27 C 4.16 -5.27 4.14 -5.37 4.03 -5.37 C 3.86 -5.37 3.63 -5.36 3.45 -5.34 L 2.89 -5.34 C 2.08 -5.34 1.89 -5.37 1.83 -5.37 C 1.8 -5.37 1.67 -5.37 1.67 -5.22 C 1.67 -5.11 1.78 -5.11 1.91 -5.11 C 2.16 -5.11 2.39 -5.11 2.39 -4.98 C 2.39 -4.95 2.38 -4.94 2.36 -4.84 L 1.3 -0.62 C 1.23 -0.33 1.22 -0.27 0.64 -0.27 C 0.48 -0.27 0.39 -0.27 0.39 -0.11 C 0.39 0 0.5 0 0.63 0 L 4.42 0 C 4.63 0 4.63 -0.02 4.69 -0.16 C 4.77 -0.37 5.34 -1.86 5.34 -1.94 Z M 5.34 -1.94 "/>
+</g>
+<g id="fF2-3-4-glyph-0-2">
+<path d="M 4.09 -1.12 C 4.09 -1.2 4.03 -1.22 3.98 -1.22 C 3.88 -1.22 3.86 -1.17 3.83 -1.03 C 3.73 -0.67 3.53 -0.14 3.16 -0.14 C 2.95 -0.14 2.91 -0.31 2.91 -0.53 C 2.91 -0.62 2.92 -0.72 2.95 -0.91 C 2.97 -0.94 3 -1.06 3 -1.14 C 3 -1.8 2.19 -1.94 1.78 -1.98 C 2.08 -2.16 2.34 -2.42 2.44 -2.53 C 2.88 -2.95 3.22 -3.25 3.59 -3.25 C 3.7 -3.25 3.8 -3.22 3.86 -3.14 C 3.44 -3.09 3.44 -2.72 3.44 -2.72 C 3.44 -2.53 3.56 -2.42 3.73 -2.42 C 3.95 -2.42 4.19 -2.59 4.19 -2.92 C 4.19 -3.19 4 -3.47 3.61 -3.47 C 3.16 -3.47 2.75 -3.12 2.3 -2.67 C 1.84 -2.22 1.64 -2.14 1.52 -2.08 L 2.3 -5.22 C 2.3 -5.23 2.33 -5.34 2.33 -5.34 C 2.33 -5.39 2.3 -5.45 2.2 -5.45 C 2.17 -5.45 1.92 -5.44 1.75 -5.42 L 1.3 -5.39 C 1.13 -5.37 1.05 -5.36 1.05 -5.22 C 1.05 -5.11 1.16 -5.11 1.25 -5.11 C 1.64 -5.11 1.64 -5.06 1.64 -4.98 C 1.64 -4.97 1.64 -4.95 1.59 -4.81 L 0.48 -0.34 C 0.45 -0.22 0.45 -0.17 0.45 -0.17 C 0.45 -0.03 0.56 0.08 0.7 0.08 C 0.97 0.08 1.03 -0.17 1.06 -0.28 L 1.44 -1.78 C 1.88 -1.73 2.39 -1.58 2.39 -1.12 C 2.39 -1.09 2.39 -1.05 2.38 -0.97 C 2.36 -0.87 2.34 -0.77 2.34 -0.72 C 2.34 -0.27 2.69 0.08 3.14 0.08 C 3.47 0.08 3.67 -0.17 3.78 -0.31 C 3.97 -0.61 4.09 -1.08 4.09 -1.12 Z M 4.09 -1.12 "/>
+</g>
+<g id="fF2-3-4-glyph-0-3">
+<path d="M 4.52 -4.97 C 4.52 -5.34 4.14 -5.53 3.75 -5.53 C 3.48 -5.53 3 -5.41 2.75 -4.69 C 2.67 -4.5 2.67 -4.48 2.45 -3.39 L 1.88 -3.39 C 1.72 -3.39 1.63 -3.39 1.63 -3.23 C 1.63 -3.12 1.72 -3.12 1.86 -3.12 L 2.41 -3.12 L 1.84 -0.08 C 1.7 0.72 1.58 1.39 1.16 1.39 C 1.14 1.39 0.97 1.39 0.83 1.28 C 1.19 1.2 1.19 0.86 1.19 0.86 C 1.19 0.69 1.05 0.58 0.88 0.58 C 0.66 0.58 0.44 0.75 0.44 1.05 C 0.44 1.39 0.77 1.61 1.16 1.61 C 1.64 1.61 1.97 1.09 2.08 0.91 C 2.36 0.39 2.53 -0.59 2.55 -0.67 L 3.02 -3.12 L 3.73 -3.12 C 3.89 -3.12 4 -3.12 4 -3.28 C 4 -3.39 3.89 -3.39 3.75 -3.39 L 3.06 -3.39 L 3.34 -4.89 C 3.38 -5.03 3.39 -5.11 3.52 -5.2 C 3.61 -5.3 3.67 -5.31 3.77 -5.31 C 3.88 -5.31 4.02 -5.3 4.11 -5.22 C 4.08 -5.2 4.03 -5.19 3.98 -5.16 C 3.84 -5.09 3.75 -4.95 3.75 -4.8 C 3.75 -4.61 3.89 -4.5 4.08 -4.5 C 4.3 -4.5 4.52 -4.7 4.52 -4.97 Z M 4.52 -4.97 "/>
+</g>
+<g id="fF2-3-4-glyph-1-0">
+<path d="M 5.78 -1.97 C 5.78 -2.14 5.61 -2.14 5.5 -2.14 L 0.98 -2.14 C 0.88 -2.14 0.7 -2.14 0.7 -1.97 C 0.7 -1.78 0.88 -1.78 0.98 -1.78 L 5.5 -1.78 C 5.61 -1.78 5.78 -1.78 5.78 -1.97 Z M 5.78 -1.97 "/>
+</g>
+<g id="fF2-3-4-glyph-2-0">
+<path d="M 1.69 -0.03 C 1.69 -0.47 1.53 -0.87 1.16 -0.87 C 0.89 -0.87 0.72 -0.67 0.72 -0.44 C 0.72 -0.2 0.89 0 1.16 0 C 1.34 0 1.45 -0.09 1.47 -0.12 C 1.47 0.13 1.47 0.77 0.88 1.33 C 0.84 1.34 0.83 1.36 0.83 1.41 C 0.83 1.48 0.89 1.53 0.94 1.53 C 1.03 1.53 1.69 0.91 1.69 -0.03 Z M 1.69 -0.03 "/>
+</g>
+<g id="fF2-3-4-glyph-3-0">
+<path d="M 2.78 1.88 C 2.78 1.84 2.77 1.83 2.67 1.73 C 1.59 0.72 1.33 -0.75 1.33 -1.97 C 1.33 -4.23 2.25 -5.3 2.66 -5.66 C 2.77 -5.75 2.78 -5.77 2.78 -5.8 C 2.78 -5.84 2.75 -5.89 2.67 -5.89 C 2.53 -5.89 2.14 -5.5 2.08 -5.42 C 1.03 -4.33 0.81 -2.91 0.81 -1.97 C 0.81 -0.2 1.55 1.2 2.63 1.97 C 2.69 1.97 2.78 1.97 2.78 1.88 Z M 2.78 1.88 "/>
+</g>
+<g id="fF2-3-4-glyph-3-1">
+<path d="M 2.42 -1.97 C 2.42 -2.72 2.3 -3.61 1.81 -4.53 C 1.44 -5.27 0.72 -5.89 0.58 -5.89 C 0.5 -5.89 0.47 -5.84 0.47 -5.8 C 0.47 -5.77 0.47 -5.75 0.56 -5.66 C 1.67 -4.61 1.92 -3.17 1.92 -1.97 C 1.92 0.3 0.98 1.36 0.58 1.72 C 0.48 1.83 0.47 1.83 0.47 1.88 C 0.47 1.91 0.5 1.97 0.58 1.97 C 0.7 1.97 1.09 1.56 1.16 1.5 C 2.2 0.39 2.42 -1.02 2.42 -1.97 Z M 2.42 -1.97 "/>
+</g>
+<g id="fF2-3-4-glyph-3-2">
+<path d="M 3.47 -4.97 L 3.31 -5.12 C 3 -4.77 2.75 -4.77 2.67 -4.77 C 2.48 -4.77 2.31 -4.84 2.13 -4.95 C 1.92 -5.05 1.78 -5.12 1.59 -5.12 C 1.28 -5.12 1.13 -4.95 0.7 -4.5 L 0.86 -4.34 C 1.19 -4.7 1.44 -4.7 1.52 -4.7 C 1.7 -4.7 1.86 -4.62 2.05 -4.52 C 2.27 -4.42 2.41 -4.34 2.58 -4.34 C 2.89 -4.34 3.05 -4.52 3.47 -4.97 Z M 3.47 -4.97 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -57.83 0 L 59.84 0 " transform="matrix(0.99, 0, 0, -0.99, 61.08, 35.61)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 120.27, 35.61)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-0-0" x="124.25" y="37.3"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -26.5 L 0 30.92 " transform="matrix(0.99, 0, 0, -0.99, 61.08, 35.61)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 61.08, 4.92)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -48.19 -19.28 L 0 -19.28 M 0 19.28 L 48.19 19.28 " transform="matrix(0.99, 0, 0, -0.99, 61.08, 35.61)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -48.19 0 L -47.54 -3.1 L -46.9 -6.12 L -46.25 -9.03 L -45.6 -11.75 L -44.95 -14.24 L -44.31 -16.45 L -43.66 -18.36 L -43.02 -19.93 L -42.37 -21.17 L -41.72 -22.06 L -41.08 -22.62 L -40.43 -22.88 L -39.78 -22.86 L -39.13 -22.6 L -38.49 -22.15 L -37.84 -21.56 L -37.2 -20.87 L -36.55 -20.13 L -35.9 -19.4 L -35.26 -18.71 L -34.61 -18.1 L -33.96 -17.62 L -33.31 -17.26 L -32.67 -17.06 L -32.02 -17.01 L -31.37 -17.1 L -30.73 -17.34 L -30.08 -17.69 L -29.44 -18.13 L -28.79 -18.63 L -28.14 -19.17 L -27.49 -19.69 L -26.85 -20.18 L -26.2 -20.61 L -25.55 -20.94 L -24.91 -21.17 L -24.26 -21.27 L -23.62 -21.23 L -22.97 -21.07 L -22.32 -20.79 L -21.67 -20.41 L -21.03 -19.95 L -20.38 -19.44 L -19.73 -18.9 L -19.09 -18.38 L -18.44 -17.91 L -17.8 -17.5 L -17.15 -17.21 L -16.5 -17.04 L -15.85 -17.01 L -15.21 -17.14 L -14.56 -17.41 L -13.91 -17.84 L -13.27 -18.38 L -12.62 -19.03 L -11.97 -19.75 L -11.33 -20.49 L -10.68 -21.21 L -10.03 -21.86 L -9.39 -22.39 L -8.74 -22.75 L -8.09 -22.91 L -7.45 -22.79 L -6.8 -22.39 L -6.15 -21.67 L -5.51 -20.61 L -4.86 -19.21 L -4.21 -17.47 L -3.56 -15.41 L -2.92 -13.06 L -2.27 -10.45 L -1.63 -7.64 L -0.98 -4.66 L -0.33 -1.59 L 0.31 1.5 L 0.96 4.57 L 1.61 7.55 L 2.25 10.37 L 2.9 12.98 L 3.55 15.35 L 4.19 17.41 L 4.84 19.16 L 5.49 20.57 L 6.13 21.64 L 6.78 22.37 L 7.43 22.79 L 8.07 22.91 L 8.72 22.76 L 9.37 22.41 L 10.01 21.88 L 10.66 21.23 L 11.31 20.51 L 11.95 19.77 L 12.6 19.05 L 13.25 18.4 L 13.89 17.85 L 14.54 17.43 L 15.19 17.14 L 15.84 17.01 L 16.48 17.03 L 17.13 17.2 L 17.77 17.49 L 18.42 17.89 L 19.07 18.37 L 19.71 18.89 L 20.36 19.42 L 21.01 19.94 L 21.66 20.4 L 22.3 20.79 L 22.95 21.07 L 23.59 21.23 L 24.24 21.27 L 24.89 21.17 L 25.53 20.95 L 26.18 20.62 L 26.83 20.2 L 27.48 19.71 L 28.12 19.18 L 28.77 18.65 L 29.42 18.14 L 30.06 17.7 L 30.71 17.35 L 31.35 17.11 L 32 17.01 L 32.65 17.05 L 33.3 17.25 L 33.94 17.6 L 34.59 18.09 L 35.24 18.69 L 35.88 19.38 L 36.53 20.11 L 37.17 20.85 L 37.82 21.54 L 38.47 22.14 L 39.12 22.59 L 39.76 22.86 L 40.41 22.89 L 41.06 22.64 L 41.7 22.08 L 42.35 21.2 L 42.99 19.97 L 43.64 18.41 L 44.29 16.51 L 44.94 14.31 L 45.58 11.83 L 46.23 9.11 L 46.88 6.21 L 47.52 3.19 L 48.17 0.09 " transform="matrix(0.99, 0, 0, -0.99, 61.08, 35.61)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-1-0" x="7.48" y="44.76"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-0-1" x="13.97" y="44.76"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-0-1" x="105.75" y="44.76"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 81.92 0 L 187.54 0 " transform="matrix(0.99, 0, 0, -0.99, 61.08, 35.61)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 246.18, 35.61)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-0-0" x="250.16" y="37.58"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-2-0" x="254.86" y="37.58"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-0-2" x="259.96" y="37.58"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 86.74 0 L 98.17 0 L 99.81 0.01 L 101.44 0.01 L 103.08 0.03 L 104.71 0.06 L 106.34 0.11 L 107.98 0.21 L 109.61 0.37 L 111.24 0.66 L 112.88 1.1 L 114.51 1.77 L 116.15 2.75 L 117.78 4.13 L 119.41 5.96 L 121.04 8.3 L 122.68 11.13 L 124.31 14.41 L 125.94 17.96 L 127.58 21.59 L 129.21 25.01 L 130.84 27.93 L 132.48 30.06 L 134.11 31.19 L 135.74 31.19 L 137.38 30.06 L 139.01 27.93 L 140.65 25.01 L 142.28 21.59 L 143.91 17.97 L 145.55 14.41 L 147.18 11.14 L 148.82 8.3 L 150.45 5.96 L 152.08 4.13 L 153.72 2.75 L 155.35 1.77 L 156.98 1.1 L 158.61 0.66 L 160.25 0.37 L 161.88 0.21 L 163.51 0.11 L 165.15 0.06 L 166.78 0.03 L 168.41 0.01 L 170.05 0.01 L 171.68 0 L 183.12 0 " transform="matrix(0.99, 0, 0, -0.99, 61.08, 35.61)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 86.74 0.56 L 88.37 0.7 L 90.01 0.87 L 91.64 1.06 L 93.27 1.3 L 94.91 1.57 L 96.54 1.89 L 98.17 2.25 L 99.81 2.66 L 101.44 3.13 L 103.08 3.65 L 104.71 4.22 L 106.34 4.85 L 107.98 5.52 L 109.61 6.24 L 111.24 7 L 112.88 7.79 L 114.51 8.61 L 116.15 9.44 L 117.78 10.27 L 119.41 11.09 L 121.04 11.88 L 122.68 12.63 L 124.31 13.33 L 125.94 13.95 L 127.58 14.49 L 129.21 14.95 L 130.84 15.29 L 132.48 15.53 L 134.11 15.65 L 135.74 15.65 L 137.38 15.53 L 139.01 15.29 L 140.65 14.95 L 142.28 14.49 L 143.91 13.95 L 145.55 13.33 L 147.18 12.63 L 148.82 11.88 L 150.45 11.09 L 152.08 10.27 L 153.72 9.44 L 155.35 8.61 L 156.98 7.79 L 158.61 7 L 160.25 6.24 L 161.88 5.52 L 163.51 4.85 L 165.15 4.22 L 166.78 3.65 L 168.41 3.13 L 170.05 2.66 L 171.68 2.25 L 173.31 1.89 L 174.95 1.57 L 176.58 1.3 L 178.22 1.06 L 179.85 0.87 L 181.48 0.7 L 183.12 0.56 " transform="matrix(0.99, 0, 0, -0.99, 61.08, 35.61)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-0-3" x="168.26" y="11.44"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-3-0" x="173.14" y="11.44"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-0-0" x="176.38" y="11.44"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-3-1" x="181.08" y="11.44"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-3-2" x="223.53" y="24.25"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-0-3" x="221.79" y="26.32"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-3-0" x="226.66" y="26.32"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-0-2" x="229.91" y="26.32"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-3-4-glyph-3-1" x="234.47" y="26.32"/>
+</g>
+</svg>
+</div></div><p>Cuando \(L\to\infty\) la suma se vuelve integral: la <b>transformada de Fourier</b>. Es lineal, convierte derivadas en productos (\(\widetilde{f'}=ik\tilde f\)) y convoluciones en productos. Una función angosta tiene una transformada ancha: \(\Delta x\,\Delta k\ge\tfrac12\).</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>\(a_n\), \(b_n\) son proyecciones sobre cosenos y senos. Par \(\Rightarrow\) cosenos, impar \(\Rightarrow\) senos. \(\widetilde{f'}=ik\tilde f\); una gaussiana se transforma en gaussiana; \(\Delta x\Delta k\ge\tfrac12\).</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Objeto</b></td><td><b>Símbolo</b></td><td><b>Notas</b></td></tr><tr><td>Coeficientes de la serie</td><td>\(a_n\), \(b_n\), \(c_n\)</td><td>\(c_n=\tfrac12(a_n-ib_n)\)</td></tr><tr><td>Periodo</td><td>\(2L\)</td><td>frecuencia base \(\pi/L\)</td></tr><tr><td>Transformada</td><td>\(\tilde f(k)\)</td><td>\(k\): número de onda</td></tr><tr><td>Delta de Dirac</td><td>\(\delta(x)\)</td><td>\(\int\delta(x)f(x)dx=f(0)\)</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>Serie compleja: \(f=\sum c_ne^{in\pi x/L}\), \(c_n=\dfrac1{2L}\int_{-L}^{L}fe^{-in\pi x/L}dx\).</li><li>Parseval: \(\dfrac1L\int_{-L}^{L}f^{2}dx=\dfrac{a_0^{2}}{2}+\sum(a_n^{2}+b_n^{2})\).</li><li>Inversa: \(f(x)=\dfrac1{\sqrt{2\pi}}\int\tilde f(k)e^{ikx}dk\). Plancherel: \(\int|f|^{2}dx=\int|\tilde f|^{2}dk\).</li><li>Gaussiana: \(f=e^{-ax^{2}}\Rightarrow\tilde f=\dfrac{1}{\sqrt{2a}}e^{-k^{2}/(4a)}\).</li><li>Convolución: \(\widetilde{f*g}=\sqrt{2\pi}\,\tilde f\,\tilde g\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: onda cuadrada</h4><p>\(f=-1\) en \((-\pi,0)\) y \(f=1\) en \((0,\pi)\). Halla su serie.</p><p><b>Solución.</b> Es impar: \(a_n=0\). \(b_n=\tfrac2\pi\int_0^{\pi}\sin nx\,dx=\tfrac{2}{n\pi}(1-\cos n\pi)\), que vale \(\tfrac{4}{n\pi}\) si \(n\) es impar y \(0\) si es par. Así, \(f=\tfrac4\pi\left(\sin x+\tfrac13\sin3x+\tfrac15\sin5x+\dots\right)\).</p><p><b>Verificación.</b> En \(x=\pi/2\): \(\tfrac4\pi(1-\tfrac13+\tfrac15-\dots)=\tfrac4\pi\cdot\tfrac\pi4=1\). Correcto.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Olvidar el factor \(\tfrac12\) en \(a_0\).</li><li>Integrar sobre medio periodo sin duplicar en funciones pares o impares.</li><li>Mezclar convenciones de la transformada (\(\sqrt{2\pi}\) o \(2\pi\) en distintos lugares).</li><li>Esperar convergencia puntual exacta en un salto.</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lección F2.2 (bases ortogonales).</p><p><b>Sigue con:</b> lección F2.4, variable compleja y residuos.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(a_n=\dfrac1L\displaystyle\int_{-L}^{L}f\cos\tfrac{n\pi x}{L}dx\)</td><td>\(b_n=\dfrac1L\displaystyle\int_{-L}^{L}f\sin\tfrac{n\pi x}{L}dx\)</td></tr><tr><td>\(\tilde f(k)=\dfrac1{\sqrt{2\pi}}\displaystyle\int fe^{-ikx}dx\)</td><td>\(\widetilde{f'}=ik\tilde f\),  \(\int|f|^{2}=\int|\tilde f|^{2}\)</td></tr><tr><td>\(e^{-ax^{2}}\to\dfrac{e^{-k^{2}/4a}}{\sqrt{2a}}\)</td><td>\(\int\delta(x-a)f(x)dx=f(a)\)</td></tr></table></div><p><b>Idea clave:</b> toda función razonable es una suma (o integral) de ondas senoidales; los coeficientes son proyecciones.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Una función par en \((-L,L)\), ¿qué términos tiene en su serie de Fourier? ¿Y una impar?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(a_n\) con \(\cos\); \(b_n\) con \(\sin\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Una función par solo tiene cosenos (y \(a_0\)); una impar, solo senos.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Halla \(a_0\) para \(f(x)=x^{2}\) en \((-\pi,\pi)\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(a_0=\dfrac1\pi\int_{-\pi}^{\pi}f\,dx\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(a_0=2\pi^{2}/3\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Halla \(b_n\) para \(f(x)=x\) en \((-\pi,\pi)\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(b_n=\dfrac1\pi\int_{-\pi}^{\pi}x\sin nx\,dx\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(b_n=\dfrac{2(-1)^{n+1}}{n}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>En la onda cuadrada del ejemplo, ¿cuánto vale la amplitud del armónico \(n=3\)?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173" height="82" role="img" aria-label="Figura" viewBox="0 0 115.32 54.45">
+<defs>
+<g>
+<g id="fF2-3-1-glyph-0-0">
+<path d="M 4.14 -1.12 C 4.14 -1.2 4.08 -1.23 4.03 -1.23 C 3.92 -1.23 3.91 -1.17 3.89 -1.09 C 3.73 -0.56 3.28 -0.14 2.83 -0.14 C 2.56 -0.14 2.38 -0.31 2.38 -0.64 C 2.38 -0.81 2.42 -0.98 2.53 -1.42 L 2.8 -2.52 C 2.91 -2.92 3.19 -3.27 3.55 -3.27 C 3.58 -3.27 3.78 -3.27 3.95 -3.14 C 3.61 -3.06 3.59 -2.75 3.59 -2.72 C 3.59 -2.55 3.72 -2.44 3.89 -2.44 C 4.08 -2.44 4.34 -2.56 4.34 -2.91 C 4.34 -3.36 3.84 -3.48 3.55 -3.48 C 3.19 -3.48 2.88 -3.22 2.7 -2.91 C 2.53 -3.33 2.11 -3.48 1.8 -3.48 C 0.94 -3.48 0.45 -2.5 0.45 -2.27 C 0.45 -2.2 0.5 -2.17 0.56 -2.17 C 0.66 -2.17 0.67 -2.2 0.7 -2.3 C 0.89 -2.87 1.36 -3.27 1.77 -3.27 C 2.08 -3.27 2.22 -3.03 2.22 -2.75 C 2.22 -2.59 2.13 -2.23 2.06 -1.98 L 1.8 -0.91 C 1.69 -0.47 1.41 -0.14 1.05 -0.14 C 1.02 -0.14 0.81 -0.14 0.64 -0.25 C 1.02 -0.34 1.02 -0.67 1.02 -0.67 C 1.02 -0.86 0.88 -0.97 0.69 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.45 0.08 1.75 -0.23 1.89 -0.48 C 2.06 -0.11 2.44 0.08 2.81 0.08 C 3.67 0.08 4.14 -0.91 4.14 -1.12 Z M 4.14 -1.12 "/>
+</g>
+<g id="fF2-3-1-glyph-0-1">
+<path d="M 5.36 -1.94 C 5.36 -2.02 5.3 -2.05 5.25 -2.05 C 5.16 -2.05 5.14 -2 5.09 -1.87 C 4.81 -1.14 4.47 -0.27 3.05 -0.27 L 2.05 -0.27 C 1.98 -0.28 1.95 -0.28 1.95 -0.33 C 1.95 -0.39 1.97 -0.45 1.98 -0.5 L 3.06 -4.78 C 3.13 -5.05 3.14 -5.12 3.88 -5.12 C 4.09 -5.12 4.17 -5.12 4.17 -5.28 C 4.17 -5.28 4.16 -5.39 4.05 -5.39 C 3.88 -5.39 3.64 -5.37 3.47 -5.36 L 2.91 -5.36 C 2.08 -5.36 1.89 -5.39 1.84 -5.39 C 1.81 -5.39 1.69 -5.39 1.69 -5.23 C 1.69 -5.12 1.78 -5.12 1.91 -5.12 C 2.17 -5.12 2.41 -5.12 2.41 -5 C 2.41 -4.97 2.39 -4.97 2.38 -4.86 L 1.31 -0.62 C 1.23 -0.33 1.22 -0.27 0.64 -0.27 C 0.48 -0.27 0.39 -0.27 0.39 -0.11 C 0.39 0 0.5 0 0.63 0 L 4.44 0 C 4.64 0 4.64 -0.02 4.7 -0.16 C 4.8 -0.37 5.36 -1.86 5.36 -1.94 Z M 5.36 -1.94 "/>
+</g>
+<g id="fF2-3-1-glyph-1-0">
+<path d="M 5.81 -1.97 C 5.81 -2.16 5.64 -2.16 5.53 -2.16 L 0.98 -2.16 C 0.88 -2.16 0.7 -2.16 0.7 -1.97 C 0.7 -1.8 0.88 -1.8 0.98 -1.8 L 5.53 -1.8 C 5.64 -1.8 5.81 -1.8 5.81 -1.97 Z M 5.81 -1.97 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -47.62 0 L 49.21 0 " transform="matrix(0.99, 0, 0, -0.99, 51.21, 27.71)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 100.13, 27.71)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-1-glyph-0-0" x="104.12" y="29.41"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -21.83 L 0 25.4 " transform="matrix(0.99, 0, 0, -0.99, 51.21, 27.71)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 51.21, 2.37)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -39.68 -15.87 L 0 -15.87 M 0 15.87 L 39.68 15.87 " transform="matrix(0.99, 0, 0, -0.99, 51.21, 27.71)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -39.68 0 L -39.15 -2.55 L -38.62 -5.04 L -38.09 -7.43 L -37.55 -9.67 L -37.02 -11.73 L -36.49 -13.55 L -35.96 -15.12 L -35.42 -16.41 L -34.89 -17.43 L -34.36 -18.17 L -33.83 -18.63 L -33.3 -18.84 L -32.76 -18.83 L -32.23 -18.62 L -31.7 -18.24 L -31.16 -17.75 L -30.63 -17.18 L -29.57 -15.98 L -29.03 -15.41 L -28.5 -14.91 L -27.97 -14.51 L -27.44 -14.22 L -26.9 -14.05 L -26.37 -14 L -25.84 -14.08 L -25.31 -14.28 L -24.77 -14.57 L -24.24 -14.93 L -23.71 -15.34 L -23.17 -15.78 L -22.64 -16.22 L -22.11 -16.62 L -21.58 -16.97 L -21.04 -17.25 L -20.51 -17.43 L -19.98 -17.51 L -19.45 -17.49 L -18.91 -17.35 L -18.38 -17.12 L -17.85 -16.81 L -17.32 -16.43 L -16.78 -16.01 L -16.25 -15.57 L -15.72 -15.14 L -15.18 -14.75 L -14.65 -14.41 L -14.12 -14.17 L -13.59 -14.03 L -13.06 -14.01 L -12.53 -14.11 L -11.99 -14.34 L -11.46 -14.69 L -10.93 -15.14 L -10.39 -15.68 L -9.86 -16.26 L -9.33 -16.88 L -8.8 -17.47 L -8.26 -18 L -7.73 -18.44 L -7.2 -18.74 L -6.67 -18.86 L -6.13 -18.77 L -5.6 -18.44 L -5.07 -17.84 L -4.54 -16.97 L -4 -15.82 L -3.47 -14.39 L -2.94 -12.69 L -2.4 -10.76 L -1.87 -8.61 L -1.34 -6.29 L -0.81 -3.84 L -0.27 -1.31 L 0.26 1.24 L 0.79 3.76 L 1.32 6.22 L 1.86 8.54 L 2.39 10.69 L 2.92 12.64 L 3.45 14.34 L 3.99 15.78 L 4.52 16.94 L 5.05 17.82 L 5.59 18.43 L 6.12 18.77 L 6.65 18.86 L 7.18 18.75 L 7.72 18.45 L 8.25 18.02 L 8.78 17.48 L 9.31 16.89 L 9.84 16.28 L 10.38 15.69 L 10.91 15.16 L 11.44 14.7 L 11.97 14.35 L 12.51 14.12 L 13.04 14.01 L 13.57 14.03 L 14.1 14.17 L 14.64 14.41 L 15.17 14.73 L 15.7 15.13 L 16.23 15.55 L 16.77 16 L 17.3 16.42 L 17.83 16.8 L 18.37 17.12 L 18.9 17.35 L 19.43 17.48 L 19.96 17.51 L 20.5 17.44 L 21.03 17.25 L 21.56 16.98 L 22.09 16.64 L 22.63 16.23 L 23.16 15.79 L 23.69 15.36 L 24.22 14.94 L 24.76 14.58 L 25.29 14.28 L 25.82 14.09 L 26.36 14 L 26.89 14.04 L 27.42 14.21 L 27.95 14.5 L 28.49 14.9 L 29.02 15.39 L 29.55 15.96 L 30.08 16.56 L 30.62 17.17 L 31.15 17.74 L 31.68 18.23 L 32.21 18.61 L 32.74 18.82 L 33.28 18.84 L 33.81 18.64 L 34.34 18.19 L 34.87 17.46 L 35.41 16.45 L 35.94 15.16 L 36.47 13.6 L 37.01 11.78 L 37.54 9.74 L 38.07 7.5 L 38.6 5.12 L 39.14 2.62 L 39.67 0.08 " transform="matrix(0.99, 0, 0, -0.99, 51.21, 27.71)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-1-glyph-1-0" x="5.81" y="36.9"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-1-glyph-0-1" x="12.33" y="36.9"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-1-glyph-0-1" x="87.65" y="36.9"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(b_n=\dfrac{4}{n\pi}\) (\(n\) impar)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\dfrac{4}{3\pi}=\) \(0.424\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>¿A qué valor converge la serie de la onda cuadrada en \(x=0\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Promedio de los límites laterales</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0\) (el promedio de \(-1\) y \(1\))</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>¿Qué periodo y qué frecuencia angular fundamental tiene \(\sin(3x)+\cos(5x)\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Periodo común: \(T=2\pi/\omega_1=2\pi/\omega_2\cdot\) entero</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Periodo \(2\pi\); frecuencia fundamental \(1\,\mathrm{rad}\) por unidad de \(x\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Calcula \(\int_{-\infty}^{\infty}\delta(x-2)\,x^{3}\,dx\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\int\delta(x-a)f(x)dx=f(a)\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(8\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Halla la transformada de \(f(x)=e^{-x^{2}/2}\).</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170" height="61" role="img" aria-label="Figura" viewBox="0 0 113.53 40.61">
+<defs>
+<g>
+<g id="fF2-3-2-glyph-0-0">
+<path d="M 4.14 -1.12 C 4.14 -1.2 4.08 -1.23 4.03 -1.23 C 3.92 -1.23 3.91 -1.17 3.89 -1.09 C 3.73 -0.56 3.28 -0.14 2.83 -0.14 C 2.56 -0.14 2.38 -0.31 2.38 -0.64 C 2.38 -0.81 2.42 -0.98 2.53 -1.42 L 2.8 -2.52 C 2.91 -2.92 3.19 -3.27 3.55 -3.27 C 3.58 -3.27 3.78 -3.27 3.95 -3.14 C 3.61 -3.06 3.59 -2.75 3.59 -2.72 C 3.59 -2.55 3.72 -2.44 3.89 -2.44 C 4.08 -2.44 4.34 -2.56 4.34 -2.91 C 4.34 -3.36 3.84 -3.48 3.55 -3.48 C 3.19 -3.48 2.88 -3.22 2.7 -2.91 C 2.53 -3.33 2.11 -3.48 1.8 -3.48 C 0.94 -3.48 0.45 -2.5 0.45 -2.27 C 0.45 -2.2 0.5 -2.17 0.56 -2.17 C 0.66 -2.17 0.67 -2.2 0.7 -2.3 C 0.89 -2.87 1.36 -3.27 1.77 -3.27 C 2.08 -3.27 2.22 -3.03 2.22 -2.75 C 2.22 -2.59 2.13 -2.23 2.06 -1.98 L 1.8 -0.91 C 1.69 -0.47 1.41 -0.14 1.05 -0.14 C 1.02 -0.14 0.81 -0.14 0.64 -0.25 C 1.02 -0.34 1.02 -0.67 1.02 -0.67 C 1.02 -0.86 0.88 -0.97 0.69 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.45 0.08 1.75 -0.23 1.89 -0.48 C 2.06 -0.11 2.44 0.08 2.81 0.08 C 3.67 0.08 4.14 -0.91 4.14 -1.12 Z M 4.14 -1.12 "/>
+</g>
+<g id="fF2-3-2-glyph-0-1">
+<path d="M 4.11 -1.12 C 4.11 -1.2 4.05 -1.23 4 -1.23 C 3.89 -1.23 3.88 -1.19 3.84 -1.05 C 3.75 -0.67 3.55 -0.14 3.17 -0.14 C 2.97 -0.14 2.92 -0.31 2.92 -0.53 C 2.92 -0.62 2.92 -0.72 2.97 -0.91 C 2.97 -0.94 3 -1.06 3 -1.16 C 3 -1.8 2.19 -1.94 1.8 -2 C 2.08 -2.17 2.34 -2.44 2.45 -2.55 C 2.88 -2.97 3.23 -3.27 3.61 -3.27 C 3.72 -3.27 3.81 -3.23 3.88 -3.16 C 3.45 -3.09 3.45 -2.72 3.45 -2.72 C 3.45 -2.55 3.58 -2.44 3.75 -2.44 C 3.97 -2.44 4.2 -2.61 4.2 -2.92 C 4.2 -3.2 4.02 -3.48 3.63 -3.48 C 3.17 -3.48 2.75 -3.12 2.3 -2.69 C 1.84 -2.23 1.66 -2.14 1.52 -2.09 L 2.3 -5.23 C 2.31 -5.25 2.33 -5.36 2.33 -5.36 C 2.33 -5.41 2.3 -5.47 2.2 -5.47 C 2.17 -5.47 1.94 -5.45 1.75 -5.44 L 1.31 -5.41 C 1.14 -5.39 1.06 -5.37 1.06 -5.23 C 1.06 -5.12 1.17 -5.12 1.27 -5.12 C 1.64 -5.12 1.64 -5.08 1.64 -5.02 C 1.64 -4.98 1.64 -4.97 1.61 -4.83 L 0.48 -0.34 C 0.45 -0.22 0.45 -0.17 0.45 -0.17 C 0.45 -0.03 0.56 0.08 0.7 0.08 C 0.98 0.08 1.05 -0.17 1.08 -0.28 L 1.44 -1.78 C 1.88 -1.73 2.41 -1.59 2.41 -1.14 C 2.41 -1.09 2.41 -1.06 2.39 -0.98 C 2.38 -0.87 2.34 -0.77 2.34 -0.72 C 2.34 -0.27 2.7 0.08 3.16 0.08 C 3.48 0.08 3.69 -0.17 3.8 -0.31 C 3.98 -0.61 4.11 -1.08 4.11 -1.12 Z M 4.11 -1.12 "/>
+</g>
+<g id="fF2-3-2-glyph-0-2">
+<path d="M 4.53 -5 C 4.53 -5.36 4.16 -5.56 3.77 -5.56 C 3.5 -5.56 3 -5.42 2.75 -4.7 C 2.69 -4.52 2.69 -4.5 2.47 -3.41 L 1.88 -3.41 C 1.72 -3.41 1.63 -3.41 1.63 -3.25 C 1.63 -3.14 1.73 -3.14 1.86 -3.14 L 2.42 -3.14 L 1.86 -0.08 C 1.7 0.72 1.59 1.39 1.17 1.39 C 1.14 1.39 0.98 1.39 0.83 1.3 C 1.19 1.2 1.19 0.88 1.19 0.88 C 1.19 0.69 1.05 0.58 0.88 0.58 C 0.66 0.58 0.44 0.75 0.44 1.06 C 0.44 1.39 0.77 1.61 1.17 1.61 C 1.66 1.61 1.98 1.11 2.08 0.91 C 2.38 0.39 2.55 -0.59 2.56 -0.67 L 3.02 -3.14 L 3.75 -3.14 C 3.91 -3.14 4.02 -3.14 4.02 -3.3 C 4.02 -3.41 3.91 -3.41 3.77 -3.41 L 3.06 -3.41 L 3.36 -4.92 C 3.39 -5.05 3.41 -5.14 3.53 -5.23 C 3.63 -5.31 3.69 -5.33 3.78 -5.33 C 3.89 -5.33 4.03 -5.31 4.13 -5.25 C 4.09 -5.23 4.05 -5.2 4 -5.19 C 3.86 -5.11 3.77 -4.97 3.77 -4.81 C 3.77 -4.62 3.91 -4.52 4.09 -4.52 C 4.31 -4.52 4.53 -4.72 4.53 -5 Z M 4.53 -5 "/>
+</g>
+<g id="fF2-3-2-glyph-1-0">
+<path d="M 1.7 -0.03 C 1.7 -0.47 1.53 -0.87 1.16 -0.87 C 0.91 -0.87 0.72 -0.67 0.72 -0.44 C 0.72 -0.2 0.89 0 1.17 0 C 1.34 0 1.45 -0.09 1.47 -0.12 C 1.47 0.13 1.47 0.77 0.88 1.33 C 0.86 1.34 0.83 1.36 0.83 1.41 C 0.83 1.48 0.91 1.53 0.94 1.53 C 1.05 1.53 1.7 0.92 1.7 -0.03 Z M 1.7 -0.03 "/>
+</g>
+<g id="fF2-3-2-glyph-2-0">
+<path d="M 2.78 1.88 C 2.78 1.84 2.78 1.84 2.67 1.73 C 1.59 0.72 1.33 -0.75 1.33 -1.97 C 1.33 -4.25 2.27 -5.31 2.67 -5.67 C 2.78 -5.78 2.78 -5.78 2.78 -5.83 C 2.78 -5.86 2.75 -5.92 2.67 -5.92 C 2.55 -5.92 2.16 -5.52 2.09 -5.44 C 1.03 -4.34 0.81 -2.92 0.81 -1.97 C 0.81 -0.2 1.55 1.22 2.63 1.97 C 2.69 1.97 2.78 1.97 2.78 1.88 Z M 2.78 1.88 "/>
+</g>
+<g id="fF2-3-2-glyph-2-1">
+<path d="M 2.44 -1.97 C 2.44 -2.72 2.31 -3.62 1.83 -4.55 C 1.44 -5.28 0.72 -5.92 0.58 -5.92 C 0.5 -5.92 0.47 -5.86 0.47 -5.83 C 0.47 -5.8 0.47 -5.78 0.56 -5.69 C 1.67 -4.62 1.92 -3.19 1.92 -1.97 C 1.92 0.3 0.98 1.36 0.58 1.73 C 0.48 1.83 0.47 1.84 0.47 1.88 C 0.47 1.92 0.5 1.97 0.58 1.97 C 0.7 1.97 1.09 1.56 1.16 1.5 C 2.22 0.39 2.44 -1.03 2.44 -1.97 Z M 2.44 -1.97 "/>
+</g>
+<g id="fF2-3-2-glyph-2-2">
+<path d="M 3.48 -5 L 3.33 -5.14 C 3 -4.8 2.77 -4.8 2.67 -4.8 C 2.5 -4.8 2.33 -4.87 2.14 -4.97 C 1.92 -5.08 1.78 -5.14 1.61 -5.14 C 1.3 -5.14 1.14 -4.98 0.7 -4.52 L 0.88 -4.36 C 1.19 -4.72 1.44 -4.72 1.52 -4.72 C 1.7 -4.72 1.88 -4.64 2.06 -4.53 C 2.27 -4.44 2.42 -4.36 2.59 -4.36 C 2.91 -4.36 3.06 -4.53 3.48 -5 Z M 3.48 -5 "/>
+</g>
+</g>
+<clipPath id="fF2-3-2-clip-0">
+<path clip-rule="nonzero" d="M 0.3 0 L 97 0 L 97 40.23 L 0.3 40.23 Z M 0.3 0 "/>
+</clipPath>
+<clipPath id="fF2-3-2-clip-1">
+<path clip-rule="nonzero" d="M 0.3 7 L 97 7 L 97 40.23 L 0.3 40.23 Z M 0.3 7 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -43.65 0 L 43.26 0 " transform="matrix(0.99, 0, 0, -0.99, 45.71, 31.14)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 88.76, 31.14)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-2-glyph-0-0" x="92.75" y="33.12"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-2-glyph-1-0" x="97.47" y="33.12"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-2-glyph-0-1" x="102.6" y="33.12"/>
+</g>
+<g clip-path="url(#fF2-3-2-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -39.68 0 L -30.27 0 L -27.58 0.01 L -26.23 0.02 L -24.89 0.05 L -23.54 0.09 L -22.2 0.17 L -20.85 0.31 L -19.51 0.54 L -18.16 0.9 L -16.81 1.46 L -15.47 2.26 L -14.13 3.4 L -12.78 4.91 L -11.44 6.83 L -10.09 9.17 L -8.75 11.86 L -7.4 14.79 L -6.06 17.78 L -4.71 20.6 L -3.36 23 L -2.02 24.76 L -0.67 25.68 L 0.67 25.68 L 2.02 24.76 L 3.36 23 L 4.71 20.6 L 6.05 17.78 L 7.4 14.8 L 8.74 11.87 L 10.09 9.17 L 11.43 6.84 L 12.78 4.91 L 14.12 3.4 L 15.47 2.27 L 16.81 1.46 L 18.16 0.9 L 19.51 0.54 L 20.85 0.31 L 22.2 0.17 L 23.54 0.09 L 24.89 0.05 L 26.23 0.02 L 27.58 0.01 L 30.26 0 L 39.68 0 " transform="matrix(0.99, 0, 0, -0.99, 45.71, 31.14)"/>
+</g>
+<g clip-path="url(#fF2-3-2-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -39.68 0.46 L -38.34 0.57 L -36.99 0.71 L -35.65 0.87 L -34.3 1.07 L -32.96 1.29 L -31.62 1.55 L -30.27 1.85 L -28.92 2.19 L -27.58 2.58 L -26.23 3.01 L -24.89 3.48 L -23.54 3.99 L -22.2 4.54 L -20.85 5.14 L -19.51 5.77 L -18.16 6.42 L -16.81 7.09 L -14.13 8.46 L -12.78 9.13 L -11.44 9.78 L -10.09 10.4 L -8.75 10.97 L -7.4 11.49 L -6.06 11.94 L -4.71 12.31 L -3.36 12.59 L -2.02 12.79 L -0.67 12.89 L 0.67 12.89 L 2.02 12.79 L 3.36 12.6 L 4.71 12.31 L 6.05 11.94 L 7.4 11.49 L 8.74 10.97 L 10.09 10.4 L 11.43 9.78 L 12.78 9.13 L 14.12 8.46 L 16.81 7.09 L 18.16 6.42 L 19.51 5.77 L 20.85 5.14 L 22.2 4.55 L 23.54 3.99 L 24.89 3.48 L 26.23 3.01 L 27.58 2.58 L 28.92 2.19 L 30.26 1.85 L 31.61 1.55 L 32.96 1.29 L 34.3 1.07 L 35.65 0.88 L 36.99 0.71 L 38.34 0.57 L 39.68 0.46 " transform="matrix(0.99, 0, 0, -0.99, 45.71, 31.14)"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-3-2-glyph-0-2" x="22.9" y="11.5"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-3-2-glyph-2-0" x="27.8" y="11.5"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-3-2-glyph-0-0" x="31.06" y="11.5"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF2-3-2-glyph-2-1" x="35.78" y="11.5"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-3-2-glyph-2-2" x="68.95" y="21.83"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-3-2-glyph-0-2" x="67.19" y="23.91"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-3-2-glyph-2-0" x="72.09" y="23.91"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-3-2-glyph-0-1" x="75.35" y="23.91"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF2-3-2-glyph-2-1" x="79.93" y="23.91"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(e^{-ax^{2}}\to\dfrac{e^{-k^{2}/4a}}{\sqrt{2a}}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tilde f=e^{-k^{2}/2}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Si \(\tilde f(k)\) es la transformada de \(f\), ¿cuál es la de \(f'(x)\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\widetilde{f'}=ik\tilde f\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(ik\tilde f(k)\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Halla la transformada de \(f(x)=1\) para \(|x|&lt;1\) y \(0\) fuera.</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\tilde f=\dfrac1{\sqrt{2\pi}}\int_{-1}^{1}e^{-ikx}dx\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tilde f=\sqrt{\dfrac2\pi}\dfrac{\sin k}{k}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Si \(f(x)\) se estrecha a la mitad, \(f(2x)\), ¿qué le pasa a su transformada?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(f(ax)\to\dfrac1{|a|}\tilde f(k/a)\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Se ensancha al doble y su altura baja a la mitad: \(\tfrac12\tilde f(k/2)\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Escribe \(\cos x\) en forma de serie compleja. ¿Qué \(c_n\) son distintos de cero?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\cos x=\tfrac12(e^{ix}+e^{-ix})\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(c_1=c_{-1}=\tfrac12\); los demás son cero</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> ¿Por qué un violín y una flauta tocando la misma nota suenan distinto? Relaciónalo con los coeficientes de Fourier.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>La nota fija la frecuencia fundamental, pero cada instrumento tiene distintas amplitudes de los armónicos (\(a_n\), \(b_n\)): ese «espectro» es el timbre.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Halla la serie de Fourier de \(f(x)=x^{2}\) en \((-\pi,\pi)\) y úsala en \(x=\pi\) para obtener \(\sum1/n^{2}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(x^{2}=\dfrac{\pi^{2}}{3}+4\sum\dfrac{(-1)^{n}}{n^{2}}\cos nx\); en \(x=\pi\): \(\sum1/n^{2}=\pi^{2}/6\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Halla la serie de \(f(x)=|x|\) en \((-\pi,\pi)\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(|x|=\dfrac\pi2-\dfrac4\pi\sum_{n\text{ impar}}\dfrac{\cos nx}{n^{2}}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Usa Parseval con la onda cuadrada para obtener \(\sum_{n\text{ impar}}1/n^{2}\).</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183" height="87" role="img" aria-label="Figura" viewBox="0 0 121.7 57.78">
+<defs>
+<g>
+<g id="fF2-3-3-glyph-0-0">
+<path d="M 4.17 -1.14 C 4.17 -1.22 4.11 -1.23 4.05 -1.23 C 3.95 -1.23 3.94 -1.19 3.91 -1.11 C 3.75 -0.58 3.3 -0.14 2.84 -0.14 C 2.58 -0.14 2.39 -0.31 2.39 -0.66 C 2.39 -0.81 2.44 -0.98 2.55 -1.44 L 2.81 -2.53 C 2.92 -2.94 3.2 -3.28 3.56 -3.28 C 3.61 -3.28 3.81 -3.28 3.98 -3.17 C 3.63 -3.08 3.61 -2.77 3.61 -2.73 C 3.61 -2.56 3.75 -2.44 3.92 -2.44 C 4.09 -2.44 4.36 -2.58 4.36 -2.92 C 4.36 -3.37 3.86 -3.5 3.58 -3.5 C 3.2 -3.5 2.89 -3.23 2.72 -2.92 C 2.55 -3.34 2.13 -3.5 1.8 -3.5 C 0.94 -3.5 0.45 -2.52 0.45 -2.28 C 0.45 -2.22 0.52 -2.19 0.58 -2.19 C 0.67 -2.19 0.69 -2.22 0.7 -2.31 C 0.89 -2.89 1.36 -3.28 1.78 -3.28 C 2.09 -3.28 2.23 -3.06 2.23 -2.77 C 2.23 -2.61 2.14 -2.25 2.08 -2 L 1.81 -0.91 C 1.7 -0.47 1.41 -0.14 1.06 -0.14 C 1.03 -0.14 0.81 -0.14 0.66 -0.25 C 1.02 -0.34 1.02 -0.69 1.02 -0.69 C 1.02 -0.86 0.88 -0.97 0.7 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.47 0.08 1.77 -0.23 1.91 -0.48 C 2.08 -0.11 2.44 0.08 2.83 0.08 C 3.69 0.08 4.17 -0.91 4.17 -1.14 Z M 4.17 -1.14 "/>
+</g>
+<g id="fF2-3-3-glyph-0-1">
+<path d="M 5.39 -1.95 C 5.39 -2.03 5.33 -2.06 5.28 -2.06 C 5.19 -2.06 5.17 -2.02 5.13 -1.89 C 4.83 -1.16 4.5 -0.27 3.08 -0.27 L 2.06 -0.27 C 2 -0.28 1.97 -0.28 1.97 -0.33 C 1.97 -0.39 1.98 -0.45 2 -0.52 L 3.08 -4.8 C 3.16 -5.08 3.17 -5.16 3.89 -5.16 C 4.13 -5.16 4.2 -5.16 4.2 -5.31 C 4.2 -5.31 4.19 -5.42 4.06 -5.42 C 3.89 -5.42 3.66 -5.41 3.5 -5.39 L 2.92 -5.39 C 2.09 -5.39 1.91 -5.42 1.84 -5.42 C 1.81 -5.42 1.69 -5.42 1.69 -5.27 C 1.69 -5.16 1.8 -5.16 1.92 -5.16 C 2.19 -5.16 2.41 -5.16 2.41 -5.03 C 2.41 -5 2.41 -5 2.38 -4.89 L 1.31 -0.62 C 1.25 -0.33 1.23 -0.27 0.64 -0.27 C 0.48 -0.27 0.39 -0.27 0.39 -0.11 C 0.39 0 0.5 0 0.64 0 L 4.47 0 C 4.67 0 4.67 -0.02 4.73 -0.16 C 4.81 -0.37 5.39 -1.87 5.39 -1.95 Z M 5.39 -1.95 "/>
+</g>
+<g id="fF2-3-3-glyph-1-0">
+<path d="M 5.84 -1.98 C 5.84 -2.17 5.67 -2.17 5.56 -2.17 L 0.98 -2.17 C 0.88 -2.17 0.7 -2.17 0.7 -1.98 C 0.7 -1.8 0.88 -1.8 0.98 -1.8 L 5.56 -1.8 C 5.67 -1.8 5.84 -1.8 5.84 -1.98 Z M 5.84 -1.98 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -51.02 0 L 52.75 0 " transform="matrix(1, 0, 0, -1, 54.2, 29.72)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(1, 0, 0, -1, 106.95, 29.72)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-3-glyph-0-0" x="110.97" y="31.43"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -23.39 L 0 27.24 " transform="matrix(1, 0, 0, -1, 54.2, 29.72)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -1, -1, 0, 54.2, 2.38)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -42.52 -17.01 L 0 -17.01 M 0 17.01 L 42.52 17.01 " transform="matrix(1, 0, 0, -1, 54.2, 29.72)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -42.52 0 L -41.95 -2.73 L -41.38 -5.4 L -40.81 -7.97 L -40.24 -10.36 L -39.67 -12.56 L -39.09 -14.52 L -38.53 -16.2 L -37.95 -17.59 L -37.38 -18.68 L -36.81 -19.47 L -36.24 -19.96 L -35.67 -20.19 L -35.1 -20.17 L -34.53 -19.94 L -33.96 -19.55 L -33.39 -19.02 L -32.82 -18.41 L -32.25 -17.76 L -31.68 -17.12 L -31.11 -16.51 L -30.54 -15.98 L -29.97 -15.54 L -29.39 -15.23 L -28.83 -15.05 L -28.25 -15 L -27.68 -15.09 L -27.11 -15.3 L -26.54 -15.61 L -25.97 -16 L -25.4 -16.44 L -24.83 -16.91 L -24.26 -17.38 L -23.69 -17.81 L -23.12 -18.18 L -22.55 -18.48 L -21.98 -18.68 L -21.41 -18.76 L -20.84 -18.74 L -20.27 -18.6 L -19.7 -18.35 L -19.12 -18.01 L -18.55 -17.61 L -17.98 -17.15 L -17.41 -16.68 L -16.84 -16.22 L -16.27 -15.8 L -15.7 -15.44 L -15.13 -15.18 L -14.56 -15.03 L -13.99 -15.01 L -13.42 -15.12 L -12.85 -15.37 L -12.28 -15.74 L -11.71 -16.22 L -11.14 -16.8 L -10.56 -17.43 L -10 -18.08 L -9.42 -18.72 L -8.85 -19.29 L -8.28 -19.76 L -7.71 -20.08 L -7.14 -20.21 L -6.57 -20.11 L -6 -19.76 L -5.43 -19.12 L -4.86 -18.18 L -4.29 -16.95 L -3.72 -15.42 L -3.15 -13.6 L -2.58 -11.53 L -2.01 -9.22 L -1.44 -6.74 L -0.86 -4.11 L -0.3 -1.41 L 0.28 1.32 L 0.85 4.03 L 1.42 6.66 L 1.99 9.15 L 2.56 11.46 L 3.13 13.54 L 3.7 15.37 L 4.27 16.91 L 4.84 18.15 L 5.41 19.09 L 5.98 19.74 L 6.55 20.11 L 7.12 20.21 L 7.7 20.09 L 8.26 19.77 L 8.84 19.31 L 9.41 18.73 L 9.98 18.1 L 10.55 17.45 L 11.12 16.82 L 11.69 16.24 L 12.26 15.75 L 12.83 15.38 L 13.4 15.13 L 13.97 15.01 L 14.54 15.03 L 15.11 15.18 L 15.68 15.44 L 16.26 15.79 L 16.82 16.21 L 17.4 16.67 L 17.96 17.14 L 18.54 17.59 L 19.11 18 L 19.68 18.34 L 20.25 18.59 L 20.82 18.73 L 21.39 18.76 L 21.96 18.68 L 22.53 18.49 L 23.1 18.2 L 23.67 17.82 L 24.24 17.39 L 24.81 16.93 L 25.38 16.46 L 25.96 16.01 L 26.52 15.62 L 27.1 15.31 L 27.67 15.09 L 28.24 15 L 28.81 15.05 L 29.38 15.22 L 29.95 15.53 L 30.52 15.96 L 31.09 16.49 L 31.66 17.1 L 32.23 17.74 L 32.8 18.39 L 33.37 19 L 33.94 19.53 L 34.52 19.94 L 35.08 20.17 L 35.66 20.19 L 36.23 19.97 L 36.8 19.48 L 37.37 18.71 L 37.94 17.62 L 38.51 16.24 L 39.08 14.57 L 39.65 12.62 L 40.22 10.44 L 40.79 8.04 L 41.36 5.48 L 41.93 2.81 L 42.5 0.08 " transform="matrix(1, 0, 0, -1, 54.2, 29.72)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-3-glyph-1-0" x="5.69" y="38.96"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-3-glyph-0-1" x="12.25" y="38.96"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF2-3-3-glyph-0-1" x="93.69" y="38.96"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2=\dfrac{16}{\pi^{2}}\sum_{\text{impar}}\dfrac1{n^{2}}\Rightarrow\sum=\dfrac{\pi^{2}}8\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Halla la serie de senos de \(f(x)=x(\pi-x)\) en \((0,\pi)\) (extensión impar).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(x(\pi-x)=\dfrac8\pi\sum_{n\text{ impar}}\dfrac{\sin nx}{n^{3}}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Una cuerda fija en \(0\) y \(L\) se suelta desde \(y(x,0)=f(x)\). Explica por qué su movimiento es \(\sum b_n\sin\tfrac{n\pi x}{L}\cos\tfrac{n\pi vt}{L}\) y qué determina los \(b_n\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Cada modo \(\sin(n\pi x/L)\) cumple los extremos fijos y oscila con \(\omega_n=n\pi v/L\); los \(b_n\) son los coeficientes de la serie de senos de \(f(x)\) (la cuerda parte del reposo).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Halla la transformada de \(f(x)=e^{-|x|}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tilde f=\sqrt{\dfrac2\pi}\dfrac{1}{1+k^{2}}\)</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Usa la respuesta anterior y Plancherel para calcular \(\int_{-\infty}^{\infty}\dfrac{dk}{(1+k^{2})^{2}}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\int\dfrac{dk}{(1+k^{2})^{2}}=\dfrac\pi2\) (porque \(\int e^{-2|x|}dx=1\))</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Un pulso gaussiano \(f=e^{-x^{2}/(2\sigma^{2})}\). Halla \(\tilde f\) y comprueba que \(\Delta x\,\Delta k=\tfrac12\) usando las desviaciones de \(|f|^{2}\) y \(|\tilde f|^{2}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tilde f=\sigma e^{-\sigma^{2}k^{2}/2}\); \(\Delta x=\sigma/\sqrt2\), \(\Delta k=1/(\sigma\sqrt2)\), producto \(\tfrac12\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Resuelve la ecuación \(u''-u=-\delta(x)\) en toda la recta con transformada de Fourier.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(u=\tfrac12e^{-|x|}\) (de \(\tilde u=\dfrac{1}{\sqrt{2\pi}(1+k^{2})}\))</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Halla la convolución de dos funciones rectangulares iguales de ancho 2 (valor 1 en \(|x|&lt;1\)). ¿Qué forma tiene?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Un triángulo: \((f*f)(x)=2-|x|\) para \(|x|&lt;2\) y \(0\) fuera</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Una señal \(f(t)=\cos(\omega_0t)\) solo dura de \(-T\) a \(T\). Halla su transformada y explica por qué no es una delta pura.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tilde f=\dfrac{1}{\sqrt{2\pi}}\left[\dfrac{\sin(\omega-\omega_0)T}{\omega-\omega_0}+\dfrac{\sin(\omega+\omega_0)T}{\omega+\omega_0}\right]\): picos de ancho \(\sim\pi/T\); solo con \(T\to\infty\) se vuelven deltas</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>Halla la serie compleja de \(f(x)=e^{x}\) en \((-\pi,\pi)\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(c_n=\dfrac{(-1)^{n}\sinh\pi}{\pi(1-in)}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>La ecuación del calor \(u_t=\alpha u_{xx}\) en una barra de largo \(L\) con extremos a \(0\) y \(u(x,0)=\sin(\pi x/L)+0.5\sin(3\pi x/L)\). Escribe \(u(x,t)\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(u=e^{-\alpha\pi^{2}t/L^{2}}\sin\tfrac{\pi x}{L}+0.5\,e^{-9\alpha\pi^{2}t/L^{2}}\sin\tfrac{3\pi x}{L}\)</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra que \(\int_{-\pi}^{\pi}\sin mx\sin nx\,dx=\pi\delta_{mn}\) para \(m,n\ge1\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\sin mx\sin nx=\tfrac12[\cos(m-n)x-\cos(m+n)x]\); integra a \(0\) si \(m\ne n\) y a \(\pi\) si \(m=n\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Demuestra el teorema del desplazamiento: si \(g(x)=f(x-a)\), entonces \(\tilde g(k)=e^{-ika}\tilde f(k)\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Con \(y=x-a\): \(\tilde g=\tfrac1{\sqrt{2\pi}}\int f(y)e^{-ik(y+a)}dy=e^{-ika}\tilde f\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Demuestra el teorema de convolución: \(\widetilde{f*g}=\sqrt{2\pi}\tilde f\tilde g\), con \((f*g)(x)=\int f(y)g(x-y)dy\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Intercambiando integrales y con \(u=x-y\): \(\tfrac1{\sqrt{2\pi}}\int\!\!\int f(y)g(u)e^{-ik(u+y)}dy\,du=\sqrt{2\pi}\tilde f\tilde g\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>¿Qué sobrepaso máximo aproximado tiene la suma parcial de la onda cuadrada cerca del salto (Gibbs)? ¿Desaparece al agregar más términos?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Un \(9\%\) del salto (unos \(0.18\) sobre \(1\)); no desaparece: se angosta pero su altura se mantiene</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>Resuelve \(\ddot x+\omega_0^{2}x=f(t)\) en el dominio de la frecuencia y escribe \(\tilde x(\omega)\). ¿Qué pasa cerca de \(\omega=\omega_0\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tilde x=\dfrac{\tilde f(\omega)}{\omega_0^{2}-\omega^{2}}\); diverge en \(\omega_0\) (resonancia, sin amortiguamiento)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>Calcula \(\tilde f\) para \(f(x)=\dfrac{1}{x^{2}+a^{2}}\) (\(a&gt;0\)) usando la transformada de \(e^{-a|x|}\) y la inversión.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tilde f=\sqrt{\dfrac\pi2}\dfrac{e^{-a|k|}}{a}\)</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="F2-3"><a class="nw-pdf" href="../../repasos/fis-01/Teoria_F2-3.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/fis-01/Basicos_F2-3.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/fis-01/Practica_F2-3.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/fis-01/Respuestas_F2-3.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="F2-3"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../fis-01/F2-2.html">← <span data-en="Hilbert spaces and orthogonal polynomials">Espacios de Hilbert y polinomios ortogonales</span></a><a href="../fis-01/F2-4.html"><span data-en="Complex variables and residues">Variable compleja y residuos</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

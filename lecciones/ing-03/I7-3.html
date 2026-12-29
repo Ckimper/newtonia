@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Waves and superposition | Newtonia">Ondas y superposición | Newtonia</title>
+<meta name="description" content="Lección I7.3 de Newtonia: Ondas y superposición. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#i7" data-en="7. Vibrations, waves and sound">7. Vibraciones, ondas y sonido</a></p><h1 class="frsm-title" data-en="Waves and superposition">Ondas y superposición</h1><p class="frsm-lead"><span data-en="Lesson I7.3">Lección I7.3</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>¿Cómo viaja la energía por una cuerda de guitarra, por el agua o por el suelo en un sismo sin que la materia se traslade? ¿Por qué una cuerda solo vibra con ciertas frecuencias? Una <b>onda</b> es una perturbación que se propaga y transporta energía.</p><h3>Ideas fundamentales</h3><p>En una onda <b>transversal</b> (cuerda) el medio se mueve perpendicular a la propagación; en una <b>longitudinal</b> (sonido) se mueve en la misma dirección. Una onda periódica tiene longitud de onda \(\lambda\), frecuencia \(f\), período \(T=1/f\) y amplitud \(X\), y viaja con rapidez</p><div class="nw-eq">\[v=f\lambda.\]</div><p>La rapidez depende del medio, no de la frecuencia. En una cuerda tensa, \(v=\sqrt{F_T/\mu}\).</p><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="391" height="107" role="img" aria-label="Figura" viewBox="0 0 260.77 71.21">
+<defs>
+<g>
+<g id="fI7-3-5-glyph-0-0">
+<path d="M 4.14 -1.12 C 4.14 -1.2 4.08 -1.23 4.03 -1.23 C 3.92 -1.23 3.91 -1.17 3.89 -1.09 C 3.73 -0.56 3.28 -0.14 2.83 -0.14 C 2.56 -0.14 2.38 -0.31 2.38 -0.64 C 2.38 -0.81 2.42 -0.98 2.53 -1.42 L 2.8 -2.52 C 2.91 -2.92 3.19 -3.27 3.55 -3.27 C 3.58 -3.27 3.78 -3.27 3.95 -3.14 C 3.61 -3.06 3.59 -2.75 3.59 -2.72 C 3.59 -2.55 3.72 -2.44 3.89 -2.44 C 4.08 -2.44 4.34 -2.56 4.34 -2.91 C 4.34 -3.36 3.84 -3.48 3.55 -3.48 C 3.19 -3.48 2.88 -3.22 2.7 -2.91 C 2.53 -3.33 2.11 -3.48 1.8 -3.48 C 0.94 -3.48 0.45 -2.5 0.45 -2.27 C 0.45 -2.2 0.5 -2.17 0.56 -2.17 C 0.66 -2.17 0.67 -2.2 0.7 -2.3 C 0.89 -2.87 1.36 -3.27 1.77 -3.27 C 2.08 -3.27 2.22 -3.03 2.22 -2.75 C 2.22 -2.59 2.13 -2.23 2.06 -1.98 L 1.8 -0.91 C 1.69 -0.47 1.41 -0.14 1.05 -0.14 C 1.02 -0.14 0.81 -0.14 0.64 -0.25 C 1.02 -0.34 1.02 -0.67 1.02 -0.67 C 1.02 -0.86 0.88 -0.97 0.69 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.45 0.08 1.75 -0.23 1.89 -0.48 C 2.06 -0.11 2.44 0.08 2.81 0.08 C 3.67 0.08 4.14 -0.91 4.14 -1.12 Z M 4.14 -1.12 "/>
+</g>
+<g id="fI7-3-5-glyph-0-1">
+<path d="M 4.59 -0.02 C 4.59 -0.06 4.58 -0.08 4.55 -0.11 C 4.45 -0.22 4.42 -0.3 4.36 -0.44 L 2.59 -4.95 C 2.53 -5.09 2.39 -5.47 1.56 -5.47 C 1.48 -5.47 1.38 -5.47 1.38 -5.36 C 1.38 -5.27 1.45 -5.27 1.48 -5.25 C 1.66 -5.23 1.8 -5.22 1.98 -4.77 L 2.55 -3.34 L 2.86 -2.55 L 0.59 -0.45 C 0.52 -0.37 0.44 -0.28 0.44 -0.17 C 0.44 -0.02 0.56 0.09 0.7 0.09 C 0.81 0.09 0.92 0.02 1 -0.08 L 2.97 -2.27 C 3.27 -1.55 3.73 -0.27 3.83 -0.12 C 3.97 0.08 4.13 0.08 4.31 0.08 C 4.53 0.08 4.59 0.08 4.59 -0.02 Z M 4.59 -0.02 "/>
+</g>
+<g id="fI7-3-5-glyph-0-2">
+<path d="M 6.08 -0.16 C 6.08 -0.27 5.98 -0.27 5.86 -0.27 C 5.44 -0.27 5.39 -0.36 5.33 -0.47 L 4.13 -3.02 C 4.5 -3.41 5.63 -4.55 5.81 -4.7 C 6.14 -4.95 6.34 -5.09 6.91 -5.12 C 6.95 -5.14 7.02 -5.17 7.02 -5.28 C 7.02 -5.34 6.94 -5.39 6.91 -5.39 C 6.83 -5.39 6.78 -5.36 6.16 -5.36 C 5.58 -5.36 5.36 -5.39 5.31 -5.39 C 5.28 -5.39 5.16 -5.39 5.16 -5.23 C 5.16 -5.23 5.16 -5.14 5.28 -5.12 C 5.33 -5.12 5.55 -5.11 5.55 -4.92 C 5.55 -4.87 5.52 -4.78 5.45 -4.72 L 5.42 -4.67 C 5.41 -4.66 5.41 -4.64 5.33 -4.56 L 4.02 -3.23 L 3.2 -4.91 C 3.31 -5.09 3.55 -5.12 3.64 -5.12 C 3.69 -5.12 3.8 -5.14 3.8 -5.27 C 3.8 -5.34 3.73 -5.39 3.67 -5.39 C 3.59 -5.39 3.3 -5.37 3.22 -5.37 C 3.17 -5.36 2.88 -5.36 2.7 -5.36 C 1.97 -5.36 1.88 -5.39 1.81 -5.39 C 1.78 -5.39 1.66 -5.39 1.66 -5.23 C 1.66 -5.12 1.75 -5.12 1.88 -5.12 C 2.27 -5.12 2.34 -5.05 2.42 -4.91 L 3.47 -2.69 L 1.84 -1.05 C 1.38 -0.56 1 -0.3 0.44 -0.27 C 0.34 -0.25 0.25 -0.25 0.25 -0.11 C 0.25 -0.06 0.3 0 0.38 0 C 0.42 0 0.52 -0.03 1.11 -0.03 C 1.69 -0.03 1.92 0 1.95 0 C 2 0 2.11 0 2.11 -0.16 C 2.11 -0.16 2.11 -0.25 1.98 -0.27 C 1.84 -0.27 1.73 -0.33 1.73 -0.47 C 1.73 -0.59 1.83 -0.69 1.94 -0.81 C 2.08 -0.97 2.48 -1.37 2.77 -1.66 L 3.58 -2.47 L 4.48 -0.58 C 4.52 -0.5 4.52 -0.48 4.52 -0.48 C 4.52 -0.41 4.36 -0.28 4.09 -0.27 C 4.05 -0.27 3.94 -0.25 3.94 -0.11 C 3.94 -0.11 3.95 0 4.08 0 C 4.16 0 4.44 -0.02 4.52 -0.03 L 5.03 -0.03 C 5.75 -0.03 5.86 0 5.94 0 C 5.97 0 6.08 0 6.08 -0.16 Z M 6.08 -0.16 "/>
+</g>
+<g id="fI7-3-5-glyph-0-3">
+<path d="M 5.36 -1.94 C 5.36 -2.02 5.3 -2.05 5.25 -2.05 C 5.16 -2.05 5.14 -2 5.09 -1.87 C 4.81 -1.14 4.47 -0.27 3.05 -0.27 L 2.05 -0.27 C 1.98 -0.28 1.95 -0.28 1.95 -0.33 C 1.95 -0.39 1.97 -0.45 1.98 -0.5 L 3.06 -4.78 C 3.13 -5.05 3.14 -5.12 3.88 -5.12 C 4.09 -5.12 4.17 -5.12 4.17 -5.28 C 4.17 -5.28 4.16 -5.39 4.05 -5.39 C 3.88 -5.39 3.64 -5.37 3.47 -5.36 L 2.91 -5.36 C 2.08 -5.36 1.89 -5.39 1.84 -5.39 C 1.81 -5.39 1.69 -5.39 1.69 -5.23 C 1.69 -5.12 1.78 -5.12 1.91 -5.12 C 2.17 -5.12 2.41 -5.12 2.41 -5 C 2.41 -4.97 2.39 -4.97 2.38 -4.86 L 1.31 -0.62 C 1.23 -0.33 1.22 -0.27 0.64 -0.27 C 0.48 -0.27 0.39 -0.27 0.39 -0.11 C 0.39 0 0.5 0 0.63 0 L 4.44 0 C 4.64 0 4.64 -0.02 4.7 -0.16 C 4.8 -0.37 5.36 -1.86 5.36 -1.94 Z M 5.36 -1.94 "/>
+</g>
+<g id="fI7-3-5-glyph-0-4">
+<path d="M 4.83 -1.12 C 4.83 -1.2 4.77 -1.23 4.7 -1.23 C 4.61 -1.23 4.59 -1.17 4.58 -1.09 C 4.39 -0.45 4.06 -0.14 3.75 -0.14 C 3.63 -0.14 3.56 -0.22 3.56 -0.41 C 3.56 -0.58 3.63 -0.75 3.7 -0.95 C 3.83 -1.25 4.17 -2.16 4.17 -2.61 C 4.17 -3.2 3.77 -3.48 3.2 -3.48 C 2.56 -3.48 2.14 -3.09 1.92 -2.8 C 1.86 -3.23 1.52 -3.48 1.11 -3.48 C 0.83 -3.48 0.63 -3.3 0.5 -3.05 C 0.31 -2.69 0.23 -2.27 0.23 -2.27 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.2 0.52 -2.41 C 0.61 -2.8 0.75 -3.27 1.09 -3.27 C 1.3 -3.27 1.34 -3.06 1.34 -2.89 C 1.34 -2.75 1.3 -2.59 1.23 -2.33 L 0.78 -0.52 C 0.75 -0.39 0.7 -0.2 0.7 -0.17 C 0.7 0.02 0.86 0.08 0.95 0.08 C 1.09 0.08 1.22 -0.02 1.27 -0.11 C 1.3 -0.16 1.36 -0.42 1.39 -0.59 L 1.58 -1.3 C 1.61 -1.41 1.69 -1.72 1.7 -1.83 C 1.81 -2.25 1.81 -2.27 2 -2.53 C 2.25 -2.91 2.63 -3.27 3.16 -3.27 C 3.44 -3.27 3.61 -3.09 3.61 -2.72 C 3.61 -2.28 3.28 -1.39 3.13 -1 C 3.02 -0.73 3.02 -0.69 3.02 -0.59 C 3.02 -0.14 3.39 0.08 3.73 0.08 C 4.5 0.08 4.83 -1.03 4.83 -1.12 Z M 4.83 -1.12 "/>
+</g>
+<g id="fI7-3-5-glyph-1-0">
+<path d="M 1.7 -0.03 C 1.7 -0.47 1.53 -0.87 1.16 -0.87 C 0.91 -0.87 0.72 -0.67 0.72 -0.44 C 0.72 -0.2 0.89 0 1.17 0 C 1.34 0 1.45 -0.09 1.47 -0.12 C 1.47 0.13 1.47 0.77 0.88 1.33 C 0.86 1.34 0.83 1.36 0.83 1.41 C 0.83 1.48 0.91 1.53 0.94 1.53 C 1.05 1.53 1.7 0.92 1.7 -0.03 Z M 1.7 -0.03 "/>
+</g>
+<g id="fI7-3-5-glyph-2-0">
+<path d="M 6.05 -2.81 C 6.05 -2.98 5.86 -2.98 5.73 -2.98 L 0.77 -2.98 C 0.66 -2.98 0.47 -2.98 0.47 -2.81 C 0.47 -2.62 0.63 -2.62 0.73 -2.62 L 5.77 -2.62 C 5.89 -2.62 6.05 -2.62 6.05 -2.81 Z M 6.05 -1.14 C 6.05 -1.31 5.89 -1.31 5.77 -1.31 L 0.73 -1.31 C 0.63 -1.31 0.47 -1.31 0.47 -1.14 C 0.47 -0.95 0.66 -0.95 0.77 -0.95 L 5.73 -0.95 C 5.86 -0.95 6.05 -0.95 6.05 -1.14 Z M 6.05 -1.14 "/>
+</g>
+<g id="fI7-3-5-glyph-2-1">
+<path d="M 3.83 -1.34 C 3.83 -2 3.31 -2.61 2.52 -2.78 C 3.13 -3 3.59 -3.53 3.59 -4.17 C 3.59 -4.8 2.89 -5.25 2.06 -5.25 C 1.22 -5.25 0.58 -4.8 0.58 -4.19 C 0.58 -3.89 0.78 -3.77 0.98 -3.77 C 1.23 -3.77 1.39 -3.95 1.39 -4.17 C 1.39 -4.47 1.14 -4.58 0.97 -4.58 C 1.3 -5.02 1.91 -5.05 2.05 -5.05 C 2.25 -5.05 2.84 -4.98 2.84 -4.17 C 2.84 -3.61 2.63 -3.28 2.52 -3.16 C 2.27 -2.91 2.09 -2.89 1.61 -2.86 C 1.45 -2.86 1.39 -2.84 1.39 -2.75 C 1.39 -2.64 1.47 -2.64 1.61 -2.64 L 2 -2.64 C 2.63 -2.64 3.02 -2.17 3.02 -1.34 C 3.02 -0.36 2.45 -0.08 2.03 -0.08 C 1.61 -0.08 1.02 -0.23 0.73 -0.64 C 1.02 -0.64 1.22 -0.83 1.22 -1.09 C 1.22 -1.34 1.03 -1.52 0.78 -1.52 C 0.56 -1.52 0.34 -1.39 0.34 -1.08 C 0.34 -0.33 1.16 0.17 2.05 0.17 C 3.09 0.17 3.83 -0.56 3.83 -1.34 Z M 3.83 -1.34 "/>
+</g>
+</g>
+<clipPath id="fI7-3-5-clip-0">
+<path clip-rule="nonzero" d="M 1.31 9 L 127 9 L 127 66 L 1.31 66 Z M 1.31 9 "/>
+</clipPath>
+<clipPath id="fI7-3-5-clip-1">
+<path clip-rule="nonzero" d="M 149 12 L 259.24 12 L 259.24 63 L 149 63 Z M 149 12 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 120.08 0 " transform="matrix(0.99, 0, 0, -0.99, 5.84, 37.47)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 124.81, 37.47)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-5-glyph-0-0" x="128.8" y="39.17"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -21.68 L 0 23.7 " transform="matrix(0.99, 0, 0, -0.99, 5.84, 37.47)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 5.84, 13.84)"/>
+<g clip-path="url(#fI7-3-5-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0.93 2.04 L 1.86 4.05 L 2.8 6.01 L 3.72 7.87 L 4.66 9.62 L 5.59 11.23 L 6.52 12.67 L 7.45 13.92 L 8.38 14.97 L 9.31 15.8 L 10.24 16.4 L 11.18 16.75 L 12.11 16.87 L 13.04 16.72 L 13.97 16.34 L 14.9 15.71 L 15.83 14.86 L 16.76 13.78 L 17.69 12.5 L 18.62 11.03 L 19.56 9.41 L 20.49 7.64 L 21.42 5.76 L 22.35 3.8 L 23.28 1.78 L 25.14 -2.3 L 26.08 -4.31 L 27 -6.25 L 27.94 -8.1 L 28.87 -9.83 L 29.8 -11.42 L 30.73 -12.84 L 31.67 -14.07 L 32.59 -15.09 L 33.53 -15.89 L 34.46 -16.46 L 35.39 -16.78 L 36.32 -16.86 L 37.25 -16.69 L 38.18 -16.27 L 39.11 -15.61 L 40.05 -14.73 L 40.98 -13.62 L 41.91 -12.32 L 42.84 -10.84 L 43.77 -9.19 L 44.7 -7.41 L 45.63 -5.52 L 46.56 -3.55 L 47.49 -1.52 L 48.43 0.52 L 49.36 2.56 L 50.29 4.56 L 51.22 6.49 L 52.15 8.33 L 53.08 10.04 L 54.01 11.61 L 54.95 13.01 L 55.87 14.21 L 56.81 15.21 L 57.74 15.98 L 58.67 16.51 L 59.6 16.81 L 60.53 16.85 L 61.46 16.65 L 62.4 16.2 L 63.33 15.51 L 64.26 14.6 L 65.19 13.47 L 66.12 12.14 L 67.05 10.63 L 67.98 8.97 L 68.92 7.17 L 69.84 5.27 L 70.78 3.29 L 71.71 1.27 L 72.64 -0.78 L 73.57 -2.81 L 74.5 -4.81 L 75.43 -6.73 L 76.36 -8.56 L 77.3 -10.25 L 78.23 -11.8 L 79.16 -13.17 L 80.09 -14.35 L 81.02 -15.32 L 81.95 -16.06 L 82.88 -16.57 L 83.81 -16.83 L 84.74 -16.84 L 85.68 -16.61 L 86.61 -16.13 L 87.54 -15.41 L 88.47 -14.47 L 89.4 -13.31 L 90.33 -11.96 L 91.26 -10.43 L 92.2 -8.75 L 93.13 -6.94 L 94.06 -5.03 L 94.99 -3.04 L 95.92 -1.01 L 96.85 1.04 L 97.78 3.07 L 98.71 5.06 L 99.65 6.97 L 100.58 8.78 L 101.51 10.46 L 102.44 11.98 L 103.37 13.33 L 104.3 14.48 L 105.23 15.42 L 106.17 16.14 L 107.1 16.61 L 108.03 16.84 L 108.96 16.83 L 109.89 16.56 L 110.82 16.05 " transform="matrix(0.99, 0, 0, -0.99, 5.84, 37.47)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 12.45 22.89 L 59.84 22.89 " transform="matrix(0.99, 0, 0, -0.99, 5.84, 37.47)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.99, 0, 0, 0.99, 17.96, 14.83)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 65.23, 14.83)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-5-glyph-0-1" x="39.15" y="11.04"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 36.14 -0.4 L 36.14 -16.47 " transform="matrix(0.99, 0, 0, -0.99, 5.84, 37.47)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 41.59, 37.67)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 0.99, 0.99, 0, 41.59, 53.96)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-5-glyph-0-2" x="45.39" y="48.51"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 156.62 0 L 156.62 3.62 M 253 0 L 253 3.62 " transform="matrix(0.99, 0, 0, -0.99, 5.84, 37.47)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 161.94 37.47 C 161.94 36.82 161.41 36.28 160.75 36.28 C 160.09 36.28 159.56 36.82 159.56 37.47 C 159.56 38.13 160.09 38.67 160.75 38.67 C 161.41 38.67 161.94 38.13 161.94 37.47 Z M 257.27 37.47 C 257.27 36.82 256.73 36.28 256.08 36.28 C 255.42 36.28 254.89 36.82 254.89 37.47 C 254.89 38.13 255.42 38.67 256.08 38.67 C 256.73 38.67 257.27 38.13 257.27 37.47 Z M 257.27 37.47 "/>
+<g clip-path="url(#fI7-3-5-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 156.62 0 L 157.84 1.72 L 159.06 3.41 L 160.28 5.06 L 161.5 6.64 L 162.71 8.12 L 163.93 9.49 L 165.15 10.72 L 166.37 11.79 L 167.59 12.71 L 168.81 13.44 L 170.04 13.97 L 171.26 14.32 L 172.47 14.45 L 173.69 14.39 L 174.91 14.11 L 176.13 13.64 L 177.35 12.97 L 178.57 12.12 L 179.79 11.1 L 181.01 9.91 L 182.23 8.59 L 183.45 7.15 L 184.67 5.6 L 185.89 3.97 L 187.11 2.29 L 188.33 0.58 L 189.55 -1.14 L 190.77 -2.85 L 191.99 -4.52 L 193.21 -6.12 L 194.43 -7.64 L 195.65 -9.04 L 196.87 -10.32 L 198.09 -11.45 L 199.31 -12.42 L 200.53 -13.21 L 201.75 -13.82 L 202.97 -14.22 L 204.19 -14.43 L 205.41 -14.43 L 206.63 -14.23 L 207.85 -13.82 L 209.07 -13.22 L 210.29 -12.43 L 211.51 -11.46 L 212.73 -10.33 L 213.95 -9.05 L 215.17 -7.64 L 216.39 -6.13 L 217.61 -4.53 L 218.83 -2.86 L 220.05 -1.16 L 221.27 0.57 L 222.49 2.28 L 223.71 3.96 L 224.93 5.59 L 226.15 7.14 L 227.37 8.58 L 228.59 9.91 L 229.81 11.09 L 231.03 12.11 L 232.25 12.97 L 233.47 13.63 L 234.69 14.11 L 235.91 14.39 L 237.13 14.45 L 238.35 14.32 L 239.57 13.98 L 240.79 13.44 L 242.01 12.71 L 243.23 11.8 L 244.45 10.72 L 245.67 9.5 L 246.89 8.13 L 248.11 6.65 L 249.33 5.07 L 250.55 3.43 L 251.77 1.73 L 252.99 0.01 " transform="matrix(0.99, 0, 0, -0.99, 5.84, 37.47)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 156.62 0 L 157.84 -1.72 L 159.06 -3.41 L 160.28 -5.07 L 161.5 -6.64 L 162.71 -8.12 L 163.93 -9.48 L 165.15 -10.72 L 166.37 -11.79 L 167.59 -12.71 L 168.81 -13.43 L 170.04 -13.98 L 171.26 -14.31 L 172.47 -14.45 L 173.69 -14.39 L 174.91 -14.11 L 176.13 -13.64 L 177.35 -12.97 L 178.57 -12.12 L 179.79 -11.1 L 181.01 -9.92 L 182.23 -8.59 L 183.45 -7.15 L 184.67 -5.6 L 185.89 -3.98 L 187.11 -2.29 L 188.33 -0.58 L 189.55 1.14 L 190.77 2.85 L 191.99 4.52 L 193.21 6.12 L 194.43 7.64 L 195.65 9.04 L 196.87 10.32 L 198.09 11.45 L 199.31 12.42 L 200.53 13.21 L 201.75 13.82 L 202.97 14.22 L 204.19 14.43 L 205.41 14.43 L 206.63 14.23 L 207.85 13.82 L 209.07 13.22 L 210.29 12.43 L 211.51 11.46 L 212.73 10.33 L 213.95 9.05 L 215.17 7.64 L 216.39 6.13 L 217.61 4.53 L 218.83 2.86 L 220.05 1.15 L 221.27 -0.57 L 222.49 -2.28 L 223.71 -3.96 L 224.93 -5.59 L 226.15 -7.14 L 227.37 -8.58 L 228.59 -9.91 L 229.81 -11.09 L 231.03 -12.11 L 232.25 -12.97 L 233.47 -13.64 L 234.69 -14.11 L 235.91 -14.38 L 237.13 -14.45 L 238.35 -14.32 L 239.57 -13.98 L 240.79 -13.44 L 242.01 -12.71 L 243.23 -11.8 L 244.45 -10.72 L 245.67 -9.5 L 246.89 -8.13 L 248.11 -6.65 L 249.33 -5.07 L 250.55 -3.43 L 251.77 -1.73 L 252.99 -0.01 " transform="matrix(0.99, 0, 0, -0.99, 5.84, 37.47)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-5-glyph-0-3" x="191.39" y="63.34"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-5-glyph-1-0" x="197.09" y="63.34"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-5-glyph-0-4" x="204.99" y="63.34"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-5-glyph-2-0" x="212.41" y="63.34"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-5-glyph-2-1" x="221.25" y="63.34"/>
+</g>
+</svg>
+</div></div><p><b>Superposición:</b> cuando dos ondas coinciden, el desplazamiento total es la suma. Si están en fase la interferencia es <b>constructiva</b> (amplitud mayor); si están opuestas, <b>destructiva</b>. Dos ondas de frecuencias cercanas producen <b>pulsaciones</b> con frecuencia \(f_B=|f_1-f_2|\).</p><p>Una onda que se refleja en los extremos de una cuerda fija interfiere consigo misma y forma <b>ondas estacionarias</b>, con nodos (sin movimiento) y antinodos. Solo existen si caben un número entero de medias longitudes de onda: \(L=n\lambda/2\).</p><p><b>Energía:</b> la intensidad (potencia por área) es proporcional al cuadrado de la amplitud: \(I\propto X^{2}\).</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>\(v=f\lambda\); el medio fija \(v\). Las ondas se suman (superposición). En una cuerda fija: \(f_n=n\,v/(2L)\).</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Cantidad</b></td><td><b>Símbolo</b></td><td><b>Unidad SI</b></td></tr><tr><td>Longitud de onda</td><td>\(\lambda\)</td><td>m</td></tr><tr><td>Frecuencia, período</td><td>\(f\), \(T\)</td><td>Hz, s</td></tr><tr><td>Rapidez de onda</td><td>\(v\)</td><td>m/s</td></tr><tr><td>Masa por longitud</td><td>\(\mu\)</td><td>kg/m</td></tr><tr><td>Intensidad</td><td>\(I\)</td><td>W/m\(^2\)</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>Toda onda periódica: \(v=f\lambda=\lambda/T\).</li><li>Cuerda tensa: \(v=\sqrt{F_T/\mu}\), \(\mu=m/L\).</li><li>Cuerda fija en ambos extremos: \(\lambda_n=\dfrac{2L}{n}\), \(f_n=n\dfrac{v}{2L}=nf_1\) (\(n=1,2,3,\dots\)).</li><li>Pulsaciones: \(f_B=|f_1-f_2|\).</li><li>Intensidad: \(I=P/A\), con \(I\propto X^{2}\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: cuerda de guitarra</h4><p>Una cuerda de \(0.65\,\mathrm{m}\) y \(3.0\,\mathrm{g}\) está tensa con \(80\,\mathrm{N}\). Halla la rapidez de las ondas y las tres primeras frecuencias.</p><p><b>Solución.</b> \(\mu=0.0030/0.65=4.62\times10^{-3}\,\mathrm{kg/m}\); \(v=\sqrt{80/0.00462}=132\,\mathrm{m/s}\); \(f_1=132/1.30=101\,\mathrm{Hz}\); \(f_2=203\,\mathrm{Hz}\); \(f_3=304\,\mathrm{Hz}\).</p><p><b>Verificación.</b> Unos \(100\,\mathrm{Hz}\) es una nota grave razonable para una guitarra.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Pensar que aumentar la frecuencia aumenta la rapidez (cambia \(\lambda\), no \(v\)).</li><li>Usar la masa total en lugar de \(\mu\) en \(v=\sqrt{F_T/\mu}\).</li><li>Olvidar que en una cuerda fija la fundamental tiene \(\lambda=2L\), no \(L\).</li><li>Confundir la rapidez de la onda con la del medio que oscila.</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lecciones I7.1 y I7.2 (oscilaciones).</p><p><b>Sigue con:</b> lección I7.4, sonido, decibeles y efecto Doppler.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(v=f\lambda\),  \(T=\dfrac1f\)</td><td>\(v=\sqrt{\dfrac{F_T}{\mu}}\),  \(\mu=\dfrac{m}{L}\)</td></tr><tr><td>\(\lambda_n=\dfrac{2L}{n}\),  \(f_n=n\dfrac{v}{2L}\)</td><td>\(f_B=|f_1-f_2|\),  \(I=\dfrac{P}{A}\propto X^{2}\)</td></tr></table></div><p><b>Idea clave:</b> \(v=f\lambda\); el medio fija la rapidez; en una cuerda fija solo caben \(L=n\lambda/2\).</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Si duplicas la frecuencia con la que sacudes una cuerda, ¿qué pasa con la rapidez de la onda y con su longitud de onda?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="81" role="img" aria-label="Figura" viewBox="0 0 118.03 53.9">
+<defs>
+<g>
+<g id="fI7-3-1-glyph-0-0">
+<path d="M 4.16 -1.12 C 4.16 -1.2 4.09 -1.23 4.03 -1.23 C 3.94 -1.23 3.92 -1.17 3.89 -1.09 C 3.73 -0.56 3.28 -0.14 2.83 -0.14 C 2.56 -0.14 2.38 -0.31 2.38 -0.64 C 2.38 -0.81 2.42 -0.98 2.53 -1.44 L 2.81 -2.52 C 2.92 -2.92 3.19 -3.27 3.55 -3.27 C 3.59 -3.27 3.8 -3.27 3.97 -3.16 C 3.61 -3.06 3.59 -2.77 3.59 -2.73 C 3.59 -2.55 3.73 -2.44 3.91 -2.44 C 4.08 -2.44 4.34 -2.56 4.34 -2.91 C 4.34 -3.36 3.84 -3.48 3.56 -3.48 C 3.19 -3.48 2.89 -3.22 2.7 -2.92 C 2.53 -3.34 2.13 -3.48 1.8 -3.48 C 0.94 -3.48 0.45 -2.5 0.45 -2.28 C 0.45 -2.2 0.5 -2.17 0.56 -2.17 C 0.67 -2.17 0.69 -2.22 0.7 -2.31 C 0.89 -2.89 1.36 -3.27 1.77 -3.27 C 2.08 -3.27 2.23 -3.05 2.23 -2.77 C 2.23 -2.59 2.14 -2.23 2.08 -1.98 L 1.8 -0.91 C 1.69 -0.47 1.41 -0.14 1.05 -0.14 C 1.02 -0.14 0.81 -0.14 0.64 -0.25 C 1.02 -0.34 1.02 -0.69 1.02 -0.69 C 1.02 -0.86 0.88 -0.97 0.7 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.47 0.08 1.75 -0.23 1.89 -0.48 C 2.08 -0.11 2.44 0.08 2.81 0.08 C 3.67 0.08 4.16 -0.91 4.16 -1.12 Z M 4.16 -1.12 "/>
+</g>
+<g id="fI7-3-1-glyph-0-1">
+<path d="M 4.61 -0.02 C 4.61 -0.06 4.59 -0.08 4.56 -0.11 C 4.47 -0.22 4.42 -0.3 4.38 -0.44 L 2.59 -4.95 C 2.53 -5.11 2.39 -5.48 1.58 -5.48 C 1.5 -5.48 1.38 -5.48 1.38 -5.37 C 1.38 -5.28 1.45 -5.27 1.5 -5.27 C 1.66 -5.23 1.8 -5.22 1.98 -4.77 L 2.55 -3.34 L 2.86 -2.55 L 0.59 -0.45 C 0.52 -0.37 0.44 -0.28 0.44 -0.17 C 0.44 -0.02 0.56 0.09 0.7 0.09 C 0.81 0.09 0.92 0.02 1 -0.08 L 2.97 -2.27 C 3.27 -1.55 3.75 -0.27 3.83 -0.12 C 3.97 0.08 4.13 0.08 4.31 0.08 C 4.55 0.08 4.61 0.08 4.61 -0.02 Z M 4.61 -0.02 "/>
+</g>
+<g id="fI7-3-1-glyph-0-2">
+<path d="M 6.09 -0.16 C 6.09 -0.27 6 -0.27 5.88 -0.27 C 5.45 -0.27 5.41 -0.36 5.34 -0.47 L 4.13 -3.02 C 4.5 -3.41 5.63 -4.56 5.81 -4.72 C 6.16 -4.97 6.34 -5.11 6.92 -5.14 C 6.97 -5.14 7.03 -5.19 7.03 -5.3 C 7.03 -5.36 6.95 -5.41 6.92 -5.41 C 6.84 -5.41 6.8 -5.37 6.17 -5.37 C 5.58 -5.37 5.38 -5.41 5.33 -5.41 C 5.3 -5.41 5.17 -5.41 5.17 -5.25 C 5.17 -5.25 5.17 -5.14 5.3 -5.14 C 5.34 -5.12 5.56 -5.11 5.56 -4.94 C 5.56 -4.87 5.53 -4.8 5.47 -4.73 L 5.44 -4.69 C 5.42 -4.67 5.42 -4.66 5.34 -4.58 L 4.02 -3.23 L 3.2 -4.92 C 3.33 -5.11 3.56 -5.12 3.66 -5.14 C 3.69 -5.14 3.8 -5.14 3.8 -5.28 C 3.8 -5.36 3.75 -5.41 3.67 -5.41 C 3.59 -5.41 3.3 -5.39 3.22 -5.39 C 3.17 -5.37 2.88 -5.37 2.72 -5.37 C 1.97 -5.37 1.88 -5.41 1.81 -5.41 C 1.78 -5.41 1.66 -5.41 1.66 -5.25 C 1.66 -5.14 1.75 -5.14 1.88 -5.14 C 2.28 -5.14 2.34 -5.06 2.42 -4.91 L 3.47 -2.7 L 1.84 -1.05 C 1.38 -0.56 1 -0.3 0.44 -0.27 C 0.34 -0.25 0.25 -0.25 0.25 -0.11 C 0.25 -0.06 0.3 0 0.38 0 C 0.42 0 0.52 -0.03 1.11 -0.03 C 1.69 -0.03 1.92 0 1.95 0 C 2 0 2.13 0 2.13 -0.16 C 2.13 -0.16 2.11 -0.25 2 -0.27 C 1.84 -0.27 1.73 -0.33 1.73 -0.47 C 1.73 -0.59 1.83 -0.7 1.94 -0.81 C 2.08 -0.97 2.48 -1.37 2.78 -1.66 L 3.58 -2.47 L 4.48 -0.58 C 4.53 -0.5 4.53 -0.48 4.53 -0.48 C 4.53 -0.41 4.36 -0.28 4.11 -0.27 C 4.05 -0.27 3.94 -0.25 3.94 -0.11 C 3.94 -0.11 3.95 0 4.08 0 C 4.16 0 4.45 -0.02 4.53 -0.03 L 5.03 -0.03 C 5.77 -0.03 5.88 0 5.95 0 C 5.98 0 6.09 0 6.09 -0.16 Z M 6.09 -0.16 "/>
+</g>
+</g>
+<clipPath id="fI7-3-1-clip-0">
+<path clip-rule="nonzero" d="M 0 8 L 107 8 L 107 53.63 L 0 53.63 Z M 0 8 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 98.81 0 " transform="matrix(0.99, 0, 0, -0.99, 4.55, 33.74)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 102.75, 33.74)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-1-glyph-0-0" x="106.75" y="35.44"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -17.86 L 0 19.44 " transform="matrix(0.99, 0, 0, -0.99, 4.55, 33.74)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.95 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 4.55, 14.26)"/>
+<g clip-path="url(#fI7-3-1-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0.77 1.68 L 1.53 3.34 L 2.3 4.95 L 3.07 6.48 L 3.83 7.92 L 4.6 9.25 L 5.37 10.43 L 6.13 11.47 L 6.9 12.33 L 7.67 13.02 L 8.44 13.51 L 9.2 13.8 L 9.97 13.89 L 10.74 13.77 L 11.5 13.45 L 12.27 12.94 L 13.04 12.23 L 13.81 11.35 L 14.57 10.29 L 15.34 9.09 L 16.11 7.75 L 16.87 6.29 L 17.64 4.75 L 18.41 3.13 L 19.17 1.47 L 19.94 -0.21 L 20.71 -1.89 L 21.47 -3.55 L 22.24 -5.15 L 23.01 -6.67 L 23.77 -8.1 L 24.54 -9.4 L 25.31 -10.57 L 26.07 -11.59 L 26.84 -12.43 L 27.61 -13.09 L 28.37 -13.56 L 29.14 -13.82 L 29.91 -13.89 L 30.68 -13.75 L 31.44 -13.4 L 32.21 -12.86 L 32.98 -12.13 L 33.74 -11.22 L 34.51 -10.15 L 35.28 -8.92 L 36.05 -7.57 L 36.81 -6.1 L 37.58 -4.54 L 38.35 -2.92 L 39.11 -1.26 L 39.88 0.43 L 40.65 2.11 L 41.41 3.75 L 42.18 5.34 L 42.95 6.86 L 43.72 8.27 L 44.48 9.56 L 45.25 10.71 L 46.02 11.71 L 46.78 12.52 L 47.55 13.16 L 48.32 13.6 L 49.08 13.84 L 49.85 13.88 L 50.62 13.71 L 51.38 13.34 L 52.15 12.78 L 52.92 12.02 L 53.68 11.09 L 54.45 10 L 55.22 8.76 L 55.98 7.39 L 56.75 5.91 L 57.52 4.34 L 58.29 2.71 L 59.05 1.04 L 59.82 -0.64 L 60.59 -2.32 L 61.35 -3.96 L 62.12 -5.55 L 62.89 -7.05 L 63.66 -8.44 L 64.42 -9.72 L 65.19 -10.85 L 65.96 -11.82 L 66.72 -12.61 L 67.49 -13.23 L 68.26 -13.64 L 69.02 -13.86 L 69.79 -13.87 L 70.56 -13.67 L 71.32 -13.28 L 72.09 -12.69 L 72.86 -11.91 L 73.62 -10.96 L 74.39 -9.85 L 75.16 -8.59 L 75.92 -7.2 L 76.69 -5.71 L 77.46 -4.14 L 78.22 -2.5 L 78.99 -0.83 L 79.76 0.86 L 80.53 2.53 L 81.29 4.17 L 82.06 5.74 L 82.83 7.23 L 83.59 8.61 L 84.36 9.87 L 85.13 10.98 L 85.9 11.93 L 86.66 12.7 L 87.43 13.29 L 88.2 13.68 L 88.96 13.87 L 89.73 13.86 L 90.5 13.64 L 91.26 13.22 " transform="matrix(0.99, 0, 0, -0.99, 4.55, 33.74)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 10.32 18.85 L 49.21 18.85 " transform="matrix(0.99, 0, 0, -0.99, 4.55, 33.74)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.99, 0, 0, 0.99, 14.58, 15.05)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 53.55, 15.05)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-1-glyph-0-1" x="31.61" y="11.24"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 29.76 -0.4 L 29.76 -13.49 " transform="matrix(0.99, 0, 0, -0.99, 4.55, 33.74)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 34.07, 33.94)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 0.99, 0.99, 0, 34.07, 47.32)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-1-glyph-0-2" x="37.87" y="43.33"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(v=f\lambda\) (\(v\) la fija el medio)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>La rapidez no cambia (la fija la cuerda); la longitud de onda se reduce a la mitad.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Una onda tiene \(f=50\,\mathrm{Hz}\) y \(\lambda=0.40\,\mathrm{m}\). ¿Cuál es su rapidez?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(v=f\lambda\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(20.0\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Una onda de radio viaja a \(3.0\times10^{8}\,\mathrm{m/s}\) con \(f=100\,\mathrm{MHz}\). ¿Cuál es su longitud de onda?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\lambda=\dfrac{v}{f}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3.00\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Una ola del mar tiene período de \(8.0\,\mathrm{s}\) y longitud de onda de \(100\,\mathrm{m}\). ¿Qué rapidez tiene?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(v=\dfrac{\lambda}{T}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(12.5\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Una cuerda de \(2.0\,\mathrm{m}\) tiene masa de \(0.050\,\mathrm{kg}\). ¿Cuál es su masa por unidad de longitud?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\mu=\dfrac{m}{L}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.0250\,\mathrm{kg/m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>¿Con qué rapidez viajan las ondas en una cuerda con \(\mu=0.025\,\mathrm{kg/m}\) y tensión de \(90\,\mathrm{N}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(v=\sqrt{\dfrac{F_T}{\mu}}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(60.0\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Una cuerda fija de \(1.2\,\mathrm{m}\). ¿Cuál es la longitud de onda del modo fundamental y del tercer armónico?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="67" role="img" aria-label="Figura" viewBox="0 0 85.34 44.64">
+<defs>
+<g>
+<g id="fI7-3-2-glyph-0-0">
+<path d="M 5.38 -1.94 C 5.38 -2.02 5.31 -2.06 5.25 -2.06 C 5.17 -2.06 5.16 -2 5.09 -1.87 C 4.81 -1.14 4.47 -0.27 3.06 -0.27 L 2.06 -0.27 C 1.98 -0.28 1.95 -0.28 1.95 -0.33 C 1.95 -0.39 1.97 -0.45 2 -0.5 L 3.06 -4.78 C 3.14 -5.05 3.16 -5.14 3.88 -5.14 C 4.11 -5.14 4.19 -5.14 4.19 -5.3 C 4.19 -5.3 4.17 -5.41 4.05 -5.41 C 3.88 -5.41 3.64 -5.39 3.48 -5.37 L 2.91 -5.37 C 2.09 -5.37 1.89 -5.41 1.84 -5.41 C 1.81 -5.41 1.69 -5.41 1.69 -5.25 C 1.69 -5.14 1.78 -5.14 1.91 -5.14 C 2.17 -5.14 2.41 -5.14 2.41 -5.02 C 2.41 -4.98 2.39 -4.97 2.38 -4.87 L 1.31 -0.62 C 1.23 -0.33 1.22 -0.27 0.64 -0.27 C 0.48 -0.27 0.39 -0.27 0.39 -0.11 C 0.39 0 0.5 0 0.63 0 L 4.45 0 C 4.66 0 4.66 -0.02 4.72 -0.16 C 4.8 -0.37 5.38 -1.86 5.38 -1.94 Z M 5.38 -1.94 "/>
+</g>
+<g id="fI7-3-2-glyph-0-1">
+<path d="M 4.84 -1.12 C 4.84 -1.2 4.78 -1.23 4.72 -1.23 C 4.63 -1.23 4.61 -1.17 4.58 -1.09 C 4.39 -0.45 4.06 -0.14 3.77 -0.14 C 3.64 -0.14 3.58 -0.22 3.58 -0.41 C 3.58 -0.58 3.64 -0.77 3.72 -0.95 C 3.83 -1.25 4.19 -2.17 4.19 -2.61 C 4.19 -3.2 3.77 -3.48 3.2 -3.48 C 2.56 -3.48 2.16 -3.09 1.92 -2.8 C 1.86 -3.23 1.52 -3.48 1.11 -3.48 C 0.83 -3.48 0.63 -3.31 0.5 -3.06 C 0.31 -2.69 0.23 -2.28 0.23 -2.28 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.2 0.52 -2.41 C 0.61 -2.8 0.77 -3.27 1.09 -3.27 C 1.3 -3.27 1.34 -3.06 1.34 -2.89 C 1.34 -2.75 1.3 -2.59 1.23 -2.34 L 1.08 -1.7 L 0.78 -0.52 C 0.75 -0.39 0.7 -0.2 0.7 -0.17 C 0.7 0.02 0.86 0.08 0.95 0.08 C 1.09 0.08 1.22 -0.02 1.27 -0.11 C 1.3 -0.16 1.36 -0.42 1.41 -0.59 L 1.58 -1.3 C 1.61 -1.42 1.69 -1.72 1.7 -1.83 C 1.81 -2.27 1.81 -2.27 2 -2.53 C 2.27 -2.92 2.63 -3.27 3.16 -3.27 C 3.45 -3.27 3.61 -3.09 3.61 -2.73 C 3.61 -2.3 3.28 -1.39 3.13 -1 C 3.03 -0.75 3.03 -0.7 3.03 -0.59 C 3.03 -0.14 3.41 0.08 3.73 0.08 C 4.52 0.08 4.84 -1.03 4.84 -1.12 Z M 4.84 -1.12 "/>
+</g>
+<g id="fI7-3-2-glyph-1-0">
+<path d="M 1.7 -0.03 C 1.7 -0.47 1.55 -0.87 1.16 -0.87 C 0.91 -0.87 0.73 -0.67 0.73 -0.44 C 0.73 -0.2 0.89 0 1.17 0 C 1.34 0 1.45 -0.09 1.48 -0.12 C 1.48 0.13 1.48 0.77 0.88 1.33 C 0.86 1.36 0.83 1.38 0.83 1.42 C 0.83 1.48 0.91 1.53 0.94 1.53 C 1.05 1.53 1.7 0.92 1.7 -0.03 Z M 1.7 -0.03 "/>
+</g>
+<g id="fI7-3-2-glyph-2-0">
+<path d="M 6.06 -2.81 C 6.06 -3 5.86 -3 5.75 -3 L 0.78 -3 C 0.66 -3 0.47 -3 0.47 -2.81 C 0.47 -2.62 0.63 -2.62 0.75 -2.62 L 5.78 -2.62 C 5.89 -2.62 6.06 -2.62 6.06 -2.81 Z M 6.06 -1.14 C 6.06 -1.33 5.89 -1.33 5.78 -1.33 L 0.75 -1.33 C 0.63 -1.33 0.47 -1.33 0.47 -1.14 C 0.47 -0.95 0.66 -0.95 0.78 -0.95 L 5.75 -0.95 C 5.86 -0.95 6.06 -0.95 6.06 -1.14 Z M 6.06 -1.14 "/>
+</g>
+<g id="fI7-3-2-glyph-2-1">
+<path d="M 3.84 -1.36 C 3.84 -2.02 3.33 -2.61 2.52 -2.78 C 3.14 -3 3.61 -3.55 3.61 -4.17 C 3.61 -4.81 2.89 -5.25 2.08 -5.25 C 1.22 -5.25 0.58 -4.8 0.58 -4.2 C 0.58 -3.91 0.78 -3.78 0.98 -3.78 C 1.23 -3.78 1.39 -3.95 1.39 -4.19 C 1.39 -4.47 1.14 -4.58 0.97 -4.59 C 1.3 -5.03 1.91 -5.05 2.05 -5.05 C 2.25 -5.05 2.86 -4.98 2.86 -4.17 C 2.86 -3.62 2.63 -3.28 2.52 -3.16 C 2.28 -2.92 2.09 -2.91 1.61 -2.87 C 1.47 -2.86 1.41 -2.86 1.41 -2.75 C 1.41 -2.64 1.47 -2.64 1.61 -2.64 L 2 -2.64 C 2.63 -2.64 3.02 -2.19 3.02 -1.36 C 3.02 -0.36 2.45 -0.08 2.05 -0.08 C 1.61 -0.08 1.02 -0.23 0.73 -0.64 C 1.02 -0.64 1.22 -0.83 1.22 -1.09 C 1.22 -1.34 1.03 -1.53 0.78 -1.53 C 0.56 -1.53 0.34 -1.39 0.34 -1.08 C 0.34 -0.33 1.16 0.17 2.06 0.17 C 3.11 0.17 3.84 -0.56 3.84 -1.36 Z M 3.84 -1.36 "/>
+</g>
+</g>
+<clipPath id="fI7-3-2-clip-0">
+<path clip-rule="nonzero" d="M 0.01 0 L 84.67 0 L 84.67 38 L 0.01 38 Z M 0.01 0 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 2.98 M 79.37 0 L 79.37 2.98 " transform="matrix(0.99, 0, 0, -0.99, 2.97, 14.18)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 3.96 14.18 C 3.96 13.64 3.52 13.2 2.97 13.2 C 2.43 13.2 1.99 13.64 1.99 14.18 C 1.99 14.72 2.43 15.16 2.97 15.16 C 3.52 15.16 3.96 14.72 3.96 14.18 Z M 82.7 14.18 C 82.7 13.64 82.25 13.2 81.71 13.2 C 81.17 13.2 80.73 13.64 80.73 14.18 C 80.73 14.72 81.17 15.16 81.71 15.16 C 82.25 15.16 82.7 14.72 82.7 14.18 Z M 82.7 14.18 "/>
+<g clip-path="url(#fI7-3-2-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 1 1.42 L 2.01 2.81 L 3.01 4.17 L 4.02 5.47 L 5.02 6.69 L 6.03 7.81 L 7.03 8.82 L 8.04 9.71 L 9.04 10.46 L 10.05 11.07 L 11.05 11.51 L 12.05 11.79 L 13.06 11.9 L 14.07 11.84 L 15.07 11.62 L 16.07 11.23 L 17.08 10.68 L 18.08 9.98 L 19.09 9.14 L 20.09 8.16 L 21.1 7.08 L 22.1 5.89 L 23.11 4.61 L 24.11 3.27 L 25.11 1.89 L 26.12 0.48 L 27.12 -0.94 L 28.13 -2.35 L 29.13 -3.72 L 30.14 -5.04 L 31.14 -6.29 L 32.15 -7.44 L 33.15 -8.5 L 34.15 -9.43 L 35.16 -10.23 L 36.17 -10.88 L 37.17 -11.38 L 38.17 -11.71 L 39.18 -11.88 L 40.18 -11.88 L 41.19 -11.72 L 42.19 -11.38 L 43.2 -10.89 L 44.2 -10.23 L 45.21 -9.44 L 46.21 -8.5 L 47.22 -7.45 L 48.22 -6.3 L 49.22 -5.05 L 50.23 -3.73 L 51.24 -2.36 L 52.24 -0.95 L 53.24 0.47 L 54.25 1.88 L 55.25 3.27 L 56.26 4.6 L 57.26 5.88 L 58.27 7.07 L 59.27 8.16 L 60.28 9.13 L 61.28 9.97 L 62.28 10.68 L 63.29 11.23 L 64.3 11.62 L 65.3 11.84 L 66.3 11.9 L 67.31 11.79 L 68.31 11.51 L 69.32 11.07 L 70.32 10.47 L 71.32 9.72 L 72.33 8.83 L 73.34 7.82 L 74.34 6.69 L 75.34 5.47 L 76.35 4.18 L 77.35 2.82 L 78.36 1.43 L 79.36 0.01 " transform="matrix(0.99, 0, 0, -0.99, 2.97, 14.18)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 0 0 L 1 -1.42 L 2.01 -2.81 L 3.01 -4.17 L 4.02 -5.47 L 5.02 -6.69 L 6.03 -7.81 L 7.03 -8.83 L 8.04 -9.71 L 9.04 -10.46 L 10.05 -11.06 L 11.05 -11.51 L 12.05 -11.79 L 13.06 -11.9 L 14.07 -11.85 L 15.07 -11.62 L 16.07 -11.23 L 17.08 -10.68 L 18.08 -9.98 L 19.09 -9.14 L 20.09 -8.17 L 21.1 -7.07 L 22.1 -5.89 L 23.11 -4.61 L 24.11 -3.28 L 25.11 -1.89 L 26.12 -0.48 L 27.12 0.94 L 28.13 2.35 L 29.13 3.72 L 30.14 5.04 L 31.14 6.29 L 32.15 7.45 L 33.15 8.5 L 34.15 9.43 L 35.16 10.23 L 36.17 10.88 L 37.17 11.38 L 38.17 11.71 L 39.18 11.88 L 40.18 11.88 L 41.19 11.71 L 42.19 11.38 L 43.2 10.88 L 44.2 10.23 L 45.21 9.44 L 46.21 8.51 L 47.22 7.45 L 48.22 6.3 L 49.22 5.05 L 50.23 3.73 L 51.24 2.36 L 52.24 0.95 L 53.24 -0.47 L 54.25 -1.88 L 55.25 -3.26 L 56.26 -4.61 L 57.26 -5.88 L 58.27 -7.07 L 59.27 -8.16 L 60.28 -9.13 L 61.28 -9.98 L 62.28 -10.68 L 63.29 -11.23 L 64.3 -11.62 L 65.3 -11.85 L 66.3 -11.9 L 67.31 -11.79 L 68.31 -11.51 L 69.32 -11.07 L 70.32 -10.47 L 71.32 -9.72 L 72.33 -8.83 L 73.34 -7.82 L 74.34 -6.7 L 75.34 -5.48 L 76.35 -4.18 L 77.35 -2.82 L 78.36 -1.42 L 79.36 -0.01 " transform="matrix(0.99, 0, 0, -0.99, 2.97, 14.18)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-2-glyph-0-0" x="25.27" y="37.17"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-2-glyph-1-0" x="30.98" y="37.17"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-2-glyph-0-1" x="38.91" y="37.17"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-2-glyph-2-0" x="46.35" y="37.17"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-2-glyph-2-1" x="55.22" y="37.17"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\lambda_n=\dfrac{2L}{n}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\lambda_1=\) \(2.40\,\mathrm{m}\); \(\lambda_3=\) \(0.800\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Si las ondas en la cuerda anterior viajan a \(240\,\mathrm{m/s}\), ¿cuál es la frecuencia fundamental?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(f_1=\dfrac{v}{2L}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(100\,\mathrm{Hz}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>La fundamental de una cuerda es \(110\,\mathrm{Hz}\). ¿Cuáles son los dos armónicos siguientes?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(f_n=nf_1\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(220\,\mathrm{Hz}\) y \(330\,\mathrm{Hz}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Dos diapasones de \(440\) y \(444\,\mathrm{Hz}\) suenan juntos. ¿Cuántas pulsaciones por segundo se oyen?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(f_B=|f_1-f_2|\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(4.00\,\mathrm{Hz}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Dos ondas de amplitud \(3.0\,\mathrm{cm}\) y \(2.0\,\mathrm{cm}\) se superponen. ¿Cuál es la amplitud máxima y la mínima posible?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>suma (en fase) o resta (opuestas)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(X_{\max}=\) \(5.00\,\mathrm{cm}\); \(X_{\min}=\) \(1.00\,\mathrm{cm}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Si la amplitud de una onda se triplica, ¿por qué factor cambia su intensidad?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(I\propto X^{2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Por 9</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> En un estadio, «la ola» da la vuelta, pero cada persona solo se levanta y se sienta. ¿Es una onda transversal o longitudinal? ¿Qué se propaga?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Es transversal (las personas se mueven en vertical y la ola avanza en horizontal). Se propaga la perturbación (y la energía), no las personas.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Un sismo produce ondas P (longitudinales) a \(6.0\,\mathrm{km/s}\) y ondas S (transversales) a \(3.5\,\mathrm{km/s}\). Una estación las recibe con \(30\,\mathrm{s}\) de diferencia. ¿A qué distancia ocurrió el sismo?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(252\,\mathrm{km}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Una cuerda de \(3.0\,\mathrm{m}\) y \(0.15\,\mathrm{kg}\) tiene tensión de \(120\,\mathrm{N}\). ¿Cuánto tarda un pulso en recorrerla?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164" height="38" role="img" aria-label="Figura" viewBox="0 0 109.35 25.21">
+<defs>
+<g>
+<g id="fI7-3-3-glyph-0-0">
+<path d="M 3.84 -2.81 C 3.84 -3.42 3.5 -3.42 3.47 -3.42 C 3.28 -3.42 3.06 -3.22 3.06 -3.02 C 3.06 -2.89 3.13 -2.84 3.19 -2.78 C 3.38 -2.62 3.48 -2.41 3.48 -2.16 C 3.48 -1.8 2.97 -0.14 2.08 -0.14 C 1.75 -0.14 1.48 -0.31 1.48 -0.8 C 1.48 -1.23 1.7 -1.84 1.89 -2.31 C 1.98 -2.55 2.02 -2.61 2.02 -2.75 C 2.02 -3.17 1.67 -3.41 1.31 -3.41 C 0.55 -3.41 0.23 -2.31 0.23 -2.23 C 0.23 -2.16 0.28 -2.12 0.34 -2.12 C 0.45 -2.12 0.45 -2.17 0.48 -2.25 C 0.69 -2.92 1.02 -3.19 1.3 -3.19 C 1.41 -3.19 1.48 -3.12 1.48 -2.94 C 1.48 -2.77 1.41 -2.58 1.33 -2.39 C 0.95 -1.42 0.92 -1.16 0.92 -0.92 C 0.92 -0.08 1.61 0.08 2.05 0.08 C 3.33 0.08 3.84 -2.23 3.84 -2.81 Z M 3.84 -2.81 "/>
+</g>
+</g>
+<clipPath id="fI7-3-3-clip-0">
+<path clip-rule="nonzero" d="M 3.27 20.58 L 5.21 20.58 L 5.21 22.52 L 3.27 22.52 Z M 3.27 20.58 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-1">
+<path clip-rule="nonzero" d="M 3.28 20.58 L 8.11 20.58 L 8.11 22.52 L 3.28 22.52 Z M 3.28 20.58 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-2">
+<path clip-rule="nonzero" d="M 6.17 20.58 L 9.05 20.58 L 9.05 22.52 L 6.17 22.52 Z M 6.17 20.58 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-3">
+<path clip-rule="nonzero" d="M 3.27 17.68 L 5.21 17.68 L 5.21 22.52 L 3.27 22.52 Z M 3.27 17.68 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-4">
+<path clip-rule="nonzero" d="M 3.28 17.68 L 8.11 17.68 L 8.11 22.52 L 3.28 22.52 Z M 3.28 17.68 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-5">
+<path clip-rule="nonzero" d="M 6.17 17.68 L 9.05 17.68 L 9.05 22.52 L 6.17 22.52 Z M 6.17 17.68 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-6">
+<path clip-rule="nonzero" d="M 3.27 14.79 L 5.21 14.79 L 5.21 19.62 L 3.27 19.62 Z M 3.27 14.79 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-7">
+<path clip-rule="nonzero" d="M 3.28 14.79 L 8.11 14.79 L 8.11 19.62 L 3.28 19.62 Z M 3.28 14.79 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-8">
+<path clip-rule="nonzero" d="M 6.17 14.79 L 9.05 14.79 L 9.05 19.62 L 6.17 19.62 Z M 6.17 14.79 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-9">
+<path clip-rule="nonzero" d="M 3.27 11.89 L 5.21 11.89 L 5.21 16.72 L 3.27 16.72 Z M 3.27 11.89 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-10">
+<path clip-rule="nonzero" d="M 3.28 11.89 L 8.11 11.89 L 8.11 16.72 L 3.28 16.72 Z M 3.28 11.89 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-11">
+<path clip-rule="nonzero" d="M 6.17 11.89 L 9.05 11.89 L 9.05 16.72 L 6.17 16.72 Z M 6.17 11.89 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-12">
+<path clip-rule="nonzero" d="M 3.27 8.99 L 5.21 8.99 L 5.21 13.82 L 3.27 13.82 Z M 3.27 8.99 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-13">
+<path clip-rule="nonzero" d="M 3.28 8.99 L 8.11 8.99 L 8.11 13.82 L 3.28 13.82 Z M 3.28 8.99 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-14">
+<path clip-rule="nonzero" d="M 6.17 8.99 L 9.05 8.99 L 9.05 13.82 L 6.17 13.82 Z M 6.17 8.99 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-15">
+<path clip-rule="nonzero" d="M 3.27 6.09 L 5.21 6.09 L 5.21 10.92 L 3.27 10.92 Z M 3.27 6.09 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-16">
+<path clip-rule="nonzero" d="M 3.28 6.09 L 8.11 6.09 L 8.11 10.92 L 3.28 10.92 Z M 3.28 6.09 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-17">
+<path clip-rule="nonzero" d="M 6.17 6.09 L 9.05 6.09 L 9.05 10.92 L 6.17 10.92 Z M 6.17 6.09 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-18">
+<path clip-rule="nonzero" d="M 3.27 5.2 L 5.21 5.2 L 5.21 8.02 L 3.27 8.02 Z M 3.27 5.2 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-19">
+<path clip-rule="nonzero" d="M 3.28 5.2 L 8.11 5.2 L 8.11 8.02 L 3.28 8.02 Z M 3.28 5.2 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-20">
+<path clip-rule="nonzero" d="M 6.17 5.2 L 9.05 5.2 L 9.05 8.02 L 6.17 8.02 Z M 6.17 5.2 "/>
+</clipPath>
+<clipPath id="fI7-3-3-clip-21">
+<path clip-rule="nonzero" d="M 26 0 L 69 0 L 69 24.45 L 26 24.45 Z M 26 0 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#fI7-3-3-clip-0)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 1.34, 24.45)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-1)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 4.24, 24.45)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-2)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 7.14, 24.45)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-3)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 1.34, 21.55)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-4)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 4.24, 21.55)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-5)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 7.14, 21.55)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-6)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 1.34, 18.65)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-7)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 4.24, 18.65)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-8)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 7.14, 18.65)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-9)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 1.34, 15.75)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-10)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 4.24, 15.75)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-11)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 7.14, 15.75)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-12)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 1.34, 12.85)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-13)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 4.24, 12.85)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-14)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 7.14, 12.85)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-15)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 1.34, 9.96)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-16)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 4.24, 9.96)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-17)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 7.14, 9.96)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-18)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 1.34, 7.06)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-19)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 4.24, 7.06)"/>
+</g>
+<g clip-path="url(#fI7-3-3-clip-20)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.97, 0, 0, -0.97, 7.14, 7.06)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 29.76 0 " transform="matrix(0.97, 0, 0, -0.97, 9.05, 16.74)"/>
+<g clip-path="url(#fI7-3-3-clip-21)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 29.76 0 L 30.45 0.01 L 31.13 0.03 L 31.82 0.07 L 32.5 0.15 L 33.18 0.32 L 33.87 0.6 L 34.55 1.06 L 35.24 1.76 L 35.92 2.69 L 36.6 3.85 L 37.29 5.12 L 37.97 6.35 L 38.66 7.32 L 39.34 7.87 L 40.02 7.87 L 40.71 7.33 L 41.39 6.36 L 42.07 5.14 L 42.76 3.86 L 43.44 2.71 L 44.13 1.76 L 44.81 1.07 L 45.49 0.61 L 46.18 0.32 L 46.86 0.16 L 47.55 0.07 L 48.23 0.03 L 48.91 0.01 L 49.6 0 " transform="matrix(0.97, 0, 0, -0.97, 9.05, 16.74)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 49.61 0 L 99.21 0 " transform="matrix(0.97, 0, 0, -0.97, 9.05, 16.74)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 59.53 9.92 L 71.14 9.92 " transform="matrix(0.97, 0, 0, -0.97, 9.05, 16.74)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.65 Z M 5.67 0 " transform="matrix(0.97, 0, 0, -0.97, 75.56, 7.12)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-3-glyph-0-0" x="86.07" y="8.79"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.0612\,\mathrm{s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Una cuerda de guitarra de \(0.64\,\mathrm{m}\) debe dar \(330\,\mathrm{Hz}\) en su fundamental y tiene \(\mu=4.0\times10^{-4}\,\mathrm{kg/m}\). ¿Qué tensión necesita?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(71.4\,\mathrm{N}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Una cuerda vibra con 4 segmentos (4 antinodos) a \(240\,\mathrm{Hz}\). Mide \(1.5\,\mathrm{m}\). Halla la longitud de onda, la rapidez de las ondas y la frecuencia fundamental.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\lambda=\) \(0.750\,\mathrm{m}\); \(v=\) \(180\,\mathrm{m/s}\); \(f_1=\) \(60.0\,\mathrm{Hz}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Si se cuadruplica la tensión de una cuerda, ¿cómo cambian la rapidez de las ondas y la frecuencia fundamental?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>La rapidez y la frecuencia fundamental se duplican.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Un afinador oye 3 pulsaciones por segundo entre una cuerda y un diapasón de \(440\,\mathrm{Hz}\). Al tensar un poco la cuerda, las pulsaciones aumentan. ¿Cuál era la frecuencia de la cuerda?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(443\,\mathrm{Hz}\) (al tensarla sube su frecuencia; si las pulsaciones aumentan, ya estaba por encima de 440 Hz)</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Una boya sube y baja 12 veces por minuto y las crestas están separadas \(15\,\mathrm{m}\). ¿Con qué rapidez avanzan las olas?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3.00\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Una fuente puntual emite ondas con \(50\,\mathrm{W}\) en todas direcciones. ¿Qué intensidad hay a \(5.0\,\mathrm{m}\) y a \(20\,\mathrm{m}\)? ¿Cómo cambia la amplitud?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(I_5=\) \(0.159\,\mathrm{W/m^2}\); \(I_{20}=\) \(0.00995\,\mathrm{W/m^2}\); la amplitud a 20 m es la cuarta parte</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Un cable de acero de \(40\,\mathrm{m}\) (\(\mu=1.2\,\mathrm{kg/m}\)) sostiene una carga y un golpe en un extremo tarda \(0.50\,\mathrm{s}\) en llegar al otro. ¿Cuál es la tensión?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(7680\,\mathrm{N}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Una cuerda de violín de \(0.33\,\mathrm{m}\) tiene fundamental de \(660\,\mathrm{Hz}\). ¿Dónde debe presionarla el violinista para obtener \(880\,\mathrm{Hz}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>A \(0.248\,\mathrm{m}\) del extremo fijo (longitud vibrante)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Una cuerda de \(2.0\,\mathrm{m}\) fija en ambos extremos, con \(v=80\,\mathrm{m/s}\), se excita con un vibrador. ¿Cuáles frecuencias menores de \(100\,\mathrm{Hz}\) producen ondas estacionarias?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(20.0\,\mathrm{Hz}\), \(40.0\,\mathrm{Hz}\), \(60.0\,\mathrm{Hz}\), \(80.0\,\mathrm{Hz}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>Dos cuerdas idénticas tienen tensiones de \(100\,\mathrm{N}\) y \(102\,\mathrm{N}\); la primera da \(200\,\mathrm{Hz}\). ¿Cuántas pulsaciones se oyen al tocarlas juntas?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.99\,\mathrm{Hz}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>Un tsunami viaja a \(v=\sqrt{gh}\) en el océano. En una zona de \(4000\,\mathrm{m}\) de profundidad, ¿qué rapidez tiene y cuánto tarda en recorrer \(2000\,\mathrm{km}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(v=\) \(198\,\mathrm{m/s}\); \(t=\) \(2.81\,\mathrm{h}\)</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra que en una cuerda fija en ambos extremos las frecuencias permitidas son \(f_n=\dfrac{n}{2L}\sqrt{F_T/\mu}\), usando que los extremos deben ser nodos.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Los extremos son nodos: \(L=n\lambda/2\), \(\lambda_n=2L/n\); con \(v=\sqrt{F_T/\mu}\), \(f_n=v/\lambda_n=\dfrac{n}{2L}\sqrt{F_T/\mu}\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Una cuerda de piano de acero (\(\rho=7800\,\mathrm{kg/m^3}\)) tiene \(1.0\,\mathrm{mm}\) de diámetro y \(0.80\,\mathrm{m}\) de largo. ¿Qué tensión necesita para dar \(262\,\mathrm{Hz}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1080\,\mathrm{N}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Una onda en una cuerda transporta potencia proporcional a \(\mu v\omega^{2}X^{2}\). Si se duplica la frecuencia y se reduce la amplitud a la mitad, ¿cómo cambia la potencia?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>No cambia (el factor 4 de \(\omega^{2}\) compensa el \(1/4\) de \(X^{2}\))</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>Una cuerda horizontal de \(1.2\,\mathrm{m}\) y \(\mu=0.0050\,\mathrm{kg/m}\) pasa por una polea y sostiene una masa colgante. Vibra a \(120\,\mathrm{Hz}\) con 3 antinodos. ¿Cuánto vale la masa?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="69" role="img" aria-label="Figura" viewBox="0 0 118.16 46.05">
+<defs>
+<g>
+<g id="fI7-3-4-glyph-0-0">
+<path d="M 7.09 -1.12 C 7.09 -1.2 7.03 -1.22 6.97 -1.22 C 6.88 -1.22 6.86 -1.17 6.84 -1.09 C 6.66 -0.44 6.33 -0.14 6.03 -0.14 C 5.91 -0.14 5.84 -0.22 5.84 -0.41 C 5.84 -0.58 5.91 -0.75 5.98 -0.95 C 6.09 -1.25 6.44 -2.14 6.44 -2.58 C 6.44 -3.17 6.03 -3.45 5.47 -3.45 C 4.94 -3.45 4.48 -3.17 4.14 -2.69 C 4.08 -3.31 3.58 -3.45 3.17 -3.45 C 2.81 -3.45 2.33 -3.33 1.91 -2.77 C 1.84 -3.23 1.47 -3.45 1.11 -3.45 C 0.83 -3.45 0.64 -3.28 0.5 -3.02 C 0.31 -2.66 0.23 -2.25 0.23 -2.25 C 0.23 -2.19 0.3 -2.16 0.36 -2.16 C 0.45 -2.16 0.47 -2.19 0.52 -2.39 C 0.61 -2.77 0.75 -3.23 1.08 -3.23 C 1.28 -3.23 1.33 -3.03 1.33 -2.86 C 1.33 -2.72 1.3 -2.58 1.23 -2.31 L 1.06 -1.69 L 0.78 -0.52 C 0.75 -0.39 0.7 -0.2 0.7 -0.17 C 0.7 0.02 0.84 0.08 0.95 0.08 C 1.09 0.08 1.2 -0.02 1.27 -0.11 C 1.28 -0.16 1.34 -0.42 1.39 -0.59 L 1.56 -1.28 C 1.59 -1.41 1.67 -1.7 1.69 -1.81 C 1.72 -1.89 1.77 -2.08 1.78 -2.16 C 1.8 -2.2 2.05 -2.7 2.39 -2.97 C 2.66 -3.17 2.92 -3.23 3.14 -3.23 C 3.42 -3.23 3.58 -3.06 3.58 -2.7 C 3.58 -2.52 3.53 -2.33 3.45 -1.98 L 3.22 -1.05 L 3.09 -0.58 C 3.06 -0.44 3 -0.2 3 -0.17 C 3 0.02 3.16 0.08 3.25 0.08 C 3.39 0.08 3.52 -0.02 3.56 -0.11 C 3.59 -0.16 3.66 -0.42 3.69 -0.59 L 3.88 -1.28 C 3.89 -1.41 3.97 -1.7 4 -1.81 C 4.11 -2.23 4.11 -2.25 4.28 -2.5 C 4.55 -2.89 4.91 -3.23 5.44 -3.23 C 5.72 -3.23 5.88 -3.06 5.88 -2.7 C 5.88 -2.27 5.55 -1.37 5.41 -1 C 5.33 -0.8 5.3 -0.73 5.3 -0.59 C 5.3 -0.14 5.67 0.08 6 0.08 C 6.77 0.08 7.09 -1.02 7.09 -1.12 Z M 7.09 -1.12 "/>
+</g>
+</g>
+<clipPath id="fI7-3-4-clip-0">
+<path clip-rule="nonzero" d="M 2.74 14.85 L 4.69 14.85 L 4.69 17.5 L 2.74 17.5 Z M 2.74 14.85 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-1">
+<path clip-rule="nonzero" d="M 2.74 14.85 L 7.62 14.85 L 7.62 17.5 L 2.74 17.5 Z M 2.74 14.85 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-2">
+<path clip-rule="nonzero" d="M 5.67 14.85 L 8.57 14.85 L 8.57 17.5 L 5.67 17.5 Z M 5.67 14.85 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-3">
+<path clip-rule="nonzero" d="M 2.74 11.93 L 4.69 11.93 L 4.69 16.8 L 2.74 16.8 Z M 2.74 11.93 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-4">
+<path clip-rule="nonzero" d="M 2.74 11.93 L 7.62 11.93 L 7.62 16.8 L 2.74 16.8 Z M 2.74 11.93 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-5">
+<path clip-rule="nonzero" d="M 5.67 11.93 L 8.57 11.93 L 8.57 16.8 L 5.67 16.8 Z M 5.67 11.93 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-6">
+<path clip-rule="nonzero" d="M 2.74 9 L 4.69 9 L 4.69 13.88 L 2.74 13.88 Z M 2.74 9 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-7">
+<path clip-rule="nonzero" d="M 2.74 9 L 7.62 9 L 7.62 13.88 L 2.74 13.88 Z M 2.74 9 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-8">
+<path clip-rule="nonzero" d="M 5.67 9 L 8.57 9 L 8.57 13.88 L 5.67 13.88 Z M 5.67 9 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-9">
+<path clip-rule="nonzero" d="M 2.74 6.07 L 4.69 6.07 L 4.69 10.95 L 2.74 10.95 Z M 2.74 6.07 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-10">
+<path clip-rule="nonzero" d="M 2.74 6.07 L 7.62 6.07 L 7.62 10.95 L 2.74 10.95 Z M 2.74 6.07 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-11">
+<path clip-rule="nonzero" d="M 5.67 6.07 L 8.57 6.07 L 8.57 10.95 L 5.67 10.95 Z M 5.67 6.07 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-12">
+<path clip-rule="nonzero" d="M 2.74 3.14 L 4.69 3.14 L 4.69 8.02 L 2.74 8.02 Z M 2.74 3.14 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-13">
+<path clip-rule="nonzero" d="M 2.74 3.14 L 7.62 3.14 L 7.62 8.02 L 2.74 8.02 Z M 2.74 3.14 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-14">
+<path clip-rule="nonzero" d="M 5.67 3.14 L 8.57 3.14 L 8.57 8.02 L 5.67 8.02 Z M 5.67 3.14 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-15">
+<path clip-rule="nonzero" d="M 2.74 1.95 L 4.69 1.95 L 4.69 5.09 L 2.74 5.09 Z M 2.74 1.95 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-16">
+<path clip-rule="nonzero" d="M 2.74 1.95 L 7.62 1.95 L 7.62 5.09 L 2.74 5.09 Z M 2.74 1.95 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-17">
+<path clip-rule="nonzero" d="M 5.67 1.95 L 8.57 1.95 L 8.57 5.09 L 5.67 5.09 Z M 5.67 1.95 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-18">
+<path clip-rule="nonzero" d="M 2.74 1.95 L 4.69 1.95 L 4.69 2.16 L 2.74 2.16 Z M 2.74 1.95 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-19">
+<path clip-rule="nonzero" d="M 2.74 1.95 L 7.62 1.95 L 7.62 2.16 L 2.74 2.16 Z M 2.74 1.95 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-20">
+<path clip-rule="nonzero" d="M 5.67 1.95 L 8.57 1.95 L 8.57 2.16 L 5.67 2.16 Z M 5.67 1.95 "/>
+</clipPath>
+<clipPath id="fI7-3-4-clip-21">
+<path clip-rule="nonzero" d="M 0.79 0 L 98 0 L 98 32 L 0.79 32 Z M 0.79 0 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#fI7-3-4-clip-0)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 0.79, 18.76)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-1)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 3.72, 18.76)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-2)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 6.64, 18.76)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-3)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 0.79, 15.83)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-4)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 3.72, 15.83)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-5)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 6.64, 15.83)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-6)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 0.79, 12.9)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-7)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 3.72, 12.9)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-8)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 6.64, 12.9)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-9)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 0.79, 9.97)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-10)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 3.72, 9.97)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-11)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 6.64, 9.97)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-12)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 0.79, 7.04)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-13)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 3.72, 7.04)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-14)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 6.64, 7.04)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-15)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 0.79, 4.12)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-16)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 3.72, 4.12)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-17)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 6.64, 4.12)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-18)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 0.79, 1.19)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-19)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 3.72, 1.19)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-20)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.98, 0, 0, -0.98, 6.64, 1.19)"/>
+</g>
+<g clip-path="url(#fI7-3-4-clip-21)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 1 0.83 L 2.01 1.64 L 3.01 2.43 L 4.02 3.19 L 5.02 3.9 L 6.03 4.56 L 7.03 5.15 L 8.04 5.66 L 9.04 6.1 L 10.05 6.45 L 11.05 6.71 L 12.06 6.88 L 13.06 6.94 L 14.07 6.91 L 15.07 6.78 L 16.07 6.55 L 17.08 6.23 L 18.08 5.82 L 19.09 5.33 L 20.09 4.76 L 21.09 4.13 L 22.1 3.44 L 23.1 2.69 L 24.11 1.91 L 25.11 1.1 L 27.12 -0.55 L 28.13 -1.37 L 29.13 -2.17 L 30.14 -2.94 L 31.14 -3.67 L 32.15 -4.34 L 33.15 -4.96 L 34.16 -5.5 L 35.16 -5.97 L 36.17 -6.35 L 37.17 -6.64 L 38.18 -6.83 L 39.18 -6.93 L 40.18 -6.93 L 41.19 -6.84 L 42.19 -6.64 L 43.2 -6.35 L 44.2 -5.97 L 45.21 -5.5 L 46.21 -4.96 L 47.22 -4.35 L 48.22 -3.67 L 49.23 -2.94 L 50.23 -2.17 L 51.23 -1.37 L 52.24 -0.56 L 53.24 0.27 L 54.25 1.09 L 55.25 1.9 L 56.26 2.69 L 57.26 3.43 L 58.27 4.12 L 59.27 4.76 L 60.27 5.33 L 61.28 5.82 L 62.28 6.23 L 63.29 6.55 L 64.29 6.78 L 65.3 6.91 L 66.3 6.94 L 67.31 6.88 L 68.31 6.72 L 69.32 6.46 L 70.32 6.11 L 71.33 5.67 L 72.33 5.15 L 73.34 4.56 L 74.34 3.91 L 75.35 3.2 L 76.35 2.44 L 77.36 1.65 L 78.36 0.83 L 79.36 0.01 " transform="matrix(0.98, 0, 0, -0.98, 8.57, 13.62)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 87.31 0 C 87.31 2.19 85.53 3.97 83.34 3.97 C 81.15 3.97 79.37 2.19 79.37 0 C 79.37 -2.19 81.15 -3.97 83.34 -3.97 C 85.53 -3.97 87.31 -2.19 87.31 0 Z M 87.31 0 " transform="matrix(0.98, 0, 0, -0.98, 8.57, 13.62)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(35%, 35%, 35%)" stroke-opacity="1" stroke-miterlimit="10" d="M 87.31 0 L 87.31 -19.84 " transform="matrix(0.98, 0, 0, -0.98, 8.57, 13.62)"/>
+<path fill-rule="nonzero" fill="rgb(81.57%, 84.7%, 89.41%)" fill-opacity="1" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 82.35 -29.76 L 82.35 -19.84 L 92.27 -19.84 L 92.27 -29.76 Z M 82.35 -29.76 " transform="matrix(0.98, 0, 0, -0.98, 8.57, 13.62)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI7-3-4-glyph-0-0" x="103.69" y="39.6"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(4.70\,\mathrm{kg}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>Dos altavoces emiten la misma onda en fase. Un oyente está a \(4.0\,\mathrm{m}\) de uno y \(4.5\,\mathrm{m}\) del otro. ¿Qué frecuencias menores de \(1000\,\mathrm{Hz}\) producen interferencia destructiva? (\(v=343\,\mathrm{m/s}\).)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(343\,\mathrm{Hz}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>Un pulso de \(2.0\,\mathrm{cm}\) hacia arriba y otro de \(3.0\,\mathrm{cm}\) hacia abajo viajan en sentidos opuestos por una cuerda. ¿Qué desplazamiento hay cuando coinciden? ¿Qué pasa después?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Desplazamiento de \(-1.0\,\mathrm{cm}\) (hacia abajo); luego cada pulso sigue su camino sin cambiar.</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="I7-3"><a class="nw-pdf" href="../../repasos/ing-03/Teoria_I7-3.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/ing-03/Basicos_I7-3.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/ing-03/Practica_I7-3.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/ing-03/Respuestas_I7-3.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="I7-3"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../ing-03/I7-2.html">← <span data-en="Damping and resonance">Amortiguamiento y resonancia</span></a><a href="../ing-04/I7-4.html"><span data-en="Sound, decibels and the Doppler effect">Sonido, decibeles y efecto Doppler</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

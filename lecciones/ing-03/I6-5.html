@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="First law and processes | Newtonia">Primera ley y procesos | Newtonia</title>
+<meta name="description" content="Lección I6.5 de Newtonia: Primera ley y procesos. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#i6" data-en="6. Heat and thermodynamics">6. Calor y termodinámica</a></p><h1 class="frsm-title" data-en="First law and processes">Primera ley y procesos</h1><p class="frsm-lead"><span data-en="Lesson I6.5">Lección I6.5</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>¿Por qué se calienta una bomba de bicicleta al inflar un neumático? ¿Por qué sale frío el gas de un aerosol? ¿Cuánto trabajo hace un gas al expandirse en el cilindro de un motor? La primera ley de la termodinámica responde estas preguntas: es la conservación de la energía para sistemas que intercambian calor y trabajo.</p><h3>Ideas fundamentales</h3><p>Un sistema (por ejemplo, un gas en un cilindro) tiene una <b>energía interna</b> \(U\): la suma de las energías de sus moléculas. Puede cambiarla de dos maneras: recibiendo calor \(Q\) o haciendo trabajo \(W\) sobre el entorno.</p><div class="nw-eq">\[\Delta U=Q-W.\]</div><p>Para un gas, el trabajo que hace al cambiar de volumen es el área bajo la curva en el diagrama \(PV\). A presión constante, \(W=P\Delta V\). Si el gas se expande, \(W&gt;0\); si se comprime, \(W&lt;0\).</p><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375" height="142" role="img" aria-label="Figura" viewBox="0 0 250.19 94.69">
+<defs>
+<g>
+<g id="fI6-5-5-glyph-0-0">
+<path d="M 6.45 -5.31 C 6.45 -5.33 6.44 -5.42 6.34 -5.42 C 6.25 -5.42 6.28 -5.39 5.7 -5.39 C 5.19 -5.39 4.98 -5.42 4.94 -5.42 C 4.91 -5.42 4.78 -5.42 4.78 -5.27 C 4.78 -5.17 4.89 -5.16 4.92 -5.16 C 5.14 -5.14 5.25 -5.06 5.25 -4.92 C 5.25 -4.8 5.17 -4.69 5.14 -4.62 L 2.56 -0.72 L 1.89 -4.8 C 1.89 -4.87 1.88 -4.91 1.88 -4.94 C 1.88 -5.05 2 -5.16 2.41 -5.16 C 2.5 -5.16 2.61 -5.16 2.61 -5.31 C 2.61 -5.34 2.58 -5.42 2.47 -5.42 C 2.41 -5.42 2.09 -5.41 2.03 -5.39 L 1.53 -5.39 C 0.81 -5.39 0.7 -5.42 0.64 -5.42 C 0.61 -5.42 0.48 -5.42 0.48 -5.27 C 0.48 -5.16 0.59 -5.16 0.7 -5.16 C 1.11 -5.16 1.13 -5.09 1.16 -4.89 L 1.92 -0.06 C 1.95 0.11 1.95 0.17 2.11 0.17 C 2.25 0.17 2.3 0.09 2.34 0.02 L 5.31 -4.48 C 5.72 -5.08 6.02 -5.14 6.33 -5.16 C 6.42 -5.17 6.45 -5.25 6.45 -5.31 Z M 6.45 -5.31 "/>
+</g>
+<g id="fI6-5-5-glyph-0-1">
+<path d="M 6.28 -4.2 C 6.28 -4.87 5.64 -5.42 4.63 -5.42 L 1.94 -5.42 C 1.8 -5.42 1.7 -5.42 1.7 -5.27 C 1.7 -5.16 1.8 -5.16 1.92 -5.16 C 2.19 -5.16 2.42 -5.16 2.42 -5.03 C 2.42 -5 2.41 -5 2.39 -4.89 L 1.33 -0.62 C 1.25 -0.33 1.23 -0.27 0.67 -0.27 C 0.48 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.69 0 0.88 -0.02 1.03 -0.03 L 1.53 -0.03 C 2.3 -0.03 2.5 0 2.56 0 C 2.61 0 2.72 0 2.72 -0.16 C 2.72 -0.27 2.61 -0.27 2.47 -0.27 C 2.45 -0.27 2.31 -0.27 2.17 -0.28 C 2.02 -0.3 2 -0.31 2 -0.39 C 2 -0.42 2.02 -0.47 2.02 -0.52 L 2.5 -2.47 L 3.94 -2.47 C 5.09 -2.47 6.28 -3.27 6.28 -4.2 Z M 5.52 -4.37 C 5.52 -4.28 5.47 -3.58 5.03 -3.14 C 4.91 -3.02 4.53 -2.72 3.75 -2.72 L 2.55 -2.72 L 3.08 -4.86 C 3.16 -5.14 3.16 -5.16 3.48 -5.16 L 4.36 -5.16 C 5.02 -5.16 5.52 -4.97 5.52 -4.37 Z M 5.52 -4.37 "/>
+</g>
+<g id="fI6-5-5-glyph-0-2">
+<path d="M 8.81 -5.31 C 8.81 -5.36 8.77 -5.42 8.7 -5.42 C 8.56 -5.42 8.69 -5.39 8.06 -5.39 C 7.55 -5.39 7.31 -5.42 7.27 -5.42 C 7.14 -5.42 7.13 -5.33 7.13 -5.27 C 7.13 -5.17 7.23 -5.16 7.25 -5.16 C 7.48 -5.16 7.67 -5.08 7.67 -4.87 C 7.67 -4.77 7.59 -4.64 7.56 -4.58 L 5.36 -0.87 L 4.98 -4.81 C 4.98 -4.83 4.97 -4.89 4.97 -4.91 C 4.97 -5.03 5.13 -5.16 5.52 -5.16 C 5.63 -5.16 5.72 -5.16 5.72 -5.31 C 5.72 -5.37 5.67 -5.42 5.59 -5.42 C 5.52 -5.42 5.22 -5.41 5.14 -5.39 L 4.67 -5.39 C 3.95 -5.39 3.88 -5.42 3.81 -5.42 C 3.78 -5.42 3.66 -5.42 3.66 -5.27 C 3.66 -5.16 3.75 -5.16 3.88 -5.16 C 4.2 -5.16 4.23 -5.09 4.25 -4.98 L 4.3 -4.48 C 4.3 -4.45 4.3 -4.42 4.23 -4.33 L 2.17 -0.87 L 1.8 -4.78 C 1.8 -4.81 1.8 -4.87 1.8 -4.92 C 1.8 -4.98 1.86 -5.16 2.34 -5.16 C 2.42 -5.16 2.55 -5.16 2.55 -5.31 C 2.55 -5.37 2.48 -5.42 2.41 -5.42 C 2.33 -5.42 2.05 -5.41 1.95 -5.39 L 1.48 -5.39 C 0.75 -5.39 0.72 -5.42 0.63 -5.42 C 0.5 -5.42 0.47 -5.33 0.47 -5.27 C 0.47 -5.16 0.59 -5.16 0.67 -5.16 C 1.05 -5.16 1.06 -5.11 1.08 -4.91 L 1.53 -0.06 C 1.55 0.09 1.56 0.17 1.69 0.17 C 1.75 0.17 1.83 0.14 1.92 0 L 4.33 -4.06 L 4.72 -0.06 C 4.73 0.09 4.73 0.17 4.86 0.17 C 5 0.17 5.05 0.08 5.09 0 L 7.75 -4.47 C 8.11 -5.06 8.38 -5.14 8.64 -5.16 C 8.72 -5.17 8.81 -5.17 8.81 -5.31 Z M 8.81 -5.31 "/>
+</g>
+<g id="fI6-5-5-glyph-0-3">
+<path d="M 6.28 -5.31 C 6.28 -5.36 6.23 -5.42 6.16 -5.42 C 6.13 -5.42 5.94 -5.39 5.38 -5.39 C 4.73 -5.39 4.64 -5.42 4.56 -5.42 C 4.44 -5.42 4.41 -5.33 4.41 -5.27 C 4.41 -5.17 4.52 -5.16 4.59 -5.16 C 5.08 -5.14 5.08 -4.92 5.08 -4.81 C 5.08 -4.77 5.06 -4.73 5.06 -4.69 L 4.34 -1.86 C 4.06 -0.72 3.06 -0.09 2.28 -0.09 C 1.73 -0.09 1.23 -0.42 1.23 -1.16 C 1.23 -1.28 1.27 -1.5 1.3 -1.62 L 2.09 -4.8 C 2.16 -5.09 2.17 -5.16 2.75 -5.16 C 2.91 -5.16 3.02 -5.16 3.02 -5.31 C 3.02 -5.31 3 -5.42 2.88 -5.42 C 2.72 -5.42 2.53 -5.41 2.38 -5.39 L 1.88 -5.39 C 1.13 -5.39 0.91 -5.42 0.86 -5.42 C 0.83 -5.42 0.7 -5.42 0.7 -5.27 C 0.7 -5.16 0.8 -5.16 0.92 -5.16 C 1.19 -5.16 1.42 -5.16 1.42 -5.03 C 1.42 -4.98 1.34 -4.7 1.3 -4.55 L 1.13 -3.84 L 0.72 -2.16 C 0.61 -1.72 0.58 -1.61 0.58 -1.39 C 0.58 -0.45 1.3 0.17 2.25 0.17 C 3.33 0.17 4.34 -0.75 4.59 -1.77 L 5.3 -4.56 C 5.39 -4.94 5.58 -5.14 6.14 -5.16 C 6.22 -5.16 6.28 -5.2 6.28 -5.31 Z M 6.28 -5.31 "/>
+</g>
+<g id="fI6-5-5-glyph-0-4">
+<path d="M 5.48 0 C 5.48 -0.06 5.44 -0.11 5.38 -0.11 C 5.3 -0.11 5.27 -0.03 5.27 -0.02 C 5.09 0.52 4.64 0.73 4.3 0.73 C 4.03 0.73 3.83 0.64 3.72 -0.06 C 4.95 -0.5 6.2 -1.86 6.2 -3.41 C 6.2 -4.72 5.3 -5.59 4.03 -5.59 C 2.17 -5.59 0.41 -3.75 0.41 -1.98 C 0.41 -0.77 1.27 0.17 2.59 0.17 C 2.81 0.17 3.08 0.14 3.39 0.06 C 3.39 0.16 3.38 0.45 3.38 0.52 C 3.38 0.84 3.38 1.55 4.11 1.55 C 5.05 1.55 5.48 0.14 5.48 0 Z M 5.47 -3.64 C 5.47 -3.22 5.3 -1.27 3.67 -0.34 C 3.58 -0.8 3.42 -1.2 2.91 -1.2 C 2.45 -1.2 2.05 -0.8 2.05 -0.39 C 2.05 -0.31 2.06 -0.25 2.09 -0.19 C 1.45 -0.42 1.16 -1 1.16 -1.77 C 1.16 -2.31 1.33 -3.34 1.97 -4.22 C 2.5 -4.91 3.27 -5.34 3.95 -5.34 C 4.8 -5.34 5.47 -4.75 5.47 -3.64 Z M 3.41 -0.23 C 3.23 -0.16 2.95 -0.08 2.66 -0.08 C 2.56 -0.08 2.27 -0.08 2.27 -0.39 C 2.27 -0.67 2.56 -0.97 2.91 -0.97 C 3.27 -0.97 3.39 -0.77 3.41 -0.23 Z M 3.41 -0.23 "/>
+</g>
+<g id="fI6-5-5-glyph-0-5">
+<path d="M 5.7 -3.77 L 5.91 -5.25 C 5.91 -5.36 5.81 -5.36 5.67 -5.36 L 1 -5.36 C 0.8 -5.36 0.78 -5.36 0.73 -5.2 L 0.25 -3.83 C 0.23 -3.78 0.2 -3.72 0.2 -3.67 C 0.2 -3.61 0.27 -3.56 0.33 -3.56 C 0.41 -3.56 0.42 -3.61 0.47 -3.73 C 0.92 -5.02 1.16 -5.11 2.36 -5.11 L 2.67 -5.11 C 2.91 -5.11 2.92 -5.09 2.92 -5.03 C 2.92 -5.02 2.89 -4.84 2.88 -4.81 L 1.83 -0.66 C 1.77 -0.34 1.73 -0.27 0.91 -0.27 C 0.66 -0.27 0.58 -0.27 0.58 -0.11 C 0.58 -0.11 0.58 0 0.72 0 L 1.69 -0.03 L 2.36 -0.03 L 3.36 0 C 3.42 0 3.55 0 3.55 -0.16 C 3.55 -0.27 3.45 -0.27 3.25 -0.27 C 3.06 -0.27 3 -0.27 2.78 -0.28 C 2.53 -0.3 2.5 -0.33 2.5 -0.44 C 2.5 -0.47 2.52 -0.5 2.53 -0.58 L 3.59 -4.8 C 3.66 -5.09 3.67 -5.11 4 -5.11 L 4.59 -5.11 C 5.42 -5.11 5.52 -4.84 5.52 -4.44 C 5.52 -4.25 5.47 -3.91 5.47 -3.86 C 5.44 -3.78 5.44 -3.69 5.44 -3.69 C 5.44 -3.59 5.52 -3.56 5.56 -3.56 C 5.64 -3.56 5.67 -3.61 5.7 -3.77 Z M 5.7 -3.77 "/>
+</g>
+<g id="fI6-5-5-glyph-1-0">
+<path d="M 6.08 -2.83 C 6.08 -3.02 5.89 -3.02 5.77 -3.02 L 0.78 -3.02 C 0.66 -3.02 0.47 -3.02 0.47 -2.83 C 0.47 -2.64 0.63 -2.64 0.75 -2.64 L 5.8 -2.64 C 5.92 -2.64 6.08 -2.64 6.08 -2.83 Z M 6.08 -1.14 C 6.08 -1.33 5.92 -1.33 5.8 -1.33 L 0.75 -1.33 C 0.63 -1.33 0.47 -1.33 0.47 -1.14 C 0.47 -0.95 0.66 -0.95 0.78 -0.95 L 5.77 -0.95 C 5.89 -0.95 6.08 -0.95 6.08 -1.14 Z M 6.08 -1.14 "/>
+</g>
+<g id="fI6-5-5-glyph-1-1">
+<path d="M 6.61 -0.08 C 6.61 -0.08 6.61 -0.11 6.56 -0.2 L 3.75 -5.52 C 3.66 -5.67 3.56 -5.67 3.52 -5.67 C 3.45 -5.67 3.36 -5.67 3.27 -5.52 L 0.45 -0.2 C 0.41 -0.11 0.41 -0.08 0.41 -0.08 C 0.41 0 0.47 0 0.59 0 L 6.42 0 C 6.56 0 6.61 0 6.61 -0.08 Z M 5.52 -0.62 L 0.98 -0.62 L 3.25 -4.89 Z M 5.52 -0.62 "/>
+</g>
+<g id="fI6-5-5-glyph-2-0">
+<path d="M 4.08 -0.72 L 4.08 -1.16 L 3.83 -1.16 L 3.83 -0.72 C 3.83 -0.39 3.72 -0.27 3.55 -0.27 C 3.25 -0.27 3.25 -0.62 3.25 -0.72 L 3.25 -2.36 C 3.25 -3.14 2.5 -3.55 1.78 -3.55 C 1.13 -3.55 0.53 -3.28 0.53 -2.77 C 0.53 -2.53 0.7 -2.37 0.91 -2.37 C 1.13 -2.37 1.28 -2.55 1.28 -2.75 C 1.28 -2.94 1.16 -3.08 0.98 -3.12 C 1.28 -3.31 1.7 -3.31 1.77 -3.31 C 2.2 -3.31 2.66 -3.02 2.66 -2.36 L 2.66 -2.11 C 2.19 -2.09 1.66 -2.06 1.11 -1.83 C 0.41 -1.53 0.27 -1.08 0.27 -0.81 C 0.27 -0.12 1.08 0.08 1.63 0.08 C 2.2 0.08 2.56 -0.25 2.73 -0.56 C 2.77 -0.27 2.97 0.05 3.33 0.05 C 3.41 0.05 4.08 0.02 4.08 -0.72 Z M 2.66 -1.12 C 2.66 -0.34 2 -0.14 1.69 -0.14 C 1.27 -0.14 0.92 -0.42 0.92 -0.8 C 0.92 -1.33 1.41 -1.86 2.66 -1.91 Z M 3.16 -5.22 C 3.16 -5.41 3 -5.55 2.84 -5.55 C 2.81 -5.55 2.7 -5.55 2.61 -5.41 L 1.59 -4.2 L 1.75 -4.03 L 3 -4.95 C 3.09 -5.03 3.16 -5.09 3.16 -5.22 Z M 3.16 -5.22 "/>
+</g>
+<g id="fI6-5-5-glyph-2-1">
+<path d="M 3.05 -3 C 3.05 -3.28 2.8 -3.5 2.44 -3.5 C 1.92 -3.5 1.58 -3.11 1.41 -2.67 L 1.41 -3.5 L 0.28 -3.41 L 0.28 -3.16 C 0.81 -3.16 0.88 -3.09 0.88 -2.7 L 0.88 -0.62 C 0.88 -0.27 0.78 -0.27 0.28 -0.27 L 0.28 0 C 0.59 -0.03 1.03 -0.03 1.22 -0.03 C 1.69 -0.03 1.7 -0.03 2.22 0 L 2.22 -0.27 L 2.06 -0.27 C 1.47 -0.27 1.45 -0.34 1.45 -0.64 L 1.45 -1.81 C 1.45 -2.41 1.7 -3.27 2.47 -3.28 C 2.42 -3.25 2.34 -3.19 2.34 -3 C 2.34 -2.75 2.53 -2.64 2.69 -2.64 C 2.88 -2.64 3.05 -2.77 3.05 -3 Z M 3.05 -3 "/>
+</g>
+<g id="fI6-5-5-glyph-2-2">
+<path d="M 3.5 -0.95 C 3.5 -0.98 3.48 -1.06 3.38 -1.06 C 3.28 -1.06 3.27 -1.02 3.25 -0.95 C 2.97 -0.19 2.28 -0.17 2.14 -0.17 C 1.78 -0.17 1.42 -0.33 1.19 -0.7 C 0.94 -1.06 0.94 -1.58 0.94 -1.81 L 3.28 -1.81 C 3.45 -1.81 3.5 -1.81 3.5 -2 C 3.5 -2.7 3.11 -3.55 2 -3.55 C 1.02 -3.55 0.23 -2.72 0.23 -1.73 C 0.23 -0.72 1.09 0.08 2.09 0.08 C 3.11 0.08 3.5 -0.77 3.5 -0.95 Z M 2.95 -2.02 L 0.95 -2.02 C 1.03 -3.12 1.7 -3.31 2 -3.31 C 2.92 -3.31 2.95 -2.2 2.95 -2.02 Z M 2.95 -2.02 "/>
+</g>
+<g id="fI6-5-5-glyph-2-3">
+<path d="M 4.08 -0.72 L 4.08 -1.16 L 3.83 -1.16 L 3.83 -0.72 C 3.83 -0.39 3.72 -0.27 3.55 -0.27 C 3.25 -0.27 3.25 -0.62 3.25 -0.72 L 3.25 -2.36 C 3.25 -3.14 2.5 -3.55 1.78 -3.55 C 1.13 -3.55 0.53 -3.28 0.53 -2.77 C 0.53 -2.53 0.7 -2.37 0.91 -2.37 C 1.13 -2.37 1.28 -2.55 1.28 -2.75 C 1.28 -2.94 1.16 -3.08 0.98 -3.12 C 1.28 -3.31 1.7 -3.31 1.77 -3.31 C 2.2 -3.31 2.66 -3.02 2.66 -2.36 L 2.66 -2.11 C 2.19 -2.09 1.66 -2.06 1.11 -1.83 C 0.41 -1.53 0.27 -1.08 0.27 -0.81 C 0.27 -0.12 1.08 0.08 1.63 0.08 C 2.2 0.08 2.56 -0.25 2.73 -0.56 C 2.77 -0.27 2.97 0.05 3.33 0.05 C 3.41 0.05 4.08 0.02 4.08 -0.72 Z M 2.66 -1.12 C 2.66 -0.34 2 -0.14 1.69 -0.14 C 1.27 -0.14 0.92 -0.42 0.92 -0.8 C 0.92 -1.33 1.41 -1.86 2.66 -1.91 Z M 2.66 -1.12 "/>
+</g>
+<g id="fI6-5-5-glyph-2-4">
+<path d="M 4.09 -3.19 C 4.09 -3.31 3.98 -3.59 3.64 -3.59 C 3.5 -3.59 3.13 -3.56 2.75 -3.22 C 2.56 -3.36 2.25 -3.5 1.88 -3.5 C 1.09 -3.5 0.52 -2.95 0.52 -2.33 C 0.52 -1.95 0.72 -1.69 0.88 -1.53 C 0.7 -1.33 0.64 -1.08 0.64 -0.87 C 0.64 -0.56 0.8 -0.31 0.97 -0.17 C 0.56 -0.06 0.23 0.25 0.23 0.61 C 0.23 1.19 1.06 1.63 2.11 1.63 C 3.09 1.63 3.97 1.22 3.97 0.59 C 3.97 0.17 3.72 -0.17 3.45 -0.3 C 2.98 -0.55 2.59 -0.55 1.81 -0.55 L 1.38 -0.55 C 1.13 -0.58 0.92 -0.78 0.92 -1.08 C 0.92 -1.27 0.97 -1.33 1.03 -1.41 C 1.36 -1.2 1.67 -1.17 1.86 -1.17 C 2.66 -1.17 3.23 -1.72 3.23 -2.33 C 3.23 -2.64 3.09 -2.89 2.91 -3.09 C 3.02 -3.19 3.28 -3.36 3.67 -3.36 C 3.64 -3.34 3.59 -3.3 3.59 -3.17 C 3.59 -3.03 3.7 -2.92 3.84 -2.92 C 3.95 -2.92 4.09 -3 4.09 -3.19 Z M 2.61 -2.33 C 2.61 -2.05 2.56 -1.83 2.44 -1.67 C 2.27 -1.45 2.02 -1.39 1.88 -1.39 C 1.14 -1.39 1.14 -2.16 1.14 -2.33 C 1.14 -2.62 1.17 -2.83 1.3 -3 C 1.42 -3.17 1.66 -3.27 1.86 -3.27 C 2.61 -3.27 2.61 -2.52 2.61 -2.33 Z M 3.5 0.61 C 3.5 1.03 2.89 1.39 2.11 1.39 C 1.31 1.39 0.7 1.03 0.7 0.61 C 0.7 0.44 0.83 -0.03 1.48 -0.03 L 2.25 -0.03 C 2.45 -0.03 3.5 -0.03 3.5 0.61 Z M 3.5 0.61 "/>
+</g>
+<g id="fI6-5-5-glyph-2-5">
+<path d="M 3.05 -1.03 C 3.05 -1.41 2.81 -1.95 1.86 -2.14 C 1.8 -2.16 1.36 -2.23 1.33 -2.23 C 1.08 -2.28 0.7 -2.45 0.7 -2.77 C 0.7 -3.02 0.88 -3.34 1.64 -3.34 C 2.53 -3.34 2.56 -2.69 2.58 -2.47 C 2.59 -2.41 2.64 -2.37 2.7 -2.37 C 2.83 -2.37 2.83 -2.44 2.83 -2.59 L 2.83 -3.33 C 2.83 -3.45 2.83 -3.55 2.72 -3.55 C 2.69 -3.55 2.66 -3.55 2.53 -3.41 C 2.52 -3.41 2.44 -3.33 2.42 -3.33 C 2.42 -3.33 2.39 -3.33 2.34 -3.36 C 2.22 -3.45 2 -3.55 1.64 -3.55 C 0.53 -3.55 0.28 -2.94 0.28 -2.56 C 0.28 -2.16 0.58 -1.92 0.59 -1.91 C 0.91 -1.67 1.09 -1.64 1.63 -1.55 C 2 -1.47 2.61 -1.36 2.61 -0.81 C 2.61 -0.52 2.41 -0.14 1.67 -0.14 C 0.88 -0.14 0.64 -0.77 0.55 -1.19 C 0.52 -1.28 0.5 -1.33 0.41 -1.33 C 0.28 -1.33 0.28 -1.27 0.28 -1.11 L 0.28 -0.12 C 0.28 0 0.28 0.08 0.38 0.08 C 0.42 0.08 0.44 0.08 0.58 -0.08 C 0.63 -0.12 0.7 -0.22 0.75 -0.27 C 1.11 0.06 1.47 0.08 1.69 0.08 C 2.69 0.08 3.05 -0.5 3.05 -1.03 Z M 3.05 -1.03 "/>
+</g>
+<g id="fI6-5-5-glyph-2-6">
+<path d="M 2.06 0 L 2.06 -0.27 C 1.55 -0.27 1.52 -0.3 1.52 -0.61 L 1.52 -3.5 L 0.36 -3.41 L 0.36 -3.16 C 0.86 -3.16 0.94 -3.11 0.94 -2.72 L 0.94 -0.62 C 0.94 -0.27 0.84 -0.27 0.33 -0.27 L 0.33 0 C 0.64 -0.03 1.09 -0.03 1.2 -0.03 C 1.31 -0.03 1.78 -0.03 2.06 0 Z M 1.61 -4.78 C 1.61 -5.05 1.41 -5.22 1.17 -5.22 C 0.94 -5.22 0.73 -5.05 0.73 -4.78 C 0.73 -4.55 0.92 -4.34 1.17 -4.34 C 1.42 -4.34 1.61 -4.55 1.61 -4.78 Z M 1.61 -4.78 "/>
+</g>
+<g id="fI6-5-5-glyph-2-7">
+<path d="M 4.39 0 L 4.39 -0.27 C 3.86 -0.27 3.8 -0.31 3.8 -0.7 L 3.8 -5.52 L 2.61 -5.42 L 2.61 -5.16 C 3.16 -5.16 3.22 -5.11 3.22 -4.72 L 3.22 -3.05 C 2.94 -3.34 2.56 -3.5 2.16 -3.5 C 1.16 -3.5 0.28 -2.73 0.28 -1.7 C 0.28 -0.73 1.08 0.08 2.08 0.08 C 2.55 0.08 2.92 -0.14 3.19 -0.42 L 3.19 0.08 Z M 3.19 -0.98 C 3.19 -0.84 3.19 -0.81 3.08 -0.66 C 2.84 -0.33 2.48 -0.14 2.11 -0.14 C 1.75 -0.14 1.42 -0.33 1.23 -0.62 C 1.03 -0.94 0.98 -1.33 0.98 -1.7 C 0.98 -2.16 1.06 -2.48 1.23 -2.77 C 1.42 -3.06 1.78 -3.28 2.19 -3.28 C 2.58 -3.28 2.95 -3.09 3.19 -2.67 Z M 3.19 -0.98 "/>
+</g>
+<g id="fI6-5-5-glyph-2-8">
+<path d="M 2.13 0 L 2.13 -0.27 C 1.61 -0.27 1.52 -0.27 1.52 -0.62 L 1.52 -5.52 L 0.33 -5.42 L 0.33 -5.16 C 0.88 -5.16 0.94 -5.11 0.94 -4.72 L 0.94 -0.62 C 0.94 -0.27 0.84 -0.27 0.33 -0.27 L 0.33 0 C 0.64 -0.03 1.09 -0.03 1.22 -0.03 C 1.38 -0.03 1.81 -0.03 2.13 0 Z M 2.13 0 "/>
+</g>
+<g id="fI6-5-5-glyph-2-9">
+<path d="M 1.61 -2.97 C 1.61 -3.25 1.39 -3.42 1.17 -3.42 C 0.91 -3.42 0.73 -3.2 0.73 -2.98 C 0.73 -2.72 0.94 -2.55 1.17 -2.55 C 1.44 -2.55 1.61 -2.75 1.61 -2.97 Z M 1.61 -0.44 C 1.61 -0.7 1.39 -0.87 1.17 -0.87 C 0.91 -0.87 0.73 -0.67 0.73 -0.44 C 0.73 -0.17 0.94 0 1.17 0 C 1.44 0 1.61 -0.22 1.61 -0.44 Z M 1.61 -0.44 "/>
+</g>
+<g id="fI6-5-5-glyph-2-10">
+<path d="M 3.97 -1.69 C 3.97 -2.69 3.16 -3.55 2.11 -3.55 C 1.06 -3.55 0.23 -2.69 0.23 -1.69 C 0.23 -0.7 1.09 0.08 2.11 0.08 C 3.13 0.08 3.97 -0.7 3.97 -1.69 Z M 3.27 -1.77 C 3.27 -1.39 3.25 -0.95 3.03 -0.62 C 2.81 -0.31 2.45 -0.17 2.11 -0.17 C 1.67 -0.17 1.34 -0.37 1.17 -0.66 C 0.97 -0.97 0.94 -1.36 0.94 -1.77 C 0.94 -2.06 0.94 -2.55 1.19 -2.87 C 1.39 -3.16 1.73 -3.31 2.11 -3.31 C 2.52 -3.31 2.86 -3.12 3.05 -2.84 C 3.25 -2.52 3.27 -2.08 3.27 -1.77 Z M 3.27 -1.77 "/>
+</g>
+<g id="fI6-5-5-glyph-2-11">
+<path d="M 4.39 -1.72 C 4.39 -2.7 3.59 -3.5 2.64 -3.5 C 2.33 -3.5 1.86 -3.42 1.45 -3.02 L 1.45 -3.5 L 0.28 -3.41 L 0.28 -3.16 C 0.84 -3.16 0.88 -3.11 0.88 -2.77 L 0.88 0.92 C 0.88 1.28 0.78 1.28 0.28 1.28 L 0.28 1.55 C 0.63 1.52 0.97 1.52 1.19 1.52 C 1.41 1.52 1.75 1.52 2.09 1.55 L 2.09 1.28 C 1.58 1.28 1.48 1.28 1.48 0.92 L 1.48 -0.39 C 1.86 0.02 2.27 0.08 2.52 0.08 C 3.53 0.08 4.39 -0.7 4.39 -1.72 Z M 3.69 -1.72 C 3.69 -0.8 3.13 -0.14 2.47 -0.14 C 2.2 -0.14 1.83 -0.27 1.58 -0.66 C 1.48 -0.8 1.48 -0.8 1.48 -0.95 L 1.48 -2.64 C 1.67 -2.95 2.06 -3.25 2.56 -3.25 C 3.17 -3.25 3.69 -2.58 3.69 -1.72 Z M 3.69 -1.72 "/>
+</g>
+<g id="fI6-5-5-glyph-2-12">
+<path d="M 4.45 0 L 4.45 -0.27 C 3.95 -0.27 3.86 -0.27 3.86 -0.62 L 3.86 -2.41 C 3.86 -3.08 3.56 -3.5 2.72 -3.5 C 1.94 -3.5 1.58 -2.92 1.48 -2.73 L 1.47 -2.73 L 1.47 -3.5 L 0.33 -3.41 L 0.33 -3.16 C 0.86 -3.16 0.92 -3.09 0.92 -2.7 L 0.92 -0.62 C 0.92 -0.27 0.83 -0.27 0.33 -0.27 L 0.33 0 C 0.67 -0.03 1.02 -0.03 1.23 -0.03 C 1.45 -0.03 1.8 -0.03 2.14 0 L 2.14 -0.27 C 1.63 -0.27 1.53 -0.27 1.53 -0.62 L 1.53 -2.06 C 1.53 -2.89 2.17 -3.28 2.66 -3.28 C 3.14 -3.28 3.25 -2.94 3.25 -2.44 L 3.25 -0.62 C 3.25 -0.27 3.16 -0.27 2.66 -0.27 L 2.66 0 C 3 -0.03 3.34 -0.03 3.56 -0.03 C 3.78 -0.03 4.13 -0.03 4.45 0 Z M 4.45 0 "/>
+</g>
+<g id="fI6-5-5-glyph-3-0">
+<path d="M 5.84 -1.98 C 5.84 -2.17 5.67 -2.17 5.56 -2.17 L 0.98 -2.17 C 0.88 -2.17 0.7 -2.17 0.7 -1.98 C 0.7 -1.8 0.88 -1.8 0.98 -1.8 L 5.56 -1.8 C 5.67 -1.8 5.84 -1.8 5.84 -1.98 Z M 5.84 -1.98 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 106.75 0 " transform="matrix(1, 0, 0, -1, 8.87, 86.06)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(1, 0, 0, -1, 115.48, 86.06)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-0-0" x="119.5" y="88.78"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 71.03 " transform="matrix(1, 0, 0, -1, 8.87, 86.06)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0, -1, -1, 0, 8.87, 15.06)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-0-1" x="5.61" y="11.04"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(86.18%, 88.53%, 92.06%)" fill-opacity="1" d="M 34.3 86.06 L 34.3 30.12 C 59.73 53 59.73 53 100.42 65.72 L 100.42 86.06 Z M 34.3 86.06 "/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 25.51 56.12 C 51.02 33.17 51.02 33.17 91.08 20.65 " transform="matrix(1, 0, 0, -1, 8.87, 86.06)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.25 -1.05 0.36 0 0 C -1.05 -0.36 -2.08 -1.24 -2.55 -3.11 " transform="matrix(0.95, 0.3, 0.3, -0.95, 100.04, 65.6)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-0-2" x="46.65" y="76.09"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-1-0" x="58.13" y="76.09"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-2-0" x="67.51" y="76.09"/>
+<use xlink:href="#fI6-5-5-glyph-2-1" x="71.73" y="76.09"/>
+<use xlink:href="#fI6-5-5-glyph-2-2" x="75.02" y="76.09"/>
+<use xlink:href="#fI6-5-5-glyph-2-3" x="78.77" y="76.09"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-1-1" x="129.98" y="48.86"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-0-3" x="137.01" y="48.86"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-1-0" x="145.92" y="48.86"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-0-4" x="154.83" y="48.86"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-3-0" x="163.34" y="48.86"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-0-2" x="171.78" y="48.86"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-2-4" x="129.98" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-3" x="134.2" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-5" x="138.42" y="61.28"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-2-6" x="144.56" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-7" x="146.91" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-2" x="151.6" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-3" x="155.35" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-8" x="159.57" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-9" x="161.91" y="61.28"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-0-3" x="167.07" y="61.28"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-2-5" x="176.44" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-10" x="179.77" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-8" x="183.99" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-10" x="186.34" y="61.28"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-2-7" x="193.37" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-2" x="198.06" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-11" x="201.81" y="61.28"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-2-2" x="206.74" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-12" x="210.49" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-7" x="215.18" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-2" x="219.87" y="61.28"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-2-7" x="226.44" y="61.28"/>
+<use xlink:href="#fI6-5-5-glyph-2-2" x="231.13" y="61.28"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-5-glyph-0-5" x="237.69" y="61.28"/>
+</g>
+</svg>
+</div></div><p>Procesos típicos de un gas ideal: <b>isobárico</b> (\(P\) constante, \(W=P\Delta V\)); <b>isocórico</b> (\(V\) constante, \(W=0\), así que \(\Delta U=Q\)); <b>isotérmico</b> (\(T\) constante, \(\Delta U=0\), así que \(Q=W=nRT\ln(V_f/V_i)\)); <b>adiabático</b> (sin calor, \(Q=0\), así que \(\Delta U=-W\): si el gas se expande, se enfría). En un <b>ciclo</b>, el sistema vuelve al estado inicial: \(\Delta U=0\) y el trabajo neto es el área encerrada.</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>\(\Delta U=Q-W\). El trabajo del gas es el área bajo la curva \(PV\). En un gas ideal, \(U\) depende solo de la temperatura.</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Cantidad</b></td><td><b>Símbolo</b></td><td><b>Unidad SI</b></td></tr><tr><td>Energía interna</td><td>\(U\)</td><td>J</td></tr><tr><td>Calor recibido</td><td>\(Q\)</td><td>J</td></tr><tr><td>Trabajo hecho por el sistema</td><td>\(W\)</td><td>J</td></tr><tr><td>Presión, volumen</td><td>\(P\), \(V\)</td><td>Pa, \(\mathrm{m^3}\)</td></tr></table></div></div><p>Recuerda: \(1\,\mathrm{L}=10^{-3}\,\mathrm{m^3}\), así que \(1\,\mathrm{atm\cdot L}=101\,\mathrm{J}\).</p><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>\(\Delta U=Q-W\) (cualquier proceso).</li><li>\(W=P\Delta V\) (presión constante); en general, \(W=\) área bajo la curva \(PV\).</li><li>Isotérmico (gas ideal): \(W=nRT\ln\dfrac{V_f}{V_i}\) y \(Q=W\).</li><li>Gas ideal monoatómico: \(\Delta U=\tfrac32nR\Delta T\); a volumen constante \(Q=\tfrac32nR\Delta T\); a presión constante \(Q=\tfrac52nR\Delta T\).</li><li>Ciclo: \(\Delta U=0\), \(Q_{\text{neto}}=W_{\text{neto}}=\) área encerrada (positivo si el ciclo va en sentido horario en el diagrama \(PV\)).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: expansión isobárica</h4><p>Un gas se expande a \(2.0\times10^{5}\,\mathrm{Pa}\) constantes de \(3.0\) a \(5.0\,\mathrm{L}\) mientras recibe \(900\,\mathrm{J}\) de calor. ¿Cuánto cambia su energía interna?</p><p><b>Solución.</b> \(W=P\Delta V=2.0\times10^{5}(2.0\times10^{-3})=400\,\mathrm{J}\). \(\Delta U=Q-W=900-400=500\,\mathrm{J}\).</p><p><b>Verificación.</b> Si fuera monoatómico, \(Q=\tfrac52nR\Delta T\) y \(\Delta U=\tfrac32nR\Delta T\), con \(\Delta U/Q=0.6\). Aquí \(500/900=0.56\): cercano, compatible con un gas con algo más de grados de libertad.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Confundir el signo de \(W\): aquí \(W\) es el trabajo hecho <i>por</i> el gas.</li><li>Usar litros en lugar de \(\mathrm{m^3}\) en \(P\Delta V\).</li><li>Pensar que en un proceso isotérmico no hay calor (sí hay: \(Q=W\)).</li><li>Pensar que adiabático significa temperatura constante (es sin calor).</li><li>Olvidar que en un ciclo \(\Delta U=0\).</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lecciones I6.2 (gas ideal) e I6.3 (calor).</p><p><b>Sigue con:</b> lección I6.6, motores, refrigeradores y Carnot.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(\Delta U=Q-W\)</td><td>\(W=P\Delta V\) (isobárico)</td></tr><tr><td>Isotérmico: \(Q=W=nRT\ln\dfrac{V_f}{V_i}\)</td><td>Isocórico: \(W=0\), \(\Delta U=Q\)</td></tr><tr><td>Adiabático: \(Q=0\), \(\Delta U=-W\)</td><td>Monoatómico: \(\Delta U=\tfrac32nR\Delta T\)</td></tr></table></div><p><b>Idea clave:</b> \(\Delta U=Q-W\): la energía interna cambia por el calor recibido menos el trabajo que hace el sistema.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Al inflar rápido un neumático, la bomba se calienta. Usa la primera ley para explicar por qué, suponiendo que el proceso es casi adiabático.</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="31" height="105" role="img" aria-label="Figura" viewBox="0 0 20.66 70.26">
+<defs>
+<clipPath id="fI6-5-1-clip-0">
+<path clip-rule="nonzero" d="M 0 0.21 L 20.32 0.21 L 20.32 23 L 0 23 Z M 0 0.21 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 43.65 L 15.87 43.65 L 15.87 0 Z M 0 0 " transform="matrix(0.98, 0, 0, -0.98, 2.35, 66.97)"/>
+<path fill-rule="nonzero" fill="rgb(75%, 75%, 75%)" fill-opacity="1" d="M 2.74 39.65 L 2.74 36.72 L 17.57 36.72 L 17.57 39.65 Z M 2.74 39.65 "/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 7.94 30.76 L 7.94 53.58 " transform="matrix(0.98, 0, 0, -0.98, 2.35, 66.97)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 1.99 53.58 L 13.89 53.58 " transform="matrix(0.98, 0, 0, -0.98, 2.35, 66.97)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 7.94 65.48 L 7.94 59.82 " transform="matrix(0.98, 0, 0, -0.98, 2.35, 66.97)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 10.16 11.21 L 11.79 6.9 L 10.16 8.32 L 8.53 6.9 Z M 10.16 11.21 "/>
+<g clip-path="url(#fI6-5-1-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.65 Z M 5.67 0 " transform="matrix(0, 0.98, 0.98, 0, 10.16, 5.63)"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta U=Q-W\),  \(Q\approx0\),  \(W&lt;0\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Al comprimir el gas, el entorno hace trabajo sobre él (\(W&lt;0\)). Sin tiempo para ceder calor, \(\Delta U=-W&gt;0\): el gas y la bomba se calientan.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Un sistema recibe \(500\,\mathrm{J}\) de calor y hace \(200\,\mathrm{J}\) de trabajo. ¿Cuánto cambia su energía interna?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta U=Q-W\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(300\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Un gas se comprime: el entorno hace \(300\,\mathrm{J}\) de trabajo sobre él y el gas cede \(100\,\mathrm{J}\) de calor. ¿Cuál es \(\Delta U\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta U=Q-W\),  \(W=-300\,\mathrm{J}\),  \(Q=-100\,\mathrm{J}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(200\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Un gas se expande a \(1.5\times10^{5}\,\mathrm{Pa}\) constantes de \(2.0\,\mathrm{L}\) a \(6.0\,\mathrm{L}\). ¿Cuánto trabajo hace?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163" height="128" role="img" aria-label="Figura" viewBox="0 0 108.52 85.07">
+<defs>
+<g>
+<g id="fI6-5-2-glyph-0-0">
+<path d="M 6.42 -5.28 C 6.42 -5.3 6.41 -5.39 6.3 -5.39 C 6.2 -5.39 6.23 -5.36 5.67 -5.36 C 5.16 -5.36 4.95 -5.39 4.92 -5.39 C 4.88 -5.39 4.77 -5.39 4.77 -5.23 C 4.77 -5.14 4.86 -5.12 4.91 -5.12 C 5.11 -5.11 5.22 -5.03 5.22 -4.89 C 5.22 -4.77 5.14 -4.66 5.11 -4.59 L 2.55 -0.72 L 1.89 -4.78 C 1.88 -4.84 1.88 -4.89 1.88 -4.91 C 1.88 -5.02 1.98 -5.12 2.39 -5.12 C 2.48 -5.12 2.59 -5.12 2.59 -5.28 C 2.59 -5.31 2.56 -5.39 2.47 -5.39 C 2.39 -5.39 2.08 -5.37 2.02 -5.36 L 1.52 -5.36 C 0.81 -5.36 0.7 -5.39 0.63 -5.39 C 0.59 -5.39 0.48 -5.39 0.48 -5.23 C 0.48 -5.12 0.58 -5.12 0.7 -5.12 C 1.11 -5.12 1.11 -5.06 1.14 -4.86 L 1.92 -0.06 C 1.94 0.11 1.95 0.17 2.09 0.17 C 2.23 0.17 2.28 0.09 2.33 0.02 L 5.28 -4.45 C 5.69 -5.05 5.98 -5.11 6.3 -5.12 C 6.39 -5.14 6.42 -5.22 6.42 -5.28 Z M 6.42 -5.28 "/>
+</g>
+<g id="fI6-5-2-glyph-0-1">
+<path d="M 6.23 -4.19 C 6.23 -4.86 5.61 -5.39 4.59 -5.39 L 1.94 -5.39 C 1.8 -5.39 1.69 -5.39 1.69 -5.23 C 1.69 -5.12 1.8 -5.12 1.92 -5.12 C 2.17 -5.12 2.41 -5.12 2.41 -5 C 2.41 -4.97 2.41 -4.97 2.38 -4.86 L 1.31 -0.62 C 1.25 -0.33 1.23 -0.27 0.67 -0.27 C 0.48 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.67 0 0.88 -0.02 1.02 -0.03 L 1.52 -0.03 C 2.28 -0.03 2.48 0 2.55 0 C 2.59 0 2.7 0 2.7 -0.16 C 2.7 -0.27 2.59 -0.27 2.47 -0.27 C 2.44 -0.27 2.3 -0.27 2.16 -0.28 C 2 -0.3 1.98 -0.31 1.98 -0.39 C 1.98 -0.42 2 -0.47 2 -0.52 L 2.48 -2.47 L 3.92 -2.47 C 5.06 -2.47 6.23 -3.25 6.23 -4.19 Z M 5.47 -4.36 C 5.47 -4.25 5.44 -3.55 5 -3.11 C 4.88 -3 4.5 -2.7 3.72 -2.7 L 2.53 -2.7 L 3.06 -4.84 C 3.13 -5.11 3.14 -5.12 3.47 -5.12 L 4.33 -5.12 C 4.98 -5.12 5.47 -4.94 5.47 -4.36 Z M 5.47 -4.36 "/>
+</g>
+<g id="fI6-5-2-glyph-1-0">
+<path d="M 3.77 -1.41 L 3.52 -1.41 C 3.5 -1.25 3.44 -0.86 3.34 -0.7 C 3.3 -0.64 2.69 -0.64 2.56 -0.64 L 1.16 -0.64 L 2.22 -1.61 C 2.34 -1.73 2.69 -1.98 2.81 -2.09 C 3.3 -2.55 3.77 -2.98 3.77 -3.7 C 3.77 -4.64 2.97 -5.25 1.98 -5.25 C 1.05 -5.25 0.42 -4.53 0.42 -3.83 C 0.42 -3.44 0.72 -3.39 0.84 -3.39 C 1 -3.39 1.25 -3.5 1.25 -3.8 C 1.25 -4.22 0.86 -4.22 0.75 -4.22 C 0.98 -4.8 1.52 -4.98 1.91 -4.98 C 2.64 -4.98 3.02 -4.36 3.02 -3.7 C 3.02 -2.87 2.44 -2.28 1.5 -1.33 L 0.52 -0.3 C 0.42 -0.22 0.42 -0.2 0.42 0 L 3.53 0 Z M 3.77 -1.41 "/>
+</g>
+<g id="fI6-5-2-glyph-1-1">
+<path d="M 1.61 -0.44 C 1.61 -0.7 1.39 -0.87 1.17 -0.87 C 0.91 -0.87 0.72 -0.66 0.72 -0.44 C 0.72 -0.17 0.94 0 1.16 0 C 1.42 0 1.61 -0.22 1.61 -0.44 Z M 1.61 -0.44 "/>
+</g>
+<g id="fI6-5-2-glyph-1-2">
+<path d="M 3.86 -2.52 C 3.86 -3.36 3.77 -3.87 3.52 -4.37 C 3.17 -5.08 2.53 -5.25 2.09 -5.25 C 1.09 -5.25 0.73 -4.5 0.63 -4.28 C 0.34 -3.7 0.33 -2.92 0.33 -2.52 C 0.33 -2 0.34 -1.2 0.72 -0.56 C 1.09 0.02 1.67 0.17 2.09 0.17 C 2.47 0.17 3.14 0.05 3.55 -0.73 C 3.83 -1.3 3.86 -2 3.86 -2.52 Z M 3.16 -2.61 C 3.16 -2.14 3.16 -1.44 3.06 -1 C 2.89 -0.17 2.34 -0.06 2.09 -0.06 C 1.83 -0.06 1.28 -0.19 1.11 -1.02 C 1.03 -1.45 1.03 -2.2 1.03 -2.61 C 1.03 -3.16 1.03 -3.7 1.11 -4.14 C 1.28 -4.95 1.89 -5.03 2.09 -5.03 C 2.36 -5.03 2.91 -4.89 3.06 -4.17 C 3.16 -3.73 3.16 -3.14 3.16 -2.61 Z M 3.16 -2.61 "/>
+</g>
+<g id="fI6-5-2-glyph-1-3">
+<path d="M 3.83 -1.61 C 3.83 -2.64 3.05 -3.36 2.17 -3.36 C 1.61 -3.36 1.27 -3 1.09 -2.61 C 1.09 -3.27 1.14 -3.84 1.42 -4.33 C 1.67 -4.72 2.06 -5.05 2.56 -5.05 C 2.72 -5.05 3.08 -5.02 3.27 -4.75 C 2.91 -4.72 2.88 -4.45 2.88 -4.37 C 2.88 -4.14 3.06 -4 3.25 -4 C 3.39 -4 3.63 -4.09 3.63 -4.39 C 3.63 -4.86 3.27 -5.25 2.56 -5.25 C 1.45 -5.25 0.34 -4.2 0.34 -2.5 C 0.34 -0.36 1.34 0.17 2.11 0.17 C 2.48 0.17 2.89 0.06 3.25 -0.28 C 3.56 -0.58 3.83 -0.92 3.83 -1.61 Z M 3.09 -1.61 C 3.09 -1.2 3.09 -0.86 2.94 -0.58 C 2.73 -0.22 2.45 -0.08 2.11 -0.08 C 1.69 -0.08 1.42 -0.36 1.31 -0.58 C 1.13 -0.94 1.11 -1.47 1.11 -1.78 C 1.11 -2.56 1.53 -3.14 2.14 -3.14 C 2.55 -3.14 2.78 -2.94 2.92 -2.66 C 3.09 -2.37 3.09 -2.02 3.09 -1.61 Z M 3.09 -1.61 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 82.94 0 " transform="matrix(0.99, 0, 0, -0.99, 9.15, 69.71)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 91.39, 69.71)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-2-glyph-0-0" x="95.38" y="72.4"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 55.16 " transform="matrix(0.99, 0, 0, -0.99, 9.15, 69.71)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 9.15, 14.95)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-2-glyph-0-1" x="5.92" y="10.96"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(86.18%, 88.53%, 92.06%)" fill-opacity="1" d="M 28.78 69.71 L 28.78 40.27 L 75.89 40.27 L 75.89 69.71 Z M 28.78 69.71 "/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 19.84 29.76 L 66.67 29.76 " transform="matrix(0.99, 0, 0, -0.99, 9.15, 69.71)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.24 -1.05 0.36 0 0 C -1.05 -0.36 -2.09 -1.24 -2.55 -3.11 " transform="matrix(0.99, 0, 0, -0.99, 75.49, 40.26)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-2-glyph-1-0" x="23.43" y="78.58"/>
+<use xlink:href="#fI6-5-2-glyph-1-1" x="27.62" y="78.58"/>
+<use xlink:href="#fI6-5-2-glyph-1-2" x="29.94" y="78.58"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-2-glyph-1-3" x="70.53" y="78.58"/>
+<use xlink:href="#fI6-5-2-glyph-1-1" x="74.72" y="78.58"/>
+<use xlink:href="#fI6-5-2-glyph-1-2" x="77.05" y="78.58"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(W=P\Delta V\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(600\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Un gas a volumen constante recibe \(250\,\mathrm{J}\) de calor. ¿Cuánto trabajo hace y cuánto cambia su energía interna?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(W=0\),  \(\Delta U=Q\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(W=\) \(0\,\mathrm{J}\); \(\Delta U=\) \(250\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>En un proceso isotérmico, un gas ideal recibe \(800\,\mathrm{J}\) de calor. ¿Cuánto trabajo hace?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta U=0\Rightarrow W=Q\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(800\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>En un proceso adiabático, un gas hace \(450\,\mathrm{J}\) de trabajo. ¿Cuánto cambia su energía interna? ¿Se calienta o se enfría?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(Q=0\Rightarrow\Delta U=-W\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(-450\,\mathrm{J}\); se enfría</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>¿Cuánto cambia la energía interna de \(2.0\,\mathrm{mol}\) de gas monoatómico al calentarse \(50\,\mathrm{K}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta U=\tfrac32nR\Delta T\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1250\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>\(1.0\,\mathrm{mol}\) de gas ideal se expande isotérmicamente a \(300\,\mathrm{K}\) hasta duplicar su volumen. ¿Cuánto trabajo hace?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(W=nRT\ln\dfrac{V_f}{V_i}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1730\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>En un ciclo, un gas recibe \(1200\,\mathrm{J}\) de calor y cede \(900\,\mathrm{J}\). ¿Cuánto trabajo neto hace?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Ciclo: \(\Delta U=0\Rightarrow W=Q_{\text{neto}}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(300\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Convierte \(3.0\,\mathrm{atm\cdot L}\) a joules.</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(1\,\mathrm{atm\cdot L}=101\,\mathrm{J}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(303\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>¿Cuánto calor se necesita para calentar \(1.5\,\mathrm{mol}\) de helio \(40\,\mathrm{K}\) a presión constante?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(Q=\tfrac52nR\Delta T\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1250\,\mathrm{J}\)</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Al soltar gas de un aerosol, la lata se enfría. Explica con la primera ley (piensa en el gas que queda dentro, que se expande sin tiempo de recibir calor).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>El gas que queda se expande rápido haciendo trabajo, sin tiempo de recibir calor (\(Q\approx0\)). Entonces \(\Delta U=-W&lt;0\) y su temperatura baja.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Un gas ideal sigue el proceso \(A\to B\) a \(3.0\times10^{5}\,\mathrm{Pa}\) de \(1.0\) a \(4.0\,\mathrm{L}\) y luego \(B\to C\) a volumen constante hasta \(1.0\times10^{5}\,\mathrm{Pa}\). Halla el trabajo total.</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181" height="130" role="img" aria-label="Figura" viewBox="0 0 120.42 86.76">
+<defs>
+<g>
+<g id="fI6-5-3-glyph-0-0">
+<path d="M 6.45 -5.31 C 6.45 -5.33 6.44 -5.42 6.34 -5.42 C 6.25 -5.42 6.28 -5.39 5.7 -5.39 C 5.19 -5.39 4.98 -5.42 4.94 -5.42 C 4.91 -5.42 4.78 -5.42 4.78 -5.27 C 4.78 -5.17 4.89 -5.16 4.92 -5.16 C 5.14 -5.14 5.25 -5.06 5.25 -4.92 C 5.25 -4.8 5.17 -4.69 5.14 -4.62 L 2.56 -0.72 L 1.89 -4.8 C 1.89 -4.87 1.88 -4.91 1.88 -4.94 C 1.88 -5.05 2 -5.16 2.41 -5.16 C 2.5 -5.16 2.61 -5.16 2.61 -5.31 C 2.61 -5.34 2.58 -5.42 2.47 -5.42 C 2.41 -5.42 2.09 -5.41 2.03 -5.39 L 1.53 -5.39 C 0.81 -5.39 0.7 -5.42 0.64 -5.42 C 0.61 -5.42 0.48 -5.42 0.48 -5.27 C 0.48 -5.16 0.59 -5.16 0.7 -5.16 C 1.11 -5.16 1.13 -5.09 1.16 -4.89 L 1.92 -0.06 C 1.95 0.11 1.95 0.17 2.11 0.17 C 2.25 0.17 2.3 0.09 2.34 0.02 L 5.31 -4.48 C 5.72 -5.08 6.02 -5.14 6.33 -5.16 C 6.42 -5.17 6.45 -5.25 6.45 -5.31 Z M 6.45 -5.31 "/>
+</g>
+<g id="fI6-5-3-glyph-0-1">
+<path d="M 6.28 -4.2 C 6.28 -4.87 5.64 -5.42 4.63 -5.42 L 1.94 -5.42 C 1.8 -5.42 1.7 -5.42 1.7 -5.27 C 1.7 -5.16 1.8 -5.16 1.92 -5.16 C 2.19 -5.16 2.42 -5.16 2.42 -5.03 C 2.42 -5 2.41 -5 2.39 -4.89 L 1.33 -0.62 C 1.25 -0.33 1.23 -0.27 0.67 -0.27 C 0.48 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.69 0 0.88 -0.02 1.03 -0.03 L 1.53 -0.03 C 2.3 -0.03 2.5 0 2.56 0 C 2.61 0 2.72 0 2.72 -0.16 C 2.72 -0.27 2.61 -0.27 2.47 -0.27 C 2.45 -0.27 2.31 -0.27 2.17 -0.28 C 2.02 -0.3 2 -0.31 2 -0.39 C 2 -0.42 2.02 -0.47 2.02 -0.52 L 2.5 -2.47 L 3.94 -2.47 C 5.09 -2.47 6.28 -3.27 6.28 -4.2 Z M 5.52 -4.37 C 5.52 -4.28 5.47 -3.58 5.03 -3.14 C 4.91 -3.02 4.53 -2.72 3.75 -2.72 L 2.55 -2.72 L 3.08 -4.86 C 3.16 -5.14 3.16 -5.16 3.48 -5.16 L 4.36 -5.16 C 5.02 -5.16 5.52 -4.97 5.52 -4.37 Z M 5.52 -4.37 "/>
+</g>
+<g id="fI6-5-3-glyph-0-2">
+<path d="M 6.06 -0.16 C 6.06 -0.27 5.97 -0.27 5.83 -0.27 C 5.39 -0.27 5.39 -0.33 5.36 -0.53 L 4.73 -5.44 C 4.72 -5.61 4.7 -5.67 4.58 -5.67 C 4.42 -5.67 4.38 -5.59 4.33 -5.52 L 1.47 -0.94 C 1.11 -0.36 0.78 -0.28 0.48 -0.27 C 0.41 -0.25 0.31 -0.25 0.31 -0.11 C 0.31 -0.09 0.33 0 0.42 0 C 0.5 0 0.55 -0.03 1.11 -0.03 C 1.64 -0.03 1.83 0 1.86 0 C 1.91 0 2.03 0 2.03 -0.16 C 2.03 -0.25 1.92 -0.27 1.88 -0.27 C 1.72 -0.27 1.55 -0.33 1.55 -0.52 C 1.55 -0.62 1.61 -0.73 1.77 -0.95 L 2.3 -1.83 L 4.48 -1.83 L 4.64 -0.48 C 4.64 -0.37 4.5 -0.27 4.13 -0.27 C 4.02 -0.27 3.91 -0.27 3.91 -0.11 C 3.91 -0.11 3.91 0 4.05 0 C 4.13 0 4.42 -0.02 4.5 -0.03 L 5 -0.03 C 5.7 -0.03 5.84 0 5.91 0 C 5.94 0 6.06 0 6.06 -0.16 Z M 4.44 -2.09 L 2.47 -2.09 L 4.11 -4.7 Z M 4.44 -2.09 "/>
+</g>
+<g id="fI6-5-3-glyph-0-3">
+<path d="M 5.89 -1.7 C 5.89 -2.28 5.39 -2.75 4.59 -2.83 C 5.52 -3.02 6.31 -3.61 6.31 -4.31 C 6.31 -4.91 5.73 -5.42 4.73 -5.42 L 1.95 -5.42 C 1.81 -5.42 1.72 -5.42 1.72 -5.27 C 1.72 -5.16 1.81 -5.16 1.94 -5.16 C 2.2 -5.16 2.44 -5.16 2.44 -5.03 C 2.44 -5 2.42 -5 2.41 -4.89 L 1.34 -0.62 C 1.27 -0.33 1.25 -0.27 0.67 -0.27 C 0.52 -0.27 0.42 -0.27 0.42 -0.11 C 0.42 0 0.53 0 0.66 0 L 3.61 0 C 4.91 0 5.89 -0.92 5.89 -1.7 Z M 5.56 -4.33 C 5.56 -3.66 4.84 -2.92 3.83 -2.92 L 2.58 -2.92 L 3.06 -4.86 C 3.14 -5.14 3.14 -5.16 3.47 -5.16 L 4.61 -5.16 C 5.39 -5.16 5.56 -4.66 5.56 -4.33 Z M 5.13 -1.77 C 5.13 -0.98 4.36 -0.27 3.41 -0.27 L 2.03 -0.27 C 1.95 -0.28 1.94 -0.28 1.94 -0.33 C 1.94 -0.39 1.95 -0.45 1.97 -0.52 L 2.53 -2.7 L 4.14 -2.7 C 4.88 -2.7 5.13 -2.2 5.13 -1.77 Z M 5.13 -1.77 "/>
+</g>
+<g id="fI6-5-3-glyph-0-4">
+<path d="M 6.31 -5.37 C 6.33 -5.41 6.34 -5.45 6.34 -5.5 C 6.34 -5.55 6.3 -5.59 6.23 -5.59 C 6.19 -5.59 6.16 -5.56 6.09 -5.5 L 5.55 -4.87 C 5.47 -4.98 5.05 -5.59 4.13 -5.59 C 2.28 -5.59 0.42 -3.87 0.42 -2.06 C 0.42 -0.67 1.47 0.17 2.73 0.17 C 3.77 0.17 4.66 -0.47 5.08 -1.09 C 5.34 -1.47 5.44 -1.86 5.44 -1.91 C 5.44 -1.97 5.39 -2.02 5.33 -2.02 C 5.23 -2.02 5.22 -1.97 5.19 -1.87 C 4.86 -0.78 3.78 -0.09 2.83 -0.09 C 2.03 -0.09 1.17 -0.58 1.17 -1.78 C 1.17 -2.05 1.27 -3.36 2.14 -4.36 C 2.73 -5.03 3.55 -5.33 4.17 -5.33 C 5.17 -5.33 5.59 -4.53 5.59 -3.77 C 5.59 -3.66 5.56 -3.52 5.56 -3.41 C 5.56 -3.31 5.66 -3.31 5.69 -3.31 C 5.8 -3.31 5.81 -3.34 5.84 -3.48 Z M 6.31 -5.37 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 94.84 0 " transform="matrix(1, 0, 0, -1, 8.86, 78.12)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(1, 0, 0, -1, 103.45, 78.12)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-3-glyph-0-0" x="107.47" y="80.83"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 63.1 " transform="matrix(1, 0, 0, -1, 8.86, 78.12)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0, -1, -1, 0, 8.86, 15.12)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-3-glyph-0-1" x="5.6" y="11.11"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 18.14 49.89 L 76.31 49.89 " transform="matrix(1, 0, 0, -1, 8.86, 78.12)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.25 -1.04 0.36 0 0 C -1.04 -0.36 -2.08 -1.25 -2.55 -3.11 " transform="matrix(1, 0, 0, -1, 85.2, 28.47)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 77.1 49.89 L 77.1 17.8 " transform="matrix(1, 0, 0, -1, 8.86, 78.12)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.25 -1.05 0.36 0 0 C -1.05 -0.36 -2.09 -1.24 -2.55 -3.11 " transform="matrix(0, 1, 1, 0, 85.59, 60.79)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 28.04 28.46 C 28.04 27.84 27.54 27.34 26.91 27.34 C 26.29 27.34 25.79 27.84 25.79 28.46 C 25.79 29.09 26.29 29.59 26.91 29.59 C 27.54 29.59 28.04 29.09 28.04 28.46 Z M 28.04 28.46 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-3-glyph-0-2" x="16.78" y="31.18"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 86.72 28.46 C 86.72 27.84 86.21 27.34 85.59 27.34 C 84.97 27.34 84.46 27.84 84.46 28.46 C 84.46 29.09 84.97 29.59 85.59 29.59 C 86.21 29.59 86.72 29.09 86.72 28.46 Z M 86.72 28.46 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-3-glyph-0-3" x="89.41" y="31.18"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 86.72 61.19 C 86.72 60.57 86.21 60.06 85.59 60.06 C 84.97 60.06 84.46 60.57 84.46 61.19 C 84.46 61.82 84.97 62.32 85.59 62.32 C 86.21 62.32 86.72 61.82 86.72 61.19 Z M 86.72 61.19 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-3-glyph-0-4" x="89.41" y="63.9"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(900\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>\(2.0\,\mathrm{mol}\) de gas monoatómico se calientan a presión constante de \(300\,\mathrm{K}\) a \(400\,\mathrm{K}\). Halla \(Q\), \(W\) y \(\Delta U\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(Q=\) \(4160\,\mathrm{J}\); \(W=\) \(1660\,\mathrm{J}\); \(\Delta U=\) \(2490\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Los mismos \(2.0\,\mathrm{mol}\) se calientan de \(300\) a \(400\,\mathrm{K}\) a volumen constante. Halla \(Q\), \(W\) y \(\Delta U\). ¿Por qué \(Q\) es menor que en el ejercicio anterior?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(Q=\) \(2490\,\mathrm{J}\); \(W=\) \(0\,\mathrm{J}\); \(\Delta U=\) \(2490\,\mathrm{J}\); a volumen constante no hay que pagar el trabajo de expansión</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>\(0.50\,\mathrm{mol}\) de gas ideal se comprimen isotérmicamente a \(27^{\circ}\)C de \(10\,\mathrm{L}\) a \(2.5\,\mathrm{L}\). Halla el trabajo hecho por el gas y el calor. ¿Lo cede o lo recibe?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(W=\) \(-1730\,\mathrm{J}\); \(Q=\) \(-1730\,\mathrm{J}\) (lo cede)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Al hervir \(1.0\,\mathrm{kg}\) de agua a \(1\,\mathrm{atm}\), el volumen pasa de \(1.0\times10^{-3}\,\mathrm{m^3}\) (líquido) a \(1.67\,\mathrm{m^3}\) (vapor). Halla el trabajo hecho y el cambio de energía interna (\(L_v=2256\,\mathrm{kJ/kg}\)).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(W=\) \(1.69\times10^{5}\,\mathrm{J}\); \(\Delta U=\) \(2.09\times10^{6}\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Un gas recorre un ciclo rectangular en el diagrama \(PV\): entre \(1.0\) y \(3.0\,\mathrm{L}\) y entre \(1.0\) y \(2.0\,\mathrm{atm}\), en sentido horario. ¿Cuánto trabajo neto hace por ciclo? ¿Cuánto calor neto recibe?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181" height="130" role="img" aria-label="Figura" viewBox="0 0 120.42 86.76">
+<defs>
+<g>
+<g id="fI6-5-4-glyph-0-0">
+<path d="M 6.45 -5.31 C 6.45 -5.33 6.44 -5.42 6.34 -5.42 C 6.25 -5.42 6.28 -5.39 5.7 -5.39 C 5.19 -5.39 4.98 -5.42 4.94 -5.42 C 4.91 -5.42 4.78 -5.42 4.78 -5.27 C 4.78 -5.17 4.89 -5.16 4.92 -5.16 C 5.14 -5.14 5.25 -5.06 5.25 -4.92 C 5.25 -4.8 5.17 -4.69 5.14 -4.62 L 2.56 -0.72 L 1.89 -4.8 C 1.89 -4.87 1.88 -4.91 1.88 -4.94 C 1.88 -5.05 2 -5.16 2.41 -5.16 C 2.5 -5.16 2.61 -5.16 2.61 -5.31 C 2.61 -5.34 2.58 -5.42 2.47 -5.42 C 2.41 -5.42 2.09 -5.41 2.03 -5.39 L 1.53 -5.39 C 0.81 -5.39 0.7 -5.42 0.64 -5.42 C 0.61 -5.42 0.48 -5.42 0.48 -5.27 C 0.48 -5.16 0.59 -5.16 0.7 -5.16 C 1.11 -5.16 1.13 -5.09 1.16 -4.89 L 1.92 -0.06 C 1.95 0.11 1.95 0.17 2.11 0.17 C 2.25 0.17 2.3 0.09 2.34 0.02 L 5.31 -4.48 C 5.72 -5.08 6.02 -5.14 6.33 -5.16 C 6.42 -5.17 6.45 -5.25 6.45 -5.31 Z M 6.45 -5.31 "/>
+</g>
+<g id="fI6-5-4-glyph-0-1">
+<path d="M 6.28 -4.2 C 6.28 -4.87 5.64 -5.42 4.63 -5.42 L 1.94 -5.42 C 1.8 -5.42 1.7 -5.42 1.7 -5.27 C 1.7 -5.16 1.8 -5.16 1.92 -5.16 C 2.19 -5.16 2.42 -5.16 2.42 -5.03 C 2.42 -5 2.41 -5 2.39 -4.89 L 1.33 -0.62 C 1.25 -0.33 1.23 -0.27 0.67 -0.27 C 0.48 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.69 0 0.88 -0.02 1.03 -0.03 L 1.53 -0.03 C 2.3 -0.03 2.5 0 2.56 0 C 2.61 0 2.72 0 2.72 -0.16 C 2.72 -0.27 2.61 -0.27 2.47 -0.27 C 2.45 -0.27 2.31 -0.27 2.17 -0.28 C 2.02 -0.3 2 -0.31 2 -0.39 C 2 -0.42 2.02 -0.47 2.02 -0.52 L 2.5 -2.47 L 3.94 -2.47 C 5.09 -2.47 6.28 -3.27 6.28 -4.2 Z M 5.52 -4.37 C 5.52 -4.28 5.47 -3.58 5.03 -3.14 C 4.91 -3.02 4.53 -2.72 3.75 -2.72 L 2.55 -2.72 L 3.08 -4.86 C 3.16 -5.14 3.16 -5.16 3.48 -5.16 L 4.36 -5.16 C 5.02 -5.16 5.52 -4.97 5.52 -4.37 Z M 5.52 -4.37 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 94.84 0 " transform="matrix(1, 0, 0, -1, 8.86, 78.12)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(1, 0, 0, -1, 103.45, 78.12)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-4-glyph-0-0" x="107.47" y="80.83"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 63.1 " transform="matrix(1, 0, 0, -1, 8.86, 78.12)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0, -1, -1, 0, 8.86, 15.12)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI6-5-4-glyph-0-1" x="5.6" y="11.11"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 22.68 22.68 L 22.68 45.35 L 68.03 45.35 L 68.03 22.68 Z M 22.68 22.68 " transform="matrix(1, 0, 0, -1, 8.86, 78.12)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 22.68 45.35 L 44.56 45.35 " transform="matrix(1, 0, 0, -1, 8.86, 78.12)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.24 -1.05 0.36 0 0 C -1.05 -0.36 -2.09 -1.24 -2.55 -3.11 " transform="matrix(1, 0, 0, -1, 53.6, 32.98)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 68.03 22.68 L 46.15 22.68 " transform="matrix(1, 0, 0, -1, 8.86, 78.12)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.25 -1.05 0.36 0 0 C -1.05 -0.36 -2.09 -1.24 -2.55 -3.11 " transform="matrix(-1, 0, 0, 1, 54.39, 55.55)"/>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(W=\) \(202\,\mathrm{J}\); \(Q=\) \(202\,\mathrm{J}\)</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>El ciclo del ejercicio anterior se repite \(20\) veces por segundo. ¿Qué potencia mecánica produce?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(4040\,\mathrm{W}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Un gas se expande adiabáticamente y su temperatura baja de \(500\,\mathrm{K}\) a \(350\,\mathrm{K}\). Si son \(1.5\,\mathrm{mol}\) de gas monoatómico, ¿cuánto trabajo hace?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2800\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Un cilindro con pistón de \(0.020\,\mathrm{m^2}\) contiene gas a \(1.5\times10^{5}\,\mathrm{Pa}\). Al calentarlo, el pistón sube \(8.0\,\mathrm{cm}\) a presión constante y el gas recibe \(700\,\mathrm{J}\). ¿Cuánto cambia la energía interna?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(460\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>En un proceso, un gas pasa de \((1.0\,\mathrm{L},\ 4.0\,\mathrm{atm})\) a \((5.0\,\mathrm{L},\ 1.0\,\mathrm{atm})\) siguiendo una recta en el diagrama \(PV\). ¿Cuánto trabajo hace?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1010\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Una persona corre y gasta \(5.0\times10^{5}\,\mathrm{J}\) de energía interna mientras hace \(1.2\times10^{5}\,\mathrm{J}\) de trabajo. ¿Cuánto calor pierde su cuerpo?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3.80\times10^{5}\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>\(1.0\,\mathrm{mol}\) de gas monoatómico va de \(A\) (\(1\,\mathrm{atm}\), \(22.4\,\mathrm{L}\)) a \(B\) (\(2\,\mathrm{atm}\), \(22.4\,\mathrm{L}\)) a \(C\) (\(2\,\mathrm{atm}\), \(44.8\,\mathrm{L}\)). Halla \(T_A\), \(T_B\), \(T_C\) y el calor total recibido.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(T_A=\) \(272\,\mathrm{K}\); \(T_B=\) \(545\,\mathrm{K}\); \(T_C=\) \(1090\,\mathrm{K}\); \(Q=\) \(14700\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>¿Cuánto calor debe recibir un gas en una expansión isotérmica a \(350\,\mathrm{K}\) en la que su presión baja de \(5.0\) a \(1.0\,\mathrm{atm}\), si son \(0.80\,\mathrm{mol}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3740\,\mathrm{J}\)</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra que el trabajo en una expansión isotérmica de un gas ideal es \(W=nRT\ln(V_f/V_i)\), integrando \(W=\int P\,dV\) con \(P=nRT/V\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(W=\int_{V_i}^{V_f}\dfrac{nRT}{V}dV=nRT\ln\dfrac{V_f}{V_i}\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Un ciclo de tres pasos para \(1.0\,\mathrm{mol}\) de gas monoatómico: \(A\to B\) isocórico de \(300\) a \(600\,\mathrm{K}\); \(B\to C\) isotérmico, expansión hasta la presión inicial; \(C\to A\) isobárico de vuelta. Halla el calor y el trabajo de cada paso y el trabajo neto.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(Q_{AB}=\) \(3740\,\mathrm{J}\); \(W_{BC}=Q_{BC}=\) \(3460\,\mathrm{J}\); \(W_{CA}=\) \(-2490\,\mathrm{J}\); \(Q_{CA}=\) \(-6230\,\mathrm{J}\); \(W_{\text{neto}}=\) \(963\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Un gas recibe \(2000\,\mathrm{J}\) de calor a presión constante de \(1.2\times10^{5}\,\mathrm{Pa}\) y su energía interna aumenta \(1400\,\mathrm{J}\). ¿Cuánto cambió su volumen?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.00500\,\mathrm{m^3}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>Una máquina de vapor: \(1.0\,\mathrm{kg}\) de agua a \(100^{\circ}\)C se convierte en vapor a \(1\,\mathrm{atm}\) y luego el vapor empuja un pistón. ¿Qué fracción del calor latente se convierte en trabajo de expansión contra la atmósfera durante la ebullición?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(7.47\%\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>\(0.20\,\mathrm{mol}\) de gas ideal monoatómico a \(300\,\mathrm{K}\) y \(1.0\,\mathrm{atm}\) se comprime adiabáticamente hasta la mitad de su volumen. Con \(PV^{5/3}\) constante, halla la presión y la temperatura finales y el trabajo hecho sobre el gas.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(P=\) \(3.17\,\mathrm{atm}\); \(T=\) \(476\,\mathrm{K}\); \(W_{\text{sobre}}=\) \(439\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>Un globo de \(2.0\,\mathrm{L}\) con aire a \(1\,\mathrm{atm}\) se calienta al sol y se expande a presión constante hasta \(2.3\,\mathrm{L}\). Si el aire recibe \(110\,\mathrm{J}\), ¿cuánto trabajo hace el aire y cuánto aumenta su energía interna?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(W=\) \(30.3\,\mathrm{J}\); \(\Delta U=\) \(79.7\,\mathrm{J}\)</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="I6-5"><a class="nw-pdf" href="../../repasos/ing-03/Teoria_I6-5.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/ing-03/Basicos_I6-5.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/ing-03/Practica_I6-5.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/ing-03/Respuestas_I6-5.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="I6-5"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../ing-03/I6-4.html">← <span data-en="Conduction, convection and radiation">Conducción, convección y radiación</span></a><a href="../ing-03/I6-6.html"><span data-en="Engines, refrigerators and the Carnot cycle">Motores, refrigeradores y ciclo de Carnot</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

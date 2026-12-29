@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Reflection, refraction and optical fibre | Newtonia">Reflexión, refracción y fibra óptica | Newtonia</title>
+<meta name="description" content="Lección I10.1 de Newtonia: Reflexión, refracción y fibra óptica. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#i10" data-en="10. Optics and applied modern physics">10. Óptica y física moderna aplicada</a></p><h1 class="frsm-title" data-en="Reflection, refraction and optical fibre">Reflexión, refracción y fibra óptica</h1><p class="frsm-lead"><span data-en="Lesson I10.1">Lección I10.1</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>¿Por qué una cuchara se ve quebrada en un vaso de agua? ¿Cómo viaja la luz por una fibra óptica? ¿Por qué brilla tanto un diamante y aparece el arcoíris? La óptica geométrica trata la luz como rayos que se reflejan y se desvían (refractan) al cambiar de medio.</p><h3>Ideas fundamentales</h3><p><b>Reflexión:</b> el ángulo de reflexión es igual al de incidencia, medidos desde la normal. <b>Refracción:</b> en un medio de índice \(n\) la luz viaja a \(v=c/n\); al pasar a otro medio cambia de dirección según la <b>ley de Snell</b>:</p><div class="nw-eq">\[n_1\sin\theta_1=n_2\sin\theta_2.\]</div><p>Al entrar a un medio de mayor \(n\) el rayo se acerca a la normal.</p><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386" height="122" role="img" aria-label="Figura" viewBox="0 0 257.58 81.49">
+<defs>
+<g>
+<g id="fI10-1-4-glyph-0-0">
+<path d="M 3.8 -3.89 C 3.8 -4.87 3.42 -5.58 2.75 -5.58 C 1.58 -5.58 0.34 -3.37 0.34 -1.61 C 0.34 -0.84 0.61 0.08 1.39 0.08 C 2.55 0.08 3.8 -2.06 3.8 -3.89 Z M 2.98 -2.89 L 1.23 -2.89 C 1.61 -4.48 2.25 -5.36 2.75 -5.36 C 3.22 -5.36 3.22 -4.5 3.22 -4.36 C 3.22 -3.91 3.08 -3.27 2.98 -2.89 Z M 2.92 -2.61 C 2.55 -1.02 1.89 -0.14 1.41 -0.14 C 0.97 -0.14 0.92 -0.78 0.92 -1.14 C 0.92 -1.64 1.08 -2.28 1.17 -2.61 Z M 2.92 -2.61 "/>
+</g>
+<g id="fI10-1-4-glyph-0-1">
+<path d="M 4.84 -1.14 C 4.84 -1.22 4.78 -1.23 4.73 -1.23 C 4.64 -1.23 4.63 -1.19 4.59 -1.09 C 4.41 -0.45 4.08 -0.14 3.77 -0.14 C 3.64 -0.14 3.58 -0.22 3.58 -0.41 C 3.58 -0.59 3.64 -0.77 3.72 -0.95 C 3.84 -1.27 4.19 -2.17 4.19 -2.61 C 4.19 -3.2 3.78 -3.5 3.2 -3.5 C 2.56 -3.5 2.16 -3.11 1.92 -2.8 C 1.88 -3.23 1.52 -3.5 1.11 -3.5 C 0.83 -3.5 0.64 -3.31 0.5 -3.06 C 0.31 -2.69 0.23 -2.28 0.23 -2.28 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.2 0.52 -2.42 C 0.63 -2.8 0.77 -3.27 1.09 -3.27 C 1.3 -3.27 1.34 -3.08 1.34 -2.91 C 1.34 -2.75 1.31 -2.61 1.25 -2.34 L 1.08 -1.7 L 0.78 -0.52 C 0.75 -0.39 0.7 -0.2 0.7 -0.17 C 0.7 0.02 0.86 0.08 0.95 0.08 C 1.09 0.08 1.22 -0.02 1.28 -0.11 C 1.3 -0.16 1.36 -0.42 1.41 -0.59 L 1.58 -1.3 C 1.61 -1.42 1.69 -1.72 1.72 -1.84 C 1.83 -2.27 1.83 -2.28 2 -2.53 C 2.27 -2.92 2.64 -3.27 3.17 -3.27 C 3.45 -3.27 3.63 -3.11 3.63 -2.73 C 3.63 -2.3 3.28 -1.39 3.14 -1 C 3.03 -0.75 3.03 -0.7 3.03 -0.59 C 3.03 -0.14 3.41 0.08 3.75 0.08 C 4.52 0.08 4.84 -1.03 4.84 -1.14 Z M 4.84 -1.14 "/>
+</g>
+<g id="fI10-1-4-glyph-1-0">
+<path d="M 3 0 L 3 -0.23 L 2.75 -0.23 C 2.13 -0.23 2.13 -0.31 2.13 -0.5 L 2.13 -3.77 C 2.13 -3.95 2.11 -3.95 1.94 -3.95 C 1.53 -3.56 0.94 -3.56 0.72 -3.56 L 0.72 -3.34 C 0.88 -3.34 1.27 -3.34 1.63 -3.5 L 1.63 -0.5 C 1.63 -0.31 1.63 -0.23 1.02 -0.23 L 0.75 -0.23 L 0.75 0 C 1.08 -0.03 1.55 -0.03 1.88 -0.03 C 2.2 -0.03 2.67 -0.03 3 0 Z M 3 0 "/>
+</g>
+<g id="fI10-1-4-glyph-1-1">
+<path d="M 3.19 -1.11 L 2.97 -1.11 C 2.97 -1.03 2.91 -0.64 2.81 -0.56 C 2.77 -0.53 2.3 -0.53 2.2 -0.53 L 1.09 -0.53 L 1.86 -1.16 C 2.06 -1.31 2.59 -1.69 2.77 -1.87 C 2.95 -2.05 3.19 -2.34 3.19 -2.77 C 3.19 -3.52 2.53 -3.95 1.73 -3.95 C 0.97 -3.95 0.42 -3.44 0.42 -2.89 C 0.42 -2.58 0.69 -2.55 0.75 -2.55 C 0.89 -2.55 1.06 -2.66 1.06 -2.87 C 1.06 -3 0.98 -3.19 0.73 -3.19 C 0.86 -3.48 1.23 -3.72 1.64 -3.72 C 2.27 -3.72 2.59 -3.25 2.59 -2.77 C 2.59 -2.34 2.31 -1.92 1.91 -1.53 L 0.5 -0.25 C 0.44 -0.19 0.42 -0.19 0.42 0 L 3.02 0 Z M 3.19 -1.11 "/>
+</g>
+</g>
+<clipPath id="fI10-1-4-clip-0">
+<path clip-rule="nonzero" d="M 39 29 L 78 29 L 78 80.98 L 39 80.98 Z M 39 29 "/>
+</clipPath>
+<clipPath id="fI10-1-4-clip-1">
+<path clip-rule="nonzero" d="M 53 59 L 80 59 L 80 80.98 L 53 80.98 Z M 53 59 "/>
+</clipPath>
+<clipPath id="fI10-1-4-clip-2">
+<path clip-rule="nonzero" d="M 106 17 L 256.56 17 L 256.56 64 L 106 64 Z M 106 17 "/>
+</clipPath>
+</defs>
+<path fill-rule="nonzero" fill="rgb(90.78%, 92.35%, 94.71%)" fill-opacity="1" d="M 2.77 78.8 L 2.77 40.49 L 98.55 40.49 L 98.55 78.8 Z M 2.77 78.8 "/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -48.19 0 L 48.19 0 " transform="matrix(0.99, 0, 0, -0.99, 50.66, 40.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 0 38.55 L 0 -38.55 " transform="matrix(0.99, 0, 0, -0.99, 50.66, 40.49)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -28.91 36.14 L -2.66 3.33 " transform="matrix(0.99, 0, 0, -0.99, 50.66, 40.49)"/>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.62, 0.78, 0.78, -0.62, 46.44, 35.21)"/>
+<g clip-path="url(#fI10-1-4-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 16.16 -32.33 " transform="matrix(0.99, 0, 0, -0.99, 50.66, 40.49)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" d="M 68.11 75.39 L 67.64 70.77 L 66.81 72.79 L 64.7 72.24 Z M 68.11 75.39 "/>
+<g clip-path="url(#fI10-1-4-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.44, 0.89, 0.89, -0.44, 65.6, 70.36)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(83.33%, 53.92%, 53.92%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 26.25 32.81 " transform="matrix(0.99, 0, 0, -0.99, 50.66, 40.49)"/>
+<path fill-rule="nonzero" fill="rgb(83.33%, 53.92%, 53.92%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(83.33%, 53.92%, 53.92%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.62, -0.78, -0.78, -0.62, 75.17, 9.85)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 16.87 C -3.83 16.87 -7.55 15.56 -10.54 13.16 " transform="matrix(0.99, 0, 0, -0.99, 50.66, 40.49)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-4-glyph-0-0" x="39.45" y="19.94"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-4-glyph-1-0" x="43.38" y="21.04"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -16.87 C 2.62 -16.87 5.21 -16.25 7.55 -15.08 " transform="matrix(0.99, 0, 0, -0.99, 50.66, 40.49)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-4-glyph-0-0" x="52.62" y="65.44"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-4-glyph-1-1" x="56.55" y="66.54"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-4-glyph-0-1" x="84.36" y="35.66"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-4-glyph-1-0" x="89.46" y="36.76"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-4-glyph-0-1" x="84.36" y="48.83"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-4-glyph-1-1" x="89.46" y="49.93"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(90.78%, 92.35%, 94.71%)" fill-opacity="1" d="M 127.28 52.46 L 127.28 28.52 L 247 28.52 L 247 52.46 Z M 127.28 52.46 "/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 77.1 -12.05 L 197.57 -12.05 M 77.1 12.05 L 197.57 12.05 " transform="matrix(0.99, 0, 0, -0.99, 50.66, 40.49)"/>
+<g clip-path="url(#fI10-1-4-clip-2)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 67.46 6.02 L 77.1 0 L 96.38 -12.05 L 115.66 12.05 L 134.93 -12.05 L 154.21 12.05 L 173.48 -12.05 L 192.76 12.05 L 204.18 2.91 " transform="matrix(0.99, 0, 0, -0.99, 50.66, 40.49)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.25 -1.04 0.36 0 0 C -1.04 -0.36 -2.08 -1.25 -2.55 -3.11 " transform="matrix(0.78, 0.62, 0.62, -0.78, 253.88, 37.85)"/>
+</svg>
+</div></div><p><b>Reflexión total interna:</b> al pasar de un medio de mayor \(n\) a uno de menor \(n\), si el ángulo supera el <b>ángulo crítico</b> \(\sin\theta_c=n_2/n_1\), toda la luz se refleja. Así funcionan las fibras ópticas y el brillo de los diamantes.</p><p><b>Dispersión:</b> \(n\) depende un poco de la longitud de onda (el violeta se desvía más que el rojo); por eso un prisma separa los colores y se forma el arcoíris.</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>\(\theta_r=\theta_i\); \(v=c/n\); \(n_1\sin\theta_1=n_2\sin\theta_2\); reflexión total si \(\theta&gt;\theta_c\), con \(\sin\theta_c=n_2/n_1\) (\(n_1&gt;n_2\)).</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Cantidad</b></td><td><b>Símbolo</b></td><td><b>Unidad</b></td></tr><tr><td>Índice de refracción</td><td>\(n=c/v\)</td><td>sin unidades (\(\ge1\))</td></tr><tr><td>Ángulos (desde la normal)</td><td>\(\theta_1\), \(\theta_2\), \(\theta_c\)</td><td>grados</td></tr><tr><td>Rapidez en el medio</td><td>\(v\)</td><td>m/s</td></tr><tr><td>Longitud de onda en el medio</td><td>\(\lambda_n=\lambda/n\)</td><td>m</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>Reflexión: \(\theta_r=\theta_i\) (cualquier superficie lisa).</li><li>\(n=\dfrac{c}{v}\); \(\lambda_n=\dfrac{\lambda}{n}\) (la frecuencia no cambia).</li><li>Snell: \(n_1\sin\theta_1=n_2\sin\theta_2\).</li><li>Ángulo crítico: \(\sin\theta_c=\dfrac{n_2}{n_1}\), solo si \(n_1&gt;n_2\).</li><li>Profundidad aparente (mirando casi de frente): \(d'=d\,\dfrac{n_2}{n_1}\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: luz que entra al agua</h4><p>Un rayo incide desde el aire sobre agua a \(50^{\circ}\) de la normal. ¿Con qué ángulo se refracta? ¿Cuál es el ángulo crítico agua-aire?</p><p><b>Solución.</b> \(\sin\theta_2=\sin50^{\circ}/1.33=0.576\), \(\theta_2=35.2^{\circ}\). \(\sin\theta_c=1/1.33\), \(\theta_c=48.8^{\circ}\).</p><p><b>Verificación.</b> \(\theta_2&lt;\theta_1\): al entrar al agua se acerca a la normal, como debe ser.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Medir los ángulos desde la superficie en vez de desde la normal.</li><li>Buscar reflexión total cuando la luz va hacia el medio de mayor \(n\) (no ocurre).</li><li>Pensar que cambia la frecuencia al cambiar de medio (cambian \(v\) y \(\lambda\)).</li><li>Usar la calculadora en radianes.</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lección I9.5 (ondas electromagnéticas).</p><p><b>Sigue con:</b> lección I10.2, espejos, lentes e instrumentos ópticos.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(\theta_r=\theta_i\),  \(n=\dfrac{c}{v}\),  \(\lambda_n=\dfrac{\lambda}{n}\)</td><td>\(n_1\sin\theta_1=n_2\sin\theta_2\)</td></tr><tr><td>\(\sin\theta_c=\dfrac{n_2}{n_1}\)  (\(n_1&gt;n_2\))</td><td>\(d'=d\,\dfrac{n_2}{n_1}\)</td></tr></table></div><p><b>Idea clave:</b> al pasar a un medio de mayor \(n\) la luz se acerca a la normal (\(n_1\sin\theta_1=n_2\sin\theta_2\)); al salir con ángulo mayor que \(\theta_c\) se refleja toda.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Un rayo pasa del aire al vidrio. ¿Se acerca o se aleja de la normal? ¿Y al salir del vidrio al aire?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="126" height="102" role="img" aria-label="Figura" viewBox="0 0 83.9 67.88">
+<defs>
+<g>
+<g id="fI10-1-1-glyph-0-0">
+<path d="M 3.81 -3.91 C 3.81 -4.91 3.42 -5.59 2.77 -5.59 C 1.58 -5.59 0.34 -3.39 0.34 -1.61 C 0.34 -0.84 0.61 0.08 1.41 0.08 C 2.56 0.08 3.81 -2.08 3.81 -3.91 Z M 3 -2.89 L 1.23 -2.89 C 1.61 -4.5 2.27 -5.37 2.77 -5.37 C 3.23 -5.37 3.23 -4.53 3.23 -4.37 C 3.23 -3.92 3.09 -3.28 3 -2.89 Z M 2.92 -2.62 C 2.55 -1.03 1.91 -0.14 1.41 -0.14 C 0.98 -0.14 0.94 -0.78 0.94 -1.14 C 0.94 -1.64 1.08 -2.3 1.17 -2.62 Z M 2.92 -2.62 "/>
+</g>
+<g id="fI10-1-1-glyph-0-1">
+<path d="M 4.88 -1.14 C 4.88 -1.22 4.8 -1.23 4.75 -1.23 C 4.66 -1.23 4.64 -1.19 4.61 -1.11 C 4.42 -0.45 4.09 -0.14 3.78 -0.14 C 3.66 -0.14 3.59 -0.22 3.59 -0.41 C 3.59 -0.59 3.66 -0.77 3.73 -0.97 C 3.86 -1.27 4.2 -2.17 4.2 -2.62 C 4.2 -3.22 3.8 -3.5 3.22 -3.5 C 2.58 -3.5 2.16 -3.12 1.94 -2.81 C 1.88 -3.25 1.53 -3.5 1.13 -3.5 C 0.83 -3.5 0.64 -3.33 0.52 -3.08 C 0.31 -2.7 0.23 -2.3 0.23 -2.3 C 0.23 -2.22 0.3 -2.19 0.36 -2.19 C 0.47 -2.19 0.47 -2.22 0.53 -2.42 C 0.63 -2.81 0.77 -3.28 1.09 -3.28 C 1.3 -3.28 1.36 -3.08 1.36 -2.91 C 1.36 -2.77 1.31 -2.61 1.25 -2.36 L 1.08 -1.7 L 0.78 -0.52 C 0.75 -0.39 0.7 -0.2 0.7 -0.17 C 0.7 0.02 0.86 0.08 0.97 0.08 C 1.11 0.08 1.22 -0.02 1.28 -0.11 C 1.3 -0.16 1.38 -0.42 1.41 -0.59 L 1.59 -1.3 C 1.61 -1.42 1.69 -1.72 1.72 -1.84 C 1.83 -2.28 1.83 -2.28 2.02 -2.55 C 2.28 -2.94 2.64 -3.28 3.19 -3.28 C 3.47 -3.28 3.64 -3.12 3.64 -2.75 C 3.64 -2.31 3.3 -1.41 3.16 -1.02 C 3.05 -0.75 3.05 -0.7 3.05 -0.59 C 3.05 -0.14 3.42 0.08 3.77 0.08 C 4.55 0.08 4.88 -1.03 4.88 -1.14 Z M 4.88 -1.14 "/>
+</g>
+<g id="fI10-1-1-glyph-1-0">
+<path d="M 3.02 0 L 3.02 -0.23 L 2.75 -0.23 C 2.14 -0.23 2.14 -0.31 2.14 -0.5 L 2.14 -3.8 C 2.14 -3.97 2.13 -3.97 1.94 -3.97 C 1.55 -3.59 0.94 -3.59 0.72 -3.59 L 0.72 -3.36 C 0.88 -3.36 1.27 -3.36 1.63 -3.52 L 1.63 -0.5 C 1.63 -0.31 1.63 -0.23 1.02 -0.23 L 0.77 -0.23 L 0.77 0 C 1.09 -0.03 1.55 -0.03 1.89 -0.03 C 2.22 -0.03 2.69 -0.03 3.02 0 Z M 3.02 0 "/>
+</g>
+<g id="fI10-1-1-glyph-1-1">
+<path d="M 3.22 -1.11 L 2.98 -1.11 C 2.98 -1.03 2.92 -0.64 2.83 -0.58 C 2.78 -0.53 2.3 -0.53 2.22 -0.53 L 1.11 -0.53 L 1.88 -1.16 C 2.08 -1.31 2.61 -1.7 2.78 -1.87 C 2.97 -2.06 3.22 -2.36 3.22 -2.78 C 3.22 -3.53 2.53 -3.97 1.73 -3.97 C 0.97 -3.97 0.44 -3.47 0.44 -2.91 C 0.44 -2.59 0.69 -2.56 0.75 -2.56 C 0.91 -2.56 1.08 -2.67 1.08 -2.89 C 1.08 -3.02 1 -3.2 0.73 -3.2 C 0.88 -3.52 1.23 -3.73 1.64 -3.73 C 2.28 -3.73 2.61 -3.27 2.61 -2.78 C 2.61 -2.36 2.33 -1.92 1.91 -1.55 L 0.5 -0.25 C 0.44 -0.19 0.44 -0.19 0.44 0 L 3.03 0 Z M 3.22 -1.11 "/>
+</g>
+</g>
+<clipPath id="fI10-1-1-clip-0">
+<path clip-rule="nonzero" d="M 30 22 L 67 22 L 67 67.76 L 30 67.76 Z M 30 22 "/>
+</clipPath>
+<clipPath id="fI10-1-1-clip-1">
+<path clip-rule="nonzero" d="M 41 46 L 68 46 L 68 67.76 L 41 67.76 Z M 41 46 "/>
+</clipPath>
+</defs>
+<path fill-rule="nonzero" fill="rgb(90.78%, 92.35%, 94.71%)" fill-opacity="1" d="M 2.21 65.57 L 2.21 33.88 L 81.44 33.88 L 81.44 65.57 Z M 2.21 65.57 "/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -39.69 0 L 39.69 0 " transform="matrix(1, 0, 0, -1, 41.83, 33.88)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 0 31.75 L 0 -31.75 " transform="matrix(1, 0, 0, -1, 41.83, 33.88)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -23.81 29.76 L -2.66 3.33 " transform="matrix(1, 0, 0, -1, 41.83, 33.88)"/>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.62, 0.78, 0.78, -0.62, 37.58, 28.58)"/>
+<g clip-path="url(#fI10-1-1-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 12.97 -25.95 " transform="matrix(1, 0, 0, -1, 41.83, 33.88)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" d="M 56.18 62.58 L 55.7 57.93 L 54.87 59.96 L 52.74 59.41 Z M 56.18 62.58 "/>
+<g clip-path="url(#fI10-1-1-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.45, 0.89, 0.89, -0.45, 53.64, 57.52)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(83.33%, 53.92%, 53.92%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 21.15 26.43 " transform="matrix(1, 0, 0, -1, 41.83, 33.88)"/>
+<path fill-rule="nonzero" fill="rgb(83.33%, 53.92%, 53.92%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(83.33%, 53.92%, 53.92%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.28 1.66 L 2.74 0 L 1.29 -1.65 Z M 5.67 0 " transform="matrix(0.62, -0.78, -0.78, -0.62, 61.35, 9.47)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 13.89 C -3.16 13.89 -6.22 12.81 -8.69 10.84 " transform="matrix(1, 0, 0, -1, 41.83, 33.88)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-1-glyph-0-0" x="31.84" y="17.27"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-1-glyph-1-0" x="35.78" y="18.38"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -13.89 C 2.16 -13.89 4.29 -13.39 6.22 -12.42 " transform="matrix(1, 0, 0, -1, 41.83, 33.88)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-1-glyph-0-0" x="42.73" y="54.91"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-1-glyph-1-1" x="46.68" y="56.01"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-1-glyph-0-1" x="68.88" y="30.09"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-1-glyph-1-0" x="74.01" y="31.19"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-1-glyph-0-1" x="68.88" y="40.98"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI10-1-1-glyph-1-1" x="74.01" y="42.09"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(n_1\sin\theta_1=n_2\sin\theta_2\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Al entrar al vidrio (mayor \(n\)) se acerca a la normal; al salir al aire se aleja de ella.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>¿A qué rapidez viaja la luz en el agua?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(v=\dfrac{c}{n}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2.26\times10^{8}\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>En un plástico la luz viaja a \(2.00\times10^{8}\,\mathrm{m/s}\). ¿Cuál es su índice?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(n=\dfrac{c}{v}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.50\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Un rayo llega a un espejo a \(35^{\circ}\) de la normal. ¿Con qué ángulo se refleja?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\theta_r=\theta_i\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(35.0^{\circ}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Un rayo pasa del aire al vidrio con \(40^{\circ}\). ¿Con qué ángulo se refracta?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\sin\theta_2=\dfrac{n_1\sin\theta_1}{n_2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(25.4^{\circ}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Un rayo pasa del agua al aire con \(30^{\circ}\). ¿Con qué ángulo sale?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\sin\theta_2=\dfrac{n_1\sin\theta_1}{n_2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(41.7^{\circ}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>¿Cuál es el ángulo crítico del vidrio con el aire?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\sin\theta_c=\dfrac{n_2}{n_1}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(41.8^{\circ}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>¿Cuál es el ángulo crítico del diamante con el aire?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\sin\theta_c=\dfrac{n_2}{n_1}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(24.4^{\circ}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>La luz roja de \(650\,\mathrm{nm}\) entra al agua. ¿Qué longitud de onda tiene dentro?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\lambda_n=\dfrac{\lambda}{n}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(489\,\mathrm{nm}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Una moneda está a \(1.2\,\mathrm{m}\) de profundidad en una piscina. ¿A qué profundidad parece estar vista desde arriba?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(d'=d\,\dfrac{n_2}{n_1}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.902\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Un rayo pasa del aire a un líquido con \(45^{\circ}\) y se refracta a \(30^{\circ}\). ¿Cuál es el índice del líquido?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(n_2=\dfrac{n_1\sin\theta_1}{\sin\theta_2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.41\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>¿Cuánto tarda la luz en cruzar una fibra de vidrio (\(n=1.50\)) de \(1.0\,\mathrm{km}\)?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177" height="37" role="img" aria-label="Figura" viewBox="0 0 117.88 24.62">
+<defs>
+<clipPath id="fI10-1-2-clip-0">
+<path clip-rule="nonzero" d="M 0.83 0 L 116.94 0 L 116.94 24.25 L 0.83 24.25 Z M 0.83 0 "/>
+</clipPath>
+</defs>
+<path fill-rule="nonzero" fill="rgb(90.78%, 92.35%, 94.71%)" fill-opacity="1" d="M 11 21.9 L 11 2.36 L 108.72 2.36 L 108.72 21.9 Z M 11 21.9 "/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 99.21 0 M 0 19.84 L 99.21 19.84 " transform="matrix(0.98, 0, 0, -0.98, 11, 21.9)"/>
+<g clip-path="url(#fI10-1-2-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -7.94 14.88 L 0 9.92 L 15.87 0 L 31.75 19.84 L 47.62 0 L 63.5 19.84 L 79.37 0 L 95.24 19.84 L 104.54 12.4 " transform="matrix(0.98, 0, 0, -0.98, 11, 21.9)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.24 -1.04 0.36 0 0 C -1.05 -0.36 -2.08 -1.24 -2.55 -3.11 " transform="matrix(0.77, 0.62, 0.62, -0.77, 114.28, 9.93)"/>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(t=\dfrac{L}{v}=\dfrac{nL}{c}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(5.00\times10^{-6}\,\mathrm{s}\)</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Explica por qué un diamante brilla más que un vidrio tallado igual, usando el ángulo crítico.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>El diamante tiene \(n=2.42\) y ángulo crítico de solo \(24.4^{\circ}\): casi toda la luz que entra se refleja varias veces dentro antes de salir por arriba, y la dispersión separa los colores.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Un rayo entra a una placa de vidrio de \(2.0\,\mathrm{cm}\) de espesor con \(60^{\circ}\). Halla el ángulo dentro del vidrio, el ángulo de salida y el desplazamiento lateral del rayo.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\theta_2=\) \(35.3\,\mathrm{^{\circ}}\); \(\theta_{\text{sal}}=\) \(60.0\,\mathrm{^{\circ}}\); \(d=\) \(0.0102\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Una fibra óptica tiene núcleo de \(n=1.48\) y revestimiento de \(n=1.46\). ¿Cuál es el ángulo crítico en la frontera núcleo-revestimiento?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="189" height="39" role="img" aria-label="Figura" viewBox="0 0 125.96 26.04">
+<defs>
+<clipPath id="fI10-1-3-clip-0">
+<path clip-rule="nonzero" d="M 2.22 0 L 123.71 0 L 123.71 25.12 L 2.22 25.12 Z M 2.22 0 "/>
+</clipPath>
+</defs>
+<path fill-rule="nonzero" fill="rgb(90.78%, 92.35%, 94.71%)" fill-opacity="1" d="M 12.73 22.81 L 12.73 2.3 L 115.25 2.3 L 115.25 22.81 Z M 12.73 22.81 "/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 106.3 0 M 0 21.26 L 106.3 21.26 " transform="matrix(0.96, 0, 0, -0.96, 12.73, 22.81)"/>
+<g clip-path="url(#fI10-1-3-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -8.5 15.94 L 0 10.63 L 17.01 0 L 34.02 21.26 L 51.02 0 L 68.03 21.26 L 85.04 0 L 102.05 21.26 L 112.06 13.25 " transform="matrix(0.96, 0, 0, -0.96, 12.73, 22.81)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.25 -1.05 0.36 0 0 C -1.05 -0.36 -2.08 -1.24 -2.55 -3.11 " transform="matrix(0.75, 0.6, 0.6, -0.75, 121.1, 10.27)"/>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(80.6^{\circ}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Un buzo mira hacia arriba desde el agua. ¿Dentro de qué ángulo (medido desde la vertical) ve el cielo? Fuera de ese cono, ¿qué ve?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(97.5^{\circ}\) de abertura total (\(48.8^{\circ}\) desde la vertical); fuera ve reflejos del fondo</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Un rayo incide en un prisma de vidrio (\(n=1.50\)) con ángulo de vértice \(60^{\circ}\). Si el rayo dentro viaja paralelo a la base (simétrico), ¿con qué ángulo entra?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(48.6^{\circ}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Un láser se apunta desde el aire a un tanque de agua con \(60^{\circ}\). Si el fondo está a \(0.80\,\mathrm{m}\), ¿a qué distancia horizontal del punto de entrada toca el fondo?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.686\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>En un vidrio, \(n=1.52\) para el rojo y \(n=1.54\) para el violeta. Un rayo de luz blanca entra con \(50^{\circ}\). ¿Qué ángulo hay entre el rayo rojo y el violeta dentro del vidrio?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.433^{\circ}\)</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>¿Cuál es el índice mínimo de un prisma de \(45^{\circ}\)-\(45^{\circ}\)-\(90^{\circ}\) para que un rayo que entra perpendicular a un cateto se refleje totalmente en la hipotenusa?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.41\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Un pez está a \(0.60\,\mathrm{m}\) bajo la superficie. ¿A qué profundidad lo ve un pescador que mira casi verticalmente? ¿Debe apuntar la lanza arriba o abajo de donde lo ve?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.451\,\mathrm{m}\); más abajo de donde lo ve</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Una señal de luz recorre \(100\,\mathrm{km}\) de fibra (\(n=1.47\)). ¿Cuánto tarda? ¿Cuánto más que por el aire?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(t=\) \(4.90\times10^{-4}\,\mathrm{s}\); \(\Delta t=\) \(1.57\times10^{-4}\,\mathrm{s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Un rayo pasa de vidrio (\(n=1.50\)) a agua. ¿Cuál es el ángulo crítico? ¿Existe reflexión total si va del agua al vidrio?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(62.5^{\circ}\); no: el agua tiene menor \(n\) que el vidrio</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Una lámpara en el fondo de una piscina de \(2.0\,\mathrm{m}\) de profundidad. ¿Qué radio tiene el círculo de luz que sale por la superficie?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2.28\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>Un rayo en aire incide en un líquido; el rayo reflejado y el refractado forman \(90^{\circ}\) entre sí cuando el ángulo de incidencia es \(55^{\circ}\). ¿Cuál es el índice del líquido? (Usa \(\theta_2=90^{\circ}-\theta_1\).)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.43\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>La luz amarilla de \(589\,\mathrm{nm}\) en el vacío entra a un vidrio de \(n=1.52\). Halla su frecuencia, su rapidez y su longitud de onda dentro.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(f=\) \(5.09\times10^{14}\,\mathrm{Hz}\); \(v=\) \(1.97\times10^{8}\,\mathrm{m/s}\); \(\lambda_n=\) \(388\,\mathrm{nm}\)</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra que un rayo que atraviesa una placa de caras paralelas sale paralelo a como entró, aplicando Snell en las dos caras.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(n_1\sin\theta_1=n\sin\theta=n_1\sin\theta_3\Rightarrow\theta_3=\theta_1\) (las normales son paralelas).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Un rayo en el aire entra a una fibra por su extremo plano. Con núcleo \(n=1.50\) y revestimiento \(n=1.40\), ¿cuál es el ángulo máximo de entrada para que haya reflexión total dentro?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(32.6^{\circ}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Un vaso de vidrio (\(n=1.50\)) con paredes de \(3.0\,\mathrm{mm}\) se llena de agua. Un rayo en el agua llega a la pared con \(40^{\circ}\). ¿Con qué ángulo sale al aire?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(58.7^{\circ}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>¿Qué fracción de la rapidez de la luz en el vacío tiene la luz en el diamante? ¿Cuánto tarda en cruzar una gema de \(5.0\,\mathrm{mm}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(v/c=\) \(0.413\); \(t=\) \(4.03\times10^{-11}\,\mathrm{s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>Un periscopio usa prismas de reflexión total en vez de espejos. ¿Por qué? ¿Funcionaría un prisma de agua (\(n=1.33\)) a \(45^{\circ}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Reflejan casi el \(100\%\) y no se deslustran. Con agua no: su ángulo crítico es \(48.8^{\circ}&gt;45^{\circ}\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>El Sol está a \(30^{\circ}\) sobre el horizonte. ¿Con qué ángulo respecto a la vertical viaja su luz dentro de un lago?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(40.6^{\circ}\)</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="I10-1"><a class="nw-pdf" href="../../repasos/ing-05/Teoria_I10-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/ing-05/Basicos_I10-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/ing-05/Practica_I10-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/ing-05/Respuestas_I10-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="I10-1"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../ing-04/I9-5.html">← <span data-en="Electromagnetic waves">Ondas electromagnéticas</span></a><a href="../ing-05/I10-2.html"><span data-en="Lenses, mirrors and instruments">Lentes, espejos e instrumentos</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

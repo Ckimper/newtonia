@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Lorentz transformations | Newtonia">Transformaciones de Lorentz | Newtonia</title>
+<meta name="description" content="Lección F6.1 de Newtonia: Transformaciones de Lorentz. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#f6" data-en="6. Special relativity">6. Relatividad especial</a></p><h1 class="frsm-title" data-en="Lorentz transformations">Transformaciones de Lorentz</h1><p class="frsm-lead"><span data-en="Lesson F6.1">Lección F6.1</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>Si la luz va a \(c\) en todo marco inercial, ¿cómo se relacionan las medidas de dos observadores en movimiento relativo? La respuesta, las transformaciones de Lorentz, obliga a abandonar el tiempo absoluto: los relojes en movimiento se atrasan, las reglas se acortan y la simultaneidad depende del observador.</p><h3>Ideas fundamentales</h3><p>Postulados: las leyes de la física son iguales en todos los marcos inerciales y \(c\) es la misma para todos. De ahí:</p><div class="nw-eq">\[x'=\gamma(x-vt),\quad y'=y,\quad z'=z,\quad t'=\gamma\left(t-\frac{vx}{c^{2}}\right).\]</div><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="404" height="115" role="img" aria-label="Figura" viewBox="0 0 269.34 76.66">
+<defs>
+<g>
+<g id="fF6-1-4-glyph-0-0">
+<path d="M 4.17 -1.14 C 4.17 -1.22 4.11 -1.23 4.05 -1.23 C 3.95 -1.23 3.94 -1.19 3.91 -1.11 C 3.75 -0.58 3.3 -0.14 2.84 -0.14 C 2.58 -0.14 2.39 -0.31 2.39 -0.66 C 2.39 -0.81 2.44 -0.98 2.55 -1.44 L 2.81 -2.53 C 2.92 -2.94 3.2 -3.28 3.56 -3.28 C 3.61 -3.28 3.81 -3.28 3.98 -3.17 C 3.63 -3.08 3.61 -2.77 3.61 -2.73 C 3.61 -2.56 3.75 -2.44 3.92 -2.44 C 4.09 -2.44 4.36 -2.58 4.36 -2.92 C 4.36 -3.37 3.86 -3.5 3.58 -3.5 C 3.2 -3.5 2.89 -3.23 2.72 -2.92 C 2.55 -3.34 2.13 -3.5 1.8 -3.5 C 0.94 -3.5 0.45 -2.52 0.45 -2.28 C 0.45 -2.22 0.52 -2.19 0.58 -2.19 C 0.67 -2.19 0.69 -2.22 0.7 -2.31 C 0.89 -2.89 1.36 -3.28 1.78 -3.28 C 2.09 -3.28 2.23 -3.06 2.23 -2.77 C 2.23 -2.61 2.14 -2.25 2.08 -2 L 1.81 -0.91 C 1.7 -0.47 1.41 -0.14 1.06 -0.14 C 1.03 -0.14 0.81 -0.14 0.66 -0.25 C 1.02 -0.34 1.02 -0.69 1.02 -0.69 C 1.02 -0.86 0.88 -0.97 0.7 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.47 0.08 1.77 -0.23 1.91 -0.48 C 2.08 -0.11 2.44 0.08 2.83 0.08 C 3.69 0.08 4.17 -0.91 4.17 -1.14 Z M 4.17 -1.14 "/>
+</g>
+<g id="fF6-1-4-glyph-0-1">
+<path d="M 4.11 -3 C 4.14 -3.11 4.14 -3.12 4.14 -3.17 C 4.14 -3.37 3.98 -3.42 3.89 -3.42 C 3.84 -3.42 3.67 -3.41 3.56 -3.2 C 3.55 -3.17 3.48 -2.87 3.44 -2.72 L 2.95 -0.81 C 2.95 -0.78 2.61 -0.14 2.03 -0.14 C 1.64 -0.14 1.52 -0.42 1.52 -0.78 C 1.52 -1.25 1.78 -1.95 1.95 -2.41 C 2.05 -2.61 2.06 -2.69 2.06 -2.83 C 2.06 -3.27 1.72 -3.5 1.34 -3.5 C 0.56 -3.5 0.23 -2.37 0.23 -2.28 C 0.23 -2.22 0.3 -2.19 0.36 -2.19 C 0.45 -2.19 0.47 -2.23 0.48 -2.31 C 0.7 -3 1.05 -3.28 1.33 -3.28 C 1.44 -3.28 1.52 -3.2 1.52 -3.02 C 1.52 -2.84 1.45 -2.67 1.39 -2.53 C 1.08 -1.69 0.94 -1.28 0.94 -0.91 C 0.94 -0.12 1.53 0.08 2 0.08 C 2.36 0.08 2.64 -0.09 2.83 -0.27 C 2.72 0.17 2.64 0.48 2.33 0.86 C 2.08 1.19 1.75 1.39 1.39 1.39 C 1.27 1.39 0.95 1.38 0.8 1.14 C 1.22 1.11 1.25 0.75 1.25 0.7 C 1.25 0.52 1.11 0.41 0.94 0.41 C 0.77 0.41 0.48 0.55 0.48 0.92 C 0.48 1.3 0.83 1.63 1.39 1.63 C 2.2 1.63 3.13 0.97 3.36 0.02 Z M 4.11 -3 "/>
+</g>
+<g id="fF6-1-4-glyph-0-2">
+<path d="M 4.63 -1.83 C 4.63 -2.19 4.5 -2.47 4.28 -2.7 C 4.05 -2.95 3.78 -3.03 3.41 -3.12 L 2.69 -3.3 C 2.45 -3.34 2.02 -3.52 2.02 -4.06 C 2.02 -4.69 2.67 -5.34 3.48 -5.34 C 4.2 -5.34 4.69 -4.98 4.69 -4.12 C 4.69 -3.92 4.66 -3.77 4.66 -3.73 C 4.66 -3.64 4.73 -3.62 4.78 -3.62 C 4.88 -3.62 4.89 -3.66 4.92 -3.78 L 5.33 -5.37 C 5.33 -5.41 5.34 -5.45 5.34 -5.5 C 5.34 -5.55 5.3 -5.59 5.25 -5.59 C 5.19 -5.59 5.17 -5.58 5.09 -5.48 C 5 -5.37 4.8 -5.12 4.7 -5.03 C 4.39 -5.48 3.89 -5.59 3.5 -5.59 C 2.39 -5.59 1.44 -4.66 1.44 -3.75 C 1.44 -3.3 1.69 -3.03 1.73 -2.97 C 2 -2.69 2.22 -2.62 2.8 -2.5 C 3.08 -2.42 3.09 -2.42 3.31 -2.36 C 3.55 -2.31 4.06 -2.19 4.06 -1.53 C 4.06 -0.83 3.38 -0.09 2.55 -0.09 C 2.03 -0.09 1.08 -0.25 1.08 -1.23 C 1.08 -1.27 1.08 -1.42 1.13 -1.62 L 1.14 -1.7 C 1.14 -1.8 1.05 -1.8 1.02 -1.8 C 0.91 -1.8 0.91 -1.77 0.86 -1.59 L 0.55 -0.3 C 0.52 -0.17 0.45 0.05 0.45 0.06 C 0.45 0.13 0.5 0.17 0.56 0.17 C 0.61 0.17 0.63 0.16 0.7 0.06 C 0.77 -0.02 0.75 -0.02 1.09 -0.39 C 1.27 -0.16 1.72 0.17 2.53 0.17 C 3.67 0.17 4.63 -0.87 4.63 -1.83 Z M 4.63 -1.83 "/>
+</g>
+<g id="fF6-1-4-glyph-0-3">
+<path d="M 3.94 -2.89 C 3.94 -3.52 3.59 -3.52 3.56 -3.52 C 3.36 -3.52 3.14 -3.3 3.14 -3.09 C 3.14 -2.97 3.2 -2.91 3.28 -2.84 C 3.45 -2.69 3.58 -2.47 3.58 -2.22 C 3.58 -1.84 3.05 -0.14 2.14 -0.14 C 1.8 -0.14 1.52 -0.33 1.52 -0.83 C 1.52 -1.27 1.75 -1.89 1.94 -2.36 C 2.05 -2.62 2.06 -2.69 2.06 -2.83 C 2.06 -3.25 1.72 -3.5 1.34 -3.5 C 0.56 -3.5 0.23 -2.37 0.23 -2.28 C 0.23 -2.22 0.3 -2.19 0.36 -2.19 C 0.45 -2.19 0.47 -2.23 0.48 -2.31 C 0.7 -3 1.05 -3.28 1.33 -3.28 C 1.44 -3.28 1.52 -3.2 1.52 -3.02 C 1.52 -2.83 1.44 -2.66 1.36 -2.45 C 0.97 -1.45 0.94 -1.19 0.94 -0.94 C 0.94 -0.08 1.66 0.08 2.11 0.08 C 3.42 0.08 3.94 -2.28 3.94 -2.89 Z M 3.94 -2.89 "/>
+</g>
+<g id="fF6-1-4-glyph-0-4">
+<path d="M 4.61 -1.14 C 4.61 -1.22 4.55 -1.23 4.48 -1.23 C 4.39 -1.23 4.38 -1.19 4.34 -1.11 C 4.16 -0.45 3.83 -0.14 3.53 -0.14 C 3.39 -0.14 3.33 -0.22 3.33 -0.41 C 3.33 -0.59 3.39 -0.77 3.48 -0.95 C 3.59 -1.27 3.94 -2.17 3.94 -2.62 C 3.94 -3.22 3.53 -3.5 2.95 -3.5 C 2.52 -3.5 2.09 -3.31 1.73 -2.89 L 2.31 -5.27 C 2.33 -5.28 2.34 -5.39 2.34 -5.39 C 2.34 -5.44 2.31 -5.52 2.22 -5.52 C 2.19 -5.52 1.94 -5.48 1.77 -5.47 L 1.31 -5.44 C 1.14 -5.42 1.06 -5.41 1.06 -5.27 C 1.06 -5.16 1.17 -5.16 1.27 -5.16 C 1.66 -5.16 1.66 -5.11 1.66 -5.05 C 1.66 -5.02 1.66 -5 1.61 -4.86 L 0.48 -0.34 C 0.45 -0.22 0.45 -0.17 0.45 -0.17 C 0.45 -0.03 0.56 0.08 0.72 0.08 C 0.84 0.08 0.95 0 1.02 -0.11 C 1.05 -0.16 1.11 -0.41 1.14 -0.56 L 1.33 -1.27 C 1.34 -1.39 1.42 -1.69 1.45 -1.81 C 1.58 -2.27 1.58 -2.28 1.75 -2.55 C 2.02 -2.92 2.39 -3.28 2.92 -3.28 C 3.2 -3.28 3.38 -3.11 3.38 -2.73 C 3.38 -2.3 3.05 -1.39 2.89 -1.02 C 2.78 -0.75 2.78 -0.7 2.78 -0.59 C 2.78 -0.14 3.16 0.08 3.5 0.08 C 4.28 0.08 4.61 -1.03 4.61 -1.14 Z M 4.61 -1.14 "/>
+</g>
+<g id="fF6-1-4-glyph-0-5">
+<path d="M 4.83 -1.14 C 4.83 -1.19 4.8 -1.23 4.7 -1.23 C 4.61 -1.23 4.59 -1.19 4.55 -0.98 C 4.42 -0.56 4.28 -0.14 3.97 -0.14 C 3.78 -0.14 3.72 -0.3 3.72 -0.52 C 3.72 -0.66 3.8 -0.98 3.86 -1.22 L 4.06 -2.03 L 4.22 -2.64 C 4.25 -2.81 4.33 -3.12 4.33 -3.17 C 4.33 -3.37 4.17 -3.42 4.08 -3.42 C 3.8 -3.42 3.75 -3.22 3.67 -2.86 L 3.5 -2.2 L 3.25 -1.22 L 3.17 -0.89 C 3.16 -0.84 2.94 -0.55 2.77 -0.39 C 2.63 -0.3 2.39 -0.14 2.11 -0.14 C 1.73 -0.14 1.47 -0.34 1.47 -0.83 C 1.47 -1.05 1.55 -1.28 1.59 -1.47 L 1.92 -2.8 C 1.95 -2.95 2.03 -3.22 2.03 -3.25 C 2.03 -3.42 1.89 -3.5 1.77 -3.5 C 1.5 -3.5 1.42 -3.23 1.39 -3.12 L 0.3 1.28 C 0.27 1.41 0.27 1.45 0.27 1.45 C 0.27 1.66 0.42 1.7 0.52 1.7 C 0.56 1.7 0.73 1.7 0.84 1.5 C 0.86 1.42 1.09 0.48 1.25 -0.16 C 1.39 -0.05 1.66 0.08 2.06 0.08 C 2.72 0.08 3.14 -0.45 3.17 -0.48 C 3.31 0.06 3.84 0.08 3.94 0.08 C 4.31 0.08 4.5 -0.22 4.56 -0.36 C 4.72 -0.64 4.83 -1.11 4.83 -1.14 Z M 4.83 -1.14 "/>
+</g>
+<g id="fF6-1-4-glyph-1-0">
+<path d="M 1.92 -2.98 C 1.92 -3.19 1.73 -3.33 1.56 -3.33 C 1.38 -3.33 1.28 -3.19 1.23 -3.06 L 0.39 -0.47 C 0.36 -0.41 0.36 -0.37 0.36 -0.37 C 0.36 -0.3 0.55 -0.23 0.61 -0.23 C 0.66 -0.23 0.69 -0.28 0.7 -0.33 L 1.86 -2.8 C 1.91 -2.87 1.92 -2.92 1.92 -2.98 Z M 1.92 -2.98 "/>
+</g>
+</g>
+<clipPath id="fF6-1-4-clip-0">
+<path clip-rule="nonzero" d="M 174.88 69.39 L 176.82 69.39 L 176.82 72.04 L 174.88 72.04 Z M 174.88 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-1">
+<path clip-rule="nonzero" d="M 174.88 69.39 L 179.79 69.39 L 179.79 72.04 L 174.88 72.04 Z M 174.88 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-2">
+<path clip-rule="nonzero" d="M 177.81 69.39 L 182.77 69.39 L 182.77 72.04 L 177.81 72.04 Z M 177.81 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-3">
+<path clip-rule="nonzero" d="M 180.79 69.39 L 185.75 69.39 L 185.75 72.04 L 180.79 72.04 Z M 180.79 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-4">
+<path clip-rule="nonzero" d="M 183.76 69.39 L 188.72 69.39 L 188.72 72.04 L 183.76 72.04 Z M 183.76 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-5">
+<path clip-rule="nonzero" d="M 186.74 69.39 L 191.7 69.39 L 191.7 72.04 L 186.74 72.04 Z M 186.74 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-6">
+<path clip-rule="nonzero" d="M 189.71 69.39 L 194.67 69.39 L 194.67 72.04 L 189.71 72.04 Z M 189.71 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-7">
+<path clip-rule="nonzero" d="M 192.69 69.39 L 197.65 69.39 L 197.65 72.04 L 192.69 72.04 Z M 192.69 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-8">
+<path clip-rule="nonzero" d="M 195.66 69.39 L 200.63 69.39 L 200.63 72.04 L 195.66 72.04 Z M 195.66 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-9">
+<path clip-rule="nonzero" d="M 198.64 69.39 L 203.6 69.39 L 203.6 72.04 L 198.64 72.04 Z M 198.64 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-10">
+<path clip-rule="nonzero" d="M 201.62 69.39 L 206.58 69.39 L 206.58 72.04 L 201.62 72.04 Z M 201.62 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-11">
+<path clip-rule="nonzero" d="M 204.59 69.39 L 209.55 69.39 L 209.55 72.04 L 204.59 72.04 Z M 204.59 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-12">
+<path clip-rule="nonzero" d="M 207.57 69.39 L 212.53 69.39 L 212.53 72.04 L 207.57 72.04 Z M 207.57 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-13">
+<path clip-rule="nonzero" d="M 210.54 69.39 L 215.5 69.39 L 215.5 72.04 L 210.54 72.04 Z M 210.54 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-14">
+<path clip-rule="nonzero" d="M 213.52 69.39 L 218.48 69.39 L 218.48 72.04 L 213.52 72.04 Z M 213.52 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-15">
+<path clip-rule="nonzero" d="M 216.5 69.39 L 221.46 69.39 L 221.46 72.04 L 216.5 72.04 Z M 216.5 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-16">
+<path clip-rule="nonzero" d="M 219.47 69.39 L 224.43 69.39 L 224.43 72.04 L 219.47 72.04 Z M 219.47 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-17">
+<path clip-rule="nonzero" d="M 222.45 69.39 L 227.41 69.39 L 227.41 72.04 L 222.45 72.04 Z M 222.45 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-18">
+<path clip-rule="nonzero" d="M 225.42 69.39 L 230.38 69.39 L 230.38 72.04 L 225.42 72.04 Z M 225.42 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-19">
+<path clip-rule="nonzero" d="M 228.4 69.39 L 233.36 69.39 L 233.36 72.04 L 228.4 72.04 Z M 228.4 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-20">
+<path clip-rule="nonzero" d="M 231.38 69.39 L 236.33 69.39 L 236.33 72.04 L 231.38 72.04 Z M 231.38 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-21">
+<path clip-rule="nonzero" d="M 234.35 69.39 L 239.31 69.39 L 239.31 72.04 L 234.35 72.04 Z M 234.35 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-22">
+<path clip-rule="nonzero" d="M 237.32 69.39 L 242.29 69.39 L 242.29 72.04 L 237.32 72.04 Z M 237.32 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-23">
+<path clip-rule="nonzero" d="M 240.3 69.39 L 245.26 69.39 L 245.26 72.04 L 240.3 72.04 Z M 240.3 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-24">
+<path clip-rule="nonzero" d="M 243.28 69.39 L 248.24 69.39 L 248.24 72.04 L 243.28 72.04 Z M 243.28 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-25">
+<path clip-rule="nonzero" d="M 246.25 69.39 L 251.21 69.39 L 251.21 72.04 L 246.25 72.04 Z M 246.25 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-26">
+<path clip-rule="nonzero" d="M 249.23 69.39 L 254.19 69.39 L 254.19 72.04 L 249.23 72.04 Z M 249.23 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-27">
+<path clip-rule="nonzero" d="M 252.2 69.39 L 257.16 69.39 L 257.16 72.04 L 252.2 72.04 Z M 252.2 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-28">
+<path clip-rule="nonzero" d="M 255.18 69.39 L 260.14 69.39 L 260.14 72.04 L 255.18 72.04 Z M 255.18 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-29">
+<path clip-rule="nonzero" d="M 258.16 69.39 L 263.12 69.39 L 263.12 72.04 L 258.16 72.04 Z M 258.16 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-30">
+<path clip-rule="nonzero" d="M 261.13 69.39 L 266.04 69.39 L 266.04 72.04 L 261.13 72.04 Z M 261.13 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-31">
+<path clip-rule="nonzero" d="M 264.11 69.39 L 266.04 69.39 L 266.04 72.04 L 264.11 72.04 Z M 264.11 69.39 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-32">
+<path clip-rule="nonzero" d="M 174.88 68.02 L 176.82 68.02 L 176.82 71.37 L 174.88 71.37 Z M 174.88 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-33">
+<path clip-rule="nonzero" d="M 174.88 68.02 L 179.79 68.02 L 179.79 71.37 L 174.88 71.37 Z M 174.88 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-34">
+<path clip-rule="nonzero" d="M 177.81 68.02 L 182.77 68.02 L 182.77 71.37 L 177.81 71.37 Z M 177.81 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-35">
+<path clip-rule="nonzero" d="M 180.79 68.02 L 185.75 68.02 L 185.75 71.37 L 180.79 71.37 Z M 180.79 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-36">
+<path clip-rule="nonzero" d="M 183.76 68.02 L 188.72 68.02 L 188.72 71.37 L 183.76 71.37 Z M 183.76 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-37">
+<path clip-rule="nonzero" d="M 186.74 68.02 L 191.7 68.02 L 191.7 71.37 L 186.74 71.37 Z M 186.74 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-38">
+<path clip-rule="nonzero" d="M 189.71 68.02 L 194.67 68.02 L 194.67 71.37 L 189.71 71.37 Z M 189.71 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-39">
+<path clip-rule="nonzero" d="M 192.69 68.02 L 197.65 68.02 L 197.65 71.37 L 192.69 71.37 Z M 192.69 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-40">
+<path clip-rule="nonzero" d="M 195.66 68.02 L 200.63 68.02 L 200.63 71.37 L 195.66 71.37 Z M 195.66 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-41">
+<path clip-rule="nonzero" d="M 198.64 68.02 L 203.6 68.02 L 203.6 71.37 L 198.64 71.37 Z M 198.64 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-42">
+<path clip-rule="nonzero" d="M 201.62 68.02 L 206.58 68.02 L 206.58 71.37 L 201.62 71.37 Z M 201.62 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-43">
+<path clip-rule="nonzero" d="M 204.59 68.02 L 209.55 68.02 L 209.55 71.37 L 204.59 71.37 Z M 204.59 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-44">
+<path clip-rule="nonzero" d="M 207.57 68.02 L 212.53 68.02 L 212.53 71.37 L 207.57 71.37 Z M 207.57 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-45">
+<path clip-rule="nonzero" d="M 210.54 68.02 L 215.5 68.02 L 215.5 71.37 L 210.54 71.37 Z M 210.54 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-46">
+<path clip-rule="nonzero" d="M 213.52 68.02 L 218.48 68.02 L 218.48 71.37 L 213.52 71.37 Z M 213.52 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-47">
+<path clip-rule="nonzero" d="M 216.5 68.02 L 221.46 68.02 L 221.46 71.37 L 216.5 71.37 Z M 216.5 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-48">
+<path clip-rule="nonzero" d="M 219.47 68.02 L 224.43 68.02 L 224.43 71.37 L 219.47 71.37 Z M 219.47 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-49">
+<path clip-rule="nonzero" d="M 222.45 68.02 L 227.41 68.02 L 227.41 71.37 L 222.45 71.37 Z M 222.45 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-50">
+<path clip-rule="nonzero" d="M 225.42 68.02 L 230.38 68.02 L 230.38 71.37 L 225.42 71.37 Z M 225.42 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-51">
+<path clip-rule="nonzero" d="M 228.4 68.02 L 233.36 68.02 L 233.36 71.37 L 228.4 71.37 Z M 228.4 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-52">
+<path clip-rule="nonzero" d="M 231.38 68.02 L 236.33 68.02 L 236.33 71.37 L 231.38 71.37 Z M 231.38 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-53">
+<path clip-rule="nonzero" d="M 234.35 68.02 L 239.31 68.02 L 239.31 71.37 L 234.35 71.37 Z M 234.35 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-54">
+<path clip-rule="nonzero" d="M 237.32 68.02 L 242.29 68.02 L 242.29 71.37 L 237.32 71.37 Z M 237.32 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-55">
+<path clip-rule="nonzero" d="M 240.3 68.02 L 245.26 68.02 L 245.26 71.37 L 240.3 71.37 Z M 240.3 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-56">
+<path clip-rule="nonzero" d="M 243.28 68.02 L 248.24 68.02 L 248.24 71.37 L 243.28 71.37 Z M 243.28 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-57">
+<path clip-rule="nonzero" d="M 246.25 68.02 L 251.21 68.02 L 251.21 71.37 L 246.25 71.37 Z M 246.25 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-58">
+<path clip-rule="nonzero" d="M 249.23 68.02 L 254.19 68.02 L 254.19 71.37 L 249.23 71.37 Z M 249.23 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-59">
+<path clip-rule="nonzero" d="M 252.2 68.02 L 257.16 68.02 L 257.16 71.37 L 252.2 71.37 Z M 252.2 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-60">
+<path clip-rule="nonzero" d="M 255.18 68.02 L 260.14 68.02 L 260.14 71.37 L 255.18 71.37 Z M 255.18 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-61">
+<path clip-rule="nonzero" d="M 258.16 68.02 L 263.12 68.02 L 263.12 71.37 L 258.16 71.37 Z M 258.16 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-62">
+<path clip-rule="nonzero" d="M 261.13 68.02 L 266.04 68.02 L 266.04 71.37 L 261.13 71.37 Z M 261.13 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-63">
+<path clip-rule="nonzero" d="M 264.11 68.02 L 266.04 68.02 L 266.04 71.37 L 264.11 71.37 Z M 264.11 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-64">
+<path clip-rule="nonzero" d="M 174.88 68.02 L 176.82 68.02 L 176.82 68.39 L 174.88 68.39 Z M 174.88 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-65">
+<path clip-rule="nonzero" d="M 174.88 68.02 L 179.79 68.02 L 179.79 68.39 L 174.88 68.39 Z M 174.88 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-66">
+<path clip-rule="nonzero" d="M 177.81 68.02 L 182.77 68.02 L 182.77 68.39 L 177.81 68.39 Z M 177.81 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-67">
+<path clip-rule="nonzero" d="M 180.79 68.02 L 185.75 68.02 L 185.75 68.39 L 180.79 68.39 Z M 180.79 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-68">
+<path clip-rule="nonzero" d="M 183.76 68.02 L 188.72 68.02 L 188.72 68.39 L 183.76 68.39 Z M 183.76 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-69">
+<path clip-rule="nonzero" d="M 186.74 68.02 L 191.7 68.02 L 191.7 68.39 L 186.74 68.39 Z M 186.74 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-70">
+<path clip-rule="nonzero" d="M 189.71 68.02 L 194.67 68.02 L 194.67 68.39 L 189.71 68.39 Z M 189.71 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-71">
+<path clip-rule="nonzero" d="M 192.69 68.02 L 197.65 68.02 L 197.65 68.39 L 192.69 68.39 Z M 192.69 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-72">
+<path clip-rule="nonzero" d="M 195.66 68.02 L 200.63 68.02 L 200.63 68.39 L 195.66 68.39 Z M 195.66 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-73">
+<path clip-rule="nonzero" d="M 198.64 68.02 L 203.6 68.02 L 203.6 68.39 L 198.64 68.39 Z M 198.64 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-74">
+<path clip-rule="nonzero" d="M 201.62 68.02 L 206.58 68.02 L 206.58 68.39 L 201.62 68.39 Z M 201.62 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-75">
+<path clip-rule="nonzero" d="M 204.59 68.02 L 209.55 68.02 L 209.55 68.39 L 204.59 68.39 Z M 204.59 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-76">
+<path clip-rule="nonzero" d="M 207.57 68.02 L 212.53 68.02 L 212.53 68.39 L 207.57 68.39 Z M 207.57 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-77">
+<path clip-rule="nonzero" d="M 210.54 68.02 L 215.5 68.02 L 215.5 68.39 L 210.54 68.39 Z M 210.54 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-78">
+<path clip-rule="nonzero" d="M 213.52 68.02 L 218.48 68.02 L 218.48 68.39 L 213.52 68.39 Z M 213.52 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-79">
+<path clip-rule="nonzero" d="M 216.5 68.02 L 221.46 68.02 L 221.46 68.39 L 216.5 68.39 Z M 216.5 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-80">
+<path clip-rule="nonzero" d="M 219.47 68.02 L 224.43 68.02 L 224.43 68.39 L 219.47 68.39 Z M 219.47 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-81">
+<path clip-rule="nonzero" d="M 222.45 68.02 L 227.41 68.02 L 227.41 68.39 L 222.45 68.39 Z M 222.45 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-82">
+<path clip-rule="nonzero" d="M 225.42 68.02 L 230.38 68.02 L 230.38 68.39 L 225.42 68.39 Z M 225.42 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-83">
+<path clip-rule="nonzero" d="M 228.4 68.02 L 233.36 68.02 L 233.36 68.39 L 228.4 68.39 Z M 228.4 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-84">
+<path clip-rule="nonzero" d="M 231.38 68.02 L 236.33 68.02 L 236.33 68.39 L 231.38 68.39 Z M 231.38 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-85">
+<path clip-rule="nonzero" d="M 234.35 68.02 L 239.31 68.02 L 239.31 68.39 L 234.35 68.39 Z M 234.35 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-86">
+<path clip-rule="nonzero" d="M 237.32 68.02 L 242.29 68.02 L 242.29 68.39 L 237.32 68.39 Z M 237.32 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-87">
+<path clip-rule="nonzero" d="M 240.3 68.02 L 245.26 68.02 L 245.26 68.39 L 240.3 68.39 Z M 240.3 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-88">
+<path clip-rule="nonzero" d="M 243.28 68.02 L 248.24 68.02 L 248.24 68.39 L 243.28 68.39 Z M 243.28 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-89">
+<path clip-rule="nonzero" d="M 246.25 68.02 L 251.21 68.02 L 251.21 68.39 L 246.25 68.39 Z M 246.25 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-90">
+<path clip-rule="nonzero" d="M 249.23 68.02 L 254.19 68.02 L 254.19 68.39 L 249.23 68.39 Z M 249.23 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-91">
+<path clip-rule="nonzero" d="M 252.2 68.02 L 257.16 68.02 L 257.16 68.39 L 252.2 68.39 Z M 252.2 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-92">
+<path clip-rule="nonzero" d="M 255.18 68.02 L 260.14 68.02 L 260.14 68.39 L 255.18 68.39 Z M 255.18 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-93">
+<path clip-rule="nonzero" d="M 258.16 68.02 L 263.12 68.02 L 263.12 68.39 L 258.16 68.39 Z M 258.16 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-94">
+<path clip-rule="nonzero" d="M 261.13 68.02 L 266.04 68.02 L 266.04 68.39 L 261.13 68.39 Z M 261.13 68.02 "/>
+</clipPath>
+<clipPath id="fF6-1-4-clip-95">
+<path clip-rule="nonzero" d="M 264.11 68.02 L 266.04 68.02 L 266.04 68.39 L 264.11 68.39 Z M 264.11 68.02 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 53.46 0 " transform="matrix(1, 0, 0, -1, 14.01, 62.65)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(1, 0, 0, -1, 67.43, 62.65)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF6-1-4-glyph-0-0" x="71.45" y="64.36"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 37.3 " transform="matrix(1, 0, 0, -1, 14.01, 62.65)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -1, -1, 0, 14.01, 25.31)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF6-1-4-glyph-0-1" x="11.78" y="19.75"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF6-1-4-glyph-0-2" x="5.86" y="70.73"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 64.63 8.08 L 118.09 8.08 " transform="matrix(1, 0, 0, -1, 14.01, 62.65)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(1, 0, 0, -1, 131.78, 54.61)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-4-glyph-0-0" x="135.8" y="57.66"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-4-glyph-1-0" x="140.54" y="54.86"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 64.63 8.08 L 64.63 45.38 " transform="matrix(1, 0, 0, -1, 14.01, 62.65)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -1, -1, 0, 78.36, 17.27)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-4-glyph-0-1" x="74.79" y="11.71"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-4-glyph-1-0" x="79.25" y="8.91"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-4-glyph-0-2" x="67.53" y="50.96"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-4-glyph-1-0" x="73.1" y="48.16"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 78.09 29.62 L 98.84 29.62 " transform="matrix(1, 0, 0, -1, 14.01, 62.65)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.24 -1.05 0.36 0 0 C -1.05 -0.36 -2.09 -1.24 -2.55 -3.11 " transform="matrix(1, 0, 0, -1, 112.81, 33.16)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF6-1-4-glyph-0-3" x="117.23" y="34.87"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 161.58 -5.39 L 253.13 -5.39 " transform="matrix(1, 0, 0, -1, 14.01, 62.65)"/>
+<g clip-path="url(#fF6-1-4-clip-0)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 172.85, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-1)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 175.83, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-2)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 178.8, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-3)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 181.78, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-4)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 184.75, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-5)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 187.73, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-6)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 190.71, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-7)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 193.68, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-8)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 196.66, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-9)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 199.63, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-10)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 202.61, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-11)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 205.58, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-12)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 208.56, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-13)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 211.54, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-14)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 214.51, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-15)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 217.49, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-16)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 220.46, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-17)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 223.44, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-18)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 226.41, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-19)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 229.39, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-20)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 232.37, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-21)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 235.34, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-22)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 238.32, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-23)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 241.29, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-24)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 244.27, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-25)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 247.25, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-26)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 250.22, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-27)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 253.2, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-28)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 256.17, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-29)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 259.15, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-30)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 262.12, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-31)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 265.1, 73.35)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-32)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 172.85, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-33)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 175.83, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-34)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 178.8, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-35)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 181.78, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-36)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 184.75, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-37)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 187.73, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-38)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 190.71, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-39)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 193.68, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-40)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 196.66, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-41)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 199.63, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-42)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 202.61, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-43)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 205.58, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-44)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 208.56, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-45)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 211.54, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-46)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 214.51, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-47)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 217.49, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-48)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 220.46, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-49)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 223.44, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-50)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 226.41, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-51)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 229.39, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-52)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 232.37, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-53)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 235.34, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-54)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 238.32, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-55)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 241.29, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-56)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 244.27, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-57)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 247.25, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-58)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 250.22, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-59)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 253.2, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-60)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 256.17, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-61)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 259.15, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-62)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 262.12, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-63)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 265.1, 70.38)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-64)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 172.85, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-65)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 175.83, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-66)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 178.8, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-67)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 181.78, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-68)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 184.75, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-69)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 187.73, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-70)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 190.71, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-71)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 193.68, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-72)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 196.66, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-73)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 199.63, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-74)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 202.61, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-75)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 205.58, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-76)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 208.56, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-77)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 211.54, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-78)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 214.51, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-79)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 217.49, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-80)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 220.46, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-81)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 223.44, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-82)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 226.41, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-83)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 229.39, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-84)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 232.37, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-85)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 235.34, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-86)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 238.32, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-87)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 241.29, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-88)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 244.27, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-89)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 247.25, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-90)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 250.22, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-91)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 253.2, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-92)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 256.17, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-93)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 259.15, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-94)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 262.12, 67.4)"/>
+</g>
+<g clip-path="url(#fF6-1-4-clip-95)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(1, 0, 0, -1, 265.1, 67.4)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" d="M 222.81 14.39 C 222.81 13.09 221.76 12.04 220.46 12.04 C 219.16 12.04 218.1 13.09 218.1 14.39 C 218.1 15.69 219.16 16.75 220.46 16.75 C 221.76 16.75 222.81 15.69 222.81 14.39 Z M 222.81 14.39 "/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 207.35 44.43 L 207.35 3.49 " transform="matrix(1, 0, 0, -1, 14.01, 62.65)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.24 -1.05 0.36 0 0 C -1.05 -0.36 -2.08 -1.24 -2.55 -3.11 " transform="matrix(0, 1, 1, 0, 220.46, 59.57)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 226.2 -4.99 L 226.2 48.07 " transform="matrix(1, 0, 0, -1, 14.01, 62.65)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 1, 1, 0, 239.23, 67.82)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -1, -1, 0, 239.23, 14.59)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF6-1-4-glyph-0-4" x="243.04" y="43.96"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF6-1-4-glyph-0-5" x="204.52" y="15.33"/>
+</g>
+</svg>
+</div></div><p>Consecuencias: <b>dilatación del tiempo</b> \(\Delta t=\gamma\Delta\tau\) (el tiempo propio \(\tau\) lo marca un reloj en reposo con el proceso); <b>contracción de longitudes</b> \(L=L_0/\gamma\) en la dirección del movimiento; <b>relatividad de la simultaneidad</b>: eventos simultáneos en \(S\) separados \(\Delta x\) no lo son en \(S'\) (\(\Delta t'=-\gamma v\Delta x/c^{2}\)). Las velocidades se componen sin pasar de \(c\).</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>\(\gamma=1/\sqrt{1-v^{2}/c^{2}}\).  \(\Delta t=\gamma\Delta\tau\),  \(L=L_0/\gamma\). Suma de velocidades: \(u=\dfrac{u'+v}{1+u'v/c^{2}}\). Intervalo invariante: \(s^{2}=c^{2}\Delta t^{2}-\Delta x^{2}\).</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Cantidad</b></td><td><b>Símbolo</b></td><td><b>Notas</b></td></tr><tr><td>Rapidez relativa</td><td>\(\beta=v/c\)</td><td>\(0\le\beta&lt;1\)</td></tr><tr><td>Factor de Lorentz</td><td>\(\gamma\)</td><td>\(\ge1\)</td></tr><tr><td>Tiempo propio</td><td>\(\tau\)</td><td>en el marco del reloj</td></tr><tr><td>Longitud propia</td><td>\(L_0\)</td><td>en el marco del objeto</td></tr><tr><td>Intervalo</td><td>\(s^{2}\)</td><td>igual en todo marco</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>Lorentz: entre marcos inerciales con ejes paralelos y orígenes que coinciden en \(t=t'=0\).</li><li>Inversa: cambiar \(v\to-v\).</li><li>Para \(v\ll c\): \(\gamma\approx1+\tfrac12\beta^{2}\) y se recupera Galileo.</li><li>Rapidez: \(\beta=\tanh\phi\); las rapideces \(\phi\) se suman en la misma dirección.</li><li>Efecto Doppler longitudinal: \(f=f_0\sqrt{\dfrac{1+\beta}{1-\beta}}\) (fuente que se acerca).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: muones atmosféricos</h4><p>Los muones se crean a \(h=15\,\mathrm{km}\) y viajan a \(0.999c\); su vida media propia es \(2.2\,\mathrm{\mu s}\). ¿Llegan al suelo?</p><p><b>Solución.</b> \(\gamma=22.4\). En la Tierra viven \(\gamma\tau=49\,\mathrm{\mu s}\) y recorren \(0.999c\cdot49\,\mathrm{\mu s}=14.8\,\mathrm{km}\): muchos llegan. Sin relatividad recorrerían solo \(660\,\mathrm{m}\).</p><p><b>Verificación.</b> En el marco del muón, la atmósfera mide \(15/22.4=0.67\,\mathrm{km}\) y la cruza en \(2.2\,\mathrm{\mu s}\): el mismo resultado.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Aplicar dilatación del tiempo al marco equivocado (¿cuál mide el tiempo propio?).</li><li>Olvidar la relatividad de la simultaneidad en problemas de reglas.</li><li>Sumar velocidades como Galileo.</li><li>Contraer las longitudes perpendiculares al movimiento.</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lección F1.3 (relatividad conceptual) y F3.1.</p><p><b>Sigue con:</b> lección F6.2, espacio-tiempo y cuadrivectores.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(x'=\gamma(x-vt)\),  \(t'=\gamma(t-vx/c^{2})\)</td><td>\(\gamma=1/\sqrt{1-\beta^{2}}\)</td></tr><tr><td>\(\Delta t=\gamma\Delta\tau\),  \(L=L_0/\gamma\)</td><td>\(u=\dfrac{u'+v}{1+u'v/c^{2}}\)</td></tr><tr><td>\(s^{2}=c^{2}\Delta t^{2}-\Delta x^{2}\)</td><td>\(f=f_0\sqrt{\dfrac{1+\beta}{1-\beta}}\)</td></tr></table></div><p><b>Idea clave:</b> las transformaciones de Lorentz mantienen \(c\) igual en todos los marcos; el tiempo y el espacio se mezclan.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> ¿Por qué dos observadores en movimiento relativo no pueden estar de acuerdo en si dos eventos lejanos son simultáneos?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta t'=\gamma(\Delta t-v\Delta x/c^{2})\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Porque la luz que trae la información tarda distinto según el movimiento, y cada uno ajusta sus relojes con \(c\): lo que es simultáneo en un marco no lo es en otro si los eventos están separados en el espacio.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Calcula \(\gamma\) para \(v=0.60c\), \(0.80c\) y \(0.99c\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\gamma=1/\sqrt{1-\beta^{2}}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\gamma_{0.6}=\) \(1.25\); \(\gamma_{0.8}=\) \(1.67\); \(\gamma_{0.99}=\) \(7.09\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Un reloj se mueve a \(0.80c\). ¿Cuánto tiempo pasa en la Tierra mientras él marca \(1.0\,\mathrm{h}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta t=\gamma\Delta\tau\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.67\,\mathrm{h}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Una nave de \(100\,\mathrm{m}\) de longitud propia pasa a \(0.60c\). ¿Qué longitud mide la Tierra?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204" height="107" role="img" aria-label="Figura" viewBox="0 0 136.18 71.28">
+<defs>
+<g>
+<g id="fF6-1-1-glyph-0-0">
+<path d="M 4.14 -1.12 C 4.14 -1.2 4.08 -1.23 4.03 -1.23 C 3.92 -1.23 3.91 -1.17 3.89 -1.09 C 3.73 -0.56 3.28 -0.14 2.83 -0.14 C 2.56 -0.14 2.38 -0.31 2.38 -0.64 C 2.38 -0.81 2.42 -0.98 2.53 -1.42 L 2.8 -2.52 C 2.91 -2.92 3.19 -3.27 3.55 -3.27 C 3.58 -3.27 3.78 -3.27 3.95 -3.14 C 3.61 -3.06 3.59 -2.75 3.59 -2.72 C 3.59 -2.55 3.72 -2.44 3.89 -2.44 C 4.08 -2.44 4.34 -2.56 4.34 -2.91 C 4.34 -3.36 3.84 -3.48 3.55 -3.48 C 3.19 -3.48 2.88 -3.22 2.7 -2.91 C 2.53 -3.33 2.11 -3.48 1.8 -3.48 C 0.94 -3.48 0.45 -2.5 0.45 -2.27 C 0.45 -2.2 0.5 -2.17 0.56 -2.17 C 0.66 -2.17 0.67 -2.2 0.7 -2.3 C 0.89 -2.87 1.36 -3.27 1.77 -3.27 C 2.08 -3.27 2.22 -3.03 2.22 -2.75 C 2.22 -2.59 2.13 -2.23 2.06 -1.98 L 1.8 -0.91 C 1.69 -0.47 1.41 -0.14 1.05 -0.14 C 1.02 -0.14 0.81 -0.14 0.64 -0.25 C 1.02 -0.34 1.02 -0.67 1.02 -0.67 C 1.02 -0.86 0.88 -0.97 0.69 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.45 0.08 1.75 -0.23 1.89 -0.48 C 2.06 -0.11 2.44 0.08 2.81 0.08 C 3.67 0.08 4.14 -0.91 4.14 -1.12 Z M 4.14 -1.12 "/>
+</g>
+<g id="fF6-1-1-glyph-0-1">
+<path d="M 4.09 -2.97 C 4.13 -3.08 4.13 -3.09 4.13 -3.16 C 4.13 -3.36 3.97 -3.41 3.86 -3.41 C 3.83 -3.41 3.64 -3.39 3.55 -3.19 C 3.53 -3.14 3.45 -2.86 3.42 -2.7 L 2.94 -0.81 C 2.94 -0.78 2.59 -0.14 2.02 -0.14 C 1.64 -0.14 1.5 -0.42 1.5 -0.78 C 1.5 -1.23 1.77 -1.94 1.95 -2.41 C 2.03 -2.59 2.05 -2.67 2.05 -2.81 C 2.05 -3.25 1.7 -3.48 1.34 -3.48 C 0.56 -3.48 0.23 -2.37 0.23 -2.27 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.22 0.48 -2.3 C 0.69 -2.98 1.03 -3.27 1.31 -3.27 C 1.44 -3.27 1.5 -3.19 1.5 -3 C 1.5 -2.83 1.44 -2.66 1.39 -2.52 C 1.06 -1.67 0.94 -1.27 0.94 -0.91 C 0.94 -0.12 1.52 0.08 1.98 0.08 C 2.34 0.08 2.63 -0.09 2.81 -0.27 C 2.7 0.17 2.63 0.48 2.31 0.86 C 2.06 1.19 1.75 1.39 1.39 1.39 C 1.25 1.39 0.95 1.36 0.8 1.13 C 1.22 1.09 1.25 0.73 1.25 0.69 C 1.25 0.5 1.11 0.41 0.94 0.41 C 0.77 0.41 0.48 0.53 0.48 0.92 C 0.48 1.3 0.83 1.61 1.39 1.61 C 2.19 1.61 3.09 0.97 3.34 0.02 Z M 4.09 -2.97 "/>
+</g>
+<g id="fF6-1-1-glyph-0-2">
+<path d="M 4.59 -1.81 C 4.59 -2.17 4.47 -2.47 4.27 -2.69 C 4.03 -2.94 3.77 -3 3.39 -3.09 L 2.67 -3.28 C 2.44 -3.33 2 -3.48 2 -4.05 C 2 -4.66 2.66 -5.31 3.47 -5.31 C 4.17 -5.31 4.66 -4.95 4.66 -4.09 C 4.66 -3.91 4.63 -3.73 4.63 -3.7 C 4.63 -3.61 4.7 -3.59 4.77 -3.59 C 4.86 -3.59 4.86 -3.62 4.89 -3.75 L 5.3 -5.34 C 5.3 -5.37 5.31 -5.42 5.31 -5.45 C 5.31 -5.52 5.27 -5.56 5.22 -5.56 C 5.16 -5.56 5.14 -5.55 5.06 -5.44 C 4.97 -5.34 4.77 -5.09 4.67 -5 C 4.38 -5.44 3.88 -5.56 3.47 -5.56 C 2.38 -5.56 1.44 -4.62 1.44 -3.73 C 1.44 -3.28 1.69 -3 1.72 -2.95 C 1.98 -2.67 2.2 -2.61 2.78 -2.48 C 3.05 -2.41 3.06 -2.41 3.3 -2.34 C 3.53 -2.3 4.03 -2.17 4.03 -1.52 C 4.03 -0.83 3.36 -0.09 2.53 -0.09 C 2.02 -0.09 1.08 -0.25 1.08 -1.23 C 1.08 -1.25 1.08 -1.42 1.13 -1.61 L 1.13 -1.69 C 1.13 -1.78 1.05 -1.8 1.02 -1.8 C 0.91 -1.8 0.91 -1.77 0.86 -1.58 L 0.53 -0.3 C 0.5 -0.17 0.45 0.05 0.45 0.06 C 0.45 0.13 0.5 0.17 0.55 0.17 C 0.61 0.17 0.61 0.16 0.7 0.06 C 0.75 -0.02 0.75 -0.02 1.08 -0.39 C 1.27 -0.16 1.72 0.17 2.52 0.17 C 3.66 0.17 4.59 -0.87 4.59 -1.81 Z M 4.59 -1.81 "/>
+</g>
+<g id="fF6-1-1-glyph-0-3">
+<path d="M 3.92 -2.87 C 3.92 -3.48 3.56 -3.48 3.53 -3.48 C 3.34 -3.48 3.13 -3.28 3.13 -3.08 C 3.13 -2.95 3.19 -2.89 3.27 -2.83 C 3.44 -2.67 3.55 -2.45 3.55 -2.2 C 3.55 -1.84 3.03 -0.14 2.13 -0.14 C 1.78 -0.14 1.5 -0.33 1.5 -0.83 C 1.5 -1.25 1.75 -1.87 1.94 -2.34 C 2.03 -2.61 2.05 -2.67 2.05 -2.81 C 2.05 -3.23 1.7 -3.48 1.34 -3.48 C 0.56 -3.48 0.23 -2.37 0.23 -2.27 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.22 0.48 -2.3 C 0.69 -2.98 1.03 -3.27 1.31 -3.27 C 1.44 -3.27 1.5 -3.19 1.5 -3 C 1.5 -2.81 1.44 -2.64 1.36 -2.44 C 0.97 -1.44 0.94 -1.19 0.94 -0.94 C 0.94 -0.08 1.64 0.08 2.09 0.08 C 3.41 0.08 3.92 -2.27 3.92 -2.87 Z M 3.92 -2.87 "/>
+</g>
+<g id="fF6-1-1-glyph-1-0">
+<path d="M 1.91 -2.97 C 1.91 -3.17 1.73 -3.31 1.56 -3.31 C 1.36 -3.31 1.27 -3.17 1.22 -3.05 L 0.39 -0.47 C 0.36 -0.39 0.36 -0.37 0.36 -0.37 C 0.36 -0.3 0.55 -0.23 0.61 -0.23 C 0.66 -0.23 0.69 -0.28 0.7 -0.33 L 1.86 -2.78 C 1.89 -2.86 1.91 -2.91 1.91 -2.97 Z M 1.91 -2.97 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 47.79 0 " transform="matrix(0.99, 0, 0, -0.99, 13.39, 57.53)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 60.9, 57.53)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF6-1-1-glyph-0-0" x="64.89" y="59.22"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 33.33 " transform="matrix(0.99, 0, 0, -0.99, 13.39, 57.53)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 13.39, 24.33)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF6-1-1-glyph-0-1" x="11.17" y="18.8"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF6-1-1-glyph-0-2" x="5.85" y="64.99"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 57.83 7.23 L 105.62 7.23 " transform="matrix(0.99, 0, 0, -0.99, 13.39, 57.53)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 118.14, 50.37)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-1-glyph-0-0" x="122.14" y="53.41"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-1-glyph-1-0" x="126.86" y="50.62"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 57.83 7.23 L 57.83 40.56 " transform="matrix(0.99, 0, 0, -0.99, 13.39, 57.53)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 70.63, 17.17)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-1-glyph-0-1" x="67.09" y="11.64"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-1-glyph-1-0" x="71.52" y="8.86"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-1-glyph-0-2" x="60.57" y="47.44"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-1-glyph-1-0" x="66.11" y="44.66"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 69.88 26.51 L 88.35 26.51 " transform="matrix(0.99, 0, 0, -0.99, 13.39, 57.53)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.24 -1.04 0.36 0 0 C -1.04 -0.36 -2.09 -1.25 -2.55 -3.11 " transform="matrix(0.99, 0, 0, -0.99, 101.25, 31.29)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF6-1-1-glyph-0-3" x="105.64" y="32.98"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(L=L_0/\gamma\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(80.0\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Un evento ocurre en \(x=900\,\mathrm{m}\), \(t=2.0\,\mathrm{\mu s}\) en \(S\). ¿Dónde y cuándo ocurre en \(S'\) con \(v=0.60c\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Transformación de Lorentz</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(x'=\) \(675\,\mathrm{m}\); \(t'=\) \(0.250\,\mathrm{\mu s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Una nave a \(0.50c\) dispara un proyectil hacia adelante a \(0.50c\) respecto a ella. ¿Qué rapidez mide la Tierra?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(u=\dfrac{u'+v}{1+u'v/c^{2}}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.800\)\(c\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Esa nave enciende un faro hacia adelante. ¿Qué rapidez de la luz mide la Tierra?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Misma fórmula con \(u'=c\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(c\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Calcula el intervalo entre dos eventos separados \(3.0\,\mathrm{km}\) y \(20\,\mathrm{\mu s}\). ¿Es temporal o espacial?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(s^{2}=c^{2}\Delta t^{2}-\Delta x^{2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(s=\) \(5200\,\mathrm{m}\); temporal (\(s^{2}&gt;0\))</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>¿Qué tiempo propio corresponde a ese intervalo?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta\tau=s/c\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(17.3\,\mathrm{\mu s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Un piloto de avión vuela \(10\,\mathrm{h}\) a \(250\,\mathrm{m/s}\). ¿Cuánto se atrasa su reloj? (Usa \(\gamma\approx1+\beta^{2}/2\).)</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta t-\Delta\tau\approx\tfrac12\beta^{2}\Delta t\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(12.5\,\mathrm{ns}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Una galaxia se aleja a \(0.10c\) y emite una línea de \(656\,\mathrm{nm}\). ¿Qué longitud de onda se recibe?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\lambda=\lambda_0\sqrt{\dfrac{1+\beta}{1-\beta}}\) (alejándose)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(725\,\mathrm{nm}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Un muón con \(\tau=2.2\,\mathrm{\mu s}\) viaja a \(0.995c\). ¿Qué distancia media recorre antes de decaer?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="108" height="79" role="img" aria-label="Figura" viewBox="0 0 72.25 52.77">
+<defs>
+<g>
+<g id="fF6-1-2-glyph-0-0">
+<path d="M 4.58 -1.12 C 4.58 -1.2 4.52 -1.23 4.45 -1.23 C 4.36 -1.23 4.34 -1.17 4.33 -1.09 C 4.14 -0.45 3.8 -0.14 3.5 -0.14 C 3.38 -0.14 3.31 -0.22 3.31 -0.41 C 3.31 -0.58 3.38 -0.75 3.45 -0.95 C 3.58 -1.25 3.92 -2.16 3.92 -2.61 C 3.92 -3.2 3.52 -3.48 2.94 -3.48 C 2.5 -3.48 2.08 -3.3 1.72 -2.87 L 2.3 -5.23 C 2.31 -5.25 2.33 -5.36 2.33 -5.36 C 2.33 -5.41 2.3 -5.47 2.2 -5.47 C 2.17 -5.47 1.94 -5.45 1.75 -5.44 L 1.31 -5.41 C 1.14 -5.39 1.06 -5.37 1.06 -5.23 C 1.06 -5.12 1.17 -5.12 1.27 -5.12 C 1.64 -5.12 1.64 -5.08 1.64 -5.02 C 1.64 -4.98 1.64 -4.97 1.61 -4.83 L 0.48 -0.34 C 0.45 -0.22 0.45 -0.17 0.45 -0.17 C 0.45 -0.03 0.56 0.08 0.7 0.08 C 0.84 0.08 0.95 0 1.02 -0.11 C 1.03 -0.16 1.09 -0.41 1.14 -0.56 L 1.31 -1.27 C 1.34 -1.37 1.42 -1.69 1.44 -1.8 C 1.56 -2.25 1.56 -2.27 1.73 -2.53 C 2 -2.91 2.38 -3.27 2.91 -3.27 C 3.19 -3.27 3.36 -3.09 3.36 -2.72 C 3.36 -2.28 3.02 -1.39 2.88 -1 C 2.77 -0.73 2.77 -0.69 2.77 -0.59 C 2.77 -0.14 3.14 0.08 3.48 0.08 C 4.25 0.08 4.58 -1.03 4.58 -1.12 Z M 4.58 -1.12 "/>
+</g>
+<g id="fF6-1-2-glyph-0-1">
+<path d="M 4.8 -1.12 C 4.8 -1.17 4.77 -1.23 4.67 -1.23 C 4.58 -1.23 4.56 -1.19 4.52 -0.98 C 4.41 -0.55 4.25 -0.14 3.95 -0.14 C 3.77 -0.14 3.69 -0.3 3.69 -0.52 C 3.69 -0.64 3.78 -0.98 3.83 -1.22 L 4.05 -2.02 L 4.19 -2.62 C 4.23 -2.8 4.31 -3.11 4.31 -3.16 C 4.31 -3.36 4.16 -3.41 4.06 -3.41 C 3.78 -3.41 3.73 -3.2 3.64 -2.84 L 3.48 -2.19 L 3.23 -1.2 L 3.16 -0.89 C 3.14 -0.84 2.92 -0.55 2.75 -0.39 C 2.61 -0.3 2.39 -0.14 2.09 -0.14 C 1.72 -0.14 1.47 -0.34 1.47 -0.83 C 1.47 -1.03 1.53 -1.27 1.58 -1.45 L 1.91 -2.78 C 1.95 -2.94 2.02 -3.2 2.02 -3.23 C 2.02 -3.41 1.89 -3.48 1.75 -3.48 C 1.48 -3.48 1.42 -3.22 1.39 -3.11 L 0.3 1.27 C 0.27 1.39 0.27 1.45 0.27 1.45 C 0.27 1.66 0.42 1.7 0.52 1.7 C 0.55 1.7 0.73 1.69 0.84 1.48 C 0.86 1.42 1.09 0.48 1.25 -0.16 C 1.38 -0.05 1.66 0.08 2.05 0.08 C 2.7 0.08 3.13 -0.45 3.14 -0.48 C 3.3 0.06 3.83 0.08 3.92 0.08 C 4.28 0.08 4.47 -0.22 4.53 -0.36 C 4.69 -0.64 4.8 -1.09 4.8 -1.12 Z M 4.8 -1.12 "/>
+</g>
+</g>
+<clipPath id="fF6-1-2-clip-0">
+<path clip-rule="nonzero" d="M 2.37 48.45 L 3.95 48.45 L 3.95 50.41 L 2.37 50.41 Z M 2.37 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-1">
+<path clip-rule="nonzero" d="M 2.37 48.45 L 6.9 48.45 L 6.9 50.41 L 2.37 50.41 Z M 2.37 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-2">
+<path clip-rule="nonzero" d="M 4.93 48.45 L 9.86 48.45 L 9.86 50.41 L 4.93 50.41 Z M 4.93 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-3">
+<path clip-rule="nonzero" d="M 7.89 48.45 L 12.82 48.45 L 12.82 50.41 L 7.89 50.41 Z M 7.89 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-4">
+<path clip-rule="nonzero" d="M 10.85 48.45 L 15.78 48.45 L 15.78 50.41 L 10.85 50.41 Z M 10.85 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-5">
+<path clip-rule="nonzero" d="M 13.8 48.45 L 18.73 48.45 L 18.73 50.41 L 13.8 50.41 Z M 13.8 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-6">
+<path clip-rule="nonzero" d="M 16.76 48.45 L 21.69 48.45 L 21.69 50.41 L 16.76 50.41 Z M 16.76 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-7">
+<path clip-rule="nonzero" d="M 19.72 48.45 L 24.65 48.45 L 24.65 50.41 L 19.72 50.41 Z M 19.72 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-8">
+<path clip-rule="nonzero" d="M 22.68 48.45 L 27.61 48.45 L 27.61 50.41 L 22.68 50.41 Z M 22.68 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-9">
+<path clip-rule="nonzero" d="M 25.64 48.45 L 30.57 48.45 L 30.57 50.41 L 25.64 50.41 Z M 25.64 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-10">
+<path clip-rule="nonzero" d="M 28.59 48.45 L 33.52 48.45 L 33.52 50.41 L 28.59 50.41 Z M 28.59 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-11">
+<path clip-rule="nonzero" d="M 31.55 48.45 L 36.48 48.45 L 36.48 50.41 L 31.55 50.41 Z M 31.55 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-12">
+<path clip-rule="nonzero" d="M 34.51 48.45 L 39.44 48.45 L 39.44 50.41 L 34.51 50.41 Z M 34.51 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-13">
+<path clip-rule="nonzero" d="M 37.47 48.45 L 42.4 48.45 L 42.4 50.41 L 37.47 50.41 Z M 37.47 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-14">
+<path clip-rule="nonzero" d="M 40.43 48.45 L 45.36 48.45 L 45.36 50.41 L 40.43 50.41 Z M 40.43 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-15">
+<path clip-rule="nonzero" d="M 43.38 48.45 L 48.31 48.45 L 48.31 50.41 L 43.38 50.41 Z M 43.38 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-16">
+<path clip-rule="nonzero" d="M 46.34 48.45 L 51.27 48.45 L 51.27 50.41 L 46.34 50.41 Z M 46.34 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-17">
+<path clip-rule="nonzero" d="M 49.3 48.45 L 54.23 48.45 L 54.23 50.41 L 49.3 50.41 Z M 49.3 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-18">
+<path clip-rule="nonzero" d="M 52.26 48.45 L 57.19 48.45 L 57.19 50.41 L 52.26 50.41 Z M 52.26 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-19">
+<path clip-rule="nonzero" d="M 55.21 48.45 L 60.14 48.45 L 60.14 50.41 L 55.21 50.41 Z M 55.21 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-20">
+<path clip-rule="nonzero" d="M 58.17 48.45 L 63.1 48.45 L 63.1 50.41 L 58.17 50.41 Z M 58.17 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-21">
+<path clip-rule="nonzero" d="M 61.13 48.45 L 66.06 48.45 L 66.06 50.41 L 61.13 50.41 Z M 61.13 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-22">
+<path clip-rule="nonzero" d="M 64.09 48.45 L 69.02 48.45 L 69.02 50.41 L 64.09 50.41 Z M 64.09 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-23">
+<path clip-rule="nonzero" d="M 67.05 48.45 L 69.13 48.45 L 69.13 50.41 L 67.05 50.41 Z M 67.05 48.45 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-24">
+<path clip-rule="nonzero" d="M 2.37 47.47 L 3.95 47.47 L 3.95 50.41 L 2.37 50.41 Z M 2.37 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-25">
+<path clip-rule="nonzero" d="M 2.37 47.47 L 6.9 47.47 L 6.9 50.41 L 2.37 50.41 Z M 2.37 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-26">
+<path clip-rule="nonzero" d="M 4.93 47.47 L 9.86 47.47 L 9.86 50.41 L 4.93 50.41 Z M 4.93 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-27">
+<path clip-rule="nonzero" d="M 7.89 47.47 L 12.82 47.47 L 12.82 50.41 L 7.89 50.41 Z M 7.89 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-28">
+<path clip-rule="nonzero" d="M 10.85 47.47 L 15.78 47.47 L 15.78 50.41 L 10.85 50.41 Z M 10.85 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-29">
+<path clip-rule="nonzero" d="M 13.8 47.47 L 18.73 47.47 L 18.73 50.41 L 13.8 50.41 Z M 13.8 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-30">
+<path clip-rule="nonzero" d="M 16.76 47.47 L 21.69 47.47 L 21.69 50.41 L 16.76 50.41 Z M 16.76 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-31">
+<path clip-rule="nonzero" d="M 19.72 47.47 L 24.65 47.47 L 24.65 50.41 L 19.72 50.41 Z M 19.72 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-32">
+<path clip-rule="nonzero" d="M 22.68 47.47 L 27.61 47.47 L 27.61 50.41 L 22.68 50.41 Z M 22.68 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-33">
+<path clip-rule="nonzero" d="M 25.64 47.47 L 30.57 47.47 L 30.57 50.41 L 25.64 50.41 Z M 25.64 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-34">
+<path clip-rule="nonzero" d="M 28.59 47.47 L 33.52 47.47 L 33.52 50.41 L 28.59 50.41 Z M 28.59 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-35">
+<path clip-rule="nonzero" d="M 31.55 47.47 L 36.48 47.47 L 36.48 50.41 L 31.55 50.41 Z M 31.55 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-36">
+<path clip-rule="nonzero" d="M 34.51 47.47 L 39.44 47.47 L 39.44 50.41 L 34.51 50.41 Z M 34.51 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-37">
+<path clip-rule="nonzero" d="M 37.47 47.47 L 42.4 47.47 L 42.4 50.41 L 37.47 50.41 Z M 37.47 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-38">
+<path clip-rule="nonzero" d="M 40.43 47.47 L 45.36 47.47 L 45.36 50.41 L 40.43 50.41 Z M 40.43 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-39">
+<path clip-rule="nonzero" d="M 43.38 47.47 L 48.31 47.47 L 48.31 50.41 L 43.38 50.41 Z M 43.38 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-40">
+<path clip-rule="nonzero" d="M 46.34 47.47 L 51.27 47.47 L 51.27 50.41 L 46.34 50.41 Z M 46.34 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-41">
+<path clip-rule="nonzero" d="M 49.3 47.47 L 54.23 47.47 L 54.23 50.41 L 49.3 50.41 Z M 49.3 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-42">
+<path clip-rule="nonzero" d="M 52.26 47.47 L 57.19 47.47 L 57.19 50.41 L 52.26 50.41 Z M 52.26 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-43">
+<path clip-rule="nonzero" d="M 55.21 47.47 L 60.14 47.47 L 60.14 50.41 L 55.21 50.41 Z M 55.21 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-44">
+<path clip-rule="nonzero" d="M 58.17 47.47 L 63.1 47.47 L 63.1 50.41 L 58.17 50.41 Z M 58.17 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-45">
+<path clip-rule="nonzero" d="M 61.13 47.47 L 66.06 47.47 L 66.06 50.41 L 61.13 50.41 Z M 61.13 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-46">
+<path clip-rule="nonzero" d="M 64.09 47.47 L 69.02 47.47 L 69.02 50.41 L 64.09 50.41 Z M 64.09 47.47 "/>
+</clipPath>
+<clipPath id="fF6-1-2-clip-47">
+<path clip-rule="nonzero" d="M 67.05 47.47 L 69.13 47.47 L 69.13 50.41 L 67.05 50.41 Z M 67.05 47.47 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 67.46 0 " transform="matrix(0.99, 0, 0, -0.99, 2.37, 47.47)"/>
+<g clip-path="url(#fF6-1-2-clip-0)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 0, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-1)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 2.96, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-2)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 5.92, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-3)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 8.87, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-4)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 11.83, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-5)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 14.79, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-6)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 17.75, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-7)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 20.71, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-8)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 23.66, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-9)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 26.62, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-10)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 29.58, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-11)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 32.54, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-12)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 35.5, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-13)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 38.45, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-14)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 41.41, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-15)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 44.37, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-16)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 47.33, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-17)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 50.28, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-18)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 53.24, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-19)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 56.2, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-20)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 59.16, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-21)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 62.12, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-22)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 65.07, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-23)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 68.03, 52.39)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-24)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 0, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-25)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 2.96, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-26)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 5.92, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-27)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 8.87, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-28)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 11.83, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-29)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 14.79, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-30)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 17.75, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-31)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 20.71, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-32)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 23.66, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-33)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 26.62, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-34)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 29.58, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-35)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 32.54, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-36)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 35.5, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-37)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 38.45, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-38)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 41.41, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-39)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 44.37, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-40)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 47.33, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-41)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 50.28, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-42)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 53.24, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-43)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 56.2, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-44)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 59.16, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-45)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 62.12, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-46)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 65.07, 49.43)"/>
+</g>
+<g clip-path="url(#fF6-1-2-clip-47)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 3.09 3.09 " transform="matrix(0.99, 0, 0, -0.99, 68.03, 49.43)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" d="M 37.48 8.2 C 37.48 7.24 36.7 6.47 35.75 6.47 C 34.8 6.47 34.02 7.24 34.02 8.2 C 34.02 9.15 34.8 9.92 35.75 9.92 C 36.7 9.92 37.48 9.15 37.48 8.2 Z M 37.48 8.2 "/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 33.73 36.71 L 33.73 6.75 " transform="matrix(0.99, 0, 0, -0.99, 2.37, 47.47)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.24 -1.05 0.36 0 0 C -1.05 -0.36 -2.09 -1.24 -2.55 -3.11 " transform="matrix(0, 0.99, 0.99, 0, 35.75, 41.18)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 47.62 0.4 L 47.62 39.29 " transform="matrix(0.99, 0, 0, -0.99, 2.37, 47.47)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 0.99, 0.99, 0, 49.5, 47.27)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 49.5, 8.39)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF6-1-2-glyph-0-0" x="53.29" y="30.57"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF6-1-2-glyph-0-1" x="23.41" y="9.13"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(d=v\gamma\tau\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(6.58\,\mathrm{km}\)</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> En la paradoja de los gemelos, ¿por qué no es simétrica la situación si cada gemelo ve el reloj del otro atrasarse?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>El gemelo que viaja cambia de marco inercial al dar la vuelta (acelera); su línea de universo no es recta. El que se queda es siempre inercial y envejece más.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Deduce la transformación de Lorentz pidiendo linealidad y que un pulso de luz \(x=ct\) cumpla \(x'=ct'\) en ambos marcos.</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204" height="107" role="img" aria-label="Figura" viewBox="0 0 136.18 71.28">
+<defs>
+<g>
+<g id="fF6-1-3-glyph-0-0">
+<path d="M 4.14 -1.12 C 4.14 -1.2 4.08 -1.23 4.03 -1.23 C 3.92 -1.23 3.91 -1.17 3.89 -1.09 C 3.73 -0.56 3.28 -0.14 2.83 -0.14 C 2.56 -0.14 2.38 -0.31 2.38 -0.64 C 2.38 -0.81 2.42 -0.98 2.53 -1.42 L 2.8 -2.52 C 2.91 -2.92 3.19 -3.27 3.55 -3.27 C 3.58 -3.27 3.78 -3.27 3.95 -3.14 C 3.61 -3.06 3.59 -2.75 3.59 -2.72 C 3.59 -2.55 3.72 -2.44 3.89 -2.44 C 4.08 -2.44 4.34 -2.56 4.34 -2.91 C 4.34 -3.36 3.84 -3.48 3.55 -3.48 C 3.19 -3.48 2.88 -3.22 2.7 -2.91 C 2.53 -3.33 2.11 -3.48 1.8 -3.48 C 0.94 -3.48 0.45 -2.5 0.45 -2.27 C 0.45 -2.2 0.5 -2.17 0.56 -2.17 C 0.66 -2.17 0.67 -2.2 0.7 -2.3 C 0.89 -2.87 1.36 -3.27 1.77 -3.27 C 2.08 -3.27 2.22 -3.03 2.22 -2.75 C 2.22 -2.59 2.13 -2.23 2.06 -1.98 L 1.8 -0.91 C 1.69 -0.47 1.41 -0.14 1.05 -0.14 C 1.02 -0.14 0.81 -0.14 0.64 -0.25 C 1.02 -0.34 1.02 -0.67 1.02 -0.67 C 1.02 -0.86 0.88 -0.97 0.69 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.45 0.08 1.75 -0.23 1.89 -0.48 C 2.06 -0.11 2.44 0.08 2.81 0.08 C 3.67 0.08 4.14 -0.91 4.14 -1.12 Z M 4.14 -1.12 "/>
+</g>
+<g id="fF6-1-3-glyph-0-1">
+<path d="M 4.09 -2.97 C 4.13 -3.08 4.13 -3.09 4.13 -3.16 C 4.13 -3.36 3.97 -3.41 3.86 -3.41 C 3.83 -3.41 3.64 -3.39 3.55 -3.19 C 3.53 -3.14 3.45 -2.86 3.42 -2.7 L 2.94 -0.81 C 2.94 -0.78 2.59 -0.14 2.02 -0.14 C 1.64 -0.14 1.5 -0.42 1.5 -0.78 C 1.5 -1.23 1.77 -1.94 1.95 -2.41 C 2.03 -2.59 2.05 -2.67 2.05 -2.81 C 2.05 -3.25 1.7 -3.48 1.34 -3.48 C 0.56 -3.48 0.23 -2.37 0.23 -2.27 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.22 0.48 -2.3 C 0.69 -2.98 1.03 -3.27 1.31 -3.27 C 1.44 -3.27 1.5 -3.19 1.5 -3 C 1.5 -2.83 1.44 -2.66 1.39 -2.52 C 1.06 -1.67 0.94 -1.27 0.94 -0.91 C 0.94 -0.12 1.52 0.08 1.98 0.08 C 2.34 0.08 2.63 -0.09 2.81 -0.27 C 2.7 0.17 2.63 0.48 2.31 0.86 C 2.06 1.19 1.75 1.39 1.39 1.39 C 1.25 1.39 0.95 1.36 0.8 1.13 C 1.22 1.09 1.25 0.73 1.25 0.69 C 1.25 0.5 1.11 0.41 0.94 0.41 C 0.77 0.41 0.48 0.53 0.48 0.92 C 0.48 1.3 0.83 1.61 1.39 1.61 C 2.19 1.61 3.09 0.97 3.34 0.02 Z M 4.09 -2.97 "/>
+</g>
+<g id="fF6-1-3-glyph-0-2">
+<path d="M 4.59 -1.81 C 4.59 -2.17 4.47 -2.47 4.27 -2.69 C 4.03 -2.94 3.77 -3 3.39 -3.09 L 2.67 -3.28 C 2.44 -3.33 2 -3.48 2 -4.05 C 2 -4.66 2.66 -5.31 3.47 -5.31 C 4.17 -5.31 4.66 -4.95 4.66 -4.09 C 4.66 -3.91 4.63 -3.73 4.63 -3.7 C 4.63 -3.61 4.7 -3.59 4.77 -3.59 C 4.86 -3.59 4.86 -3.62 4.89 -3.75 L 5.3 -5.34 C 5.3 -5.37 5.31 -5.42 5.31 -5.45 C 5.31 -5.52 5.27 -5.56 5.22 -5.56 C 5.16 -5.56 5.14 -5.55 5.06 -5.44 C 4.97 -5.34 4.77 -5.09 4.67 -5 C 4.38 -5.44 3.88 -5.56 3.47 -5.56 C 2.38 -5.56 1.44 -4.62 1.44 -3.73 C 1.44 -3.28 1.69 -3 1.72 -2.95 C 1.98 -2.67 2.2 -2.61 2.78 -2.48 C 3.05 -2.41 3.06 -2.41 3.3 -2.34 C 3.53 -2.3 4.03 -2.17 4.03 -1.52 C 4.03 -0.83 3.36 -0.09 2.53 -0.09 C 2.02 -0.09 1.08 -0.25 1.08 -1.23 C 1.08 -1.25 1.08 -1.42 1.13 -1.61 L 1.13 -1.69 C 1.13 -1.78 1.05 -1.8 1.02 -1.8 C 0.91 -1.8 0.91 -1.77 0.86 -1.58 L 0.53 -0.3 C 0.5 -0.17 0.45 0.05 0.45 0.06 C 0.45 0.13 0.5 0.17 0.55 0.17 C 0.61 0.17 0.61 0.16 0.7 0.06 C 0.75 -0.02 0.75 -0.02 1.08 -0.39 C 1.27 -0.16 1.72 0.17 2.52 0.17 C 3.66 0.17 4.59 -0.87 4.59 -1.81 Z M 4.59 -1.81 "/>
+</g>
+<g id="fF6-1-3-glyph-0-3">
+<path d="M 3.92 -2.87 C 3.92 -3.48 3.56 -3.48 3.53 -3.48 C 3.34 -3.48 3.13 -3.28 3.13 -3.08 C 3.13 -2.95 3.19 -2.89 3.27 -2.83 C 3.44 -2.67 3.55 -2.45 3.55 -2.2 C 3.55 -1.84 3.03 -0.14 2.13 -0.14 C 1.78 -0.14 1.5 -0.33 1.5 -0.83 C 1.5 -1.25 1.75 -1.87 1.94 -2.34 C 2.03 -2.61 2.05 -2.67 2.05 -2.81 C 2.05 -3.23 1.7 -3.48 1.34 -3.48 C 0.56 -3.48 0.23 -2.37 0.23 -2.27 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.22 0.48 -2.3 C 0.69 -2.98 1.03 -3.27 1.31 -3.27 C 1.44 -3.27 1.5 -3.19 1.5 -3 C 1.5 -2.81 1.44 -2.64 1.36 -2.44 C 0.97 -1.44 0.94 -1.19 0.94 -0.94 C 0.94 -0.08 1.64 0.08 2.09 0.08 C 3.41 0.08 3.92 -2.27 3.92 -2.87 Z M 3.92 -2.87 "/>
+</g>
+<g id="fF6-1-3-glyph-1-0">
+<path d="M 1.91 -2.97 C 1.91 -3.17 1.73 -3.31 1.56 -3.31 C 1.36 -3.31 1.27 -3.17 1.22 -3.05 L 0.39 -0.47 C 0.36 -0.39 0.36 -0.37 0.36 -0.37 C 0.36 -0.3 0.55 -0.23 0.61 -0.23 C 0.66 -0.23 0.69 -0.28 0.7 -0.33 L 1.86 -2.78 C 1.89 -2.86 1.91 -2.91 1.91 -2.97 Z M 1.91 -2.97 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 47.79 0 " transform="matrix(0.99, 0, 0, -0.99, 13.39, 57.53)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 60.9, 57.53)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF6-1-3-glyph-0-0" x="64.89" y="59.22"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 33.33 " transform="matrix(0.99, 0, 0, -0.99, 13.39, 57.53)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 13.39, 24.33)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF6-1-3-glyph-0-1" x="11.17" y="18.8"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF6-1-3-glyph-0-2" x="5.85" y="64.99"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 57.83 7.23 L 105.62 7.23 " transform="matrix(0.99, 0, 0, -0.99, 13.39, 57.53)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 118.14, 50.37)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-3-glyph-0-0" x="122.14" y="53.41"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-3-glyph-1-0" x="126.86" y="50.62"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 57.83 7.23 L 57.83 40.56 " transform="matrix(0.99, 0, 0, -0.99, 13.39, 57.53)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 70.63, 17.17)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-3-glyph-0-1" x="67.09" y="11.64"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-3-glyph-1-0" x="71.52" y="8.86"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-3-glyph-0-2" x="60.57" y="47.44"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF6-1-3-glyph-1-0" x="66.11" y="44.66"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 69.88 26.51 L 88.35 26.51 " transform="matrix(0.99, 0, 0, -0.99, 13.39, 57.53)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.24 -1.04 0.36 0 0 C -1.04 -0.36 -2.09 -1.25 -2.55 -3.11 " transform="matrix(0.99, 0, 0, -0.99, 101.25, 31.29)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF6-1-3-glyph-0-3" x="105.64" y="32.98"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Con \(x'=\gamma(x-vt)\), \(x=\gamma(x'+vt')\) (simetría) y exigir \(x=ct\Leftrightarrow x'=ct'\) se obtiene \(\gamma=1/\sqrt{1-v^{2}/c^{2}}\) y \(t'=\gamma(t-vx/c^{2})\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Muestra que \(c^{2}t^{2}-x^{2}\) es invariante bajo Lorentz.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(c^{2}t'^{2}-x'^{2}=\gamma^{2}[(ct-\beta x)^{2}-(x-\beta ct)^{2}]=\gamma^{2}(1-\beta^{2})(c^{2}t^{2}-x^{2})\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Deduce la ley de suma de velocidades derivando las transformaciones.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(u=\dfrac{dx}{dt}=\dfrac{\gamma(dx'+vdt')}{\gamma(dt'+vdx'/c^{2})}=\dfrac{u'+v}{1+u'v/c^{2}}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Una regla de \(1.0\,\mathrm{m}\) en \(S'\) (\(v=0.80c\)) está a lo largo de \(x'\). Dos observadores en \(S\) marcan sus extremos simultáneamente en \(S\). ¿Qué longitud miden? ¿Qué separación temporal tienen esas marcas en \(S'\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(L=\) \(0.600\,\mathrm{m}\); \(\Delta t'=\) \(2.67\,\mathrm{ns}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Paradoja del garaje: una escalera de \(10\,\mathrm{m}\) va a \(0.80c\) hacia un garaje de \(6.0\,\mathrm{m}\). ¿Cabe en el marco del garaje? ¿Y en el de la escalera? Resuelve con la simultaneidad.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Garaje: la escalera mide 6.0 m y cabe justo. Escalera: el garaje mide 3.6 m; los eventos «puerta de entrada se cierra» y «puerta de salida se abre» no son simultáneos para ella.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Un gemelo viaja a \(0.80c\) a una estrella a \(8.0\) años luz y vuelve. ¿Cuánto envejece cada uno?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\text{Tierra}=\) \(20.0\,\mathrm{\text{años}}\); \(\text{viajero}=\) \(12.0\,\mathrm{\text{años}}\)</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Muestra que \(\beta=\tanh\phi\) hace que las rapideces \(\phi\) se sumen. Úsalo para sumar \(0.60c\) y \(0.60c\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\phi=2\,\mathrm{artanh}\,0.6\): \(\beta=\) \(0.882\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Una nave acelera con aceleración propia \(g\) durante \(1.0\) año propio. ¿Qué rapidez alcanza? (\(\phi=g\tau/c\))</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.774\)\(c\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>¿Qué distancia ha recorrido en ese año propio (en el marco de la Tierra)? (\(x=\frac{c^{2}}{g}(\cosh\phi-1)\))</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.563\,\mathrm{\text{años luz}}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Un fotón se emite a \(60^\circ\) del eje \(x'\) en \(S'\) (\(v=0.80c\)). ¿Qué ángulo forma en \(S\)? (aberración)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(21.8\,\mathrm{^\circ}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Una fuente pasa a \(0.60c\) y un observador de \(S\) recibe su luz en dirección perpendicular al movimiento (medida en \(S\)). ¿Qué frecuencia mide? (Doppler transversal)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(f=f_0/\gamma=\) \(0.800\)\(f_0\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>Escribe la transformación de Lorentz para \(v\) en dirección arbitraria (forma vectorial).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\boldsymbol{r}\,{}'=\boldsymbol{r}+(\gamma-1)\dfrac{(\boldsymbol{r}\cdot\boldsymbol{v})\boldsymbol{v}}{v^{2}}-\gamma\boldsymbol{v}t\), \(t'=\gamma(t-\boldsymbol{v}\cdot\boldsymbol{r}/c^{2})\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>Dos naves se acercan cada una a \(0.90c\) respecto a la Tierra. ¿Qué rapidez mide una para la otra?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.994\)\(c\)</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra que si un intervalo es temporal (\(s^{2}&gt;0\)), ningún marco ve los dos eventos simultáneos, y que su orden temporal no cambia.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Si \(c|\Delta t|&gt;|\Delta x|\), entonces \(c\Delta t'=\gamma(c\Delta t-\beta\Delta x)\) tiene el signo de \(\Delta t\) porque \(|\beta\Delta x|&lt;c|\Delta t|\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Demuestra que dos transformaciones de Lorentz en la misma dirección dan otra de Lorentz (forman un grupo).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Con rapideces: dos rotaciones hiperbólicas de ángulos \(\phi_1\), \(\phi_2\) dan una de ángulo \(\phi_1+\phi_2\); la composición es otra transformación de Lorentz.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Muestra que el experimento de Michelson-Morley da resultado nulo en relatividad, pero no con Galileo y un éter.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Con Galileo los tiempos de ida y vuelta por los dos brazos difieren en \(\sim\beta^{2}L/c\); en relatividad la luz va a \(c\) en el marco del laboratorio y los tiempos son iguales (vistos desde otro marco, la contracción del brazo paralelo compensa la diferencia).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>Un satélite GPS va a \(3.9\,\mathrm{km/s}\). ¿Cuántos microsegundos por día se atrasa su reloj por la velocidad?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(7.30\,\mathrm{\mu s}\) por día</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>El efecto gravitacional adelanta los relojes GPS unos \(45\,\mathrm{\mu s/día}\). ¿Cuál es el efecto neto y qué error de posición daría si no se corrigiera?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Neto \(\approx\) \(37.7\,\mathrm{\mu s/\text{día}}\) adelante; error de posición de unos \(11.3\,\mathrm{km}\) por día</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>Un piloto quiere cruzar la galaxia (\(1.0\times10^{5}\) años luz) en \(30\) años propios a velocidad constante. ¿Qué \(\gamma\) necesita?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3330\)</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="F6-1"><a class="nw-pdf" href="../../repasos/fis-03/Teoria_F6-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/fis-03/Basicos_F6-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/fis-03/Practica_F6-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/fis-03/Respuestas_F6-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="F6-1"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../fis-03/F5-6.html">← <span data-en="Elasticity">Elasticidad</span></a><a href="../fis-03/F6-2.html"><span data-en="Space-time and four-vectors">Espacio-tiempo y cuadrivectores</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

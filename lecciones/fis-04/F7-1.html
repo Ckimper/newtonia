@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Maxwell’s equations as a starting point | Newtonia">Ecuaciones de Maxwell, punto de partida | Newtonia</title>
+<meta name="description" content="Lección F7.1 de Newtonia: Ecuaciones de Maxwell, punto de partida. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#f7" data-en="7. Electrostatics and magnetostatics">7. Electrostática y magnetostática</a></p><h1 class="frsm-title" data-en="Maxwell’s equations as a starting point">Ecuaciones de Maxwell, punto de partida</h1><p class="frsm-lead"><span data-en="Lesson F7.1">Lección F7.1</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>Cuatro ecuaciones describen toda la electricidad, el magnetismo y la luz. ¿Qué dice cada una, en forma integral y diferencial? ¿Qué herramientas de cálculo vectorial hacen falta? Este tema es el punto de partida del electromagnetismo avanzado.</p><h3>Ideas fundamentales</h3><p>En el vacío, con cargas y corrientes:</p><div class="nw-eq">\[\nabla\cdot\boldsymbol{E}=\frac{\rho}{\epsilon_0},\quad\nabla\cdot\boldsymbol{B}=0,\quad\nabla\times\boldsymbol{E}=-\frac{\partial\boldsymbol{B}}{\partial t},\quad\nabla\times\boldsymbol{B}=\mu_0\boldsymbol{J}+\mu_0\epsilon_0\frac{\partial\boldsymbol{E}}{\partial t}.\]</div><p>Con los teoremas de Gauss y Stokes pasan a la forma integral: flujo de \(\boldsymbol{E}\) por una superficie cerrada, circulación de \(\boldsymbol{E}\) por un lazo, y así con cada una.</p><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="397" height="132" role="img" aria-label="Figura" viewBox="0 0 264.4 88.11">
+<defs>
+<g>
+<g id="fF7-1-4-glyph-0-0">
+<path d="M 3.25 1.38 C 3.25 1.27 3.13 1.27 3.03 1.27 C 2.66 1.27 2.66 1.22 2.66 1.16 C 2.66 1.16 2.66 1.11 2.69 0.98 L 3.75 -3.25 C 3.77 -3.28 3.77 -3.33 3.77 -3.37 C 3.77 -3.42 3.73 -3.48 3.67 -3.48 C 3.58 -3.48 3.25 -3.17 3.13 -2.95 C 3.03 -3.12 2.8 -3.48 2.31 -3.48 C 1.38 -3.48 0.34 -2.39 0.34 -1.22 C 0.34 -0.39 0.88 0.08 1.47 0.08 C 1.88 0.08 2.19 -0.16 2.44 -0.36 L 2.14 0.8 C 2.03 1.25 2.03 1.27 1.53 1.27 C 1.44 1.27 1.33 1.27 1.33 1.42 C 1.33 1.47 1.38 1.53 1.45 1.53 C 1.55 1.53 1.73 1.52 1.84 1.5 L 2.25 1.5 C 2.89 1.5 3.03 1.53 3.09 1.53 C 3.13 1.53 3.25 1.53 3.25 1.38 Z M 2.59 -0.98 C 2.56 -0.86 2.56 -0.84 2.42 -0.69 C 2.02 -0.2 1.67 -0.14 1.5 -0.14 C 1.14 -0.14 0.95 -0.47 0.95 -0.89 C 0.95 -1.25 1.17 -2.09 1.34 -2.45 C 1.56 -2.92 1.95 -3.27 2.31 -3.27 C 2.84 -3.27 2.98 -2.64 2.98 -2.59 C 2.98 -2.56 2.97 -2.5 2.95 -2.47 Z M 2.59 -0.98 "/>
+</g>
+<g id="fF7-1-4-glyph-0-1">
+<path d="M 4.59 -1.81 C 4.59 -2.17 4.47 -2.47 4.27 -2.69 C 4.03 -2.94 3.77 -3 3.39 -3.09 L 2.67 -3.28 C 2.44 -3.33 2 -3.48 2 -4.05 C 2 -4.66 2.66 -5.31 3.47 -5.31 C 4.17 -5.31 4.66 -4.95 4.66 -4.09 C 4.66 -3.91 4.63 -3.73 4.63 -3.7 C 4.63 -3.61 4.7 -3.59 4.77 -3.59 C 4.86 -3.59 4.86 -3.62 4.89 -3.75 L 5.3 -5.34 C 5.3 -5.37 5.31 -5.42 5.31 -5.45 C 5.31 -5.52 5.27 -5.56 5.22 -5.56 C 5.16 -5.56 5.14 -5.55 5.06 -5.44 C 4.97 -5.34 4.77 -5.09 4.67 -5 C 4.38 -5.44 3.88 -5.56 3.47 -5.56 C 2.38 -5.56 1.44 -4.62 1.44 -3.73 C 1.44 -3.28 1.69 -3 1.72 -2.95 C 1.98 -2.67 2.2 -2.61 2.78 -2.48 C 3.05 -2.41 3.06 -2.41 3.3 -2.34 C 3.53 -2.3 4.03 -2.17 4.03 -1.52 C 4.03 -0.83 3.36 -0.09 2.53 -0.09 C 2.02 -0.09 1.08 -0.25 1.08 -1.23 C 1.08 -1.25 1.08 -1.42 1.13 -1.61 L 1.13 -1.69 C 1.13 -1.78 1.05 -1.8 1.02 -1.8 C 0.91 -1.8 0.91 -1.77 0.86 -1.58 L 0.53 -0.3 C 0.5 -0.17 0.45 0.05 0.45 0.06 C 0.45 0.13 0.5 0.17 0.55 0.17 C 0.61 0.17 0.61 0.16 0.7 0.06 C 0.75 -0.02 0.75 -0.02 1.08 -0.39 C 1.27 -0.16 1.72 0.17 2.52 0.17 C 3.66 0.17 4.59 -0.87 4.59 -1.81 Z M 4.59 -1.81 "/>
+</g>
+<g id="fF7-1-4-glyph-0-2">
+<path d="M 5.81 -1.97 C 5.81 -2.08 5.75 -2.12 5.66 -2.17 L 1.02 -4.39 C 0.92 -4.45 0.91 -4.45 0.88 -4.45 C 0.77 -4.45 0.69 -4.37 0.69 -4.27 C 0.69 -4.17 0.77 -4.12 0.86 -4.08 L 5.22 -1.97 L 0.86 0.13 C 0.77 0.17 0.69 0.22 0.69 0.33 C 0.69 0.42 0.77 0.5 0.88 0.5 C 0.91 0.5 0.92 0.5 1.02 0.45 L 5.66 -1.78 C 5.75 -1.83 5.81 -1.87 5.81 -1.97 Z M 5.81 -1.97 "/>
+</g>
+<g id="fF7-1-4-glyph-1-0">
+<path d="M 6.58 -5.31 C 6.58 -5.39 6.52 -5.39 6.39 -5.39 L 0.59 -5.39 C 0.45 -5.39 0.41 -5.39 0.41 -5.31 C 0.41 -5.31 0.41 -5.28 0.45 -5.19 L 3.25 0.09 C 3.34 0.25 3.44 0.25 3.48 0.25 C 3.55 0.25 3.64 0.25 3.72 0.09 L 6.52 -5.19 C 6.58 -5.28 6.58 -5.31 6.58 -5.31 Z M 6 -4.78 L 3.73 -0.5 L 1.47 -4.78 Z M 6 -4.78 "/>
+</g>
+<g id="fF7-1-4-glyph-1-1">
+<path d="M 1.61 -1.97 C 1.61 -2.23 1.39 -2.42 1.17 -2.42 C 0.91 -2.42 0.72 -2.2 0.72 -1.98 C 0.72 -1.72 0.94 -1.53 1.16 -1.53 C 1.42 -1.53 1.61 -1.75 1.61 -1.97 Z M 1.61 -1.97 "/>
+</g>
+<g id="fF7-1-4-glyph-1-2">
+<path d="M 5.28 -0.12 C 5.28 -0.19 5.27 -0.22 5.17 -0.31 L 3.52 -1.97 L 5.17 -3.64 C 5.27 -3.72 5.28 -3.77 5.28 -3.81 C 5.28 -3.92 5.2 -4 5.09 -4 C 5.03 -4 5 -3.97 4.92 -3.89 L 3.27 -2.23 L 1.59 -3.89 C 1.5 -3.98 1.47 -4 1.41 -4 C 1.31 -4 1.23 -3.92 1.23 -3.81 C 1.23 -3.75 1.27 -3.72 1.33 -3.64 L 3 -1.97 L 1.33 -0.31 C 1.25 -0.22 1.23 -0.17 1.23 -0.12 C 1.23 -0.03 1.31 0.06 1.41 0.06 C 1.47 0.06 1.5 0.05 1.59 -0.05 L 3.25 -1.72 L 4.92 -0.05 C 5 0.05 5.05 0.06 5.09 0.06 C 5.2 0.06 5.28 -0.03 5.28 -0.12 Z M 5.28 -0.12 "/>
+</g>
+<g id="fF7-1-4-glyph-1-3">
+<path d="M 5.34 -5.45 C 5.34 -5.55 5.27 -5.64 5.16 -5.64 C 5.06 -5.64 5.03 -5.59 4.97 -5.48 L 1.22 1.36 C 1.17 1.45 1.17 1.48 1.17 1.52 C 1.17 1.61 1.23 1.7 1.34 1.7 C 1.45 1.7 1.48 1.64 1.53 1.53 L 5.28 -5.31 C 5.34 -5.41 5.34 -5.44 5.34 -5.45 Z M 5.34 -5.45 "/>
+</g>
+<g id="fF7-1-4-glyph-2-0">
+<path d="M 6.23 -3.69 L 6.38 -5.09 L 6.39 -5.22 C 6.39 -5.36 6.25 -5.36 6.13 -5.36 L 1.88 -5.36 C 1.72 -5.36 1.7 -5.36 1.67 -5.33 C 1.61 -5.28 1.59 -5.14 1.59 -5.14 C 1.59 -5 1.7 -5 1.92 -5 C 2.08 -5 2.23 -4.98 2.41 -4.98 L 1.28 -0.53 C 1.25 -0.41 1.25 -0.39 1.11 -0.37 C 0.97 -0.37 0.81 -0.37 0.69 -0.37 C 0.48 -0.37 0.47 -0.37 0.44 -0.36 C 0.34 -0.3 0.34 -0.17 0.34 -0.14 C 0.34 -0.14 0.34 0 0.52 0 C 0.7 0 0.92 -0.02 1.11 -0.02 L 1.75 -0.03 L 2.47 -0.02 C 2.69 -0.02 2.92 0 3.14 0 C 3.23 0 3.38 0 3.38 -0.23 C 3.38 -0.37 3.25 -0.37 3.11 -0.37 L 2.86 -0.37 C 2.56 -0.37 2.44 -0.39 2.36 -0.41 L 2.89 -2.5 L 3.41 -2.5 C 3.88 -2.5 4.02 -2.42 4.02 -2.16 C 4.02 -2.08 3.98 -1.92 3.97 -1.83 C 3.95 -1.78 3.94 -1.72 3.94 -1.72 C 3.94 -1.61 4.05 -1.58 4.13 -1.58 C 4.27 -1.58 4.28 -1.62 4.31 -1.77 L 4.77 -3.53 C 4.8 -3.62 4.8 -3.66 4.8 -3.66 C 4.8 -3.8 4.63 -3.8 4.59 -3.8 C 4.45 -3.8 4.44 -3.73 4.39 -3.59 C 4.23 -2.98 4 -2.87 3.42 -2.87 L 2.98 -2.87 L 3.5 -4.98 C 3.61 -5 3.69 -5 3.77 -5 L 4.7 -5 C 5.61 -5 5.89 -4.77 5.89 -4.08 C 5.89 -3.87 5.86 -3.64 5.86 -3.61 C 5.86 -3.47 6 -3.47 6.05 -3.47 C 6.2 -3.47 6.22 -3.55 6.23 -3.69 Z M 6.23 -3.69 "/>
+</g>
+<g id="fF7-1-4-glyph-3-0">
+<path d="M 3.86 -2.52 C 3.86 -3.36 3.77 -3.87 3.52 -4.37 C 3.17 -5.08 2.53 -5.25 2.09 -5.25 C 1.09 -5.25 0.73 -4.5 0.63 -4.28 C 0.34 -3.7 0.33 -2.92 0.33 -2.52 C 0.33 -2 0.34 -1.2 0.72 -0.56 C 1.09 0.02 1.67 0.17 2.09 0.17 C 2.47 0.17 3.14 0.05 3.55 -0.73 C 3.83 -1.3 3.86 -2 3.86 -2.52 Z M 3.16 -2.61 C 3.16 -2.14 3.16 -1.44 3.06 -1 C 2.89 -0.17 2.34 -0.06 2.09 -0.06 C 1.83 -0.06 1.28 -0.19 1.11 -1.02 C 1.03 -1.45 1.03 -2.2 1.03 -2.61 C 1.03 -3.16 1.03 -3.7 1.11 -4.14 C 1.28 -4.95 1.89 -5.03 2.09 -5.03 C 2.36 -5.03 2.91 -4.89 3.06 -4.17 C 3.16 -3.73 3.16 -3.14 3.16 -2.61 Z M 3.16 -2.61 "/>
+</g>
+<g id="fF7-1-4-glyph-3-1">
+<path d="M 6.05 -2.81 C 6.05 -2.98 5.86 -2.98 5.73 -2.98 L 0.77 -2.98 C 0.66 -2.98 0.47 -2.98 0.47 -2.81 C 0.47 -2.62 0.63 -2.62 0.73 -2.62 L 5.77 -2.62 C 5.89 -2.62 6.05 -2.62 6.05 -2.81 Z M 6.05 -1.14 C 6.05 -1.31 5.89 -1.31 5.77 -1.31 L 0.73 -1.31 C 0.63 -1.31 0.47 -1.31 0.47 -1.14 C 0.47 -0.95 0.66 -0.95 0.77 -0.95 L 5.73 -0.95 C 5.86 -0.95 6.05 -0.95 6.05 -1.14 Z M 6.05 -1.14 "/>
+</g>
+</g>
+<clipPath id="fF7-1-4-clip-0">
+<path clip-rule="nonzero" d="M 189 1 L 262.79 1 L 262.79 78 L 189 78 Z M 189 1 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 26.93 0 C 26.93 14.87 14.87 26.93 0 26.93 C -14.87 26.93 -26.93 14.87 -26.93 0 C -26.93 -14.87 -14.87 -26.93 0 -26.93 C 14.87 -26.93 26.93 -14.87 26.93 0 Z M 26.93 0 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" d="M 42.86 39.49 C 42.86 38.2 41.81 37.15 40.52 37.15 C 39.23 37.15 38.18 38.2 38.18 39.49 C 38.18 40.79 39.23 41.84 40.52 41.84 C 41.81 41.84 42.86 40.79 42.86 39.49 Z M 42.86 39.49 "/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-0-0" x="43.84" y="45.76"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.39 0 L 37.3 0 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 77.65, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 3.81 3.81 L 26.38 26.38 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.7, -0.7, -0.7, -0.7, 66.77, 13.24)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 5.39 L 0 37.3 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 40.52, 2.37)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -3.81 3.81 L -26.38 26.38 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(-0.7, -0.7, -0.7, 0.7, 14.27, 13.24)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -5.39 0 L -37.3 0 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.99, 0, 0, 0.99, 3.39, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -3.81 -3.81 L -26.38 -26.38 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(-0.7, 0.7, 0.7, 0.7, 14.27, 65.75)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -5.38 L 0 -37.3 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0, 0.99, 0.99, 0, 40.52, 76.62)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 3.81 -3.81 L 26.38 -26.38 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.7, 0.7, 0.7, -0.7, 66.77, 65.75)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-0-1" x="61.74" y="15.53"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 107.72 0 L 139.63 0 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 178.95, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 107.72 0 L 130.32 22.61 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.7, -0.7, -0.7, -0.7, 169.68, 16.97)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 107.72 0 L 107.72 31.92 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 147.16, 7.7)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 107.72 0 L 85.11 22.61 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.7, -0.7, -0.7, 0.7, 124.64, 16.97)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 107.72 0 L 75.8 0 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.99, 0, 0, 0.99, 115.36, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 107.72 0 L 85.11 -22.61 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.7, 0.7, 0.7, 0.7, 124.64, 62.01)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 107.72 0 L 107.72 -31.92 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0, 0.99, 0.99, 0, 147.16, 71.29)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 107.72 0 L 130.32 -22.61 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.7, 0.7, 0.7, -0.7, 169.68, 62.01)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-1-0" x="129.61" y="80.61"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-1-1" x="138.45" y="80.61"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-2-0" x="142.64" y="80.61"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-0-2" x="151.67" y="80.61"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-3-0" x="160.52" y="80.61"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 199.27 0 C 199.27 5.95 194.45 10.77 188.5 10.77 C 182.56 10.77 177.73 5.95 177.73 0 C 177.73 -5.95 182.56 -10.77 188.5 -10.77 C 193.6 -10.77 197.98 -7.21 199.03 -2.26 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.17, -0.97, -0.97, -0.17, 237.61, 41.54)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 210.05 0 C 210.05 11.9 200.4 21.54 188.5 21.54 C 176.61 21.54 166.96 11.9 166.96 0 C 166.96 -11.9 176.61 -21.54 188.5 -21.54 C 198.82 -21.54 207.67 -14.23 209.65 -4.13 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.17, -0.97, -0.97, -0.17, 248.11, 43.39)"/>
+<g clip-path="url(#fF7-1-4-clip-0)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 220.82 0 C 220.82 17.85 206.35 32.32 188.5 32.32 C 170.66 32.32 156.19 17.85 156.19 0 C 156.19 -17.85 170.66 -32.31 188.5 -32.31 C 204.05 -32.31 217.38 -21.24 220.26 -6 " transform="matrix(0.99, 0, 0, -0.99, 40.52, 39.49)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.17, -0.97, -0.97, -0.17, 258.61, 45.24)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-1-0" x="207.49" y="80.12"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-1-2" x="216.34" y="80.12"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-2-0" x="224.72" y="80.12"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-1-3" x="233.75" y="80.12"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-3-1" x="233.75" y="80.12"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-4-glyph-3-0" x="242.59" y="80.12"/>
+</g>
+</svg>
+</div></div><p>La <b>divergencia</b> mide cuánto «sale» un campo de un punto (fuentes); el <b>rotacional</b> mide cuánto «gira». La corriente de desplazamiento \(\epsilon_0\partial_t\boldsymbol{E}\) es la que hace que la carga se conserve y que existan ondas electromagnéticas con \(c=1/\sqrt{\mu_0\epsilon_0}\). La fuerza sobre una carga es la de Lorentz, \(\boldsymbol{F}=q(\boldsymbol{E}+\boldsymbol{v}\times\boldsymbol{B})\).</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>Gauss: \(\oint\boldsymbol{E}\cdot d\boldsymbol{A}=Q/\epsilon_0\). Sin monopolos: \(\oint\boldsymbol{B}\cdot d\boldsymbol{A}=0\). Faraday: \(\oint\boldsymbol{E}\cdot d\boldsymbol{l}=-d\Phi_B/dt\). Ampère-Maxwell: \(\oint\boldsymbol{B}\cdot d\boldsymbol{l}=\mu_0I+\mu_0\epsilon_0d\Phi_E/dt\).</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Cantidad</b></td><td><b>Símbolo</b></td><td><b>Unidad</b></td></tr><tr><td>Campo eléctrico</td><td>\(\boldsymbol{E}\)</td><td>V/m</td></tr><tr><td>Campo magnético</td><td>\(\boldsymbol{B}\)</td><td>T</td></tr><tr><td>Densidad de carga</td><td>\(\rho\)</td><td>C/m\(^3\)</td></tr><tr><td>Densidad de corriente</td><td>\(\boldsymbol{J}\)</td><td>A/m\(^2\)</td></tr><tr><td>Permitividad, permeabilidad</td><td>\(\epsilon_0\), \(\mu_0\)</td><td>F/m, H/m</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>Gauss (divergencia): \(\int_V\nabla\cdot\boldsymbol{F}\,dV=\oint_S\boldsymbol{F}\cdot d\boldsymbol{A}\).</li><li>Stokes: \(\int_S(\nabla\times\boldsymbol{F})\cdot d\boldsymbol{A}=\oint_C\boldsymbol{F}\cdot d\boldsymbol{l}\).</li><li>Conservación de la carga: \(\partial_t\rho+\nabla\cdot\boldsymbol{J}=0\) (sale de tomar la divergencia de Ampère-Maxwell).</li><li>Identidades: \(\nabla\cdot(\nabla\times\boldsymbol{F})=0\), \(\nabla\times(\nabla f)=0\).</li><li>\(\nabla\cdot(\hat r/r^{2})=4\pi\delta^{3}(\boldsymbol{r})\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: corriente de desplazamiento en un capacitor</h4><p>Un capacitor de placas circulares de radio \(5.0\,\mathrm{cm}\) se carga con \(I=2.0\,\mathrm{A}\). ¿Qué \(B\) hay a \(r=3.0\,\mathrm{cm}\) del eje, entre las placas?</p><p><b>Solución.</b> Entre las placas no hay corriente, pero \(\epsilon_0d\Phi_E/dt\) encerrado vale \(I\,r^{2}/R^{2}\). Ampère-Maxwell: \(B\,2\pi r=\mu_0I\dfrac{r^{2}}{R^{2}}\), así que \(B=\dfrac{\mu_0Ir}{2\pi R^{2}}=4.8\times10^{-6}\,\mathrm{T}\).</p><p><b>Verificación.</b> En \(r=R\) da \(\mu_0I/2\pi R\), igual que el campo del alambre fuera del capacitor: continuidad.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Olvidar la corriente de desplazamiento.</li><li>Confundir flujo (por superficie) con circulación (por lazo).</li><li>Usar la ley de Gauss sin simetría suficiente para sacar \(E\) de la integral.</li><li>Olvidar el signo menos de Faraday (ley de Lenz).</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> cálculo vectorial y electromagnetismo básico (I8, I9).</p><p><b>Sigue con:</b> lección F7.2, electrostática y multipolos.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(\nabla\cdot\boldsymbol{E}=\rho/\epsilon_0\),  \(\nabla\cdot\boldsymbol{B}=0\)</td><td>\(\nabla\times\boldsymbol{E}=-\partial_t\boldsymbol{B}\)</td></tr><tr><td>\(\nabla\times\boldsymbol{B}=\mu_0\boldsymbol{J}+\mu_0\epsilon_0\partial_t\boldsymbol{E}\)</td><td>\(c=1/\sqrt{\mu_0\epsilon_0}\)</td></tr><tr><td>\(\oint\boldsymbol{F}\cdot d\boldsymbol{A}=\int\nabla\cdot\boldsymbol{F}\,dV\)</td><td>\(\oint\boldsymbol{F}\cdot d\boldsymbol{l}=\int(\nabla\times\boldsymbol{F})\cdot d\boldsymbol{A}\)</td></tr></table></div><p><b>Idea clave:</b> las cuatro ecuaciones de Maxwell, con la fuerza de Lorentz, describen todo el electromagnetismo clásico.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> ¿Qué dice \(\nabla\cdot\boldsymbol{B}=0\) sobre las líneas de campo magnético?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\oint\boldsymbol{B}\cdot d\boldsymbol{A}=0\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Que no tienen principio ni fin: siempre se cierran (no hay cargas magnéticas donde nacer o morir).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Calcula \(\nabla\cdot\boldsymbol{F}\) y \(\nabla\times\boldsymbol{F}\) para \(\boldsymbol{F}=(x,y,z)\).</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170" height="96" role="img" aria-label="Figura" viewBox="0 0 113.16 63.95">
+<defs>
+<g>
+<g id="fF7-1-1-glyph-0-0">
+<path d="M 6.58 -5.33 C 6.58 -5.41 6.53 -5.41 6.39 -5.41 L 0.59 -5.41 C 0.45 -5.41 0.41 -5.41 0.41 -5.33 C 0.41 -5.33 0.41 -5.3 0.45 -5.2 L 3.25 0.09 C 3.34 0.25 3.44 0.25 3.5 0.25 C 3.55 0.25 3.64 0.25 3.73 0.09 L 6.53 -5.2 C 6.58 -5.3 6.58 -5.33 6.58 -5.33 Z M 6.02 -4.8 L 3.75 -0.5 L 1.47 -4.8 Z M 6.02 -4.8 "/>
+</g>
+<g id="fF7-1-1-glyph-0-1">
+<path d="M 1.61 -1.97 C 1.61 -2.25 1.39 -2.42 1.17 -2.42 C 0.91 -2.42 0.73 -2.2 0.73 -1.98 C 0.73 -1.72 0.94 -1.55 1.16 -1.55 C 1.44 -1.55 1.61 -1.75 1.61 -1.97 Z M 1.61 -1.97 "/>
+</g>
+<g id="fF7-1-1-glyph-0-2">
+<path d="M 5.3 -0.12 C 5.3 -0.19 5.27 -0.22 5.19 -0.31 L 3.52 -1.97 L 5.19 -3.64 C 5.27 -3.73 5.3 -3.77 5.3 -3.83 C 5.3 -3.92 5.2 -4.02 5.11 -4.02 C 5.03 -4.02 5 -3.98 4.94 -3.91 L 3.27 -2.23 L 1.59 -3.91 C 1.52 -4 1.47 -4.02 1.42 -4.02 C 1.31 -4.02 1.23 -3.92 1.23 -3.83 C 1.23 -3.75 1.27 -3.72 1.34 -3.66 L 3 -1.97 L 1.34 -0.31 C 1.25 -0.22 1.23 -0.17 1.23 -0.12 C 1.23 -0.03 1.31 0.06 1.42 0.06 C 1.47 0.06 1.52 0.05 1.59 -0.05 L 3.25 -1.72 L 4.92 -0.05 C 5.02 0.05 5.06 0.06 5.11 0.06 C 5.2 0.06 5.3 -0.03 5.3 -0.12 Z M 5.3 -0.12 "/>
+</g>
+<g id="fF7-1-1-glyph-0-3">
+<path d="M 5.36 -5.47 C 5.36 -5.56 5.28 -5.66 5.17 -5.66 C 5.06 -5.66 5.03 -5.59 4.98 -5.5 L 1.22 1.38 C 1.17 1.47 1.17 1.5 1.17 1.52 C 1.17 1.61 1.23 1.7 1.36 1.7 C 1.45 1.7 1.48 1.64 1.55 1.55 L 5.3 -5.33 C 5.36 -5.42 5.36 -5.45 5.36 -5.47 Z M 5.36 -5.47 "/>
+</g>
+<g id="fF7-1-1-glyph-1-0">
+<path d="M 6.25 -3.69 L 6.39 -5.11 L 6.39 -5.23 C 6.39 -5.37 6.27 -5.37 6.14 -5.37 L 1.88 -5.37 C 1.72 -5.37 1.7 -5.37 1.67 -5.34 C 1.61 -5.3 1.59 -5.14 1.59 -5.14 C 1.59 -5 1.7 -5 1.92 -5 C 2.09 -5 2.23 -5 2.41 -4.98 L 1.28 -0.53 C 1.25 -0.41 1.25 -0.39 1.11 -0.37 C 0.97 -0.37 0.81 -0.37 0.69 -0.37 C 0.48 -0.37 0.47 -0.37 0.44 -0.36 C 0.34 -0.3 0.34 -0.17 0.34 -0.14 C 0.34 -0.14 0.34 0 0.52 0 C 0.72 0 0.92 -0.02 1.11 -0.02 L 1.75 -0.03 L 2.47 -0.02 C 2.7 -0.02 2.92 0 3.14 0 C 3.23 0 3.39 0 3.39 -0.23 C 3.39 -0.37 3.25 -0.37 3.13 -0.37 L 2.86 -0.37 C 2.56 -0.37 2.44 -0.39 2.36 -0.41 L 2.89 -2.5 L 3.41 -2.5 C 3.88 -2.5 4.02 -2.42 4.02 -2.17 C 4.02 -2.08 4 -1.92 3.97 -1.83 C 3.95 -1.78 3.94 -1.72 3.94 -1.72 C 3.94 -1.61 4.05 -1.58 4.13 -1.58 C 4.28 -1.58 4.28 -1.62 4.33 -1.77 L 4.77 -3.53 C 4.8 -3.64 4.8 -3.66 4.8 -3.66 C 4.8 -3.8 4.64 -3.8 4.61 -3.8 C 4.45 -3.8 4.44 -3.75 4.41 -3.59 C 4.25 -3 4 -2.87 3.44 -2.87 L 2.98 -2.87 L 3.52 -4.98 C 3.61 -5 3.7 -5 3.78 -5 L 4.72 -5 C 5.63 -5 5.89 -4.78 5.89 -4.08 C 5.89 -3.89 5.86 -3.66 5.86 -3.62 C 5.86 -3.47 6.02 -3.47 6.06 -3.47 C 6.22 -3.47 6.23 -3.55 6.25 -3.69 Z M 6.25 -3.69 "/>
+</g>
+<g id="fF7-1-1-glyph-2-0">
+<path d="M 5.83 -1.97 C 5.83 -2.08 5.75 -2.12 5.66 -2.17 L 1.02 -4.41 C 0.92 -4.45 0.91 -4.45 0.88 -4.45 C 0.78 -4.45 0.7 -4.37 0.7 -4.28 C 0.7 -4.17 0.77 -4.12 0.86 -4.08 L 5.22 -1.97 L 0.86 0.13 C 0.77 0.17 0.7 0.22 0.7 0.33 C 0.7 0.42 0.78 0.5 0.88 0.5 C 0.91 0.5 0.92 0.5 1.02 0.45 L 5.66 -1.78 C 5.75 -1.83 5.83 -1.87 5.83 -1.97 Z M 5.83 -1.97 "/>
+</g>
+<g id="fF7-1-1-glyph-3-0">
+<path d="M 3.86 -2.52 C 3.86 -3.37 3.78 -3.87 3.52 -4.39 C 3.17 -5.08 2.53 -5.25 2.09 -5.25 C 1.09 -5.25 0.73 -4.52 0.63 -4.3 C 0.34 -3.72 0.33 -2.94 0.33 -2.52 C 0.33 -2 0.34 -1.2 0.73 -0.56 C 1.09 0.02 1.67 0.17 2.09 0.17 C 2.47 0.17 3.16 0.05 3.55 -0.73 C 3.84 -1.3 3.86 -2.02 3.86 -2.52 Z M 3.16 -2.61 C 3.16 -2.16 3.16 -1.44 3.06 -1 C 2.91 -0.17 2.36 -0.06 2.09 -0.06 C 1.83 -0.06 1.28 -0.19 1.11 -1.02 C 1.03 -1.47 1.03 -2.2 1.03 -2.61 C 1.03 -3.16 1.03 -3.72 1.11 -4.16 C 1.28 -4.95 1.89 -5.03 2.09 -5.03 C 2.36 -5.03 2.91 -4.91 3.06 -4.19 C 3.16 -3.75 3.16 -3.16 3.16 -2.61 Z M 3.16 -2.61 "/>
+</g>
+<g id="fF7-1-1-glyph-3-1">
+<path d="M 6.06 -2.81 C 6.06 -3 5.86 -3 5.75 -3 L 0.78 -3 C 0.66 -3 0.47 -3 0.47 -2.81 C 0.47 -2.62 0.63 -2.62 0.75 -2.62 L 5.78 -2.62 C 5.89 -2.62 6.06 -2.62 6.06 -2.81 Z M 6.06 -1.14 C 6.06 -1.33 5.89 -1.33 5.78 -1.33 L 0.75 -1.33 C 0.63 -1.33 0.47 -1.33 0.47 -1.14 C 0.47 -0.95 0.66 -0.95 0.78 -0.95 L 5.75 -0.95 C 5.86 -0.95 6.06 -0.95 6.06 -1.14 Z M 6.06 -1.14 "/>
+</g>
+</g>
+<clipPath id="fF7-1-1-clip-0">
+<path clip-rule="nonzero" d="M 55 0.21 L 112.33 0.21 L 112.33 56 L 55 56 Z M 55 0.21 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 23.41 0 " transform="matrix(0.99, 0, 0, -0.99, 25.81, 26.02)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 49.25, 26.02)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 16.58 16.58 " transform="matrix(0.99, 0, 0, -0.99, 25.81, 26.02)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.7, -0.7, -0.7, -0.7, 42.41, 9.42)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 23.41 " transform="matrix(0.99, 0, 0, -0.99, 25.81, 26.02)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 25.81, 2.58)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L -16.59 16.58 " transform="matrix(0.99, 0, 0, -0.99, 25.81, 26.02)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.7, -0.7, -0.7, 0.7, 9.21, 9.42)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L -23.41 0 " transform="matrix(0.99, 0, 0, -0.99, 25.81, 26.02)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.99, 0, 0, 0.99, 2.37, 26.02)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L -16.59 -16.58 " transform="matrix(0.99, 0, 0, -0.99, 25.81, 26.02)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.7, 0.7, 0.7, 0.7, 9.21, 42.62)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 -23.41 " transform="matrix(0.99, 0, 0, -0.99, 25.81, 26.02)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 0.99, 0.99, 0, 25.81, 49.46)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 16.58 -16.58 " transform="matrix(0.99, 0, 0, -0.99, 25.81, 26.02)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.7, 0.7, 0.7, -0.7, 42.41, 42.62)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-1-glyph-0-0" x="8.21" y="57.04"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-1-glyph-0-1" x="17.08" y="57.04"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-1-glyph-1-0" x="21.29" y="57.04"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-1-glyph-2-0" x="30.34" y="57.04"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-1-glyph-3-0" x="39.21" y="57.04"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 67.46 0 C 67.46 4.38 63.91 7.94 59.53 7.94 C 55.14 7.94 51.59 4.38 51.59 0 C 51.59 -4.38 55.14 -7.94 59.53 -7.94 C 63.25 -7.94 66.45 -5.36 67.26 -1.77 " transform="matrix(0.99, 0, 0, -0.99, 25.81, 26.02)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.17, -0.98, -0.98, -0.17, 92.63, 27.58)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 75.4 0 C 75.4 8.77 68.29 15.87 59.53 15.87 C 50.76 15.87 43.65 8.77 43.65 0 C 43.65 -8.77 50.76 -15.87 59.53 -15.87 C 67.09 -15.87 73.6 -10.53 75.09 -3.15 " transform="matrix(0.99, 0, 0, -0.99, 25.81, 26.02)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0.17, -0.98, -0.98, -0.17, 100.39, 28.95)"/>
+<g clip-path="url(#fF7-1-1-clip-0)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 83.34 0 C 83.34 13.15 72.68 23.81 59.53 23.81 C 46.38 23.81 35.72 13.15 35.72 0 C 35.72 -13.15 46.38 -23.81 59.53 -23.81 C 70.95 -23.81 80.74 -15.71 82.9 -4.53 " transform="matrix(0.99, 0, 0, -0.99, 25.81, 26.02)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.17, -0.98, -0.98, -0.17, 108.15, 30.32)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-1-glyph-0-0" x="65.2" y="56.56"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-1-glyph-0-2" x="74.07" y="56.56"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-1-glyph-1-0" x="82.48" y="56.56"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-1-glyph-0-3" x="91.53" y="56.56"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-1-glyph-3-1" x="91.53" y="56.56"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF7-1-1-glyph-3-0" x="100.4" y="56.56"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Derivadas parciales</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\nabla\cdot\boldsymbol{F}=3\); \(\nabla\times\boldsymbol{F}=\boldsymbol{0}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Calcula \(\nabla\cdot\boldsymbol{F}\) y \(\nabla\times\boldsymbol{F}\) para \(\boldsymbol{F}=(-y,x,0)\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Derivadas parciales</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\nabla\cdot\boldsymbol{F}=0\); \(\nabla\times\boldsymbol{F}=(0,0,2)\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Una esfera de radio \(0.10\,\mathrm{m}\) encierra \(2.0\,\mathrm{nC}\). ¿Qué flujo eléctrico sale?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="102" height="102" role="img" aria-label="Figura" viewBox="0 0 67.88 67.88">
+<defs>
+<g>
+<g id="fF7-1-2-glyph-0-0">
+<path d="M 3.27 1.39 C 3.27 1.28 3.16 1.28 3.06 1.28 C 2.69 1.28 2.69 1.23 2.69 1.16 C 2.69 1.16 2.69 1.11 2.72 1 L 3.78 -3.28 C 3.8 -3.31 3.8 -3.36 3.8 -3.39 C 3.8 -3.44 3.77 -3.5 3.7 -3.5 C 3.61 -3.5 3.28 -3.2 3.16 -2.97 C 3.06 -3.16 2.83 -3.5 2.33 -3.5 C 1.39 -3.5 0.34 -2.41 0.34 -1.22 C 0.34 -0.39 0.88 0.08 1.48 0.08 C 1.89 0.08 2.22 -0.16 2.45 -0.36 L 2.16 0.8 C 2.05 1.27 2.05 1.27 1.55 1.28 C 1.45 1.28 1.34 1.28 1.34 1.44 C 1.34 1.48 1.39 1.55 1.47 1.55 C 1.56 1.55 1.75 1.53 1.86 1.52 L 2.28 1.52 C 2.91 1.52 3.05 1.55 3.13 1.55 C 3.16 1.55 3.27 1.55 3.27 1.39 Z M 2.61 -0.98 C 2.58 -0.86 2.58 -0.84 2.44 -0.69 C 2.03 -0.2 1.67 -0.14 1.52 -0.14 C 1.14 -0.14 0.97 -0.48 0.97 -0.89 C 0.97 -1.27 1.17 -2.11 1.36 -2.47 C 1.58 -2.95 1.97 -3.28 2.34 -3.28 C 2.88 -3.28 3 -2.67 3 -2.61 C 3 -2.58 2.98 -2.52 2.98 -2.48 Z M 2.61 -0.98 "/>
+</g>
+<g id="fF7-1-2-glyph-0-1">
+<path d="M 4.63 -1.83 C 4.63 -2.19 4.52 -2.48 4.3 -2.7 C 4.06 -2.97 3.8 -3.03 3.42 -3.12 L 2.7 -3.3 C 2.45 -3.36 2.02 -3.52 2.02 -4.08 C 2.02 -4.69 2.69 -5.36 3.48 -5.36 C 4.2 -5.36 4.7 -4.98 4.7 -4.12 C 4.7 -3.94 4.67 -3.77 4.67 -3.73 C 4.67 -3.64 4.73 -3.62 4.8 -3.62 C 4.89 -3.62 4.91 -3.66 4.94 -3.78 L 5.34 -5.39 C 5.34 -5.42 5.36 -5.47 5.36 -5.5 C 5.36 -5.56 5.31 -5.59 5.25 -5.59 C 5.2 -5.59 5.19 -5.58 5.09 -5.48 C 5.02 -5.39 4.8 -5.12 4.72 -5.03 C 4.41 -5.48 3.91 -5.59 3.5 -5.59 C 2.39 -5.59 1.45 -4.67 1.45 -3.77 C 1.45 -3.3 1.69 -3.03 1.73 -2.97 C 2 -2.7 2.23 -2.62 2.8 -2.5 C 3.08 -2.42 3.09 -2.42 3.33 -2.37 C 3.56 -2.31 4.06 -2.19 4.06 -1.53 C 4.06 -0.83 3.38 -0.09 2.55 -0.09 C 2.03 -0.09 1.08 -0.25 1.08 -1.23 C 1.08 -1.27 1.08 -1.44 1.13 -1.62 L 1.14 -1.7 C 1.14 -1.8 1.05 -1.81 1.02 -1.81 C 0.92 -1.81 0.91 -1.78 0.86 -1.59 L 0.55 -0.3 C 0.52 -0.17 0.45 0.05 0.45 0.06 C 0.45 0.13 0.5 0.17 0.56 0.17 C 0.61 0.17 0.63 0.16 0.7 0.06 C 0.77 -0.02 0.75 -0.02 1.09 -0.39 C 1.27 -0.16 1.72 0.17 2.53 0.17 C 3.69 0.17 4.63 -0.87 4.63 -1.83 Z M 4.63 -1.83 "/>
+</g>
+</g>
+<clipPath id="fF7-1-2-clip-0">
+<path clip-rule="nonzero" d="M 0 0 L 67.76 0 L 67.76 67.76 L 0 67.76 Z M 0 0 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#fF7-1-2-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 22.68 0 C 22.68 12.52 12.52 22.68 0 22.68 C -12.52 22.68 -22.68 12.52 -22.68 0 C -22.68 -12.52 -12.52 -22.68 0 -22.68 C 12.52 -22.68 22.68 -12.52 22.68 0 Z M 22.68 0 " transform="matrix(1, 0, 0, -1, 33.88, 33.88)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" d="M 35.87 33.88 C 35.87 32.78 34.98 31.89 33.88 31.89 C 32.78 31.89 31.89 32.78 31.89 33.88 C 31.89 34.98 32.78 35.87 33.88 35.87 C 34.98 35.87 35.87 34.98 35.87 33.88 Z M 35.87 33.88 "/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF7-1-2-glyph-0-0" x="36.38" y="39.35"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 4.53 0 L 31.35 0 " transform="matrix(1, 0, 0, -1, 33.88, 33.88)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(1, 0, 0, -1, 65.37, 33.88)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 3.21 3.21 L 22.17 22.17 " transform="matrix(1, 0, 0, -1, 33.88, 33.88)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.71, -0.71, -0.71, -0.71, 56.15, 11.61)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 4.54 L 0 31.35 " transform="matrix(1, 0, 0, -1, 33.88, 33.88)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -1, -1, 0, 33.88, 2.39)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -3.21 3.21 L -22.17 22.17 " transform="matrix(1, 0, 0, -1, 33.88, 33.88)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(-0.71, -0.71, -0.71, 0.71, 11.61, 11.61)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -4.54 0 L -31.35 0 " transform="matrix(1, 0, 0, -1, 33.88, 33.88)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-1, 0, 0, 1, 2.39, 33.88)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -3.21 -3.21 L -22.17 -22.17 " transform="matrix(1, 0, 0, -1, 33.88, 33.88)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(-0.71, 0.71, 0.71, 0.71, 11.61, 56.15)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -4.53 L 0 -31.35 " transform="matrix(1, 0, 0, -1, 33.88, 33.88)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 1, 1, 0, 33.88, 65.37)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 3.21 -3.21 L 22.17 -22.17 " transform="matrix(1, 0, 0, -1, 33.88, 33.88)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.71, 0.71, 0.71, -0.71, 56.15, 56.15)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF7-1-2-glyph-0-1" x="51.46" y="13.96"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Phi_E=Q/\epsilon_0\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(226\,\mathrm{N\cdot m^2/C}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>¿Qué campo hay en la superficie de esa esfera, si la carga está en el centro?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(E=kQ/r^{2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1800\,\mathrm{V/m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Un campo \(\boldsymbol{E}=a\,r\,\hat r\) (esférico) con \(a=200\,\mathrm{V/m^2}\). ¿Qué densidad de carga lo produce?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\nabla\cdot\boldsymbol{E}=\tfrac1{r^{2}}\partial_r(r^{2}E_r)\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(5.31\times10^{-9}\,\mathrm{C/m^3}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Calcula \(c\) con \(\mu_0\) y \(\epsilon_0\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(c=1/\sqrt{\mu_0\epsilon_0}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3.00\times10^{8}\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>El flujo magnético por una espira cambia a \(0.050\,\mathrm{Wb/s}\). ¿Qué fem se induce?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\mathcal E=-d\Phi_B/dt\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.0500\,\mathrm{V}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Un alambre lleva \(5.0\,\mathrm{A}\). ¿Qué campo hay a \(2.0\,\mathrm{cm}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(B=\mu_0I/2\pi r\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(5.00\times10^{-5}\,\mathrm{T}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Un capacitor se carga con \(I=0.50\,\mathrm{A}\). ¿Cuánto vale la corriente de desplazamiento entre sus placas?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(I_d=\epsilon_0d\Phi_E/dt\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.500\,\mathrm{A}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Una carga de \(1.0\,\mathrm{\mu C}\) va a \(1.0\times10^{5}\,\mathrm{m/s}\) perpendicular a \(B=0.20\,\mathrm{T}\). ¿Qué fuerza siente?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(F=qvB\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.0200\,\mathrm{N}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Verifica que \(\nabla\cdot(\nabla\times\boldsymbol{F})=0\) para \(\boldsymbol{F}=(yz,xz,xy)\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Calcula el rotacional y luego su divergencia</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\nabla\times\boldsymbol{F}=(x-x,\,y-y,\,z-z)=\boldsymbol{0}\), y su divergencia es \(0\)</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Si no existiera la corriente de desplazamiento, ¿qué contradicción aparecería al cargar un capacitor? ¿Y qué consecuencia tendría para la luz?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>La ley de Ampère daría resultados distintos para una superficie que corta el alambre y otra que pasa entre las placas. Sin ese término no habría ondas electromagnéticas: la luz no existiría como onda.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Muestra que tomar la divergencia de Ampère-Maxwell y usar Gauss lleva a la conservación de la carga.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\nabla\cdot(\nabla\times\boldsymbol{B})=0=\mu_0\nabla\cdot\boldsymbol{J}+\mu_0\epsilon_0\partial_t\nabla\cdot\boldsymbol{E}=\mu_0(\nabla\cdot\boldsymbol{J}+\partial_t\rho)\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Pasa las cuatro ecuaciones de forma diferencial a integral, diciendo qué teorema usas en cada una.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Divergencia (Gauss) para las dos primeras: \(\oint\boldsymbol{E}\cdot d\boldsymbol{A}=Q/\epsilon_0\), \(\oint\boldsymbol{B}\cdot d\boldsymbol{A}=0\). Stokes para las otras dos: \(\oint\boldsymbol{E}\cdot d\boldsymbol{l}=-\tfrac{d}{dt}\Phi_B\), \(\oint\boldsymbol{B}\cdot d\boldsymbol{l}=\mu_0I+\mu_0\epsilon_0\tfrac{d}{dt}\Phi_E\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Muestra que en el vacío (\(\rho=0\), \(\boldsymbol{J}=0\)) las ecuaciones de Maxwell llevan a \(\nabla^{2}\boldsymbol{E}=\mu_0\epsilon_0\partial_t^{2}\boldsymbol{E}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\nabla\times(\nabla\times\boldsymbol{E})=\nabla(\nabla\cdot\boldsymbol{E})-\nabla^{2}\boldsymbol{E}=-\partial_t\nabla\times\boldsymbol{B}=-\mu_0\epsilon_0\partial_t^{2}\boldsymbol{E}\); con \(\nabla\cdot\boldsymbol{E}=0\) sale la ecuación de onda.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Una esfera de radio \(R\) tiene densidad \(\rho=\rho_0r/R\). Halla \(\boldsymbol{E}\) dentro y fuera con Gauss.</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="108" height="108" role="img" aria-label="Figura" viewBox="0 0 71.85 71.85">
+<defs>
+<g>
+<g id="fF7-1-3-glyph-0-0">
+<path d="M 3.27 1.39 C 3.27 1.28 3.16 1.28 3.06 1.28 C 2.69 1.28 2.69 1.23 2.69 1.16 C 2.69 1.16 2.69 1.11 2.72 1 L 3.78 -3.28 C 3.8 -3.31 3.8 -3.36 3.8 -3.39 C 3.8 -3.44 3.77 -3.5 3.7 -3.5 C 3.61 -3.5 3.28 -3.2 3.16 -2.97 C 3.06 -3.16 2.83 -3.5 2.33 -3.5 C 1.39 -3.5 0.34 -2.41 0.34 -1.22 C 0.34 -0.39 0.88 0.08 1.48 0.08 C 1.89 0.08 2.22 -0.16 2.45 -0.36 L 2.16 0.8 C 2.05 1.27 2.05 1.27 1.55 1.28 C 1.45 1.28 1.34 1.28 1.34 1.44 C 1.34 1.48 1.39 1.55 1.47 1.55 C 1.56 1.55 1.75 1.53 1.86 1.52 L 2.28 1.52 C 2.91 1.52 3.05 1.55 3.13 1.55 C 3.16 1.55 3.27 1.55 3.27 1.39 Z M 2.61 -0.98 C 2.58 -0.86 2.58 -0.84 2.44 -0.69 C 2.03 -0.2 1.67 -0.14 1.52 -0.14 C 1.14 -0.14 0.97 -0.48 0.97 -0.89 C 0.97 -1.27 1.17 -2.11 1.36 -2.47 C 1.58 -2.95 1.97 -3.28 2.34 -3.28 C 2.88 -3.28 3 -2.67 3 -2.61 C 3 -2.58 2.98 -2.52 2.98 -2.48 Z M 2.61 -0.98 "/>
+</g>
+<g id="fF7-1-3-glyph-0-1">
+<path d="M 4.63 -1.83 C 4.63 -2.19 4.52 -2.48 4.3 -2.7 C 4.06 -2.97 3.8 -3.03 3.42 -3.12 L 2.7 -3.3 C 2.45 -3.36 2.02 -3.52 2.02 -4.08 C 2.02 -4.69 2.69 -5.36 3.48 -5.36 C 4.2 -5.36 4.7 -4.98 4.7 -4.12 C 4.7 -3.94 4.67 -3.77 4.67 -3.73 C 4.67 -3.64 4.73 -3.62 4.8 -3.62 C 4.89 -3.62 4.91 -3.66 4.94 -3.78 L 5.34 -5.39 C 5.34 -5.42 5.36 -5.47 5.36 -5.5 C 5.36 -5.56 5.31 -5.59 5.25 -5.59 C 5.2 -5.59 5.19 -5.58 5.09 -5.48 C 5.02 -5.39 4.8 -5.12 4.72 -5.03 C 4.41 -5.48 3.91 -5.59 3.5 -5.59 C 2.39 -5.59 1.45 -4.67 1.45 -3.77 C 1.45 -3.3 1.69 -3.03 1.73 -2.97 C 2 -2.7 2.23 -2.62 2.8 -2.5 C 3.08 -2.42 3.09 -2.42 3.33 -2.37 C 3.56 -2.31 4.06 -2.19 4.06 -1.53 C 4.06 -0.83 3.38 -0.09 2.55 -0.09 C 2.03 -0.09 1.08 -0.25 1.08 -1.23 C 1.08 -1.27 1.08 -1.44 1.13 -1.62 L 1.14 -1.7 C 1.14 -1.8 1.05 -1.81 1.02 -1.81 C 0.92 -1.81 0.91 -1.78 0.86 -1.59 L 0.55 -0.3 C 0.52 -0.17 0.45 0.05 0.45 0.06 C 0.45 0.13 0.5 0.17 0.56 0.17 C 0.61 0.17 0.63 0.16 0.7 0.06 C 0.77 -0.02 0.75 -0.02 1.09 -0.39 C 1.27 -0.16 1.72 0.17 2.53 0.17 C 3.69 0.17 4.63 -0.87 4.63 -1.83 Z M 4.63 -1.83 "/>
+</g>
+</g>
+<clipPath id="fF7-1-3-clip-0">
+<path clip-rule="nonzero" d="M 0 0 L 71.7 0 L 71.7 71.7 L 0 71.7 Z M 0 0 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#fF7-1-3-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 24.09 0 C 24.09 13.31 13.31 24.09 0 24.09 C -13.31 24.09 -24.09 13.31 -24.09 0 C -24.09 -13.31 -13.31 -24.09 0 -24.09 C 13.31 -24.09 24.09 -13.31 24.09 0 Z M 24.09 0 " transform="matrix(1, 0, 0, -1, 35.85, 35.85)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" d="M 37.96 35.85 C 37.96 34.68 37.02 33.73 35.85 33.73 C 34.68 33.73 33.73 34.68 33.73 35.85 C 33.73 37.02 34.68 37.96 35.85 37.96 C 37.02 37.96 37.96 37.02 37.96 35.85 Z M 37.96 35.85 "/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF7-1-3-glyph-0-0" x="38.63" y="41.6"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 4.82 0 L 33.34 0 " transform="matrix(1, 0, 0, -1, 35.85, 35.85)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(1, 0, 0, -1, 69.31, 35.85)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 3.41 3.41 L 23.57 23.57 " transform="matrix(1, 0, 0, -1, 35.85, 35.85)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0.71, -0.71, -0.71, -0.71, 59.51, 12.19)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 4.82 L 0 33.33 " transform="matrix(1, 0, 0, -1, 35.85, 35.85)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0, -1, -1, 0, 35.85, 2.39)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -3.41 3.41 L -23.57 23.57 " transform="matrix(1, 0, 0, -1, 35.85, 35.85)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(-0.71, -0.71, -0.71, 0.71, 12.19, 12.19)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -4.82 0 L -33.33 0 " transform="matrix(1, 0, 0, -1, 35.85, 35.85)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-1, 0, 0, 1, 2.39, 35.85)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -3.41 -3.41 L -23.57 -23.57 " transform="matrix(1, 0, 0, -1, 35.85, 35.85)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.71, 0.71, 0.71, 0.71, 12.19, 59.51)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -4.82 L 0 -33.34 " transform="matrix(1, 0, 0, -1, 35.85, 35.85)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 1, 1, 0, 35.85, 69.31)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M 3.41 -3.41 L 23.57 -23.57 " transform="matrix(1, 0, 0, -1, 35.85, 35.85)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(76.66%, 35.49%, 35.49%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0.71, 0.71, 0.71, -0.71, 59.51, 59.51)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF7-1-3-glyph-0-1" x="54.7" y="14.52"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(E=\dfrac{\rho_0r^{2}}{4\epsilon_0R}\) dentro; \(E=\dfrac{\rho_0R^{3}}{4\epsilon_0r^{2}}\) fuera</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Evalúa el campo en \(r=R/2\) y en \(r=2R\) con \(\rho_0=1.0\times10^{-6}\,\mathrm{C/m^3}\) y \(R=0.10\,\mathrm{m}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(E(R/2)=\) \(706\,\mathrm{V/m}\); \(E(2R)=\) \(706\,\mathrm{V/m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Un cilindro infinito de radio \(a\) lleva corriente uniforme \(I\). Halla \(B\) dentro y fuera.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(B=\dfrac{\mu_0Ir}{2\pi a^{2}}\) dentro; \(B=\dfrac{\mu_0I}{2\pi r}\) fuera</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Muestra que \(\nabla\cdot(\hat r/r^{2})=0\) para \(r\ne0\) y que su flujo por una esfera es \(4\pi\). ¿Qué significa?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Para \(r\ne0\), \(\tfrac1{r^{2}}\partial_r(r^{2}/r^{2})=0\); pero el flujo es \(4\pi\): toda la divergencia está concentrada en el origen, \(\nabla\cdot(\hat r/r^{2})=4\pi\delta^{3}(\boldsymbol{r})\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Un campo \(\boldsymbol{B}=B_0\cos(\omega t)\hat z\) uniforme en un círculo de radio \(R\). Halla \(\boldsymbol{E}\) inducido a distancia \(r&lt;R\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(E_\phi=\tfrac12rB_0\omega\sin\omega t\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Evalúa la amplitud de ese \(E\) con \(B_0=0.10\,\mathrm{T}\), \(f=60\,\mathrm{Hz}\), \(r=5.0\,\mathrm{cm}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.942\,\mathrm{V/m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Para el capacitor del ejemplo, halla \(B\) a \(r=8.0\,\mathrm{cm}\) (fuera de las placas, entre ellas).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(5.00\times10^{-6}\,\mathrm{T}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Muestra que la fuerza de Lorentz no hace trabajo a través de la parte magnética.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\boldsymbol{F}\cdot\boldsymbol{v}=q(\boldsymbol{v}\times\boldsymbol{B})\cdot\boldsymbol{v}=0\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>Calcula el rotacional de \(\boldsymbol{B}=\dfrac{\mu_0I}{2\pi r}\hat\phi\) fuera del alambre. ¿Es coherente con Ampère?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\nabla\times\boldsymbol{B}=\tfrac1r\partial_r(rB_\phi)\hat z=0\) fuera del alambre: coherente, porque allí \(\boldsymbol{J}=0\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>Una carga \(q\) se mueve con \(v\) en un campo \(\boldsymbol{E}=E\hat y\) y \(\boldsymbol{B}=B\hat z\). ¿Para qué \(v\) no se desvía (selector de velocidades)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(v=E/B\) (con \(\boldsymbol{v}\) en \(+x\))</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra el teorema de la divergencia para un cubo pequeño de lado \(dx\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>El flujo neto por las caras opuestas en \(x\) es \([F_x(x+dx)-F_x(x)]dydz=\partial_xF_x\,dV\); sumando las tres direcciones queda \(\nabla\cdot\boldsymbol{F}\,dV\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Demuestra que si \(\nabla\times\boldsymbol{E}=0\) en una región simplemente conexa, existe \(V\) con \(\boldsymbol{E}=-\nabla V\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Por Stokes, \(\oint\boldsymbol{E}\cdot d\boldsymbol{l}=0\) en todo lazo: la integral de línea no depende del camino y \(V(\boldsymbol{r})=-\int_{\boldsymbol{r}_0}^{\boldsymbol{r}}\boldsymbol{E}\cdot d\boldsymbol{l}\) está bien definida.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Muestra que las ecuaciones de Maxwell son lineales. ¿Qué principio se deduce de eso?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Son ecuaciones lineales en \(\boldsymbol{E}\), \(\boldsymbol{B}\), \(\rho\) y \(\boldsymbol{J}\): vale el principio de superposición.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>¿Qué cambiaría en \(\nabla\cdot\boldsymbol{B}=0\) y en la ley de Faraday si existieran monopolos magnéticos?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\nabla\cdot\boldsymbol{B}=\mu_0\rho_m\) y \(\nabla\times\boldsymbol{E}=-\partial_t\boldsymbol{B}-\mu_0\boldsymbol{J}_m\): las ecuaciones serían simétricas entre \(\boldsymbol{E}\) y \(\boldsymbol{B}\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>Estima la corriente de desplazamiento en un rayo de luz de un láser de \(1\,\mathrm{mW}\) con haz de \(1\,\mathrm{mm^2}\) (\(E_0=\sqrt{2I/c\epsilon_0}\), \(f=5\times10^{14}\,\mathrm{Hz}\)).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(24.1\,\mathrm{A}\) (amplitud)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>Explica por qué un campo electrostático no puede tener líneas cerradas.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Porque \(\nabla\times\boldsymbol{E}=0\): la circulación por una línea cerrada sería positiva, \(\oint\boldsymbol{E}\cdot d\boldsymbol{l}&gt;0\), y eso es imposible.</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="F7-1"><a class="nw-pdf" href="../../repasos/fis-04/Teoria_F7-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/fis-04/Basicos_F7-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/fis-04/Practica_F7-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/fis-04/Respuestas_F7-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="F7-1"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../fis-04/F6-4.html">← <span data-en="Covariant electrodynamics">Electrodinámica covariante</span></a><a href="../fis-04/F7-2.html"><span data-en="Electrostatics and multipoles">Electrostática y multipolos</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

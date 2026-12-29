@@ -726,3 +726,28 @@ html[data-ver="ing"] [data-for="fis"], html[data-ver="fis"] [data-for="ing"] { d
 }
 .inf-latex .pub-btn { white-space: nowrap; }
 @media print { .inf-latex { display: none; } }
+
+/* ---------- 3.1: lecciones web generadas (lecciones/) ---------- */
+.nw-main .nwt-ej { border-top: 1px solid #dde1df; padding: 18px 0 4px; }
+.nw-main .nwt-ej h4 { font-size: 16px; font-weight: 700; color: var(--frsm-ink); margin: 0 0 8px; }
+.nw-main .nwt-ej details { margin: 0 0 8px; }
+.nw-main .nwt-ej summary { cursor: pointer; font-weight: 600; color: var(--frsm-ink); }
+.nw-main .nwt-ej details > div { padding: 8px 14px; margin-top: 6px; background: var(--frsm-soft); border-radius: 8px; }
+.nw-main .nwt-ej details p, .nw-main .nwt-caja p:last-child { margin-bottom: 0; }
+.nwt-fig { margin: 4px 0 16px; text-align: center; overflow-x: auto; background: #fff; }
+.nwt-fig svg { max-width: 100%; height: auto; }
+.nw-main .nwt-caja { border: 1px solid #cfd5d2; border-left: 4px solid #6d7371; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px; }
+.nw-main .nwt-caja h4 { font-size: 16px; font-weight: 700; color: var(--frsm-ink); margin: 0 0 8px; }
+.nw-main .nwt-idea { border-left-color: #143c78; background: #f3f6fb; }
+.nw-main .nwt-errores { border-left-color: #aa1414; background: #fdf3f3; }
+.nwt-centro { text-align: center; }
+.nwt-centro .nw-table { width: auto; margin-left: auto; margin-right: auto; text-align: left; }
+.nwt-tabla td { padding: 6px 12px; vertical-align: top; }
+.nwt-tabla .nwt-cab td { font-weight: 700; border-bottom: 2px solid #cfd5d2; }
+.nwt-azul { color: #143c78; }
+.nwt-verde, .nw-main h3.nwt-verde { color: #006e3c; }
+.nwt-naranja, .nw-main h3.nwt-naranja { color: #a55200; }
+.nwt-rojo, .nw-main h3.nwt-rojo { color: #aa1414; }
+.nw-main .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.nw-main .nwt-paso { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px; margin-top: 18px; font-weight: 600; }
+@media print { .nw-main .nwt-ej { break-inside: avoid; } }

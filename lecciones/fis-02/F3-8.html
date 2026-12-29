@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Scattering and cross section | Newtonia">Dispersión y sección eficaz | Newtonia</title>
+<meta name="description" content="Lección F3.8 de Newtonia: Dispersión y sección eficaz. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#f3" data-en="3. Newtonian mechanics">3. Mecánica newtoniana</a></p><h1 class="frsm-title" data-en="Scattering and cross section">Dispersión y sección eficaz</h1><p class="frsm-lead"><span data-en="Lesson F3.8">Lección F3.8</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>¿Cómo supo Rutherford que el átomo tiene un núcleo diminuto? ¿Cómo se mide el «tamaño» de una partícula que no se puede ver? Disparando proyectiles y contando cuántos salen a cada ángulo. La sección eficaz traduce esos conteos en información sobre la fuerza.</p><h3>Ideas fundamentales</h3><p>Un proyectil llega con parámetro de impacto \(b\) y sale con ángulo \(\theta\). Para una fuerza dada, existe una relación \(b(\theta)\). Si llega un flujo uniforme, los proyectiles que pasan por el anillo \(2\pi b\,db\) salen dentro del cono \(d\Omega\). La <b>sección eficaz diferencial</b> es</p><div class="nw-eq">\[\frac{d\sigma}{d\Omega}=\frac{b}{\sin\theta}\left|\frac{db}{d\theta}\right|,\qquad\sigma=\int\frac{d\sigma}{d\Omega}d\Omega.\]</div><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375" height="125" role="img" aria-label="Figura" viewBox="0 0 249.76 83.3">
+<defs>
+<g>
+<g id="fF3-8-5-glyph-0-0">
+<path d="M 3.48 -2.19 C 3.48 -2.97 2.97 -3.48 2.34 -3.48 C 1.89 -3.48 1.56 -3.2 1.39 -3.05 L 1.92 -5.25 C 1.94 -5.27 1.95 -5.37 1.95 -5.37 C 1.95 -5.42 1.92 -5.48 1.83 -5.48 C 1.8 -5.48 1.56 -5.47 1.38 -5.45 L 0.94 -5.42 C 0.77 -5.41 0.69 -5.39 0.69 -5.25 C 0.69 -5.14 0.8 -5.14 0.89 -5.14 C 1.27 -5.14 1.27 -5.09 1.27 -5.02 C 1.27 -4.97 1.19 -4.66 1.14 -4.47 L 0.45 -1.72 C 0.39 -1.45 0.39 -1.34 0.39 -1.2 C 0.39 -0.39 0.89 0.08 1.5 0.08 C 2.47 0.08 3.48 -1.05 3.48 -2.19 Z M 2.86 -2.52 C 2.86 -2.23 2.69 -1.39 2.45 -0.92 C 2.25 -0.48 1.86 -0.14 1.5 -0.14 C 1.2 -0.14 0.92 -0.36 0.92 -0.94 C 0.92 -1.16 0.95 -1.36 1.05 -1.73 L 1.22 -2.41 C 1.27 -2.55 1.27 -2.56 1.36 -2.69 C 1.63 -3.02 1.98 -3.27 2.31 -3.27 C 2.72 -3.27 2.86 -2.87 2.86 -2.52 Z M 2.86 -2.52 "/>
+</g>
+<g id="fF3-8-5-glyph-0-1">
+<path d="M 3.78 -3.87 C 3.78 -4.87 3.41 -5.56 2.75 -5.56 C 1.58 -5.56 0.34 -3.37 0.34 -1.61 C 0.34 -0.84 0.61 0.08 1.39 0.08 C 2.55 0.08 3.78 -2.06 3.78 -3.87 Z M 2.98 -2.87 L 1.23 -2.87 C 1.61 -4.47 2.25 -5.34 2.75 -5.34 C 3.22 -5.34 3.22 -4.5 3.22 -4.34 C 3.22 -3.91 3.08 -3.27 2.98 -2.87 Z M 2.91 -2.61 C 2.53 -1.02 1.89 -0.14 1.41 -0.14 C 0.97 -0.14 0.92 -0.78 0.92 -1.14 C 0.92 -1.64 1.08 -2.28 1.16 -2.61 Z M 2.91 -2.61 "/>
+</g>
+<g id="fF3-8-5-glyph-0-2">
+<path d="M 5.38 -4.33 C 5.38 -3.98 5.19 -3.44 4.83 -3.17 C 4.44 -2.91 4 -2.81 3.53 -2.81 L 2.56 -2.81 L 3.06 -4.84 C 3.14 -5.11 3.14 -5.14 3.47 -5.14 L 4.11 -5.14 C 4.77 -5.14 5.38 -4.97 5.38 -4.33 Z M 6.34 -0.77 C 6.34 -0.8 6.31 -0.87 6.22 -0.87 C 6.13 -0.87 6.11 -0.8 6.09 -0.77 C 5.92 -0.22 5.58 -0.06 5.36 -0.06 C 5.06 -0.06 5.03 -0.28 5.03 -0.53 C 5.03 -0.8 5.08 -1.14 5.11 -1.41 C 5.14 -1.64 5.14 -1.69 5.14 -1.77 C 5.14 -2.25 4.83 -2.52 4.41 -2.69 C 5.39 -2.94 6.14 -3.53 6.14 -4.2 C 6.14 -4.89 5.38 -5.41 4.27 -5.41 L 1.94 -5.41 C 1.8 -5.41 1.69 -5.41 1.69 -5.25 C 1.69 -5.14 1.8 -5.14 1.92 -5.14 C 2.19 -5.14 2.41 -5.14 2.41 -5.02 C 2.41 -4.98 2.41 -4.97 2.38 -4.87 L 1.33 -0.62 C 1.25 -0.33 1.23 -0.27 0.64 -0.27 C 0.5 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.69 0 0.86 -0.02 1.02 -0.03 L 1.52 -0.03 C 2.25 -0.03 2.47 0 2.52 0 C 2.56 0 2.69 0 2.69 -0.16 C 2.69 -0.27 2.58 -0.27 2.44 -0.27 C 2.42 -0.27 2.28 -0.27 2.14 -0.28 C 1.97 -0.3 1.95 -0.31 1.95 -0.39 C 1.95 -0.42 1.97 -0.47 1.98 -0.52 L 2.5 -2.59 L 3.53 -2.59 C 4.23 -2.59 4.45 -2.22 4.45 -1.89 C 4.45 -1.78 4.41 -1.56 4.36 -1.39 C 4.3 -1.16 4.22 -0.84 4.22 -0.7 C 4.22 -0.09 4.75 0.17 5.33 0.17 C 6.02 0.17 6.34 -0.61 6.34 -0.77 Z M 6.34 -0.77 "/>
+</g>
+</g>
+<clipPath id="fF3-8-5-clip-0">
+<path clip-rule="nonzero" d="M 0.92 0 L 119 0 L 119 52 L 0.92 52 Z M 0.92 0 "/>
+</clipPath>
+<clipPath id="fF3-8-5-clip-1">
+<path clip-rule="nonzero" d="M 186 20 L 248.6 20 L 248.6 82.61 L 186 82.61 Z M 186 20 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(50%, 50%, 50%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M -67.32 0 L 67.32 0 " transform="matrix(0.99, 0, 0, -0.99, 72.65, 56.2)"/>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" d="M 75.46 56.2 C 75.46 54.65 74.2 53.39 72.65 53.39 C 71.09 53.39 69.83 54.65 69.83 56.2 C 69.83 57.76 71.09 59.02 72.65 59.02 C 74.2 59.02 75.46 57.76 75.46 56.2 Z M 75.46 56.2 "/>
+<g clip-path="url(#fF3-8-5-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -67.32 16.16 C -67.32 16.16 -40.54 15.95 -32.32 16.7 C -24.09 17.44 -14.06 19.38 -8.08 21.54 C -2.1 23.71 4.79 27.83 10.77 32.32 C 16.13 36.34 31.39 50.49 34.46 53.35 " transform="matrix(0.99, 0, 0, -0.99, 72.65, 56.2)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.25 -1.04 0.36 0 0 C -1.05 -0.36 -2.09 -1.24 -2.55 -3.11 " transform="matrix(0.72, -0.68, -0.68, -0.72, 107.08, 3.06)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -59.24 0.4 L -59.24 15.76 " transform="matrix(0.99, 0, 0, -0.99, 72.65, 56.2)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 0.99, 0.99, 0, 13.9, 56)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 13.9, 40.38)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF3-8-5-glyph-0-0" x="6.5" y="50.94"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 24.24 0 C 24.24 6.72 21.44 13.14 16.53 17.72 " transform="matrix(0.99, 0, 0, -0.99, 72.65, 56.2)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF3-8-5-glyph-0-1" x="102.62" y="48.26"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(50%, 50%, 50%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 0 0 L 32.32 35.01 " transform="matrix(0.99, 0, 0, -0.99, 72.65, 56.2)"/>
+<g clip-path="url(#fF3-8-5-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 175.04 0 C 175.04 13.38 164.19 24.24 150.8 24.24 C 137.42 24.24 126.57 13.38 126.57 0 C 126.57 -13.39 137.42 -24.24 150.8 -24.24 C 164.19 -24.24 175.04 -13.39 175.04 0 Z M 175.04 0 " transform="matrix(0.99, 0, 0, -0.99, 72.65, 56.2)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 86.17 14.81 L 131.02 14.81 " transform="matrix(0.99, 0, 0, -0.99, 72.65, 56.2)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 202.77, 41.51)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 131.41 14.81 L 150.58 42.76 " transform="matrix(0.99, 0, 0, -0.99, 72.65, 56.2)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.56, -0.82, -0.82, -0.56, 222.08, 13.64)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 150.8 0 L 131.41 14.81 " transform="matrix(0.99, 0, 0, -0.99, 72.65, 56.2)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 102.33 0.4 L 102.33 14.41 " transform="matrix(0.99, 0, 0, -0.99, 72.65, 56.2)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 0.99, 0.99, 0, 174.13, 56)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 174.13, 41.71)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF3-8-5-glyph-0-0" x="166.73" y="51.6"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF3-8-5-glyph-0-2" x="228.36" y="66.91"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 150.8 0 L 175.04 0 " transform="matrix(0.99, 0, 0, -0.99, 72.65, 56.2)"/>
+</svg>
+</div></div><p>El número de cuentas en un detector es \(dN=N_{\text{inc}}\,n_{\text{bl}}\,\dfrac{d\sigma}{d\Omega}\Delta\Omega\), con \(n_{\text{bl}}\) los blancos por unidad de área. Con la fuerza de Coulomb sale la fórmula de <b>Rutherford</b>, que crece enormemente a ángulos pequeños y es la firma de un núcleo puntual.</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>\(\dfrac{d\sigma}{d\Omega}=\dfrac{b}{\sin\theta}\left|\dfrac{db}{d\theta}\right|\). Esfera dura: \(\dfrac{d\sigma}{d\Omega}=\dfrac{R^{2}}4\), \(\sigma=\pi R^{2}\). Rutherford: \(\dfrac{d\sigma}{d\Omega}=\left(\dfrac{\gamma}{4E}\right)^{2}\dfrac{1}{\sin^{4}(\theta/2)}\).</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Cantidad</b></td><td><b>Símbolo</b></td><td><b>Unidad</b></td></tr><tr><td>Parámetro de impacto</td><td>\(b\)</td><td>m</td></tr><tr><td>Ángulo sólido</td><td>\(\Omega\)</td><td>sr</td></tr><tr><td>Sección eficaz diferencial</td><td>\(d\sigma/d\Omega\)</td><td>m\(^{2}\)/sr</td></tr><tr><td>Sección eficaz total</td><td>\(\sigma\)</td><td>m\(^{2}\) o barn</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>Esfera dura de radio \(R\): \(b=R\cos(\theta/2)\).</li><li>Coulomb (\(U=\gamma/r\), \(\gamma=k_eq_1q_2\)): \(b=\dfrac{\gamma}{2E}\cot\dfrac\theta2\), con \(E=\tfrac12mv_0^{2}\).</li><li>Distancia de máximo acercamiento (choque frontal): \(r_{\min}=\gamma/E\).</li><li>Atenuación de un haz en un material: \(N(x)=N_0e^{-n\sigma x}\), con \(n\) blancos por volumen; camino libre medio \(1/(n\sigma)\).</li><li>Cuentas en un detector: \(dN=N_{\text{inc}}n_{\text{bl}}\dfrac{d\sigma}{d\Omega}\Delta\Omega\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: esfera dura</h4><p>Halla \(d\sigma/d\Omega\) y \(\sigma\) para una esfera dura de radio \(R\).</p><p><b>Solución.</b> Con \(b=R\cos(\theta/2)\): \(\left|\tfrac{db}{d\theta}\right|=\tfrac R2\sin\tfrac\theta2\), así que \(\dfrac{d\sigma}{d\Omega}=\dfrac{R\cos(\theta/2)}{\sin\theta}\cdot\dfrac R2\sin\dfrac\theta2=\dfrac{R^{2}}{4}\).</p><p><b>Verificación.</b> \(\sigma=4\pi\cdot\tfrac{R^{2}}4=\pi R^{2}\): el área que la esfera presenta al haz.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Olvidar el valor absoluto de \(db/d\theta\) (suele ser negativa).</li><li>Integrar \(d\sigma/d\Omega\) sin el factor \(\sin\theta\) de \(d\Omega\).</li><li>Esperar \(\sigma\) finita con Coulomb (diverge por los ángulos pequeños).</li><li>Confundir el marco del laboratorio con el del centro de masa.</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lección F3.6 (órbitas hiperbólicas).</p><p><b>Sigue con:</b> módulo 4, mecánica analítica (F4.1).</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(\dfrac{d\sigma}{d\Omega}=\dfrac{b}{\sin\theta}\left|\dfrac{db}{d\theta}\right|\)</td><td>\(\sigma=\displaystyle\int\frac{d\sigma}{d\Omega}\sin\theta\,d\theta\,d\phi\)</td></tr><tr><td>\(b=\dfrac{\gamma}{2E}\cot\dfrac\theta2\)</td><td>\(\dfrac{d\sigma}{d\Omega}=\left(\dfrac{\gamma}{4E}\right)^{2}\dfrac{1}{\sin^{4}(\theta/2)}\)</td></tr><tr><td>\(N=N_0e^{-n\sigma x}\)</td><td>\(dN=N_{\text{inc}}n_{\text{bl}}\dfrac{d\sigma}{d\Omega}\Delta\Omega\)</td></tr></table></div><p><b>Idea clave:</b> la sección eficaz convierte la relación \(b(\theta)\) en conteos medibles a cada ángulo.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> En el experimento de Rutherford, ¿por qué algunas partículas alfa rebotan hacia atrás si el átomo es casi vacío?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(r_{\min}=\gamma/E\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Porque la carga positiva está concentrada en un núcleo diminuto: una alfa que se acerca casi de frente siente una repulsión enorme y rebota.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>¿Qué sección eficaz total tiene una esfera dura de radio \(2.0\,\mathrm{fm}\)? Exprésala en barn.</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\sigma=\pi R^{2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\sigma=\) \(1.26\times10^{-29}\,\mathrm{m^2}\) \(=\) \(0.126\,\mathrm{b}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Una esfera dura de radio \(R\): ¿con qué parámetro de impacto sale el proyectil a \(\theta=90^\circ\)?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="112" height="87" role="img" aria-label="Figura" viewBox="0 0 74.74 57.73">
+<defs>
+<g>
+<g id="fF3-8-1-glyph-0-0">
+<path d="M 3.5 -2.2 C 3.5 -2.98 2.98 -3.5 2.34 -3.5 C 1.91 -3.5 1.56 -3.22 1.39 -3.06 L 1.94 -5.27 C 1.94 -5.28 1.97 -5.39 1.97 -5.39 C 1.97 -5.44 1.94 -5.52 1.84 -5.52 C 1.81 -5.52 1.56 -5.48 1.38 -5.47 L 0.94 -5.44 C 0.77 -5.42 0.69 -5.41 0.69 -5.27 C 0.69 -5.16 0.8 -5.16 0.89 -5.16 C 1.27 -5.16 1.27 -5.11 1.27 -5.05 C 1.27 -5 1.19 -4.67 1.14 -4.5 L 0.45 -1.73 C 0.39 -1.45 0.39 -1.34 0.39 -1.2 C 0.39 -0.39 0.89 0.08 1.5 0.08 C 2.47 0.08 3.5 -1.05 3.5 -2.2 Z M 2.88 -2.53 C 2.88 -2.23 2.7 -1.39 2.45 -0.92 C 2.25 -0.48 1.88 -0.14 1.5 -0.14 C 1.22 -0.14 0.92 -0.36 0.92 -0.94 C 0.92 -1.16 0.95 -1.36 1.06 -1.73 L 1.23 -2.42 C 1.27 -2.56 1.27 -2.58 1.36 -2.7 C 1.64 -3.03 2 -3.28 2.33 -3.28 C 2.72 -3.28 2.88 -2.89 2.88 -2.53 Z M 2.88 -2.53 "/>
+</g>
+<g id="fF3-8-1-glyph-0-1">
+<path d="M 5.39 -4.34 C 5.39 -4 5.2 -3.44 4.84 -3.19 C 4.45 -2.91 4.02 -2.83 3.55 -2.83 L 2.58 -2.83 L 3.08 -4.86 C 3.16 -5.14 3.16 -5.16 3.48 -5.16 L 4.13 -5.16 C 4.78 -5.16 5.39 -5 5.39 -4.34 Z M 6.36 -0.77 C 6.36 -0.8 6.34 -0.87 6.23 -0.87 C 6.16 -0.87 6.13 -0.8 6.13 -0.77 C 5.94 -0.22 5.61 -0.06 5.38 -0.06 C 5.08 -0.06 5.05 -0.28 5.05 -0.55 C 5.05 -0.8 5.09 -1.16 5.13 -1.41 C 5.16 -1.66 5.16 -1.7 5.16 -1.78 C 5.16 -2.25 4.84 -2.53 4.42 -2.7 C 5.41 -2.94 6.17 -3.55 6.17 -4.22 C 6.17 -4.91 5.39 -5.42 4.28 -5.42 L 1.94 -5.42 C 1.8 -5.42 1.7 -5.42 1.7 -5.27 C 1.7 -5.16 1.8 -5.16 1.92 -5.16 C 2.19 -5.16 2.42 -5.16 2.42 -5.03 C 2.42 -5 2.41 -5 2.39 -4.89 L 1.33 -0.62 C 1.25 -0.33 1.23 -0.27 0.66 -0.27 C 0.5 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.69 0 0.86 -0.02 1.03 -0.03 L 1.52 -0.03 C 2.25 -0.03 2.48 0 2.53 0 C 2.58 0 2.69 0 2.69 -0.16 C 2.69 -0.27 2.59 -0.27 2.45 -0.27 C 2.42 -0.27 2.28 -0.27 2.16 -0.28 C 1.98 -0.3 1.97 -0.31 1.97 -0.39 C 1.97 -0.42 1.98 -0.47 2 -0.52 L 2.52 -2.61 L 3.55 -2.61 C 4.25 -2.61 4.48 -2.22 4.48 -1.89 C 4.48 -1.78 4.42 -1.56 4.38 -1.39 C 4.31 -1.17 4.23 -0.84 4.23 -0.7 C 4.23 -0.09 4.77 0.17 5.34 0.17 C 6.05 0.17 6.36 -0.61 6.36 -0.77 Z M 6.36 -0.77 "/>
+</g>
+</g>
+<clipPath id="fF3-8-1-clip-0">
+<path clip-rule="nonzero" d="M 22 5 L 74.44 5 L 74.44 57.46 L 22 57.46 Z M 22 5 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#fF3-8-1-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 19.13 0 C 19.13 10.57 10.57 19.13 0 19.13 C -10.57 19.13 -19.13 10.57 -19.13 0 C -19.13 -10.57 -10.57 -19.13 0 -19.13 C 10.57 -19.13 19.13 -10.57 19.13 0 Z M 19.13 0 " transform="matrix(1, 0, 0, -1, 53.01, 36.04)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -51.02 11.69 L -15.71 11.69 " transform="matrix(1, 0, 0, -1, 53.01, 36.04)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(1, 0, 0, -1, 37.58, 24.4)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -15.31 11.69 L -0.22 33.69 " transform="matrix(1, 0, 0, -1, 53.01, 36.04)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.56, -0.82, -0.82, -0.56, 52.9, 2.34)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 0 0 L -15.31 11.69 " transform="matrix(1, 0, 0, -1, 53.01, 36.04)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -38.27 0.4 L -38.27 11.3 " transform="matrix(1, 0, 0, -1, 53.01, 36.04)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 1, 1, 0, 14.92, 35.84)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -1, -1, 0, 14.92, 24.6)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF3-8-1-glyph-0-0" x="7.5" y="32.97"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF3-8-1-glyph-0-1" x="57.22" y="45.1"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 19.13 0 " transform="matrix(1, 0, 0, -1, 53.01, 36.04)"/>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(b=R\cos(\theta/2)\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(b=R\cos45^\circ=0.707R\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>¿Cuánto vale \(\Delta\Omega\) de un detector de \(1.0\,\mathrm{cm^{2}}\) a \(0.50\,\mathrm{m}\) del blanco?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta\Omega=A/r^{2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(4.00\times10^{-4}\,\mathrm{sr}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Una alfa (\(q=2e\)) de \(5.0\,\mathrm{MeV}\) choca de frente con un núcleo de oro (\(Z=79\)). ¿A qué distancia mínima llega?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(r_{\min}=\dfrac{k_eq_1q_2}{E}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(4.55\times10^{-14}\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>¿Qué parámetro de impacto corresponde a \(\theta=60^\circ\) en el ejercicio anterior?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173" height="74" role="img" aria-label="Figura" viewBox="0 0 115.2 49.57">
+<defs>
+<g>
+<g id="fF3-8-2-glyph-0-0">
+<path d="M 3.48 -2.19 C 3.48 -2.97 2.97 -3.48 2.34 -3.48 C 1.89 -3.48 1.56 -3.2 1.39 -3.05 L 1.92 -5.25 C 1.94 -5.27 1.95 -5.37 1.95 -5.37 C 1.95 -5.42 1.92 -5.48 1.83 -5.48 C 1.8 -5.48 1.56 -5.47 1.38 -5.45 L 0.94 -5.42 C 0.77 -5.41 0.69 -5.39 0.69 -5.25 C 0.69 -5.14 0.8 -5.14 0.89 -5.14 C 1.27 -5.14 1.27 -5.09 1.27 -5.02 C 1.27 -4.97 1.19 -4.66 1.14 -4.47 L 0.45 -1.72 C 0.39 -1.45 0.39 -1.34 0.39 -1.2 C 0.39 -0.39 0.89 0.08 1.5 0.08 C 2.47 0.08 3.48 -1.05 3.48 -2.19 Z M 2.86 -2.52 C 2.86 -2.23 2.69 -1.39 2.45 -0.92 C 2.25 -0.48 1.86 -0.14 1.5 -0.14 C 1.2 -0.14 0.92 -0.36 0.92 -0.94 C 0.92 -1.16 0.95 -1.36 1.05 -1.73 L 1.22 -2.41 C 1.27 -2.55 1.27 -2.56 1.36 -2.69 C 1.63 -3.02 1.98 -3.27 2.31 -3.27 C 2.72 -3.27 2.86 -2.87 2.86 -2.52 Z M 2.86 -2.52 "/>
+</g>
+<g id="fF3-8-2-glyph-0-1">
+<path d="M 3.78 -3.87 C 3.78 -4.87 3.41 -5.56 2.75 -5.56 C 1.58 -5.56 0.34 -3.37 0.34 -1.61 C 0.34 -0.84 0.61 0.08 1.39 0.08 C 2.55 0.08 3.78 -2.06 3.78 -3.87 Z M 2.98 -2.87 L 1.23 -2.87 C 1.61 -4.47 2.25 -5.34 2.75 -5.34 C 3.22 -5.34 3.22 -4.5 3.22 -4.34 C 3.22 -3.91 3.08 -3.27 2.98 -2.87 Z M 2.91 -2.61 C 2.53 -1.02 1.89 -0.14 1.41 -0.14 C 0.97 -0.14 0.92 -0.78 0.92 -1.14 C 0.92 -1.64 1.08 -2.28 1.16 -2.61 Z M 2.91 -2.61 "/>
+</g>
+</g>
+<clipPath id="fF3-8-2-clip-0">
+<path clip-rule="nonzero" d="M 0.1 0 L 98 0 L 98 44 L 0.1 44 Z M 0.1 0 "/>
+</clipPath>
+<clipPath id="fF3-8-2-clip-1">
+<path clip-rule="nonzero" d="M 66 25 L 84 25 L 84 49.14 L 66 49.14 Z M 66 25 "/>
+</clipPath>
+<clipPath id="fF3-8-2-clip-2">
+<path clip-rule="nonzero" d="M 53 11 L 91 11 L 91 49.14 L 53 49.14 Z M 53 11 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(50%, 50%, 50%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M -53.15 0 L 53.15 0 " transform="matrix(0.99, 0, 0, -0.99, 59.44, 44.94)"/>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" d="M 61.66 44.95 C 61.66 43.72 60.67 42.72 59.44 42.72 C 58.21 42.72 57.22 43.72 57.22 44.95 C 57.22 46.17 58.21 47.17 59.44 47.17 C 60.67 47.17 61.66 46.17 61.66 44.95 Z M 61.66 44.95 "/>
+<g clip-path="url(#fF3-8-2-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -53.15 12.76 C -53.15 12.76 -32 12.59 -25.51 13.18 C -19.02 13.77 -11.1 15.3 -6.38 17.01 C -1.66 18.72 3.78 21.97 8.5 25.51 C 12.68 28.64 24.46 39.57 27.11 42.03 " transform="matrix(0.99, 0, 0, -0.99, 59.44, 44.94)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.25 -1.05 0.36 0 0 C -1.05 -0.36 -2.08 -1.24 -2.55 -3.11 " transform="matrix(0.72, -0.68, -0.68, -0.72, 86.55, 3.06)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -46.77 0.4 L -46.77 12.36 " transform="matrix(0.99, 0, 0, -0.99, 59.44, 44.94)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 0.99, 0.99, 0, 13.07, 44.75)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 13.07, 32.5)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF3-8-2-glyph-0-0" x="5.68" y="41.36"/>
+</g>
+<g clip-path="url(#fF3-8-2-clip-1)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 19.13 0 C 19.13 5.31 16.93 10.37 13.05 13.99 " transform="matrix(0.99, 0, 0, -0.99, 59.44, 44.94)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF3-8-2-glyph-0-1" x="82.66" y="39.26"/>
+</g>
+<g clip-path="url(#fF3-8-2-clip-2)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(50%, 50%, 50%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 0 0 L 25.51 27.64 " transform="matrix(0.99, 0, 0, -0.99, 59.44, 44.94)"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(b=\dfrac{\gamma}{2E}\cot\dfrac\theta2\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3.94\times10^{-14}\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>¿Cuántas veces mayor es la sección de Rutherford a \(10^\circ\) que a \(90^\circ\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\dfrac{d\sigma}{d\Omega}\propto\dfrac{1}{\sin^{4}(\theta/2)}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(4330\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Un haz atraviesa un gas con \(n=2.5\times10^{25}\,\mathrm{m^{-3}}\) y \(\sigma=1.0\times10^{-19}\,\mathrm{m^{2}}\). ¿Cuál es el camino libre medio?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\lambda=1/(n\sigma)\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(4.00\times10^{-7}\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>¿Qué fracción del haz anterior recorre \(0.50\,\mathrm{\mu m}\) sin chocar?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(N/N_0=e^{-x/\lambda}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.287\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Si \(d\sigma/d\Omega\) es constante e igual a \(3.0\,\mathrm{mb/sr}\), ¿cuánto vale \(\sigma\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\sigma=4\pi\dfrac{d\sigma}{d\Omega}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(37.7\,\mathrm{mb}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>¿Cuántos átomos de oro por \(\,\mathrm{m^{2}}\) tiene una lámina de \(1.0\,\mathrm{\mu m}\)? (\(\rho=19.3\,\mathrm{g/cm^{3}}\), \(197\,\mathrm{g/mol}\))</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(n_{\text{bl}}=\dfrac{\rho N_A}{M}t\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(5.90\times10^{22}\,\mathrm{m^{-2}}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Si la energía del haz se duplica, ¿cómo cambia la sección de Rutherford a un ángulo fijo?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\dfrac{d\sigma}{d\Omega}\propto\dfrac{1}{E^{2}}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Se divide entre 4</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> ¿Por qué la sección eficaz total de Rutherford es infinita, y por qué en la práctica no lo es (piensa en los electrones del átomo)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Al integrar \(1/\sin^{4}(\theta/2)\) hasta \(\theta\to0\) diverge (parámetros de impacto enormes). En un átomo real los electrones apantallan la carga del núcleo lejos de él, y esas \(b\) grandes no dispersan.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Deduce \(b(\theta)=R\cos(\theta/2)\) para la esfera dura usando la reflexión especular.</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="119" height="92" role="img" aria-label="Figura" viewBox="0 0 79.42 61.28">
+<defs>
+<g>
+<g id="fF3-8-3-glyph-0-0">
+<path d="M 3.47 -2.19 C 3.47 -2.97 2.97 -3.47 2.33 -3.47 C 1.89 -3.47 1.55 -3.19 1.38 -3.05 L 1.92 -5.23 C 1.92 -5.25 1.95 -5.36 1.95 -5.36 C 1.95 -5.39 1.92 -5.47 1.83 -5.47 C 1.8 -5.47 1.55 -5.44 1.38 -5.42 L 0.92 -5.39 C 0.75 -5.37 0.67 -5.37 0.67 -5.23 C 0.67 -5.12 0.78 -5.12 0.88 -5.12 C 1.27 -5.12 1.27 -5.08 1.27 -5 C 1.27 -4.95 1.19 -4.64 1.14 -4.45 L 0.45 -1.72 C 0.39 -1.45 0.39 -1.33 0.39 -1.2 C 0.39 -0.39 0.88 0.08 1.48 0.08 C 2.45 0.08 3.47 -1.05 3.47 -2.19 Z M 2.84 -2.52 C 2.84 -2.22 2.67 -1.37 2.44 -0.91 C 2.23 -0.48 1.86 -0.14 1.48 -0.14 C 1.2 -0.14 0.92 -0.36 0.92 -0.94 C 0.92 -1.16 0.95 -1.34 1.05 -1.72 L 1.22 -2.41 C 1.27 -2.55 1.27 -2.56 1.36 -2.67 C 1.63 -3.02 1.98 -3.25 2.31 -3.25 C 2.7 -3.25 2.84 -2.86 2.84 -2.52 Z M 2.84 -2.52 "/>
+</g>
+<g id="fF3-8-3-glyph-0-1">
+<path d="M 5.34 -4.31 C 5.34 -3.97 5.17 -3.42 4.8 -3.16 C 4.42 -2.89 3.98 -2.8 3.52 -2.8 L 2.55 -2.8 L 3.06 -4.83 C 3.13 -5.09 3.14 -5.12 3.45 -5.12 L 4.09 -5.12 C 4.73 -5.12 5.34 -4.95 5.34 -4.31 Z M 6.31 -0.75 C 6.31 -0.78 6.3 -0.86 6.19 -0.86 C 6.11 -0.86 6.08 -0.8 6.08 -0.77 C 5.89 -0.22 5.56 -0.06 5.33 -0.06 C 5.05 -0.06 5.02 -0.28 5.02 -0.53 C 5.02 -0.8 5.06 -1.14 5.09 -1.41 C 5.13 -1.64 5.13 -1.69 5.13 -1.77 C 5.13 -2.23 4.81 -2.52 4.39 -2.67 C 5.36 -2.92 6.13 -3.52 6.13 -4.19 C 6.13 -4.86 5.34 -5.37 4.25 -5.37 L 1.92 -5.37 C 1.78 -5.37 1.69 -5.37 1.69 -5.23 C 1.69 -5.12 1.78 -5.12 1.91 -5.12 C 2.17 -5.12 2.41 -5.12 2.41 -5 C 2.41 -4.97 2.39 -4.95 2.38 -4.84 L 1.31 -0.62 C 1.25 -0.33 1.23 -0.27 0.64 -0.27 C 0.5 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.67 0 0.86 -0.02 1.02 -0.03 L 1.5 -0.03 C 2.23 -0.03 2.47 0 2.52 0 C 2.56 0 2.67 0 2.67 -0.16 C 2.67 -0.27 2.56 -0.27 2.44 -0.27 C 2.41 -0.27 2.27 -0.27 2.14 -0.28 C 1.97 -0.3 1.95 -0.31 1.95 -0.39 C 1.95 -0.42 1.97 -0.47 1.98 -0.52 L 2.48 -2.58 L 3.52 -2.58 C 4.22 -2.58 4.44 -2.2 4.44 -1.87 C 4.44 -1.77 4.39 -1.55 4.34 -1.39 C 4.28 -1.16 4.2 -0.84 4.2 -0.7 C 4.2 -0.09 4.72 0.17 5.31 0.17 C 6 0.17 6.31 -0.61 6.31 -0.75 Z M 6.31 -0.75 "/>
+</g>
+</g>
+<clipPath id="fF3-8-3-clip-0">
+<path clip-rule="nonzero" d="M 24 6 L 78.66 6 L 78.66 60.56 L 24 60.56 Z M 24 6 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#fF3-8-3-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 20.41 0 C 20.41 11.27 11.27 20.41 0 20.41 C -11.27 20.41 -20.41 11.27 -20.41 0 C -20.41 -11.27 -11.27 -20.41 0 -20.41 C 11.27 -20.41 20.41 -11.27 20.41 0 Z M 20.41 0 " transform="matrix(0.99, 0, 0, -0.99, 56.13, 38.03)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -54.43 12.47 L -16.73 12.47 " transform="matrix(0.99, 0, 0, -0.99, 56.13, 38.03)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 39.8, 25.7)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -16.33 12.47 L -0.22 35.95 " transform="matrix(0.99, 0, 0, -0.99, 56.13, 38.03)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0.56, -0.82, -0.82, -0.56, 56.02, 2.33)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 0 0 L -16.33 12.47 " transform="matrix(0.99, 0, 0, -0.99, 56.13, 38.03)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -40.82 0.4 L -40.82 12.07 " transform="matrix(0.99, 0, 0, -0.99, 56.13, 38.03)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 0.99, 0.99, 0, 15.79, 37.83)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 15.79, 25.9)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF3-8-3-glyph-0-0" x="8.42" y="34.6"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF3-8-3-glyph-0-1" x="60.8" y="47.44"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 20.41 0 " transform="matrix(0.99, 0, 0, -0.99, 56.13, 38.03)"/>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>En el choque, el ángulo de incidencia \(\alpha\) con la normal cumple \(b=R\sin\alpha\) y \(\theta=\pi-2\alpha\), así que \(b=R\cos(\theta/2)\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Deduce \(\dfrac{d\sigma}{d\Omega}=\dfrac{b}{\sin\theta}\left|\dfrac{db}{d\theta}\right|\) contando partículas entre \(b\) y \(b+db\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Las que pasan por el anillo \(2\pi b\,|db|\) salen en \(d\Omega=2\pi\sin\theta\,|d\theta|\); la razón es \(d\sigma/d\Omega\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>A partir de la órbita hiperbólica, muestra que \(b=\dfrac{\gamma}{2E}\cot\dfrac\theta2\) para Coulomb repulsivo.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>La órbita \(r=c/(\epsilon\cos\phi-1)\) tiene asíntotas en \(\cos\phi_0=1/\epsilon\) y \(\theta=\pi-2\phi_0\); con \(\epsilon^{2}-1=(2Eb/\gamma)^{2}\) sale \(b=\tfrac{\gamma}{2E}\cot\tfrac\theta2\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Obtén la fórmula de Rutherford a partir de la \(b(\theta)\) anterior.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\left|\tfrac{db}{d\theta}\right|=\tfrac{\gamma}{4E\sin^{2}(\theta/2)}\) y \(\sin\theta=2\sin\tfrac\theta2\cos\tfrac\theta2\) dan la fórmula.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>En el experimento de Geiger-Marsden: alfas de \(7.7\,\mathrm{MeV}\) sobre oro. Calcula \(d\sigma/d\Omega\) a \(45^\circ\) en barn/sr.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(25.4\,\mathrm{b/sr}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Con \(10^{8}\) alfas por segundo, una lámina de oro de \(0.50\,\mathrm{\mu m}\) y un detector de \(\Delta\Omega=1.0\times10^{-3}\,\mathrm{sr}\) a \(45^\circ\), ¿cuántas cuentas por segundo se esperan? (Usa el resultado anterior.)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(7.49\,\mathrm{s^{-1}}\)</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>¿Qué fracción de las alfas se dispersa a más de \(90^\circ\) en esa lámina? (\(\sigma(\theta&gt;90^\circ)=\pi b_{90}^{2}\))</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2.02\times10^{-5}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Una alfa de \(5.0\,\mathrm{MeV}\) sobre aluminio (\(Z=13\), \(R\approx3.6\,\mathrm{fm}\)). ¿Llega a tocar el núcleo en un choque frontal? ¿Qué energía haría falta?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>No: \(r_{\min}=\) \(7.48\times10^{-15}\,\mathrm{m}\) \(&gt;3.6\,\mathrm{fm}\); haría falta unos \(10.4\,\mathrm{MeV}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Una pelota de radio \(r\) choca con una esfera dura de radio \(R\). Muestra que el problema equivale a un punto contra una esfera de radio \(R+r\) y halla \(\sigma\).</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183" height="79" role="img" aria-label="Figura" viewBox="0 0 121.86 52.55">
+<defs>
+<g>
+<g id="fF3-8-4-glyph-0-0">
+<path d="M 3.48 -2.19 C 3.48 -2.97 2.97 -3.48 2.34 -3.48 C 1.89 -3.48 1.56 -3.2 1.39 -3.05 L 1.92 -5.25 C 1.94 -5.27 1.95 -5.37 1.95 -5.37 C 1.95 -5.42 1.92 -5.48 1.83 -5.48 C 1.8 -5.48 1.56 -5.47 1.38 -5.45 L 0.94 -5.42 C 0.77 -5.41 0.69 -5.39 0.69 -5.25 C 0.69 -5.14 0.8 -5.14 0.89 -5.14 C 1.27 -5.14 1.27 -5.09 1.27 -5.02 C 1.27 -4.97 1.19 -4.66 1.14 -4.47 L 0.45 -1.72 C 0.39 -1.45 0.39 -1.34 0.39 -1.2 C 0.39 -0.39 0.89 0.08 1.5 0.08 C 2.47 0.08 3.48 -1.05 3.48 -2.19 Z M 2.86 -2.52 C 2.86 -2.23 2.69 -1.39 2.45 -0.92 C 2.25 -0.48 1.86 -0.14 1.5 -0.14 C 1.2 -0.14 0.92 -0.36 0.92 -0.94 C 0.92 -1.16 0.95 -1.36 1.05 -1.73 L 1.22 -2.41 C 1.27 -2.55 1.27 -2.56 1.36 -2.69 C 1.63 -3.02 1.98 -3.27 2.31 -3.27 C 2.72 -3.27 2.86 -2.87 2.86 -2.52 Z M 2.86 -2.52 "/>
+</g>
+<g id="fF3-8-4-glyph-0-1">
+<path d="M 3.78 -3.87 C 3.78 -4.87 3.41 -5.56 2.75 -5.56 C 1.58 -5.56 0.34 -3.37 0.34 -1.61 C 0.34 -0.84 0.61 0.08 1.39 0.08 C 2.55 0.08 3.78 -2.06 3.78 -3.87 Z M 2.98 -2.87 L 1.23 -2.87 C 1.61 -4.47 2.25 -5.34 2.75 -5.34 C 3.22 -5.34 3.22 -4.5 3.22 -4.34 C 3.22 -3.91 3.08 -3.27 2.98 -2.87 Z M 2.91 -2.61 C 2.53 -1.02 1.89 -0.14 1.41 -0.14 C 0.97 -0.14 0.92 -0.78 0.92 -1.14 C 0.92 -1.64 1.08 -2.28 1.16 -2.61 Z M 2.91 -2.61 "/>
+</g>
+</g>
+<clipPath id="fF3-8-4-clip-0">
+<path clip-rule="nonzero" d="M 0.45 0 L 103 0 L 103 46 L 0.45 46 Z M 0.45 0 "/>
+</clipPath>
+<clipPath id="fF3-8-4-clip-1">
+<path clip-rule="nonzero" d="M 71 27 L 89 27 L 89 52.11 L 71 52.11 Z M 71 27 "/>
+</clipPath>
+<clipPath id="fF3-8-4-clip-2">
+<path clip-rule="nonzero" d="M 57 12 L 96 12 L 96 52.11 L 57 52.11 Z M 57 12 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(50%, 50%, 50%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M -56.69 0 L 56.69 0 " transform="matrix(0.99, 0, 0, -0.99, 62.89, 47.76)"/>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" d="M 65.26 47.77 C 65.26 46.46 64.2 45.39 62.89 45.39 C 61.58 45.39 60.52 46.46 60.52 47.77 C 60.52 49.07 61.58 50.14 62.89 50.14 C 64.2 50.14 65.26 49.07 65.26 47.77 Z M 65.26 47.77 "/>
+<g clip-path="url(#fF3-8-4-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -56.69 13.61 C -56.69 13.61 -34.13 13.43 -27.21 14.06 C -20.29 14.69 -11.84 16.32 -6.8 18.14 C -1.77 19.97 4.03 23.44 9.07 27.21 C 13.54 30.57 26.19 42.3 28.95 44.86 " transform="matrix(0.99, 0, 0, -0.99, 62.89, 47.76)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.25 -1.05 0.36 0 0 C -1.05 -0.36 -2.09 -1.24 -2.55 -3.11 " transform="matrix(0.72, -0.68, -0.68, -0.72, 91.83, 3.06)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -49.89 0.4 L -49.89 13.21 " transform="matrix(0.99, 0, 0, -0.99, 62.89, 47.76)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, 0.99, 0.99, 0, 13.42, 47.57)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 13.42, 34.47)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF3-8-4-glyph-0-0" x="6.02" y="43.76"/>
+</g>
+<g clip-path="url(#fF3-8-4-clip-1)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 20.41 0 C 20.41 5.66 18.06 11.06 13.92 14.93 " transform="matrix(0.99, 0, 0, -0.99, 62.89, 47.76)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF3-8-4-glyph-0-1" x="87.8" y="41.51"/>
+</g>
+<g clip-path="url(#fF3-8-4-clip-2)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(50%, 50%, 50%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 0 0 L 27.21 29.48 " transform="matrix(0.99, 0, 0, -0.99, 62.89, 47.76)"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\sigma=\pi(R+r)^{2}\) (contacto cuando la distancia entre centros es \(R+r\))</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Una fuerza produce \(b=k/\theta\) (para ángulos pequeños). Halla \(d\sigma/d\Omega\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\dfrac{d\sigma}{d\Omega}\approx\dfrac{k^{2}}{\theta^{4}}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Neutrones atraviesan \(1.0\,\mathrm{cm}\) de agua; el \(95\%\) choca. Si \(n=6.7\times10^{28}\,\mathrm{m^{-3}}\) moléculas, ¿cuál es la sección eficaz por molécula en barn?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(44.7\,\mathrm{b}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>Un satélite «barre» polvo espacial. Si tiene sección \(\sigma=10\,\mathrm{m^{2}}\), va a \(7.5\,\mathrm{km/s}\) y hay \(10^{-4}\) partículas por \(\,\mathrm{m^{3}}\), ¿cuántos impactos recibe por día?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(6.48\times10^{5}\,\mathrm{\text{impactos}}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>Muestra que para ángulos pequeños la de Rutherford es \(\dfrac{d\sigma}{d\Omega}\approx\left(\dfrac{\gamma}{E}\right)^{2}\dfrac{1}{\theta^{4}}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Con \(\sin(\theta/2)\approx\theta/2\): \(\left(\tfrac{\gamma}{4E}\right)^{2}\tfrac{16}{\theta^{4}}\)</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra que \(\int\dfrac{d\sigma}{d\Omega}d\Omega\) para la esfera dura da \(\pi R^{2}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\int_0^{\pi}\tfrac{R^{2}}4\,2\pi\sin\theta\,d\theta=\pi R^{2}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Demuestra que la de Rutherford tiene la misma forma para fuerzas atractivas (solo cambia el sentido de la desviación).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Con \(\gamma&lt;0\), \(b=\tfrac{|\gamma|}{2E}\cot\tfrac\theta2\) igual; \(d\sigma/d\Omega\) depende de \(\gamma^{2}\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Un protón de \(1.0\,\mathrm{MeV}\) sobre un protón en reposo: en el marco del centro de masa, ¿qué energía tiene el sistema y cómo se relacionan los ángulos en el laboratorio y en el CM para masas iguales?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>En el CM: \(0.50\,\mathrm{MeV}\); para masas iguales \(\theta_{\text{lab}}=\theta_{\text{CM}}/2\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>Para la esfera dura, ¿qué fracción de los proyectiles dispersados sale hacia atrás (\(\theta&gt;90^\circ\))?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>La mitad (\(d\sigma/d\Omega\) es isótropa)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>¿Cómo cambia la \(b(\theta)\) de Rutherford si el núcleo tiene carga \(Z\) doble? ¿Y \(d\sigma/d\Omega\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(b\) se duplica; \(d\sigma/d\Omega\) se cuadruplica</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>Una luz láser atraviesa niebla con gotas de radio \(5.0\,\mathrm{\mu m}\) y \(n=10^{9}\,\mathrm{m^{-3}}\). Usando \(\sigma\approx2\pi r^{2}\), ¿qué visibilidad (camino libre) hay?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(6.37\,\mathrm{m}\)</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="F3-8"><a class="nw-pdf" href="../../repasos/fis-02/Teoria_F3-8.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/fis-02/Basicos_F3-8.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/fis-02/Practica_F3-8.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/fis-02/Respuestas_F3-8.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="F3-8"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../fis-02/F3-7.html">← <span data-en="Non-inertial frames and Coriolis">Marcos no inerciales y Coriolis</span></a><a href="../fis-02/F4-1.html"><span data-en="Calculus of variations">Cálculo de variaciones</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

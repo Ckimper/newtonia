@@ -3,7 +3,8 @@
    'use strict';
    var I = window.frsmI18n;
    var T = function (en, es) { return I ? I.t(en, es) : es; };
-   var LADO = 432;                          /* px de la foto cuadrada */
+   var LADO = 288;                          /* px de la foto cuadrada; viaja como texto en la solicitud */
+   var WEB3FORMS_KEY = '61a1000a-c8af-4024-b55a-b91260cb0723';      /* la misma del contacto de la página personal */
    var CURSOS = { general: ['General Physics', 'Física General'], fisica: ['Physics', 'Física'], laboratorios: ['Labs', 'Laboratorios'] };
    var MODO = { '': ['', ''], linea: ['Online', 'En línea'], presencial: ['In person', 'Presencial'], ambas: ['Online or in person', 'En línea o presencial'] };
    var lista = window.NW_PROFESORES || [], admin = lista[0] || {};
@@ -83,7 +84,7 @@
          x.fillRect(0, 0, c.width, c.height);
          x.imageSmoothingQuality = 'high';
          x.drawImage(img, (img.naturalWidth - lado) / 2, (img.naturalHeight - lado) / 2, lado, lado, 0, 0, c.width, c.height);
-         foto = c.toDataURL('image/jpeg', 0.9);
+         foto = c.toDataURL('image/jpeg', 0.82);
          URL.revokeObjectURL(url);
          aviso.textContent = '';
          pinta();
@@ -116,15 +117,47 @@
 
    form.addEventListener('input', function (ev) { if (ev.target.type !== 'file') pinta(); });
    form.elements.foto.addEventListener('change', function () { if (this.files[0]) prepara(this.files[0]); });
-   form.addEventListener('submit', function (ev) {
-      ev.preventDefault();
-      var f = valida();
-      if (!f) return;
+   /* si el envío falla: se descarga la ficha y se abre un correo para adjuntarla */
+   function respaldo(f) {
       descarga(f);
       var cuerpo = T('I want to register as a tutor on Newtonia. I attach the file ficha-profesor.json.', 'Quiero registrarme como profesor en Newtonia. Adjunto el archivo ficha-profesor.json.') +
          '\n\n' + f.nombre + '\n' + f.correo + '\n' + f.whatsapp;
-      aviso.textContent = T('Your file ficha-profesor.json was downloaded. Attach it to the email that opens and send it to ', 'Se descargó ficha-profesor.json. Adjúntalo al correo que se abre y envíalo a ') + admin.correo + '.';
-      location.href = 'mailto:' + admin.correo + '?subject=' + encodeURIComponent('Newtonia: registro de profesor') + '&body=' + encodeURIComponent(cuerpo);
+      var a = el('a', 'nw-link', T('open the email', 'abre el correo'));
+      a.href = 'mailto:' + admin.correo + '?subject=' + encodeURIComponent('Newtonia: registro de profesor') + '&body=' + encodeURIComponent(cuerpo);
+      aviso.textContent = T('It could not be sent. Your file ficha-profesor.json was downloaded: attach it and ', 'No se pudo enviar. Se descargó ficha-profesor.json: adjúntalo y ');
+      aviso.appendChild(a);
+      aviso.appendChild(document.createTextNode(T(' to ', ' para ') + admin.correo + '.'));
+   }
+
+   var enviando = false;
+   form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      if (enviando || form.elements.botcheck.checked) return;      /* casilla oculta contra robots */
+      var f = valida();
+      if (!f) return;
+      var boton = form.querySelector('[type=submit]');
+      enviando = boton.disabled = true;
+      aviso.textContent = T('Sending...', 'Enviando...');
+      fetch('https://api.web3forms.com/submit', {
+         method: 'POST',
+         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+         body: JSON.stringify({
+            access_key: WEB3FORMS_KEY, subject: 'Newtonia: registro de profesor', from_name: 'Newtonia',
+            name: f.nombre, email: f.correo, whatsapp: f.whatsapp,
+            cursos: f.cursos.concat(f.otros ? [f.otros] : []).join(', '),
+            ficha: JSON.stringify(f)
+         })
+      })
+         .then(function (r) { return r.json(); })
+         .then(function (r) {
+            if (!r || !r.success) throw new Error('rechazado');
+            form.reset();
+            foto = '';
+            pinta();
+            aviso.textContent = T('Thank you! Your application was sent. Your card appears once it is reviewed.', '¡Gracias! Tu solicitud se envió. Tu tarjeta aparece después de revisarla.');
+         })
+         .catch(function () { respaldo(f); })
+         .then(function () { enviando = boton.disabled = false; });
    });
 
    if (I) I.onChange(function () { aviso.textContent = ''; pinta(); });

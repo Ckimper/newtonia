@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Time evolution: Schrödinger and Heisenberg | Newtonia">Evolución temporal: Schrödinger y Heisenberg | Newtonia</title>
+<meta name="description" content="Lección F11.4 de Newtonia: Evolución temporal: Schrödinger y Heisenberg. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#f11" data-en="11. Quantum mechanics I">11. Mecánica cuántica I</a></p><h1 class="frsm-title" data-en="Time evolution: Schrödinger and Heisenberg">Evolución temporal: Schrödinger y Heisenberg</h1><p class="frsm-lead"><span data-en="Lesson F11.4">Lección F11.4</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>¿Cómo cambia un estado cuántico con el tiempo? El hamiltoniano \(H\) genera la evolución. Hay dos formas equivalentes de describirla: en la <b>imagen de Schrödinger</b> evolucionan los estados; en la de <b>Heisenberg</b>, los operadores. La segunda muestra de forma directa la relación con la mecánica clásica.</p><h3>Ideas fundamentales</h3><p>El operador de evolución \(U(t)\) es unitario y cumple \(i\hbar\,\partial_tU=HU\). Si \(H\) no depende del tiempo, \(U=e^{-iHt/\hbar}\). Desarrollando el estado en autoestados de energía:</p><div class="nw-eq">\[|\alpha(t)\rangle=\sum_nc_ne^{-iE_nt/\hbar}|n\rangle.\]</div><p>Cada componente gira con su propia frecuencia; las probabilidades \(|c_n|^{2}\) no cambian, pero las fases relativas sí: eso produce la dinámica (<b>precesión</b>, oscilaciones).</p><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="407" height="116" role="img" aria-label="Figura" viewBox="0 0 271.37 77.07">
+<defs>
+<g>
+<g id="fF11-4-5-glyph-0-0">
+<path d="M 6.33 -1.73 C 6.33 -2.42 5.73 -2.75 5.02 -2.81 C 6.28 -3.05 6.72 -3.78 6.72 -4.31 C 6.72 -4.95 6.16 -5.41 5.05 -5.41 L 1.89 -5.41 C 1.73 -5.41 1.59 -5.41 1.59 -5.17 C 1.59 -5.03 1.7 -5.03 1.92 -5.03 C 2.09 -5.03 2.25 -5.03 2.41 -5.02 L 1.28 -0.53 C 1.25 -0.41 1.25 -0.39 1.11 -0.37 C 0.97 -0.37 0.81 -0.37 0.69 -0.37 C 0.48 -0.37 0.47 -0.37 0.44 -0.36 C 0.34 -0.3 0.34 -0.17 0.34 -0.14 C 0.34 0 0.48 0 0.61 0 L 3.95 0 C 5.59 0 6.33 -1.05 6.33 -1.73 Z M 5.66 -4.34 C 5.66 -3.8 5.22 -2.95 4.16 -2.95 L 2.91 -2.95 L 3.39 -4.89 C 3.42 -5.02 3.44 -5.02 3.48 -5.03 C 3.55 -5.03 3.61 -5.03 3.69 -5.03 L 4.86 -5.03 C 5.03 -5.03 5.66 -5.03 5.66 -4.34 Z M 5.23 -1.86 C 5.23 -1.27 4.83 -0.37 3.72 -0.37 L 2.45 -0.37 C 2.34 -0.37 2.33 -0.37 2.27 -0.37 L 2.83 -2.67 L 4.38 -2.67 C 4.58 -2.67 5.23 -2.67 5.23 -1.86 Z M 5.23 -1.86 "/>
+</g>
+<g id="fF11-4-5-glyph-0-1">
+<path d="M 4.97 -1.95 C 4.97 -2.37 4.78 -2.69 4.61 -2.87 C 4.33 -3.16 4.14 -3.2 3.47 -3.34 L 2.86 -3.48 C 2.52 -3.56 2.3 -3.81 2.3 -4.12 C 2.3 -4.5 2.64 -5.2 3.59 -5.2 C 4.25 -5.2 4.84 -4.92 4.84 -4.03 C 4.84 -3.89 4.83 -3.75 4.83 -3.72 C 4.83 -3.61 4.94 -3.61 5.02 -3.61 C 5.17 -3.61 5.17 -3.62 5.22 -3.78 L 5.59 -5.27 C 5.59 -5.28 5.63 -5.42 5.63 -5.42 C 5.63 -5.52 5.53 -5.53 5.48 -5.53 C 5.42 -5.53 5.41 -5.53 5.31 -5.44 L 4.88 -5.08 C 4.56 -5.39 4.16 -5.53 3.63 -5.53 C 2.17 -5.53 1.45 -4.41 1.45 -3.61 C 1.45 -3.19 1.64 -2.89 1.83 -2.7 C 2.11 -2.47 2.3 -2.42 2.88 -2.3 L 3.48 -2.16 C 3.63 -2.12 4.11 -2.02 4.11 -1.44 C 4.11 -1.06 3.78 -0.23 2.77 -0.23 C 2.58 -0.23 2.06 -0.27 1.69 -0.47 C 1.25 -0.75 1.25 -1.12 1.25 -1.28 C 1.25 -1.34 1.25 -1.45 1.28 -1.61 C 1.28 -1.62 1.3 -1.69 1.3 -1.69 C 1.3 -1.8 1.19 -1.8 1.11 -1.8 C 0.95 -1.8 0.94 -1.77 0.91 -1.61 L 0.5 0.03 C 0.5 0.11 0.58 0.14 0.64 0.14 C 0.7 0.14 0.7 0.13 0.8 0.06 C 0.81 0.05 1.13 -0.22 1.25 -0.33 C 1.69 0.08 2.36 0.14 2.73 0.14 C 4.28 0.14 4.97 -1.16 4.97 -1.95 Z M 4.97 -1.95 "/>
+</g>
+<g id="fF11-4-5-glyph-1-0">
+<path d="M 2.78 1.78 C 2.78 1.73 2.75 1.69 2.73 1.64 L 1.3 -1.97 L 2.73 -5.58 C 2.75 -5.62 2.78 -5.67 2.78 -5.72 C 2.78 -5.83 2.7 -5.91 2.59 -5.91 C 2.47 -5.91 2.44 -5.81 2.41 -5.72 L 0.95 -2.11 C 0.94 -2.08 0.92 -2.02 0.92 -1.97 C 0.92 -1.92 0.94 -1.86 0.95 -1.83 L 2.41 1.78 C 2.44 1.88 2.47 1.97 2.59 1.97 C 2.7 1.97 2.78 1.89 2.78 1.78 Z M 2.78 1.78 "/>
+</g>
+<g id="fF11-4-5-glyph-1-1">
+<path d="M 2.33 -1.97 C 2.33 -2.02 2.3 -2.08 2.28 -2.11 L 0.84 -5.72 C 0.8 -5.81 0.77 -5.91 0.64 -5.91 C 0.55 -5.91 0.47 -5.83 0.47 -5.72 C 0.47 -5.67 0.48 -5.62 0.5 -5.58 L 1.94 -1.97 L 0.5 1.64 C 0.48 1.69 0.47 1.73 0.47 1.78 C 0.47 1.89 0.55 1.97 0.64 1.97 C 0.77 1.97 0.8 1.88 0.84 1.78 L 2.28 -1.83 C 2.3 -1.86 2.33 -1.92 2.33 -1.97 Z M 2.33 -1.97 "/>
+</g>
+<g id="fF11-4-5-glyph-2-0">
+<path d="M 4.86 -1.87 C 4.94 -2.2 5.03 -2.58 5.03 -2.87 C 5.03 -3.11 4.98 -3.3 4.84 -3.41 C 4.8 -3.45 4.72 -3.47 4.66 -3.47 C 4.55 -3.47 4.44 -3.42 4.36 -3.33 C 4.28 -3.25 4.25 -3.16 4.25 -3.08 C 4.25 -2.98 4.28 -2.91 4.34 -2.84 C 4.55 -2.69 4.66 -2.45 4.66 -2.19 C 4.66 -2.11 4.64 -2.02 4.63 -1.92 C 4.44 -1.23 3.95 -0.53 3.33 -0.53 C 2.91 -0.53 2.63 -0.78 2.53 -1.16 C 2.64 -1.39 2.73 -1.64 2.78 -1.87 C 2.8 -1.94 2.81 -2 2.81 -2.06 C 2.81 -2.2 2.75 -2.31 2.63 -2.31 C 2.47 -2.31 2.34 -2.12 2.31 -1.92 C 2.23 -1.67 2.2 -1.42 2.22 -1.19 C 1.94 -0.8 1.56 -0.53 1.14 -0.53 C 0.66 -0.53 0.42 -0.92 0.42 -1.44 C 0.42 -1.58 0.44 -1.72 0.47 -1.87 C 0.59 -2.34 0.86 -2.77 1.19 -3.17 C 1.2 -3.22 1.22 -3.25 1.22 -3.28 C 1.22 -3.34 1.19 -3.39 1.14 -3.42 C 1.13 -3.44 1.09 -3.44 1.06 -3.44 C 1.02 -3.44 0.94 -3.41 0.91 -3.36 C 0.58 -2.91 0.36 -2.42 0.23 -1.92 C 0.17 -1.66 0.13 -1.39 0.13 -1.12 C 0.13 -0.45 0.39 0.08 1.05 0.08 C 1.53 0.08 1.95 -0.25 2.28 -0.7 C 2.39 -0.23 2.7 0.08 3.22 0.08 C 4.06 0.08 4.63 -0.92 4.86 -1.87 Z M 4.86 -1.87 "/>
+</g>
+<g id="fF11-4-5-glyph-2-1">
+<path d="M 2.67 -1.12 C 2.67 -1.22 2.61 -1.23 2.56 -1.23 C 2.47 -1.23 2.47 -1.2 2.41 -1.08 C 2.25 -0.7 1.86 -0.14 1.38 -0.14 C 1.22 -0.14 1.13 -0.25 1.13 -0.52 C 1.13 -0.66 1.14 -0.75 1.17 -0.84 L 1.73 -3.14 L 2.52 -3.14 C 2.66 -3.14 2.75 -3.14 2.75 -3.28 C 2.75 -3.39 2.66 -3.39 2.52 -3.39 L 1.8 -3.39 L 2.09 -4.52 C 2.13 -4.62 2.13 -4.67 2.13 -4.67 C 2.13 -4.84 2 -4.92 1.86 -4.92 C 1.59 -4.92 1.53 -4.7 1.45 -4.36 L 1.2 -3.39 L 0.45 -3.39 C 0.3 -3.39 0.2 -3.39 0.2 -3.25 C 0.2 -3.14 0.3 -3.14 0.44 -3.14 L 1.14 -3.14 L 0.67 -1.25 C 0.63 -1.05 0.55 -0.77 0.55 -0.66 C 0.55 -0.19 0.94 0.08 1.36 0.08 C 2.2 0.08 2.67 -1.03 2.67 -1.12 Z M 2.67 -1.12 "/>
+</g>
+<g id="fF11-4-5-glyph-2-2">
+<path d="M 6.23 -4.17 C 6.23 -4.84 5.59 -5.37 4.58 -5.37 L 1.92 -5.37 C 1.78 -5.37 1.69 -5.37 1.69 -5.23 C 1.69 -5.12 1.78 -5.12 1.91 -5.12 C 2.17 -5.12 2.41 -5.12 2.41 -5 C 2.41 -4.97 2.39 -4.95 2.38 -4.84 L 1.31 -0.62 C 1.25 -0.33 1.23 -0.27 0.67 -0.27 C 0.48 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.67 0 0.86 -0.02 1.02 -0.03 L 1.52 -0.03 C 2.28 -0.03 2.48 0 2.53 0 C 2.58 0 2.69 0 2.69 -0.16 C 2.69 -0.27 2.59 -0.27 2.45 -0.27 C 2.44 -0.27 2.3 -0.27 2.16 -0.28 C 2 -0.3 1.98 -0.31 1.98 -0.39 C 1.98 -0.42 2 -0.47 2 -0.52 L 2.48 -2.45 L 3.91 -2.45 C 5.05 -2.45 6.23 -3.25 6.23 -4.17 Z M 5.47 -4.34 C 5.47 -4.25 5.42 -3.55 4.98 -3.11 C 4.86 -3 4.48 -2.69 3.72 -2.69 L 2.52 -2.69 L 3.06 -4.83 C 3.13 -5.09 3.14 -5.12 3.45 -5.12 L 4.33 -5.12 C 4.97 -5.12 5.47 -4.94 5.47 -4.34 Z M 5.47 -4.34 "/>
+</g>
+<g id="fF11-4-5-glyph-3-0">
+<path d="M 5.05 -1.48 C 5.05 -1.62 4.91 -1.62 4.81 -1.62 L 2.91 -1.62 L 2.91 -3.55 C 2.91 -3.62 2.91 -3.78 2.77 -3.78 C 2.61 -3.78 2.61 -3.62 2.61 -3.55 L 2.61 -1.62 L 0.7 -1.62 C 0.61 -1.62 0.47 -1.62 0.47 -1.48 C 0.47 -1.33 0.61 -1.33 0.7 -1.33 L 2.61 -1.33 L 2.61 0.59 C 2.61 0.67 2.61 0.83 2.77 0.83 C 2.91 0.83 2.91 0.67 2.91 0.59 L 2.91 -1.33 L 4.81 -1.33 C 4.91 -1.33 5.05 -1.33 5.05 -1.48 Z M 5.05 -1.48 "/>
+</g>
+<g id="fF11-4-5-glyph-4-0">
+<path d="M 6.66 -1.48 C 6.66 -1.52 6.63 -1.55 6.58 -1.56 C 5.88 -1.72 5.34 -2.27 5.19 -2.97 C 5.19 -3.02 5.16 -3.05 5.11 -3.05 L 4.97 -3.05 C 4.92 -3.05 4.88 -3 4.88 -2.94 C 4.98 -2.41 5.3 -1.95 5.72 -1.64 L 0.7 -1.64 C 0.59 -1.64 0.55 -1.55 0.55 -1.48 C 0.55 -1.41 0.59 -1.31 0.7 -1.31 L 5.72 -1.31 C 5.3 -1 4.98 -0.55 4.88 -0.02 C 4.88 0.05 4.92 0.09 4.97 0.09 L 5.11 0.09 C 5.16 0.09 5.19 0.06 5.19 0.02 C 5.34 -0.69 5.88 -1.23 6.58 -1.39 C 6.63 -1.41 6.66 -1.44 6.66 -1.48 Z M 6.66 -1.48 "/>
+</g>
+<g id="fF11-4-5-glyph-4-1">
+<path d="M 4.94 -1.48 C 4.94 -1.62 4.8 -1.62 4.72 -1.62 L 0.97 -1.62 C 0.89 -1.62 0.73 -1.62 0.73 -1.48 C 0.73 -1.33 0.89 -1.33 0.97 -1.33 L 4.72 -1.33 C 4.8 -1.33 4.94 -1.33 4.94 -1.48 Z M 4.94 -1.48 "/>
+</g>
+<g id="fF11-4-5-glyph-5-0">
+<path d="M 3.52 0 L 3.52 -0.27 L 3.25 -0.27 C 2.5 -0.27 2.47 -0.36 2.47 -0.64 L 2.47 -5.02 C 2.47 -5.23 2.45 -5.23 2.25 -5.23 C 1.92 -4.92 1.5 -4.73 0.75 -4.73 L 0.75 -4.47 C 0.97 -4.47 1.39 -4.47 1.84 -4.69 L 1.84 -0.64 C 1.84 -0.36 1.83 -0.27 1.08 -0.27 L 0.8 -0.27 L 0.8 0 C 1.13 -0.03 1.8 -0.03 2.16 -0.03 C 2.52 -0.03 3.2 -0.03 3.52 0 Z M 3.52 0 "/>
+</g>
+</g>
+<clipPath id="fF11-4-5-clip-0">
+<path clip-rule="nonzero" d="M 1.3 24 L 58 24 L 58 48 L 1.3 48 Z M 1.3 24 "/>
+</clipPath>
+<clipPath id="fF11-4-5-clip-1">
+<path clip-rule="nonzero" d="M 17 25 L 63 25 L 63 76.15 L 17 76.15 Z M 17 25 "/>
+</clipPath>
+<clipPath id="fF11-4-5-clip-2">
+<path clip-rule="nonzero" d="M 139 27 L 263 27 L 263 76.15 L 139 76.15 Z M 139 27 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 55.75 " transform="matrix(0.99, 0, 0, -0.99, 28.23, 70.83)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.25 -1.05 0.36 0 0 C -1.05 -0.36 -2.08 -1.24 -2.55 -3.11 " transform="matrix(0, -0.99, -0.99, 0, 28.23, 15.34)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-5-glyph-0-0" x="24.63" y="10.96"/>
+</g>
+<g clip-path="url(#fF11-4-5-clip-0)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 24.24 35.01 C 24.24 38.28 13.39 40.93 0 40.93 C -13.39 40.93 -24.24 38.28 -24.24 35.01 C -24.24 31.74 -13.39 29.08 0 29.08 C 13.39 29.08 24.24 31.74 24.24 35.01 Z M 24.24 35.01 " transform="matrix(0.99, 0, 0, -0.99, 28.23, 70.83)"/>
+</g>
+<g clip-path="url(#fF11-4-5-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 23.78 34.35 " transform="matrix(0.99, 0, 0, -0.99, 28.23, 70.83)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.24 -1.05 0.36 0 0 C -1.05 -0.36 -2.08 -1.24 -2.55 -3.11 " transform="matrix(0.56, -0.81, -0.81, -0.56, 51.96, 36.56)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF11-4-5-glyph-1-0" x="56.17" y="38.21"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF11-4-5-glyph-0-1" x="59.42" y="38.21"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF11-4-5-glyph-1-1" x="65.3" y="38.21"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -13.47 30.16 C -3.95 28.03 1.98 27.92 11.33 29.74 " transform="matrix(0.99, 0, 0, -0.99, 28.23, 70.83)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.25 -1.05 0.36 0 0 C -1.05 -0.36 -2.08 -1.24 -2.55 -3.11 " transform="matrix(0.97, -0.2, -0.2, -0.97, 39.82, 41.37)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF11-4-5-glyph-2-0" x="6.87" y="49.91"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 123.87 2.69 L 231.19 2.69 " transform="matrix(0.99, 0, 0, -0.99, 28.23, 70.83)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 256.86, 68.17)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-5-glyph-2-1" x="260.85" y="70.59"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 123.87 2.69 L 123.87 40 " transform="matrix(0.99, 0, 0, -0.99, 28.23, 70.83)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 150.63, 31.11)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-5-glyph-2-2" x="138.52" y="25.21"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-5-glyph-3-0" x="143.82" y="26.31"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-5-glyph-4-0" x="149.35" y="26.31"/>
+<use xlink:href="#fF11-4-5-glyph-4-1" x="156.56" y="26.31"/>
+</g>
+<g clip-path="url(#fF11-4-5-clip-2)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 123.87 2.69 L 125.17 2.88 L 126.47 3.44 L 127.76 4.35 L 129.06 5.6 L 130.35 7.16 L 131.64 8.97 L 132.94 11 L 134.23 13.2 L 135.53 15.5 L 136.82 17.86 L 138.12 20.2 L 139.42 22.49 L 140.71 24.64 L 142.01 26.61 L 143.3 28.34 L 144.6 29.81 L 145.89 30.96 L 147.19 31.77 L 148.48 32.22 L 149.78 32.29 L 151.07 31.99 L 152.37 31.33 L 153.66 30.31 L 154.96 28.96 L 156.25 27.32 L 157.55 25.44 L 158.84 23.36 L 160.14 21.12 L 161.43 18.79 L 162.73 16.43 L 164.02 14.1 L 165.32 11.85 L 166.61 9.75 L 167.91 7.85 L 169.21 6.19 L 170.5 4.81 L 171.8 3.76 L 173.09 3.06 L 174.39 2.72 L 175.68 2.76 L 176.98 3.18 L 178.27 3.95 L 179.56 5.07 L 180.86 6.51 L 182.16 8.23 L 183.45 10.18 L 184.75 12.31 L 186.04 14.58 L 187.34 16.93 L 188.63 19.28 L 189.93 21.6 L 191.22 23.81 L 192.52 25.85 L 193.81 27.69 L 195.11 29.27 L 196.4 30.55 L 197.7 31.5 L 198.99 32.09 L 200.29 32.31 L 201.59 32.16 L 202.88 31.63 L 204.17 30.75 L 205.47 29.53 L 206.76 28 L 208.06 26.21 L 209.35 24.2 L 210.65 22.01 L 211.95 19.72 L 213.24 17.37 L 214.54 15.01 L 215.83 12.73 L 217.13 10.56 L 218.42 8.57 L 219.72 6.81 L 221.01 5.32 L 222.31 4.13 L 223.6 3.29 L 224.9 2.81 L 226.19 2.7 " transform="matrix(0.99, 0, 0, -0.99, 28.23, 70.83)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 123.87 32.31 L 226.2 32.31 " transform="matrix(0.99, 0, 0, -0.99, 28.23, 70.83)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-5-glyph-5-0" x="143.22" y="41.43"/>
+</g>
+</svg>
+</div></div><p>En la imagen de Heisenberg, \(A_H(t)=U^{\dagger}AU\) y</p><div class="nw-eq">\[\frac{dA_H}{dt}=\frac1{i\hbar}[A_H,H].\]</div><p>Para \(H=p^{2}/2m+V(x)\) resulta \(d\langle x\rangle/dt=\langle p\rangle/m\) y \(d\langle p\rangle/dt=-\langle V'(x)\rangle\): el <b>teorema de Ehrenfest</b>. Una magnitud que conmuta con \(H\) se conserva.</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>\(U=e^{-iHt/\hbar}\); estados estacionarios \(e^{-iE_nt/\hbar}|n\rangle\). Heisenberg: \(\dot A=\tfrac1{i\hbar}[A,H]\). Ehrenfest: \(m\tfrac{d\langle x\rangle}{dt}=\langle p\rangle\), \(\tfrac{d\langle p\rangle}{dt}=-\langle V'\rangle\). Espín en \(B\hat z\): precesión a \(\omega=eB/m_e\).</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Imagen</b></td><td><b>Estado</b></td><td><b>Operador</b></td></tr><tr><td>Schrödinger</td><td>\(|\alpha(t)\rangle=U|\alpha\rangle\)</td><td>\(A\) fijo</td></tr><tr><td>Heisenberg</td><td>\(|\alpha\rangle\) fijo</td><td>\(A_H=U^{\dagger}AU\)</td></tr><tr><td>Valor esperado</td><td colspan="2">\(\langle\alpha(t)|A|\alpha(t)\rangle=\langle\alpha|A_H|\alpha\rangle\) (igual)</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>Frecuencias de Bohr: los valores esperados oscilan con \(\omega_{nm}=(E_n-E_m)/\hbar\).</li><li>Espín en \(\boldsymbol{B}=B\hat z\): \(H=\omega S_z\), \(\omega=|e|B/m_e\) (\(g\approx2\)).</li><li>Oscilaciones de Rabi entre dos niveles con acoplamiento \(\hbar\Omega/2\): \(P=\sin^{2}(\Omega t/2)\) en resonancia.</li><li>Tiempo característico: \(\Delta E\,\tau\gtrsim\hbar\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: precesión del espín</h4><p>Un electrón con \(S_x=+\hbar/2\) en \(t=0\) está en un campo de \(1.0\,\mathrm{T}\) según \(z\). ¿Con qué periodo precesa \(\langle\boldsymbol{S}\rangle\)?</p><p><b>Solución.</b> \(\omega=\dfrac{eB}{m_e}=1.76\times10^{11}\,\mathrm{rad/s}\); \(T=\dfrac{2\pi}\omega=3.6\times10^{-11}\,\mathrm{s}\). En ese tiempo \(\langle S_x\rangle=\tfrac\hbar2\cos\omega t\) vuelve a su valor.</p><p><b>Verificación.</b> \(f=28\,\mathrm{GHz}\): la resonancia de espín electrónico a \(1\,\mathrm{T}\), en microondas.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Pensar que en un estado estacionario «nada pasa» solo porque la fase cambia (sí: nada observable cambia).</li><li>Aplicar \(e^{-iHt/\hbar}\) sin desarrollar en autoestados de \(H\).</li><li>Confundir la imagen de Heisenberg con el principio de incertidumbre.</li><li>Usar \(e^{-iHt/\hbar}\) cuando \(H\) depende del tiempo y no conmuta consigo mismo a distintos tiempos.</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lecciones F11.2 y F11.3.</p><p><b>Sigue con:</b> lección F11.5, pozos, barreras y efecto túnel.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(i\hbar\partial_t|\alpha\rangle=H|\alpha\rangle\)</td><td>\(U=e^{-iHt/\hbar}\)</td></tr><tr><td>\(|\alpha(t)\rangle=\sum c_ne^{-iE_nt/\hbar}|n\rangle\)</td><td>\(\dot A_H=\tfrac1{i\hbar}[A_H,H]\)</td></tr><tr><td>\(\tfrac{d\langle x\rangle}{dt}=\tfrac{\langle p\rangle}m\),  \(\tfrac{d\langle p\rangle}{dt}=-\langle V'\rangle\)</td><td>\(\omega=eB/m_e\)</td></tr></table></div><p><b>Idea clave:</b> el hamiltoniano genera la evolución; las fases relativas entre autoestados de energía producen la dinámica.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> ¿Por qué se llaman «estacionarios» los autoestados de \(H\), si su fase cambia con el tiempo?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(|e^{-iEt/\hbar}|^{2}=1\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>La fase global no afecta ninguna probabilidad ni valor esperado: todas las cantidades medibles son constantes.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Un estado es \(\tfrac1{\sqrt2}(|1\rangle+|2\rangle)\) con \(E_2-E_1=1.0\,\mathrm{eV}\). ¿Con qué frecuencia oscilan sus valores esperados?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\omega=\Delta E/\hbar\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.52\times10^{15}\,\mathrm{rad/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>¿Con qué periodo?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(T=2\pi/\omega\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(4.14\times10^{-15}\,\mathrm{s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>¿Qué frecuencia de precesión tiene un electrón en \(0.50\,\mathrm{T}\)?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100" height="98" role="img" aria-label="Figura" viewBox="0 0 66.89 65.15">
+<defs>
+<g>
+<g id="fF11-4-1-glyph-0-0">
+<path d="M 6.31 -1.73 C 6.31 -2.41 5.73 -2.75 5 -2.81 C 6.27 -3.05 6.72 -3.77 6.72 -4.3 C 6.72 -4.94 6.14 -5.39 5.03 -5.39 L 1.89 -5.39 C 1.73 -5.39 1.59 -5.39 1.59 -5.16 C 1.59 -5.02 1.7 -5.02 1.92 -5.02 C 2.09 -5.02 2.23 -5.02 2.41 -5 L 1.28 -0.53 C 1.25 -0.41 1.23 -0.39 1.09 -0.37 C 0.97 -0.37 0.81 -0.37 0.69 -0.37 C 0.48 -0.37 0.47 -0.37 0.44 -0.36 C 0.34 -0.3 0.34 -0.17 0.34 -0.14 C 0.34 0 0.48 0 0.61 0 L 3.94 0 C 5.58 0 6.31 -1.03 6.31 -1.73 Z M 5.66 -4.34 C 5.66 -3.78 5.2 -2.95 4.14 -2.95 L 2.91 -2.95 L 3.39 -4.87 C 3.42 -5 3.42 -5 3.47 -5.02 C 3.55 -5.02 3.59 -5.02 3.69 -5.02 L 4.86 -5.02 C 5.02 -5.02 5.66 -5.02 5.66 -4.34 Z M 5.22 -1.86 C 5.22 -1.25 4.83 -0.37 3.7 -0.37 L 2.45 -0.37 C 2.33 -0.37 2.31 -0.37 2.27 -0.37 L 2.83 -2.67 L 4.36 -2.67 C 4.56 -2.67 5.22 -2.67 5.22 -1.86 Z M 5.22 -1.86 "/>
+</g>
+<g id="fF11-4-1-glyph-0-1">
+<path d="M 4.95 -1.95 C 4.95 -2.37 4.78 -2.69 4.59 -2.87 C 4.31 -3.16 4.13 -3.19 3.47 -3.34 L 2.86 -3.48 C 2.5 -3.56 2.3 -3.8 2.3 -4.11 C 2.3 -4.48 2.64 -5.19 3.59 -5.19 C 4.25 -5.19 4.84 -4.91 4.84 -4.03 C 4.84 -3.87 4.81 -3.73 4.81 -3.72 C 4.81 -3.59 4.92 -3.59 5 -3.59 C 5.16 -3.59 5.16 -3.61 5.2 -3.77 L 5.58 -5.25 C 5.59 -5.28 5.61 -5.41 5.61 -5.41 C 5.61 -5.52 5.53 -5.53 5.47 -5.53 C 5.42 -5.53 5.41 -5.53 5.3 -5.44 L 4.86 -5.06 C 4.56 -5.39 4.14 -5.53 3.61 -5.53 C 2.16 -5.53 1.45 -4.41 1.45 -3.59 C 1.45 -3.19 1.64 -2.89 1.83 -2.7 C 2.09 -2.45 2.28 -2.42 2.88 -2.28 L 3.48 -2.14 C 3.61 -2.11 4.11 -2 4.11 -1.44 C 4.11 -1.06 3.78 -0.23 2.77 -0.23 C 2.56 -0.23 2.05 -0.27 1.69 -0.47 C 1.23 -0.75 1.23 -1.12 1.23 -1.28 C 1.23 -1.34 1.23 -1.45 1.28 -1.61 C 1.28 -1.62 1.28 -1.69 1.28 -1.69 C 1.28 -1.8 1.17 -1.8 1.11 -1.8 C 0.95 -1.8 0.94 -1.77 0.91 -1.61 L 0.5 0.03 C 0.5 0.11 0.58 0.14 0.64 0.14 C 0.7 0.14 0.7 0.13 0.8 0.06 C 0.81 0.05 1.11 -0.22 1.23 -0.33 C 1.69 0.08 2.34 0.14 2.73 0.14 C 4.27 0.14 4.95 -1.14 4.95 -1.95 Z M 4.95 -1.95 "/>
+</g>
+<g id="fF11-4-1-glyph-1-0">
+<path d="M 2.78 1.78 C 2.78 1.73 2.75 1.69 2.73 1.64 L 1.3 -1.97 L 2.73 -5.58 C 2.75 -5.61 2.78 -5.67 2.78 -5.72 C 2.78 -5.81 2.7 -5.89 2.59 -5.89 C 2.47 -5.89 2.44 -5.81 2.39 -5.7 L 0.95 -2.11 C 0.94 -2.06 0.92 -2.02 0.92 -1.97 C 0.92 -1.92 0.94 -1.86 0.95 -1.83 L 2.39 1.78 C 2.44 1.88 2.47 1.97 2.59 1.97 C 2.7 1.97 2.78 1.89 2.78 1.78 Z M 2.78 1.78 "/>
+</g>
+<g id="fF11-4-1-glyph-1-1">
+<path d="M 2.31 -1.97 C 2.31 -2.02 2.3 -2.06 2.28 -2.11 L 0.84 -5.7 C 0.8 -5.81 0.77 -5.89 0.64 -5.89 C 0.55 -5.89 0.47 -5.81 0.47 -5.72 C 0.47 -5.67 0.48 -5.61 0.5 -5.58 L 1.94 -1.97 L 0.5 1.64 C 0.48 1.69 0.47 1.73 0.47 1.78 C 0.47 1.89 0.55 1.97 0.64 1.97 C 0.77 1.97 0.8 1.88 0.84 1.78 L 2.28 -1.83 C 2.3 -1.86 2.31 -1.92 2.31 -1.97 Z M 2.31 -1.97 "/>
+</g>
+<g id="fF11-4-1-glyph-2-0">
+<path d="M 4.84 -1.87 C 4.92 -2.2 5.02 -2.56 5.02 -2.87 C 5.02 -3.09 4.97 -3.28 4.83 -3.41 C 4.78 -3.44 4.72 -3.47 4.64 -3.47 C 4.55 -3.47 4.44 -3.42 4.34 -3.33 C 4.28 -3.25 4.23 -3.16 4.23 -3.06 C 4.23 -2.98 4.27 -2.91 4.34 -2.84 C 4.53 -2.69 4.64 -2.45 4.64 -2.19 C 4.64 -2.09 4.63 -2.02 4.61 -1.92 C 4.44 -1.22 3.95 -0.53 3.33 -0.53 C 2.91 -0.53 2.63 -0.78 2.53 -1.16 C 2.64 -1.39 2.73 -1.64 2.78 -1.87 C 2.8 -1.94 2.81 -2 2.81 -2.05 C 2.81 -2.19 2.75 -2.3 2.63 -2.3 C 2.45 -2.3 2.34 -2.11 2.3 -1.92 C 2.23 -1.67 2.2 -1.42 2.2 -1.19 C 1.94 -0.8 1.56 -0.53 1.14 -0.53 C 0.66 -0.53 0.42 -0.92 0.42 -1.44 C 0.42 -1.58 0.44 -1.72 0.47 -1.87 C 0.59 -2.33 0.86 -2.77 1.17 -3.17 C 1.2 -3.2 1.22 -3.25 1.22 -3.28 C 1.22 -3.33 1.19 -3.37 1.14 -3.41 C 1.11 -3.42 1.09 -3.44 1.06 -3.44 C 1 -3.44 0.94 -3.41 0.91 -3.36 C 0.58 -2.91 0.36 -2.42 0.23 -1.92 C 0.17 -1.66 0.13 -1.39 0.13 -1.12 C 0.13 -0.45 0.39 0.08 1.03 0.08 C 1.53 0.08 1.95 -0.25 2.27 -0.7 C 2.39 -0.23 2.7 0.08 3.22 0.08 C 4.05 0.08 4.61 -0.92 4.84 -1.87 Z M 4.84 -1.87 "/>
+</g>
+</g>
+<clipPath id="fF11-4-1-clip-0">
+<path clip-rule="nonzero" d="M 0.38 22 L 51 22 L 51 44 L 0.38 44 Z M 0.38 22 "/>
+</clipPath>
+<clipPath id="fF11-4-1-clip-1">
+<path clip-rule="nonzero" d="M 13 22 L 56 22 L 56 64.3 L 13 64.3 Z M 13 22 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 46.82 " transform="matrix(0.99, 0, 0, -0.99, 24.34, 61.94)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.24 -1.05 0.36 0 0 C -1.05 -0.36 -2.08 -1.25 -2.55 -3.11 " transform="matrix(0, -0.99, -0.99, 0, 24.34, 15.33)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-1-glyph-0-0" x="20.74" y="10.95"/>
+</g>
+<g clip-path="url(#fF11-4-1-clip-0)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 20.41 29.48 C 20.41 32.24 11.27 34.47 0 34.47 C -11.27 34.47 -20.41 32.24 -20.41 29.48 C -20.41 26.72 -11.27 24.49 0 24.49 C 11.27 24.49 20.41 26.72 20.41 29.48 Z M 20.41 29.48 " transform="matrix(0.99, 0, 0, -0.99, 24.34, 61.94)"/>
+</g>
+<g clip-path="url(#fF11-4-1-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 19.96 28.83 " transform="matrix(0.99, 0, 0, -0.99, 24.34, 61.94)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.24 -1.05 0.36 0 0 C -1.05 -0.36 -2.08 -1.24 -2.55 -3.11 " transform="matrix(0.56, -0.81, -0.81, -0.56, 44.26, 33.17)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF11-4-1-glyph-1-0" x="48.47" y="34.81"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF11-4-1-glyph-0-1" x="51.72" y="34.81"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF11-4-1-glyph-1-1" x="57.59" y="34.81"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -11.34 25.4 C -3.37 23.62 1.61 23.51 9.42 25.02 " transform="matrix(0.99, 0, 0, -0.99, 24.34, 61.94)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.24 -1.05 0.36 0 0 C -1.05 -0.36 -2.08 -1.25 -2.55 -3.11 " transform="matrix(0.97, -0.2, -0.2, -0.97, 34.03, 37.17)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF11-4-1-glyph-2-0" x="5.93" y="44.61"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\omega=eB/m_e\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(8.79\times10^{10}\,\mathrm{rad/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>¿Qué frecuencia (en Hz) tiene esa precesión?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(f=\omega/2\pi\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(14.0\,\mathrm{GHz}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>¿Se conserva \(\langle S_z\rangle\) en un campo según \(z\)? ¿Y \(\langle S_x\rangle\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\([S_i,H]\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Sí: \([S_z,H]=0\). No: \(S_x\) precesa.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Calcula \(d\langle x\rangle/dt\) para una partícula libre.</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Ehrenfest</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\langle p\rangle/m\) (constante)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Calcula \(d\langle p\rangle/dt\) en un campo uniforme \(V=mgx\).</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(-\langle V'\rangle\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(-mg\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>¿Qué es \(e^{-iHt/\hbar}|n\rangle\) si \(H|n\rangle=E_n|n\rangle\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(f(H)|n\rangle=f(E_n)|n\rangle\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(e^{-iE_nt/\hbar}|n\rangle\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Un sistema de dos niveles hace oscilaciones de Rabi con \(\Omega=2\pi\times10\,\mathrm{MHz}\). ¿Cuánto dura un pulso \(\pi\) (inversión completa)?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182" height="85" role="img" aria-label="Figura" viewBox="0 0 121.12 56.68">
+<defs>
+<g>
+<g id="fF11-4-2-glyph-0-0">
+<path d="M 2.69 -1.12 C 2.69 -1.22 2.61 -1.23 2.56 -1.23 C 2.48 -1.23 2.47 -1.2 2.42 -1.08 C 2.27 -0.7 1.86 -0.14 1.39 -0.14 C 1.22 -0.14 1.13 -0.25 1.13 -0.52 C 1.13 -0.67 1.14 -0.75 1.17 -0.86 L 1.75 -3.14 L 2.52 -3.14 C 2.67 -3.14 2.77 -3.14 2.77 -3.3 C 2.77 -3.41 2.67 -3.41 2.53 -3.41 L 1.81 -3.41 L 2.09 -4.53 C 2.13 -4.66 2.13 -4.7 2.13 -4.7 C 2.13 -4.86 2 -4.94 1.86 -4.94 C 1.59 -4.94 1.55 -4.73 1.45 -4.37 L 1.2 -3.41 L 0.45 -3.41 C 0.3 -3.41 0.2 -3.41 0.2 -3.25 C 0.2 -3.14 0.3 -3.14 0.44 -3.14 L 1.14 -3.14 L 0.67 -1.25 C 0.63 -1.05 0.55 -0.78 0.55 -0.67 C 0.55 -0.19 0.94 0.08 1.36 0.08 C 2.2 0.08 2.69 -1.03 2.69 -1.12 Z M 2.69 -1.12 "/>
+</g>
+<g id="fF11-4-2-glyph-0-1">
+<path d="M 6.25 -4.19 C 6.25 -4.86 5.63 -5.41 4.59 -5.41 L 1.94 -5.41 C 1.8 -5.41 1.69 -5.41 1.69 -5.25 C 1.69 -5.14 1.8 -5.14 1.92 -5.14 C 2.19 -5.14 2.41 -5.14 2.41 -5.02 C 2.41 -4.98 2.41 -4.97 2.38 -4.87 L 1.33 -0.62 C 1.25 -0.33 1.23 -0.27 0.67 -0.27 C 0.48 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.69 0 0.88 -0.02 1.02 -0.03 L 1.53 -0.03 C 2.28 -0.03 2.48 0 2.55 0 C 2.59 0 2.7 0 2.7 -0.16 C 2.7 -0.27 2.59 -0.27 2.47 -0.27 C 2.44 -0.27 2.3 -0.27 2.17 -0.28 C 2 -0.3 1.98 -0.31 1.98 -0.39 C 1.98 -0.42 2 -0.47 2.02 -0.52 L 2.48 -2.47 L 3.92 -2.47 C 5.06 -2.47 6.25 -3.25 6.25 -4.19 Z M 5.48 -4.36 C 5.48 -4.27 5.45 -3.56 5 -3.12 C 4.89 -3 4.5 -2.7 3.73 -2.7 L 2.53 -2.7 L 3.06 -4.84 C 3.14 -5.11 3.14 -5.14 3.47 -5.14 L 4.34 -5.14 C 4.98 -5.14 5.48 -4.95 5.48 -4.36 Z M 5.48 -4.36 "/>
+</g>
+<g id="fF11-4-2-glyph-1-0">
+<path d="M 5.08 -1.48 C 5.08 -1.64 4.92 -1.64 4.84 -1.64 L 2.92 -1.64 L 2.92 -3.56 C 2.92 -3.64 2.92 -3.8 2.77 -3.8 C 2.63 -3.8 2.63 -3.64 2.63 -3.56 L 2.63 -1.64 L 0.7 -1.64 C 0.63 -1.64 0.47 -1.64 0.47 -1.48 C 0.47 -1.33 0.63 -1.33 0.7 -1.33 L 2.63 -1.33 L 2.63 0.59 C 2.63 0.67 2.63 0.83 2.77 0.83 C 2.92 0.83 2.92 0.67 2.92 0.59 L 2.92 -1.33 L 4.84 -1.33 C 4.92 -1.33 5.08 -1.33 5.08 -1.48 Z M 5.08 -1.48 "/>
+</g>
+<g id="fF11-4-2-glyph-2-0">
+<path d="M 6.69 -1.48 C 6.69 -1.53 6.66 -1.56 6.63 -1.58 C 5.91 -1.73 5.38 -2.28 5.22 -2.98 C 5.22 -3.03 5.17 -3.06 5.14 -3.06 L 5 -3.06 C 4.95 -3.06 4.91 -3.02 4.91 -2.95 C 5.02 -2.42 5.31 -1.95 5.75 -1.64 L 0.7 -1.64 C 0.59 -1.64 0.55 -1.56 0.55 -1.48 C 0.55 -1.41 0.59 -1.33 0.7 -1.33 L 5.75 -1.33 C 5.31 -1.02 5.02 -0.55 4.91 -0.02 C 4.91 0.05 4.95 0.09 5 0.09 L 5.14 0.09 C 5.17 0.09 5.22 0.06 5.22 0.02 C 5.38 -0.69 5.91 -1.23 6.63 -1.39 C 6.66 -1.41 6.69 -1.44 6.69 -1.48 Z M 6.69 -1.48 "/>
+</g>
+<g id="fF11-4-2-glyph-2-1">
+<path d="M 4.97 -1.48 C 4.97 -1.64 4.83 -1.64 4.73 -1.64 L 0.97 -1.64 C 0.89 -1.64 0.75 -1.64 0.75 -1.48 C 0.75 -1.33 0.89 -1.33 0.97 -1.33 L 4.73 -1.33 C 4.83 -1.33 4.97 -1.33 4.97 -1.48 Z M 4.97 -1.48 "/>
+</g>
+<g id="fF11-4-2-glyph-3-0">
+<path d="M 3.53 0 L 3.53 -0.27 L 3.25 -0.27 C 2.5 -0.27 2.48 -0.36 2.48 -0.64 L 2.48 -5.03 C 2.48 -5.25 2.47 -5.25 2.25 -5.25 C 1.92 -4.94 1.52 -4.75 0.77 -4.75 L 0.77 -4.48 C 0.97 -4.48 1.41 -4.48 1.86 -4.7 L 1.86 -0.64 C 1.86 -0.36 1.83 -0.27 1.08 -0.27 L 0.81 -0.27 L 0.81 0 C 1.13 -0.03 1.81 -0.03 2.17 -0.03 C 2.52 -0.03 3.2 -0.03 3.53 0 Z M 3.53 0 "/>
+</g>
+</g>
+<clipPath id="fF11-4-2-clip-0">
+<path clip-rule="nonzero" d="M 6 12 L 115 12 L 115 56.31 L 6 56.31 Z M 6 12 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 90.31 0 " transform="matrix(0.99, 0, 0, -0.99, 17.76, 48.29)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 107.61, 48.29)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-2-glyph-0-0" x="111.62" y="50.72"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 31.35 " transform="matrix(0.99, 0, 0, -0.99, 17.76, 48.29)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 17.76, 16.97)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-2-glyph-0-1" x="5.59" y="11.04"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-2-glyph-1-0" x="10.92" y="12.14"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-2-glyph-2-0" x="16.47" y="12.14"/>
+<use xlink:href="#fF11-4-2-glyph-2-1" x="23.72" y="12.14"/>
+</g>
+<g clip-path="url(#fF11-4-2-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 1.09 0.16 L 2.18 0.63 L 3.27 1.4 L 4.36 2.45 L 5.45 3.76 L 6.54 5.29 L 7.64 7 L 8.73 8.85 L 9.82 10.79 L 10.91 12.77 L 12 14.75 L 13.09 16.67 L 14.18 18.48 L 15.27 20.14 L 16.36 21.6 L 17.45 22.84 L 18.54 23.81 L 19.63 24.49 L 20.72 24.87 L 21.81 24.93 L 22.9 24.68 L 24 24.11 L 25.09 23.25 L 26.18 22.12 L 27.27 20.74 L 28.36 19.16 L 29.45 17.4 L 30.54 15.52 L 31.63 13.56 L 32.72 11.57 L 33.81 9.61 L 34.9 7.71 L 35.99 5.94 L 37.08 4.34 L 38.17 2.94 L 39.26 1.78 L 40.36 0.9 L 41.45 0.31 L 42.54 0.03 L 43.63 0.06 L 44.72 0.41 L 45.81 1.06 L 46.9 2 L 47.99 3.21 L 49.08 4.66 L 50.17 6.3 L 51.26 8.1 L 52.35 10.01 L 53.44 11.99 L 54.53 13.97 L 55.62 15.92 L 56.72 17.78 L 57.81 19.5 L 58.9 21.05 L 59.99 22.38 L 61.08 23.46 L 62.17 24.26 L 63.26 24.76 L 64.35 24.94 L 65.44 24.81 L 66.53 24.37 L 67.62 23.63 L 68.71 22.6 L 69.8 21.31 L 70.89 19.81 L 71.98 18.11 L 73.07 16.27 L 74.17 14.34 L 75.26 12.35 L 76.35 10.38 L 77.44 8.45 L 78.53 6.62 L 79.62 4.95 L 80.71 3.46 L 81.8 2.21 L 82.89 1.21 L 83.98 0.51 L 85.07 0.1 L 86.16 0.01 " transform="matrix(0.99, 0, 0, -0.99, 17.76, 48.29)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 0 24.94 L 86.17 24.94 " transform="matrix(0.99, 0, 0, -0.99, 17.76, 48.29)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-2-glyph-3-0" x="11.15" y="26.07"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Omega t=\pi\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(50.0\,\mathrm{ns}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>¿Es \(U=e^{-iHt/\hbar}\) unitario? ¿Por qué importa?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(U^{\dagger}U\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Sí: conserva la norma (la probabilidad total).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Un estado excitado vive \(\tau=16\,\mathrm{ns}\). ¿Qué ancho de energía tiene?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta E\approx\hbar/\tau\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(41.1\,\mathrm{neV}\)</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> ¿Por qué las dos imágenes, Schrödinger y Heisenberg, dan los mismos resultados físicos?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\langle\alpha(t)|A|\alpha(t)\rangle=\langle\alpha|U^{\dagger}AU|\alpha\rangle\): la diferencia es solo dónde se pone \(U\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Deduce la ecuación de Heisenberg \(\dot A_H=\tfrac1{i\hbar}[A_H,H]\) a partir de \(A_H=U^{\dagger}AU\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\dot A_H=\dot U^{\dagger}AU+U^{\dagger}A\dot U\) con \(\dot U=\tfrac{H}{i\hbar}U\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Para \(H=\omega S_z\), resuelve \(S_x(t)\) y \(S_y(t)\) en la imagen de Heisenberg.</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="104" height="102" role="img" aria-label="Figura" viewBox="0 0 69.16 68.12">
+<defs>
+<g>
+<g id="fF11-4-3-glyph-0-0">
+<path d="M 6.33 -1.73 C 6.33 -2.42 5.73 -2.75 5.02 -2.81 C 6.28 -3.05 6.72 -3.78 6.72 -4.31 C 6.72 -4.95 6.16 -5.41 5.05 -5.41 L 1.89 -5.41 C 1.73 -5.41 1.59 -5.41 1.59 -5.17 C 1.59 -5.03 1.7 -5.03 1.92 -5.03 C 2.09 -5.03 2.25 -5.03 2.41 -5.02 L 1.28 -0.53 C 1.25 -0.41 1.25 -0.39 1.11 -0.37 C 0.97 -0.37 0.81 -0.37 0.69 -0.37 C 0.48 -0.37 0.47 -0.37 0.44 -0.36 C 0.34 -0.3 0.34 -0.17 0.34 -0.14 C 0.34 0 0.48 0 0.61 0 L 3.95 0 C 5.59 0 6.33 -1.05 6.33 -1.73 Z M 5.66 -4.34 C 5.66 -3.8 5.22 -2.95 4.16 -2.95 L 2.91 -2.95 L 3.39 -4.89 C 3.42 -5.02 3.44 -5.02 3.48 -5.03 C 3.55 -5.03 3.61 -5.03 3.69 -5.03 L 4.86 -5.03 C 5.03 -5.03 5.66 -5.03 5.66 -4.34 Z M 5.23 -1.86 C 5.23 -1.27 4.83 -0.37 3.72 -0.37 L 2.45 -0.37 C 2.34 -0.37 2.33 -0.37 2.27 -0.37 L 2.83 -2.67 L 4.38 -2.67 C 4.58 -2.67 5.23 -2.67 5.23 -1.86 Z M 5.23 -1.86 "/>
+</g>
+<g id="fF11-4-3-glyph-0-1">
+<path d="M 4.97 -1.95 C 4.97 -2.37 4.78 -2.69 4.61 -2.87 C 4.33 -3.16 4.14 -3.2 3.47 -3.34 L 2.86 -3.48 C 2.52 -3.56 2.3 -3.81 2.3 -4.12 C 2.3 -4.5 2.64 -5.2 3.59 -5.2 C 4.25 -5.2 4.84 -4.92 4.84 -4.03 C 4.84 -3.89 4.83 -3.75 4.83 -3.72 C 4.83 -3.61 4.94 -3.61 5.02 -3.61 C 5.17 -3.61 5.17 -3.62 5.22 -3.78 L 5.59 -5.27 C 5.59 -5.28 5.63 -5.42 5.63 -5.42 C 5.63 -5.52 5.53 -5.53 5.48 -5.53 C 5.42 -5.53 5.41 -5.53 5.31 -5.44 L 4.88 -5.08 C 4.56 -5.39 4.16 -5.53 3.63 -5.53 C 2.17 -5.53 1.45 -4.41 1.45 -3.61 C 1.45 -3.19 1.64 -2.89 1.83 -2.7 C 2.11 -2.47 2.3 -2.42 2.88 -2.3 L 3.48 -2.16 C 3.63 -2.12 4.11 -2.02 4.11 -1.44 C 4.11 -1.06 3.78 -0.23 2.77 -0.23 C 2.58 -0.23 2.06 -0.27 1.69 -0.47 C 1.25 -0.75 1.25 -1.12 1.25 -1.28 C 1.25 -1.34 1.25 -1.45 1.28 -1.61 C 1.28 -1.62 1.3 -1.69 1.3 -1.69 C 1.3 -1.8 1.19 -1.8 1.11 -1.8 C 0.95 -1.8 0.94 -1.77 0.91 -1.61 L 0.5 0.03 C 0.5 0.11 0.58 0.14 0.64 0.14 C 0.7 0.14 0.7 0.13 0.8 0.06 C 0.81 0.05 1.13 -0.22 1.25 -0.33 C 1.69 0.08 2.36 0.14 2.73 0.14 C 4.28 0.14 4.97 -1.16 4.97 -1.95 Z M 4.97 -1.95 "/>
+</g>
+<g id="fF11-4-3-glyph-1-0">
+<path d="M 2.78 1.78 C 2.78 1.73 2.75 1.69 2.73 1.64 L 1.3 -1.97 L 2.73 -5.58 C 2.75 -5.62 2.78 -5.67 2.78 -5.72 C 2.78 -5.83 2.7 -5.91 2.59 -5.91 C 2.47 -5.91 2.44 -5.81 2.41 -5.72 L 0.95 -2.11 C 0.94 -2.08 0.92 -2.02 0.92 -1.97 C 0.92 -1.92 0.94 -1.86 0.95 -1.83 L 2.41 1.78 C 2.44 1.88 2.47 1.97 2.59 1.97 C 2.7 1.97 2.78 1.89 2.78 1.78 Z M 2.78 1.78 "/>
+</g>
+<g id="fF11-4-3-glyph-1-1">
+<path d="M 2.33 -1.97 C 2.33 -2.02 2.3 -2.08 2.28 -2.11 L 0.84 -5.72 C 0.8 -5.81 0.77 -5.91 0.64 -5.91 C 0.55 -5.91 0.47 -5.83 0.47 -5.72 C 0.47 -5.67 0.48 -5.62 0.5 -5.58 L 1.94 -1.97 L 0.5 1.64 C 0.48 1.69 0.47 1.73 0.47 1.78 C 0.47 1.89 0.55 1.97 0.64 1.97 C 0.77 1.97 0.8 1.88 0.84 1.78 L 2.28 -1.83 C 2.3 -1.86 2.33 -1.92 2.33 -1.97 Z M 2.33 -1.97 "/>
+</g>
+<g id="fF11-4-3-glyph-2-0">
+<path d="M 4.86 -1.87 C 4.94 -2.2 5.03 -2.58 5.03 -2.87 C 5.03 -3.11 4.98 -3.3 4.84 -3.41 C 4.8 -3.45 4.72 -3.47 4.66 -3.47 C 4.55 -3.47 4.44 -3.42 4.36 -3.33 C 4.28 -3.25 4.25 -3.16 4.25 -3.08 C 4.25 -2.98 4.28 -2.91 4.34 -2.84 C 4.55 -2.69 4.66 -2.45 4.66 -2.19 C 4.66 -2.11 4.64 -2.02 4.63 -1.92 C 4.44 -1.23 3.95 -0.53 3.33 -0.53 C 2.91 -0.53 2.63 -0.78 2.53 -1.16 C 2.64 -1.39 2.73 -1.64 2.78 -1.87 C 2.8 -1.94 2.81 -2 2.81 -2.06 C 2.81 -2.2 2.75 -2.31 2.63 -2.31 C 2.47 -2.31 2.34 -2.12 2.31 -1.92 C 2.23 -1.67 2.2 -1.42 2.22 -1.19 C 1.94 -0.8 1.56 -0.53 1.14 -0.53 C 0.66 -0.53 0.42 -0.92 0.42 -1.44 C 0.42 -1.58 0.44 -1.72 0.47 -1.87 C 0.59 -2.34 0.86 -2.77 1.19 -3.17 C 1.2 -3.22 1.22 -3.25 1.22 -3.28 C 1.22 -3.34 1.19 -3.39 1.14 -3.42 C 1.13 -3.44 1.09 -3.44 1.06 -3.44 C 1.02 -3.44 0.94 -3.41 0.91 -3.36 C 0.58 -2.91 0.36 -2.42 0.23 -1.92 C 0.17 -1.66 0.13 -1.39 0.13 -1.12 C 0.13 -0.45 0.39 0.08 1.05 0.08 C 1.53 0.08 1.95 -0.25 2.28 -0.7 C 2.39 -0.23 2.7 0.08 3.22 0.08 C 4.06 0.08 4.63 -0.92 4.86 -1.87 Z M 4.86 -1.87 "/>
+</g>
+</g>
+<clipPath id="fF11-4-3-clip-0">
+<path clip-rule="nonzero" d="M 0.02 23 L 52 23 L 52 45 L 0.02 45 Z M 0.02 23 "/>
+</clipPath>
+<clipPath id="fF11-4-3-clip-1">
+<path clip-rule="nonzero" d="M 13 23 L 58 23 L 58 67.25 L 13 67.25 Z M 13 23 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 49.8 " transform="matrix(0.99, 0, 0, -0.99, 24.97, 64.89)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.25 -1.04 0.36 0 0 C -1.04 -0.36 -2.09 -1.24 -2.55 -3.11 " transform="matrix(0, -0.99, -0.99, 0, 24.97, 15.33)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-3-glyph-0-0" x="21.37" y="10.96"/>
+</g>
+<g clip-path="url(#fF11-4-3-clip-0)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 21.68 31.32 C 21.68 34.25 11.98 36.62 0 36.62 C -11.98 36.62 -21.69 34.25 -21.69 31.32 C -21.69 28.4 -11.98 26.02 0 26.02 C 11.98 26.02 21.68 28.4 21.68 31.32 Z M 21.68 31.32 " transform="matrix(0.99, 0, 0, -0.99, 24.97, 64.89)"/>
+</g>
+<g clip-path="url(#fF11-4-3-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 21.23 30.67 " transform="matrix(0.99, 0, 0, -0.99, 24.97, 64.89)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.24 -1.05 0.36 0 0 C -1.04 -0.36 -2.08 -1.25 -2.55 -3.11 " transform="matrix(0.56, -0.81, -0.81, -0.56, 46.16, 34.29)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF11-4-3-glyph-1-0" x="50.36" y="35.94"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF11-4-3-glyph-0-1" x="53.62" y="35.94"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF11-4-3-glyph-1-1" x="59.49" y="35.94"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -12.05 26.99 C -3.57 25.09 1.73 24.98 10.06 26.59 " transform="matrix(0.99, 0, 0, -0.99, 24.97, 64.89)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.08 1.24 -1.05 0.36 0 0 C -1.05 -0.36 -2.08 -1.24 -2.55 -3.11 " transform="matrix(0.97, -0.2, -0.2, -0.97, 35.29, 38.57)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF11-4-3-glyph-2-0" x="5.58" y="46.37"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(S_x(t)=S_x\cos\omega t-S_y\sin\omega t\), \(S_y(t)=S_y\cos\omega t+S_x\sin\omega t\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Un electrón parte en \(|S_x;+\rangle\) en un campo \(B\hat z\). Halla \(|\alpha(t)\rangle\) y \(P(S_x=+;t)\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tfrac1{\sqrt2}(e^{-i\omega t/2}|{+}\rangle+e^{i\omega t/2}|{-}\rangle)\); \(P=\cos^{2}(\omega t/2)\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Demuestra el teorema de Ehrenfest para \(H=p^{2}/2m+V(x)\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tfrac{d\langle x\rangle}{dt}=\tfrac1{i\hbar}\langle[x,H]\rangle=\tfrac{\langle p\rangle}m\); \(\tfrac{d\langle p\rangle}{dt}=\tfrac1{i\hbar}\langle[p,V]\rangle=-\langle V'\rangle\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>¿Cuándo sigue el centro de un paquete la trayectoria clásica? Analiza \(\langle V'(x)\rangle\) frente a \(V'(\langle x\rangle)\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Si \(V'\) varía poco en el ancho del paquete (\(V'''\Delta x^{2}\ll V'\)); es exacto para \(V\) hasta cuadrático.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Para la partícula libre, halla \(x_H(t)\) y muestra que \(\Delta x^{2}(t)\) crece con \(t^{2}\) (dispersión).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(x_H(t)=x_H(0)+\tfrac{p}mt\); \(\Delta x^{2}(t)=\Delta x_0^{2}+\tfrac{\Delta p^{2}}{m^{2}}t^{2}\) (sin correlación inicial).</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Sistema de dos niveles \(H=\begin{pmatrix}E_1&amp;V\\V&amp;E_2\end{pmatrix}\) con \(E_1=E_2\). Si empieza en \(|1\rangle\), ¿cuál es \(P_2(t)\)?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190" height="88" role="img" aria-label="Figura" viewBox="0 0 126.79 58.66">
+<defs>
+<g>
+<g id="fF11-4-4-glyph-0-0">
+<path d="M 2.69 -1.14 C 2.69 -1.22 2.63 -1.23 2.58 -1.23 C 2.48 -1.23 2.48 -1.2 2.42 -1.08 C 2.27 -0.7 1.88 -0.14 1.39 -0.14 C 1.22 -0.14 1.13 -0.25 1.13 -0.52 C 1.13 -0.67 1.16 -0.75 1.17 -0.86 L 1.75 -3.16 L 2.53 -3.16 C 2.67 -3.16 2.77 -3.16 2.77 -3.3 C 2.77 -3.42 2.67 -3.42 2.53 -3.42 L 1.81 -3.42 L 2.09 -4.55 C 2.13 -4.66 2.13 -4.7 2.13 -4.7 C 2.13 -4.87 2 -4.95 1.88 -4.95 C 1.59 -4.95 1.55 -4.73 1.45 -4.37 L 1.22 -3.42 L 0.45 -3.42 C 0.3 -3.42 0.2 -3.42 0.2 -3.27 C 0.2 -3.16 0.3 -3.16 0.44 -3.16 L 1.16 -3.16 L 0.67 -1.25 C 0.63 -1.05 0.55 -0.78 0.55 -0.67 C 0.55 -0.19 0.94 0.08 1.36 0.08 C 2.2 0.08 2.69 -1.03 2.69 -1.14 Z M 2.69 -1.14 "/>
+</g>
+<g id="fF11-4-4-glyph-0-1">
+<path d="M 6.27 -4.2 C 6.27 -4.87 5.63 -5.41 4.61 -5.41 L 1.94 -5.41 C 1.8 -5.41 1.69 -5.41 1.69 -5.27 C 1.69 -5.16 1.8 -5.16 1.92 -5.16 C 2.19 -5.16 2.42 -5.16 2.42 -5.02 C 2.42 -4.98 2.41 -4.98 2.39 -4.87 L 1.33 -0.62 C 1.25 -0.33 1.23 -0.27 0.67 -0.27 C 0.48 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.69 0 0.88 -0.02 1.02 -0.03 L 1.53 -0.03 C 2.3 -0.03 2.5 0 2.55 0 C 2.59 0 2.7 0 2.7 -0.16 C 2.7 -0.27 2.61 -0.27 2.47 -0.27 C 2.45 -0.27 2.31 -0.27 2.17 -0.28 C 2 -0.3 1.98 -0.31 1.98 -0.39 C 1.98 -0.42 2 -0.47 2.02 -0.52 L 2.5 -2.47 L 3.94 -2.47 C 5.08 -2.47 6.27 -3.27 6.27 -4.2 Z M 5.5 -4.37 C 5.5 -4.27 5.45 -3.56 5.02 -3.12 C 4.89 -3.02 4.52 -2.7 3.73 -2.7 L 2.53 -2.7 L 3.08 -4.86 C 3.14 -5.12 3.16 -5.16 3.48 -5.16 L 4.34 -5.16 C 5 -5.16 5.5 -4.95 5.5 -4.37 Z M 5.5 -4.37 "/>
+</g>
+<g id="fF11-4-4-glyph-1-0">
+<path d="M 5.08 -1.48 C 5.08 -1.64 4.92 -1.64 4.84 -1.64 L 2.92 -1.64 L 2.92 -3.56 C 2.92 -3.64 2.92 -3.8 2.77 -3.8 C 2.63 -3.8 2.63 -3.64 2.63 -3.56 L 2.63 -1.64 L 0.7 -1.64 C 0.63 -1.64 0.47 -1.64 0.47 -1.48 C 0.47 -1.33 0.63 -1.33 0.7 -1.33 L 2.63 -1.33 L 2.63 0.59 C 2.63 0.67 2.63 0.83 2.77 0.83 C 2.92 0.83 2.92 0.67 2.92 0.59 L 2.92 -1.33 L 4.84 -1.33 C 4.92 -1.33 5.08 -1.33 5.08 -1.48 Z M 5.08 -1.48 "/>
+</g>
+<g id="fF11-4-4-glyph-2-0">
+<path d="M 6.69 -1.48 C 6.69 -1.53 6.66 -1.56 6.63 -1.58 C 5.91 -1.73 5.38 -2.28 5.22 -2.98 C 5.22 -3.03 5.17 -3.06 5.14 -3.06 L 5 -3.06 C 4.95 -3.06 4.91 -3.02 4.91 -2.95 C 5.02 -2.42 5.31 -1.95 5.75 -1.64 L 0.7 -1.64 C 0.59 -1.64 0.55 -1.56 0.55 -1.48 C 0.55 -1.41 0.59 -1.33 0.7 -1.33 L 5.75 -1.33 C 5.31 -1.02 5.02 -0.55 4.91 -0.02 C 4.91 0.05 4.95 0.09 5 0.09 L 5.14 0.09 C 5.17 0.09 5.22 0.06 5.22 0.02 C 5.38 -0.69 5.91 -1.23 6.63 -1.39 C 6.66 -1.41 6.69 -1.44 6.69 -1.48 Z M 6.69 -1.48 "/>
+</g>
+<g id="fF11-4-4-glyph-2-1">
+<path d="M 4.97 -1.48 C 4.97 -1.64 4.83 -1.64 4.73 -1.64 L 0.97 -1.64 C 0.89 -1.64 0.75 -1.64 0.75 -1.48 C 0.75 -1.33 0.89 -1.33 0.97 -1.33 L 4.73 -1.33 C 4.83 -1.33 4.97 -1.33 4.97 -1.48 Z M 4.97 -1.48 "/>
+</g>
+<g id="fF11-4-4-glyph-3-0">
+<path d="M 3.55 0 L 3.55 -0.27 L 3.27 -0.27 C 2.52 -0.27 2.48 -0.36 2.48 -0.66 L 2.48 -5.05 C 2.48 -5.27 2.47 -5.27 2.25 -5.27 C 1.94 -4.95 1.52 -4.77 0.77 -4.77 L 0.77 -4.5 C 0.97 -4.5 1.41 -4.5 1.86 -4.72 L 1.86 -0.66 C 1.86 -0.36 1.84 -0.27 1.08 -0.27 L 0.81 -0.27 L 0.81 0 C 1.14 -0.03 1.81 -0.03 2.17 -0.03 C 2.53 -0.03 3.22 -0.03 3.55 0 Z M 3.55 0 "/>
+</g>
+</g>
+<clipPath id="fF11-4-4-clip-0">
+<path clip-rule="nonzero" d="M 6 12 L 121 12 L 121 58.32 L 6 58.32 Z M 6 12 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 95.98 0 " transform="matrix(0.99, 0, 0, -0.99, 18.04, 50.29)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 113.67, 50.29)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-4-glyph-0-0" x="117.68" y="52.73"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 33.33 " transform="matrix(0.99, 0, 0, -0.99, 18.04, 50.29)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 18.04, 16.95)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-4-glyph-0-1" x="5.86" y="11.01"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-4-glyph-1-0" x="11.19" y="12.11"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-4-glyph-2-0" x="16.75" y="12.11"/>
+<use xlink:href="#fF11-4-4-glyph-2-1" x="24.02" y="12.11"/>
+</g>
+<g clip-path="url(#fF11-4-4-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 1.16 0.17 L 2.32 0.67 L 3.48 1.49 L 4.63 2.6 L 5.79 4 L 6.95 5.62 L 8.11 7.44 L 9.27 9.4 L 10.43 11.46 L 11.59 13.57 L 12.75 15.67 L 13.91 17.71 L 15.07 19.63 L 16.22 21.4 L 17.38 22.95 L 18.54 24.26 L 19.7 25.29 L 20.86 26.02 L 22.02 26.42 L 23.18 26.48 L 24.34 26.22 L 25.5 25.62 L 26.65 24.7 L 27.81 23.5 L 28.97 22.04 L 30.13 20.35 L 31.29 18.48 L 32.45 16.49 L 33.61 14.4 L 34.76 12.29 L 35.92 10.21 L 37.08 8.2 L 38.24 6.32 L 39.4 4.61 L 40.56 3.12 L 41.72 1.89 L 42.88 0.95 L 44.04 0.33 L 45.2 0.03 L 46.36 0.06 L 47.51 0.43 L 48.67 1.13 L 49.83 2.13 L 50.99 3.41 L 52.15 4.95 L 53.31 6.7 L 54.46 8.61 L 55.62 10.64 L 56.78 12.74 L 57.94 14.84 L 59.1 16.91 L 60.26 18.89 L 61.42 20.72 L 62.58 22.37 L 63.74 23.78 L 64.9 24.92 L 66.05 25.77 L 67.21 26.3 L 68.37 26.5 L 69.53 26.36 L 70.69 25.89 L 71.85 25.1 L 73.01 24.01 L 74.17 22.65 L 75.33 21.04 L 76.49 19.24 L 77.64 17.29 L 78.8 15.23 L 79.96 13.13 L 81.12 11.02 L 82.28 8.98 L 83.44 7.04 L 84.59 5.26 L 85.75 3.68 L 86.91 2.35 L 88.07 1.29 L 89.23 0.54 L 90.39 0.11 L 91.55 0.01 " transform="matrix(0.99, 0, 0, -0.99, 18.04, 50.29)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 0 26.5 L 91.56 26.5 " transform="matrix(0.99, 0, 0, -0.99, 18.04, 50.29)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-4-4-glyph-3-0" x="11.15" y="26.49"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(P_2(t)=\sin^{2}(Vt/\hbar)\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Aplícalo al amoníaco: la inversión del NH\(_3\) tiene \(2V=9.8\times10^{-5}\,\mathrm{eV}\). ¿Con qué frecuencia oscila?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(23.7\,\mathrm{GHz}\) (el máser de amoníaco)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Las oscilaciones de neutrinos: con \(\Delta m^{2}c^{4}=2.5\times10^{-3}\,\mathrm{eV^2}\) y \(E=1\,\mathrm{GeV}\), ¿a qué distancia es máxima la conversión? (\(L=\pi\cdot2\hbar cE/\Delta m^{2}c^{4}\).)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(496\,\mathrm{km}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Muestra que \(\dfrac{d}{dt}\langle A\rangle=\dfrac1{i\hbar}\langle[A,H]\rangle+\langle\partial_tA\rangle\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Derivando \(\langle\alpha(t)|A(t)|\alpha(t)\rangle\) con la ecuación de Schrödinger.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Demuestra el teorema del virial cuántico: en un estado estacionario \(2\langle T\rangle=\langle\boldsymbol{x}\cdot\nabla V\rangle\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\tfrac{d}{dt}\langle\boldsymbol{x}\cdot\boldsymbol{p}\rangle=0\) en un estado estacionario, y \(\tfrac1{i\hbar}[\boldsymbol{x}\cdot\boldsymbol{p},H]=2T-\boldsymbol{x}\cdot\nabla V\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>Usa el virial para el oscilador armónico y el átomo de hidrógeno: ¿qué relación hay entre \(\langle T\rangle\) y \(\langle V\rangle\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Oscilador (\(V\propto x^{2}\)): \(\langle T\rangle=\langle V\rangle\). Hidrógeno (\(V\propto1/r\)): \(2\langle T\rangle=-\langle V\rangle\), \(E=-\langle T\rangle\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>Muestra que \(e^{-i\phi S_z/\hbar}\) rota el espín un ángulo \(\phi\) alrededor de \(z\). ¿Qué pasa con \(\phi=2\pi\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Usando \(e^{i\phi S_z/\hbar}S_xe^{-i\phi S_z/\hbar}=S_x\cos\phi-S_y\sin\phi\). Con \(\phi=2\pi\) el ket cambia de signo: \(|\alpha\rangle\to-|\alpha\rangle\).</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra que si \([A,H]=0\) y \(A\) no depende del tiempo, la distribución de probabilidad de \(A\) no cambia.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Si \([A,H]=0\), \(U\) no mezcla autoespacios de \(A\): \(|\langle a|\alpha(t)\rangle|^{2}=|\langle a|\alpha\rangle|^{2}\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Demuestra la relación de incertidumbre energía-tiempo \(\Delta E\,\tau_A\ge\hbar/2\) definiendo</p><div class="nw-eq">\[\tau_A=\frac{\Delta A}{|d\langle A\rangle/dt|}.\]</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Robertson con \(B=H\): \(\Delta A\Delta E\ge\tfrac\hbar2|d\langle A\rangle/dt|\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Un protón en resonancia magnética (\(\gamma_p=2.68\times10^{8}\,\mathrm{rad/(s\cdot T)}\)) en \(1.5\,\mathrm{T}\). ¿Qué frecuencia de precesión tiene?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(64.0\,\mathrm{MHz}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>En un pozo infinito, un estado \(\tfrac1{\sqrt2}(\psi_1+\psi_2)\) para un electrón con \(a=1\,\mathrm{nm}\). ¿Con qué periodo oscila \(\langle x\rangle\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3.67\times10^{-15}\,\mathrm{s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>Muestra que \(\langle x\rangle\) en el oscilador armónico oscila como \(x_0\cos\omega t+\tfrac{p_0}{m\omega}\sin\omega t\) para cualquier estado.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Con \(\dot x=p/m\), \(\dot p=-m\omega^{2}x\) (Heisenberg), lineales: \(x_H(t)=x\cos\omega t+\tfrac{p}{m\omega}\sin\omega t\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>¿Cuál es la frecuencia de la transición de \(21\,\mathrm{cm}\) del hidrógeno y qué periodo tiene la oscilación de fase correspondiente?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(f=\) \(1.42\,\mathrm{GHz}\); \(T=\) \(7.04\times10^{-10}\,\mathrm{s}\)</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="F11-4"><a class="nw-pdf" href="../../repasos/fis-06/Teoria_F11-4.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/fis-06/Basicos_F11-4.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/fis-06/Practica_F11-4.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/fis-06/Respuestas_F11-4.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="F11-4"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../fis-06/F11-3.html">← <span data-en="Position, momentum and wave functions">Posición, momento y funciones de onda</span></a><a href="../fis-07/F11-5.html"><span data-en="Wells, barriers and tunnelling">Pozos, barreras y efecto túnel</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

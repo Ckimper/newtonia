@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Resistance, power and electrical safety | Newtonia">Resistencia, potencia y seguridad eléctrica | Newtonia</title>
+<meta name="description" content="Lección I8.3 de Newtonia: Resistencia, potencia y seguridad eléctrica. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#i8" data-en="8. Electricity and circuits">8. Electricidad y circuitos</a></p><h1 class="frsm-title" data-en="Resistance, power and electrical safety">Resistencia, potencia y seguridad eléctrica</h1><p class="frsm-lead"><span data-en="Lesson I8.3">Lección I8.3</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>¿Por qué se calienta un cable cuando pasa mucha corriente? ¿Cuánto cuesta dejar encendido un calentador? ¿Por qué una corriente pequeña puede ser mortal? Aquí se conecta el voltaje con el flujo de carga (corriente) y con la energía que se transforma.</p><h3>Ideas fundamentales</h3><p>La <b>corriente</b> es la carga que pasa por segundo: \(I=\Delta Q/\Delta t\). En un metal la llevan los electrones, que avanzan lentamente (velocidad de deriva de fracciones de mm/s) aunque la señal viaje casi a la rapidez de la luz.</p><p><b>Ley de Ohm:</b> en muchos materiales la corriente es proporcional al voltaje, \(V=IR\). La resistencia de un alambre depende del material (resistividad \(\rho\)) y de la forma:</p><div class="nw-eq">\[R=\rho\frac{L}{A}.\]</div><p>La resistencia de los metales aumenta con la temperatura: \(R=R_0(1+\alpha\,\Delta T)\).</p><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322" height="100" role="img" aria-label="Figura" viewBox="0 0 214.74 66.69">
+<defs>
+<g>
+<g id="fI8-3-4-glyph-0-0">
+<path d="M 8.34 -7.28 C 8.34 -7.37 8.3 -7.42 8.2 -7.42 C 7.92 -7.42 7.61 -7.39 7.31 -7.39 C 6.95 -7.39 6.59 -7.42 6.25 -7.42 C 6.17 -7.42 6.03 -7.42 6.03 -7.2 C 6.03 -7.09 6.14 -7.08 6.22 -7.08 C 6.5 -7.06 6.72 -6.95 6.72 -6.72 C 6.72 -6.56 6.55 -6.31 6.55 -6.31 L 3.22 -1.02 L 2.47 -6.75 C 2.47 -6.94 2.72 -7.08 3.22 -7.08 C 3.38 -7.08 3.5 -7.08 3.5 -7.3 C 3.5 -7.39 3.41 -7.42 3.34 -7.42 C 2.91 -7.42 2.44 -7.39 2 -7.39 C 1.8 -7.39 1.59 -7.39 1.41 -7.39 C 1.2 -7.39 1 -7.42 0.81 -7.42 C 0.73 -7.42 0.61 -7.42 0.61 -7.2 C 0.61 -7.08 0.7 -7.08 0.88 -7.08 C 1.48 -7.08 1.5 -6.98 1.53 -6.72 L 2.39 -0.02 C 2.42 0.2 2.47 0.23 2.61 0.23 C 2.78 0.23 2.83 0.19 2.91 0.05 L 6.81 -6.17 C 7.36 -7.03 7.81 -7.06 8.2 -7.08 C 8.34 -7.09 8.34 -7.28 8.34 -7.28 Z M 8.34 -7.28 "/>
+</g>
+<g id="fI8-3-4-glyph-0-1">
+<path d="M 7.02 -6 C 7.02 -5.64 6.84 -4.89 6.42 -4.47 C 6.14 -4.19 5.56 -3.83 4.58 -3.83 L 3.36 -3.83 L 4.08 -6.67 C 4.14 -6.92 4.17 -7.03 4.38 -7.06 C 4.47 -7.08 4.83 -7.08 5.03 -7.08 C 5.81 -7.08 7.02 -7.08 7.02 -6 Z M 8.2 -1.02 C 8.2 -1.14 8.06 -1.14 8.06 -1.14 C 7.97 -1.14 7.95 -1.06 7.92 -0.98 C 7.66 -0.19 7.19 0 6.94 0 C 6.58 0 6.5 -0.23 6.5 -0.66 C 6.5 -1 6.56 -1.55 6.61 -1.91 C 6.64 -2.05 6.66 -2.27 6.66 -2.41 C 6.66 -3.25 5.92 -3.58 5.64 -3.69 C 6.73 -3.94 8.03 -4.69 8.03 -5.78 C 8.03 -6.72 7.05 -7.42 5.63 -7.42 L 2.53 -7.42 C 2.31 -7.42 2.22 -7.42 2.22 -7.2 C 2.22 -7.08 2.31 -7.08 2.52 -7.08 C 2.52 -7.08 2.75 -7.08 2.94 -7.06 C 3.13 -7.03 3.22 -7.03 3.22 -6.89 C 3.22 -6.84 3.22 -6.81 3.19 -6.67 L 1.73 -0.84 C 1.63 -0.42 1.59 -0.34 0.73 -0.34 C 0.55 -0.34 0.44 -0.34 0.44 -0.12 C 0.44 0 0.59 0 0.59 0 L 1.97 -0.03 L 3.34 0 C 3.44 0 3.56 0 3.56 -0.22 C 3.56 -0.34 3.47 -0.34 3.27 -0.34 C 2.86 -0.34 2.55 -0.34 2.55 -0.53 C 2.55 -0.59 2.58 -0.66 2.58 -0.72 L 3.3 -3.59 L 4.59 -3.59 C 5.58 -3.59 5.78 -2.98 5.78 -2.61 C 5.78 -2.44 5.69 -2.11 5.63 -1.86 C 5.55 -1.55 5.45 -1.16 5.45 -0.94 C 5.45 0.23 6.75 0.23 6.89 0.23 C 7.81 0.23 8.2 -0.86 8.2 -1.02 Z M 8.2 -1.02 "/>
+</g>
+<g id="fI8-3-4-glyph-1-0">
+<path d="M 4.05 -5.31 C 4.05 -5.31 4.03 -5.42 3.91 -5.42 C 3.78 -5.42 3.55 -5.41 3.41 -5.39 L 2.31 -5.39 C 2.2 -5.41 1.92 -5.42 1.81 -5.42 C 1.78 -5.42 1.66 -5.42 1.66 -5.27 C 1.66 -5.16 1.75 -5.16 1.91 -5.16 C 2.41 -5.16 2.41 -5.11 2.41 -5.02 C 2.41 -5.02 2.41 -4.95 2.38 -4.83 L 1.31 -0.62 C 1.25 -0.34 1.22 -0.27 0.64 -0.27 C 0.44 -0.27 0.36 -0.27 0.36 -0.11 C 0.36 -0.08 0.39 0 0.48 0 C 0.59 0 0.86 -0.02 0.97 -0.03 L 2.08 -0.03 C 2.19 -0.02 2.47 0 2.59 0 C 2.64 0 2.75 0 2.75 -0.16 C 2.75 -0.27 2.66 -0.27 2.48 -0.27 C 2.36 -0.27 2.31 -0.27 2.19 -0.28 C 2.05 -0.3 1.98 -0.3 1.98 -0.39 C 1.98 -0.42 2 -0.42 2.02 -0.55 L 3.08 -4.8 C 3.16 -5.08 3.17 -5.16 3.77 -5.16 C 3.94 -5.16 4.05 -5.16 4.05 -5.31 Z M 4.05 -5.31 "/>
+</g>
+<g id="fI8-3-4-glyph-1-1">
+<path d="M 6.06 -0.16 C 6.06 -0.27 5.97 -0.27 5.83 -0.27 C 5.39 -0.27 5.39 -0.33 5.36 -0.53 L 4.73 -5.44 C 4.72 -5.61 4.7 -5.67 4.58 -5.67 C 4.42 -5.67 4.38 -5.59 4.33 -5.52 L 1.47 -0.94 C 1.11 -0.36 0.78 -0.28 0.48 -0.27 C 0.41 -0.25 0.31 -0.25 0.31 -0.11 C 0.31 -0.09 0.33 0 0.42 0 C 0.5 0 0.55 -0.03 1.11 -0.03 C 1.64 -0.03 1.83 0 1.86 0 C 1.91 0 2.03 0 2.03 -0.16 C 2.03 -0.25 1.92 -0.27 1.88 -0.27 C 1.72 -0.27 1.55 -0.33 1.55 -0.52 C 1.55 -0.62 1.61 -0.73 1.77 -0.95 L 2.3 -1.83 L 4.48 -1.83 L 4.64 -0.48 C 4.64 -0.37 4.5 -0.27 4.13 -0.27 C 4.02 -0.27 3.91 -0.27 3.91 -0.11 C 3.91 -0.11 3.91 0 4.05 0 C 4.13 0 4.42 -0.02 4.5 -0.03 L 5 -0.03 C 5.7 -0.03 5.84 0 5.91 0 C 5.94 0 6.06 0 6.06 -0.16 Z M 4.44 -2.09 L 2.47 -2.09 L 4.11 -4.7 Z M 4.44 -2.09 "/>
+</g>
+<g id="fI8-3-4-glyph-1-2">
+<path d="M 5.39 -1.95 C 5.39 -2.03 5.33 -2.06 5.28 -2.06 C 5.19 -2.06 5.17 -2.02 5.13 -1.89 C 4.83 -1.16 4.5 -0.27 3.08 -0.27 L 2.06 -0.27 C 2 -0.28 1.97 -0.28 1.97 -0.33 C 1.97 -0.39 1.98 -0.45 2 -0.52 L 3.08 -4.8 C 3.16 -5.08 3.17 -5.16 3.89 -5.16 C 4.13 -5.16 4.2 -5.16 4.2 -5.31 C 4.2 -5.31 4.19 -5.42 4.06 -5.42 C 3.89 -5.42 3.66 -5.41 3.5 -5.39 L 2.92 -5.39 C 2.09 -5.39 1.91 -5.42 1.84 -5.42 C 1.81 -5.42 1.69 -5.42 1.69 -5.27 C 1.69 -5.16 1.8 -5.16 1.92 -5.16 C 2.19 -5.16 2.41 -5.16 2.41 -5.03 C 2.41 -5 2.41 -5 2.38 -4.89 L 1.31 -0.62 C 1.25 -0.33 1.23 -0.27 0.64 -0.27 C 0.48 -0.27 0.39 -0.27 0.39 -0.11 C 0.39 0 0.5 0 0.64 0 L 4.47 0 C 4.67 0 4.67 -0.02 4.73 -0.16 C 4.81 -0.37 5.39 -1.87 5.39 -1.95 Z M 5.39 -1.95 "/>
+</g>
+</g>
+<clipPath id="fI8-3-4-clip-0">
+<path clip-rule="nonzero" d="M 196 23 L 214.11 23 L 214.11 63 L 196 63 Z M 196 23 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 15.73 M 0 27.64 L 0 43.37 L 53.01 43.37 L 53.01 37.56 M 53.01 5.81 L 53.01 0 L 0 0 " transform="matrix(1, 0, 0, -1, 28.25, 64.21)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 23.65 L 0 27.64 M 0 19.72 L 0 15.73 " transform="matrix(1, 0, 0, -1, 28.25, 64.21)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -5.95 23.65 L 5.95 23.65 M -11.91 19.72 L 11.91 19.72 " transform="matrix(1, 0, 0, -1, 28.25, 64.21)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI8-3-4-glyph-0-0" x="4.4" y="44.96"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="bevel" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 53.01 37.96 L 58.96 34.92 L 47.05 29.62 L 58.96 24.33 L 47.05 19.04 L 58.96 13.75 L 47.05 8.46 L 53.01 5.41 " transform="matrix(1, 0, 0, -1, 28.25, 64.21)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI8-3-4-glyph-0-1" x="89.59" y="44.96"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 16.87 49.4 L 31.88 49.4 " transform="matrix(1, 0, 0, -1, 28.25, 64.21)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.65 Z M 5.67 0 " transform="matrix(1, 0, 0, -1, 57.45, 15.04)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI8-3-4-glyph-1-0" x="52.5" y="11.02"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 112.04 21.69 C 112.04 26.34 110.42 30.12 108.43 30.12 C 106.43 30.12 104.81 26.34 104.81 21.69 C 104.81 17.03 106.43 13.25 108.43 13.25 C 110.42 13.25 112.04 17.03 112.04 21.69 Z M 112.04 21.69 " transform="matrix(1, 0, 0, -1, 28.25, 64.21)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 108.43 30.12 L 180.71 30.12 M 108.43 13.25 L 180.71 13.25 " transform="matrix(1, 0, 0, -1, 28.25, 64.21)"/>
+<g clip-path="url(#fI8-3-4-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 180.71 30.12 C 182.71 30.12 184.32 26.34 184.32 21.69 C 184.32 17.03 182.71 13.25 180.71 13.25 " transform="matrix(1, 0, 0, -1, 28.25, 64.21)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI8-3-4-glyph-1-1" x="133.03" y="59.72"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 108.82 36.14 L 180.31 36.14 " transform="matrix(1, 0, 0, -1, 28.25, 64.21)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-1, 0, 0, 1, 136.38, 28.23)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(1, 0, 0, -1, 207.94, 28.23)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI8-3-4-glyph-1-2" x="169.29" y="24.41"/>
+</g>
+</svg>
+</div></div><p><b>Potencia:</b> la energía eléctrica que se transforma por segundo es \(P=IV=I^{2}R=V^{2}/R\). Las compañías cobran por energía en kWh (\(1\,\mathrm{kWh}=3.6\times10^{6}\,\mathrm{J}\)).</p><p><b>Corriente alterna:</b> en las casas el voltaje oscila (60 Hz en Puerto Rico y EE.UU.). Se usan valores eficaces: \(V_{\text{rms}}=V_0/\sqrt2\), y con ellos \(P=I_{\text{rms}}V_{\text{rms}}\).</p><p><b>Seguridad:</b> el daño lo causa la corriente que atraviesa el cuerpo. Unos \(10\,\mathrm{mA}\) impiden soltar el objeto y unos \(100\,\mathrm{mA}\) por el corazón pueden causar fibrilación. La piel seca tiene resistencia alta; mojada, mucho menor. Los fusibles y cortacircuitos protegen contra corrientes excesivas; la tierra y los interruptores GFCI, contra descargas.</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>\(I=\Delta Q/\Delta t\); \(V=IR\); \(R=\rho L/A\); \(P=IV=I^{2}R=V^{2}/R\). En alterna, con valores rms.</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Cantidad</b></td><td><b>Símbolo</b></td><td><b>Unidad SI</b></td></tr><tr><td>Corriente</td><td>\(I\)</td><td>A (ampere) = C/s</td></tr><tr><td>Resistencia</td><td>\(R\)</td><td>\(\Omega\) (ohm) = V/A</td></tr><tr><td>Resistividad</td><td>\(\rho\)</td><td>\(\Omega\cdot\)m</td></tr><tr><td>Coeficiente de temperatura</td><td>\(\alpha\)</td><td>\(1/{}^{\circ}\)C</td></tr><tr><td>Potencia</td><td>\(P\)</td><td>W</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>\(I=\dfrac{\Delta Q}{\Delta t}\); en un alambre, \(I=nqAv_d\) (\(n\) = portadores por m\(^3\)).</li><li>Ohm (materiales óhmicos): \(V=IR\). Alambre: \(R=\rho\dfrac{L}{A}\). Temperatura: \(R=R_0(1+\alpha\,\Delta T)\).</li><li>Potencia: \(P=IV=I^{2}R=\dfrac{V^{2}}{R}\). Energía: \(E=Pt\).</li><li>Alterna: \(V_{\text{rms}}=\dfrac{V_0}{\sqrt2}\), \(I_{\text{rms}}=\dfrac{I_0}{\sqrt2}\), \(P_{\text{media}}=I_{\text{rms}}V_{\text{rms}}\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: calentador de agua</h4><p>Un calentador de \(4500\,\mathrm{W}\) funciona a \(240\,\mathrm{V}\) unas \(3.0\,\mathrm{h}\) al día. ¿Qué corriente usa, qué resistencia tiene y cuánto cuesta al mes (30 días) a \(\$0.25\) el kWh?</p><p><b>Solución.</b> \(I=4500/240=18.8\,\mathrm{A}\); \(R=240^{2}/4500=12.8\,\mathrm{\Omega}\); energía \(=4.5(3.0)(30)=405\,\mathrm{kWh}\); costo \(=\$101\).</p><p><b>Verificación.</b> \(I^{2}R=18.8^{2}(12.8)=4500\,\mathrm{W}\). Por eso estos aparatos necesitan un circuito propio de 240 V.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Pensar que la corriente «se gasta» en una resistencia (la energía sí se transforma; la corriente no).</li><li>Confundir resistencia (\(\Omega\)) con resistividad (\(\Omega\cdot\)m).</li><li>Usar el diámetro en vez del radio al calcular \(A=\pi r^{2}\).</li><li>Usar la amplitud \(V_0\) en vez del valor rms en la potencia media.</li><li>Creer que el voltaje es lo peligroso por sí solo: es la corriente por el cuerpo.</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lección I8.2 (potencial eléctrico).</p><p><b>Sigue con:</b> lección I8.4, circuitos DC y reglas de Kirchhoff.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(I=\dfrac{\Delta Q}{\Delta t}\),  \(I=nqAv_d\)</td><td>\(V=IR\),  \(R=\rho\dfrac{L}{A}\)</td></tr><tr><td>\(R=R_0(1+\alpha\,\Delta T)\)</td><td>\(P=IV=I^{2}R=\dfrac{V^{2}}{R}\),  \(E=Pt\)</td></tr><tr><td>\(V_{\text{rms}}=\dfrac{V_0}{\sqrt2}\)</td><td>\(1\,\mathrm{kWh}=3.6\times10^{6}\,\mathrm{J}\)</td></tr></table></div><p><b>Idea clave:</b> \(V=IR\) y \(P=IV\); la energía se cobra en kWh.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Dos bombillas a \(120\,\mathrm{V}\): una de \(60\,\mathrm{W}\) y otra de \(100\,\mathrm{W}\). ¿Cuál tiene mayor resistencia?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="142" height="87" role="img" aria-label="Figura" viewBox="0 0 94.51 57.98">
+<defs>
+<g>
+<g id="fI8-3-1-glyph-0-0">
+<path d="M 8.34 -7.28 C 8.34 -7.37 8.3 -7.42 8.2 -7.42 C 7.92 -7.42 7.61 -7.39 7.31 -7.39 C 6.95 -7.39 6.59 -7.42 6.25 -7.42 C 6.17 -7.42 6.03 -7.42 6.03 -7.2 C 6.03 -7.09 6.14 -7.08 6.22 -7.08 C 6.5 -7.06 6.72 -6.95 6.72 -6.72 C 6.72 -6.56 6.55 -6.31 6.55 -6.31 L 3.22 -1.02 L 2.47 -6.75 C 2.47 -6.94 2.72 -7.08 3.22 -7.08 C 3.38 -7.08 3.5 -7.08 3.5 -7.3 C 3.5 -7.39 3.41 -7.42 3.34 -7.42 C 2.91 -7.42 2.44 -7.39 2 -7.39 C 1.8 -7.39 1.59 -7.39 1.41 -7.39 C 1.2 -7.39 1 -7.42 0.81 -7.42 C 0.73 -7.42 0.61 -7.42 0.61 -7.2 C 0.61 -7.08 0.7 -7.08 0.88 -7.08 C 1.48 -7.08 1.5 -6.98 1.53 -6.72 L 2.39 -0.02 C 2.42 0.2 2.47 0.23 2.61 0.23 C 2.78 0.23 2.83 0.19 2.91 0.05 L 6.81 -6.17 C 7.36 -7.03 7.81 -7.06 8.2 -7.08 C 8.34 -7.09 8.34 -7.28 8.34 -7.28 Z M 8.34 -7.28 "/>
+</g>
+<g id="fI8-3-1-glyph-0-1">
+<path d="M 7.02 -6 C 7.02 -5.64 6.84 -4.89 6.42 -4.47 C 6.14 -4.19 5.56 -3.83 4.58 -3.83 L 3.36 -3.83 L 4.08 -6.67 C 4.14 -6.92 4.17 -7.03 4.38 -7.06 C 4.47 -7.08 4.83 -7.08 5.03 -7.08 C 5.81 -7.08 7.02 -7.08 7.02 -6 Z M 8.2 -1.02 C 8.2 -1.14 8.06 -1.14 8.06 -1.14 C 7.97 -1.14 7.95 -1.06 7.92 -0.98 C 7.66 -0.19 7.19 0 6.94 0 C 6.58 0 6.5 -0.23 6.5 -0.66 C 6.5 -1 6.56 -1.55 6.61 -1.91 C 6.64 -2.05 6.66 -2.27 6.66 -2.41 C 6.66 -3.25 5.92 -3.58 5.64 -3.69 C 6.73 -3.94 8.03 -4.69 8.03 -5.78 C 8.03 -6.72 7.05 -7.42 5.63 -7.42 L 2.53 -7.42 C 2.31 -7.42 2.22 -7.42 2.22 -7.2 C 2.22 -7.08 2.31 -7.08 2.52 -7.08 C 2.52 -7.08 2.75 -7.08 2.94 -7.06 C 3.13 -7.03 3.22 -7.03 3.22 -6.89 C 3.22 -6.84 3.22 -6.81 3.19 -6.67 L 1.73 -0.84 C 1.63 -0.42 1.59 -0.34 0.73 -0.34 C 0.55 -0.34 0.44 -0.34 0.44 -0.12 C 0.44 0 0.59 0 0.59 0 L 1.97 -0.03 L 3.34 0 C 3.44 0 3.56 0 3.56 -0.22 C 3.56 -0.34 3.47 -0.34 3.27 -0.34 C 2.86 -0.34 2.55 -0.34 2.55 -0.53 C 2.55 -0.59 2.58 -0.66 2.58 -0.72 L 3.3 -3.59 L 4.59 -3.59 C 5.58 -3.59 5.78 -2.98 5.78 -2.61 C 5.78 -2.44 5.69 -2.11 5.63 -1.86 C 5.55 -1.55 5.45 -1.16 5.45 -0.94 C 5.45 0.23 6.75 0.23 6.89 0.23 C 7.81 0.23 8.2 -0.86 8.2 -1.02 Z M 8.2 -1.02 "/>
+</g>
+<g id="fI8-3-1-glyph-1-0">
+<path d="M 4.03 -5.3 C 4.03 -5.3 4.03 -5.41 3.89 -5.41 C 3.78 -5.41 3.53 -5.39 3.41 -5.39 L 2.31 -5.39 C 2.2 -5.39 1.92 -5.41 1.81 -5.41 C 1.78 -5.41 1.64 -5.41 1.64 -5.27 C 1.64 -5.16 1.75 -5.16 1.91 -5.16 C 2.41 -5.16 2.41 -5.11 2.41 -5 C 2.41 -5 2.41 -4.95 2.38 -4.83 L 1.31 -0.62 C 1.25 -0.34 1.22 -0.27 0.64 -0.27 C 0.44 -0.27 0.36 -0.27 0.36 -0.11 C 0.36 -0.08 0.39 0 0.48 0 C 0.59 0 0.86 -0.02 0.97 -0.03 L 2.08 -0.03 C 2.19 -0.02 2.47 0 2.58 0 C 2.63 0 2.73 0 2.73 -0.16 C 2.73 -0.27 2.64 -0.27 2.48 -0.27 C 2.36 -0.27 2.31 -0.27 2.17 -0.28 C 2.05 -0.3 1.98 -0.3 1.98 -0.39 C 1.98 -0.42 1.98 -0.42 2.02 -0.53 L 3.08 -4.8 C 3.14 -5.06 3.16 -5.16 3.75 -5.16 C 3.94 -5.16 4.03 -5.16 4.03 -5.3 Z M 4.03 -5.3 "/>
+</g>
+</g>
+<clipPath id="fI8-3-1-clip-0">
+<path clip-rule="nonzero" d="M 23 14 L 78 14 L 78 57.82 L 23 57.82 Z M 23 14 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#fI8-3-1-clip-0)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 11.9 M 0 23.81 L 0 35.72 L 43.65 35.72 L 43.66 33.73 M 43.66 1.99 L 43.65 0 L 0 0 " transform="matrix(0.99, 0, 0, -0.99, 28.76, 55.64)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 19.82 L 0 23.81 M 0 15.89 L 0 11.9 " transform="matrix(0.99, 0, 0, -0.99, 28.76, 55.64)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -5.95 19.82 L 5.95 19.82 M -11.91 15.89 L 11.9 15.89 " transform="matrix(0.99, 0, 0, -0.99, 28.76, 55.64)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI8-3-1-glyph-0-0" x="4.49" y="40.21"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="bevel" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 43.65 34.13 L 49.6 31.09 L 37.7 25.79 L 49.6 20.5 L 37.7 15.21 L 49.6 9.92 L 37.7 4.63 L 43.65 1.59 " transform="matrix(0.99, 0, 0, -0.99, 28.76, 55.64)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI8-3-1-glyph-0-1" x="81.2" y="40.21"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 13.89 40.68 L 25.5 40.68 " transform="matrix(0.99, 0, 0, -0.99, 28.76, 55.64)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.65 Z M 5.67 0 " transform="matrix(0.99, 0, 0, -0.99, 51.6, 15.17)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI8-3-1-glyph-1-0" x="48.34" y="11.16"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(P=\dfrac{V^{2}}{R}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>La de 60 W: con el mismo voltaje, menor potencia implica mayor resistencia (\(R=V^{2}/P\)).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Por un alambre pasan \(12\,\mathrm{C}\) en \(4.0\,\mathrm{s}\). ¿Cuál es la corriente? ¿Cuántos electrones por segundo son?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(I=\dfrac{\Delta Q}{\Delta t}\),  \(n=\dfrac{I}{e}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(I=\) \(3.00\,\mathrm{A}\); \(n=\) \(1.88\times10^{19}\,\mathrm{s^{-1}}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Una resistencia de \(220\,\mathrm{\Omega}\) se conecta a \(9.0\,\mathrm{V}\). ¿Qué corriente pasa?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(I=\dfrac{V}{R}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.0409\,\mathrm{A}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>¿Qué resistencia tiene un alambre de cobre de \(20\,\mathrm{m}\) y \(1.0\,\mathrm{mm}\) de diámetro?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="111" height="71" role="img" aria-label="Figura" viewBox="0 0 73.69 47.07">
+<defs>
+<g>
+<g id="fI8-3-2-glyph-0-0">
+<path d="M 5.97 -0.16 C 5.97 -0.27 5.88 -0.27 5.75 -0.27 C 5.31 -0.27 5.31 -0.33 5.28 -0.53 L 4.67 -5.36 C 4.64 -5.53 4.64 -5.58 4.5 -5.58 C 4.36 -5.58 4.31 -5.5 4.27 -5.42 L 1.45 -0.94 C 1.09 -0.36 0.77 -0.28 0.48 -0.27 C 0.41 -0.25 0.31 -0.25 0.31 -0.11 C 0.31 -0.09 0.33 0 0.42 0 C 0.5 0 0.55 -0.03 1.09 -0.03 C 1.63 -0.03 1.8 0 1.84 0 C 1.88 0 2 0 2 -0.16 C 2 -0.25 1.89 -0.27 1.86 -0.27 C 1.69 -0.27 1.53 -0.33 1.53 -0.5 C 1.53 -0.62 1.59 -0.72 1.73 -0.95 L 2.27 -1.81 L 4.41 -1.81 L 4.58 -0.48 C 4.58 -0.37 4.44 -0.27 4.06 -0.27 C 3.95 -0.27 3.84 -0.27 3.84 -0.11 C 3.84 -0.11 3.86 0 3.98 0 C 4.06 0 4.36 -0.02 4.42 -0.03 L 4.92 -0.03 C 5.63 -0.03 5.75 0 5.81 0 C 5.84 0 5.97 0 5.97 -0.16 Z M 4.38 -2.06 L 2.44 -2.06 L 4.05 -4.64 Z M 4.38 -2.06 "/>
+</g>
+<g id="fI8-3-2-glyph-0-1">
+<path d="M 5.31 -1.92 C 5.31 -2 5.25 -2.03 5.2 -2.03 C 5.11 -2.03 5.09 -1.98 5.05 -1.86 C 4.77 -1.14 4.42 -0.27 3.03 -0.27 L 2.03 -0.27 C 1.97 -0.28 1.94 -0.28 1.94 -0.33 C 1.94 -0.39 1.95 -0.45 1.97 -0.5 L 3.03 -4.73 C 3.11 -5 3.13 -5.08 3.84 -5.08 C 4.06 -5.08 4.14 -5.08 4.14 -5.23 C 4.14 -5.23 4.13 -5.34 4 -5.34 C 3.84 -5.34 3.61 -5.33 3.44 -5.31 L 2.88 -5.31 C 2.06 -5.31 1.88 -5.34 1.83 -5.34 C 1.8 -5.34 1.67 -5.34 1.67 -5.19 C 1.67 -5.08 1.77 -5.08 1.89 -5.08 C 2.16 -5.08 2.38 -5.08 2.38 -4.95 C 2.38 -4.92 2.38 -4.92 2.34 -4.81 L 1.3 -0.62 C 1.23 -0.33 1.22 -0.27 0.64 -0.27 C 0.48 -0.27 0.39 -0.27 0.39 -0.11 C 0.39 0 0.5 0 0.63 0 L 4.41 0 C 4.59 0 4.61 -0.02 4.67 -0.16 C 4.75 -0.37 5.31 -1.84 5.31 -1.92 Z M 5.31 -1.92 "/>
+</g>
+</g>
+<clipPath id="fI8-3-2-clip-0">
+<path clip-rule="nonzero" d="M 0.56 8 L 24 8 L 24 45 L 0.56 45 Z M 0.56 8 "/>
+</clipPath>
+<clipPath id="fI8-3-2-clip-1">
+<path clip-rule="nonzero" d="M 56 8 L 72.83 8 L 72.83 45 L 56 45 Z M 56 8 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#fI8-3-2-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 2.97 0 C 2.97 3.84 1.64 6.94 0 6.94 C -1.64 6.94 -2.98 3.84 -2.98 0 C -2.98 -3.83 -1.64 -6.95 0 -6.95 C 1.64 -6.95 2.97 -3.83 2.97 0 Z M 2.97 0 " transform="matrix(0.98, 0, 0, -0.98, 9.19, 26.3)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 6.94 L 59.53 6.94 M 0 -6.95 L 59.53 -6.95 " transform="matrix(0.98, 0, 0, -0.98, 9.19, 26.3)"/>
+<g clip-path="url(#fI8-3-2-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 59.53 6.94 C 61.17 6.94 62.5 3.84 62.5 0 C 62.5 -3.83 61.17 -6.95 59.53 -6.95 " transform="matrix(0.98, 0, 0, -0.98, 9.19, 26.3)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI8-3-2-glyph-0-0" x="6.08" y="40.64"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.4 11.91 L 59.13 11.91 " transform="matrix(0.98, 0, 0, -0.98, 9.19, 26.3)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(-0.98, 0, 0, 0.98, 9.39, 14.62)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.95 -2.07 -2.39 " transform="matrix(0.98, 0, 0, -0.98, 67.37, 14.62)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI8-3-2-glyph-0-1" x="35.56" y="10.86"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(R=\rho\dfrac{L}{A}\),  \(A=\pi r^{2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.438\,\mathrm{\Omega}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Un alambre de cobre tiene \(0.50\,\mathrm{\Omega}\) a \(20^{\circ}\)C. ¿Cuánto tiene a \(80^{\circ}\)C? (\(\alpha=3.9\times10^{-3}\).)</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(R=R_0(1+\alpha\,\Delta T)\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.617\,\mathrm{\Omega}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Un tostador toma \(8.0\,\mathrm{A}\) a \(120\,\mathrm{V}\). ¿Qué potencia consume?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(P=IV\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(960\,\mathrm{W}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>¿Qué potencia disipa una resistencia de \(50\,\mathrm{\Omega}\) por la que pasan \(0.40\,\mathrm{A}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(P=I^{2}R\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(8.00\,\mathrm{W}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>¿Qué resistencia tiene una bombilla de \(75\,\mathrm{W}\) a \(120\,\mathrm{V}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(R=\dfrac{V^{2}}{P}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(192\,\mathrm{\Omega}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Un televisor de \(150\,\mathrm{W}\) está encendido \(5.0\,\mathrm{h}\) al día durante 30 días. ¿Cuántos kWh consume? ¿Cuánto cuesta a \(\$0.25\) el kWh?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(E=Pt\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(E=\) \(22.5\,\mathrm{kWh}\); $5.63</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>El voltaje de una casa tiene amplitud de \(170\,\mathrm{V}\). ¿Cuál es su valor eficaz?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(V_{\text{rms}}=\dfrac{V_0}{\sqrt2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(120\,\mathrm{V}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Una secadora de pelo de \(1500\,\mathrm{W}\) trabaja a \(120\,\mathrm{V}\) (rms). ¿Cuál es la corriente rms y la corriente máxima?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(I_{\text{rms}}=\dfrac{P}{V_{\text{rms}}}\),  \(I_0=\sqrt2\,I_{\text{rms}}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(I_{\text{rms}}=\) \(12.5\,\mathrm{A}\); \(I_0=\) \(17.7\,\mathrm{A}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Una persona con manos mojadas tiene \(1000\,\mathrm{\Omega}\) de resistencia y toca \(120\,\mathrm{V}\). ¿Qué corriente la atraviesa? ¿Es peligrosa?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(I=\dfrac{V}{R}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.120\,\mathrm{A}\): muy peligrosa (puede causar fibrilación)</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> ¿Por qué los cables de una estufa eléctrica son más gruesos que los de una lámpara? ¿Qué pasaría si se usaran cables finos?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Una estufa usa mucha corriente; un cable grueso tiene menos resistencia y disipa menos potencia (\(I^{2}R\)). Un cable fino se calentaría demasiado y podría causar un incendio.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Un alambre de cobre de \(2.05\,\mathrm{mm}\) de diámetro lleva \(20\,\mathrm{A}\). El cobre tiene \(8.5\times10^{28}\) electrones libres por m\(^3\). ¿Cuál es la velocidad de deriva? ¿Cuánto tarda un electrón en avanzar \(1.0\,\mathrm{m}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(v_d=\) \(4.46\times10^{-4}\,\mathrm{m/s}\); \(t=\) \(2240\,\mathrm{s}\) (más de media hora)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Un calefactor de nicromo debe dar \(1200\,\mathrm{W}\) a \(120\,\mathrm{V}\) usando alambre de \(0.50\,\mathrm{mm}\) de diámetro. ¿Qué largo de alambre necesita?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="155" height="25" role="img" aria-label="Figura" viewBox="0 0 103.6 16.74">
+<defs>
+<clipPath id="fI8-3-3-clip-0">
+<path clip-rule="nonzero" d="M 1 0 L 102 0 L 102 16.48 L 1 16.48 Z M 1 0 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#fI8-3-3-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 C 0.33 3.32 1.99 5.98 3.99 5.98 C 5.97 5.98 7.64 3.32 7.97 0 C 8.3 -3.32 7.3 -5.98 5.98 -5.98 C 4.65 -5.98 3.65 -3.32 3.99 0 C 4.32 3.32 5.98 5.98 7.97 5.98 C 9.96 5.98 11.62 3.32 11.95 0 C 12.29 -3.32 11.29 -5.98 9.96 -5.98 C 8.64 -5.98 7.64 -3.32 7.97 0 C 8.3 3.32 9.97 5.98 11.95 5.98 C 13.95 5.98 15.61 3.32 15.94 0 C 16.27 -3.32 15.27 -5.98 13.95 -5.98 C 12.62 -5.98 11.62 -3.32 11.95 0 C 12.29 3.32 13.95 5.98 15.94 5.98 C 17.93 5.98 19.59 3.32 19.92 0 C 20.26 -3.32 19.26 -5.98 17.93 -5.98 C 16.61 -5.98 15.61 -3.32 15.94 0 C 16.27 3.32 17.93 5.98 19.92 5.98 C 21.92 5.98 23.58 3.32 23.91 0 C 24.24 -3.32 23.25 -5.98 21.92 -5.98 C 20.59 -5.98 19.59 -3.32 19.92 0 C 20.26 3.32 21.92 5.98 23.91 5.98 C 25.9 5.98 27.56 3.32 27.9 0 C 28.23 -3.32 27.23 -5.98 25.9 -5.98 C 24.57 -5.98 23.58 -3.32 23.91 0 C 24.24 3.32 25.9 5.98 27.9 5.98 C 29.89 5.98 31.55 3.32 31.88 0 C 32.21 -3.32 31.21 -5.98 29.89 -5.98 C 28.56 -5.98 27.56 -3.32 27.9 0 C 28.23 3.32 29.89 5.98 31.88 5.98 C 33.87 5.98 35.53 3.32 35.87 0 C 36.2 -3.32 35.2 -5.98 33.87 -5.98 C 32.55 -5.98 31.55 -3.32 31.88 0 C 32.21 3.32 33.87 5.98 35.87 5.98 C 37.85 5.98 39.52 3.32 39.85 0 C 40.18 -3.32 39.18 -5.98 37.86 -5.98 C 36.53 -5.98 35.53 -3.32 35.87 0 C 36.2 3.32 37.86 5.98 39.85 5.98 C 41.84 5.98 43.5 3.32 43.83 0 C 44.17 -3.32 43.17 -5.98 41.84 -5.98 C 40.52 -5.98 39.52 -3.32 39.85 0 C 40.18 3.32 41.85 5.98 43.83 5.98 C 45.83 5.98 47.49 3.32 47.82 0 C 48.15 -3.32 47.15 -5.98 45.83 -5.98 C 44.5 -5.98 43.5 -3.32 43.83 0 C 44.17 3.32 45.83 5.98 47.82 5.98 C 49.81 5.98 51.48 3.32 51.8 0 C 52.14 -3.32 51.14 -5.98 49.81 -5.98 C 48.49 -5.98 47.49 -3.32 47.82 0 C 48.15 3.32 49.81 5.98 51.8 5.98 C 53.8 5.98 55.46 3.32 55.79 0 C 56.12 -3.32 55.13 -5.98 53.8 -5.98 C 52.47 -5.98 51.48 -3.32 51.8 0 C 52.14 3.32 53.8 5.98 55.79 5.98 C 57.78 5.98 59.44 3.32 59.78 0 C 60.11 -3.32 59.11 -5.98 57.78 -5.98 C 56.45 -5.98 55.46 -3.32 55.79 0 C 56.12 3.32 57.78 5.98 59.78 5.98 C 61.77 5.98 63.43 3.32 63.76 0 C 64.09 -3.32 63.1 -5.98 61.77 -5.98 C 60.44 -5.98 59.44 -3.32 59.78 0 C 60.11 3.32 61.77 5.98 63.76 5.98 C 65.75 5.98 67.41 3.32 67.75 0 C 68.08 -3.32 67.08 -5.98 65.75 -5.98 C 64.43 -5.98 63.43 -3.32 63.76 0 C 64.09 3.32 65.75 5.98 67.75 5.98 C 69.74 5.98 71.4 3.32 71.73 0 C 72.06 -3.32 71.06 -5.98 69.74 -5.98 C 68.41 -5.98 67.41 -3.32 67.75 0 C 68.08 3.32 69.74 5.98 71.73 5.98 C 73.72 5.98 75.38 3.32 75.72 0 L 79.37 0 " transform="matrix(0.98, 0, 0, -0.98, 12.53, 8.24)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -9.92 0 L 0 0 M 79.37 0 L 89.29 0 " transform="matrix(0.98, 0, 0, -0.98, 12.53, 8.24)"/>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2.36\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Una bombilla incandescente tiene \(9.5\,\mathrm{\Omega}\) a \(20^{\circ}\)C y \(120\,\mathrm{\Omega}\) encendida. Si \(\alpha=4.5\times10^{-3}\), ¿a qué temperatura está el filamento? (Usa el modelo lineal.)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2600\,\mathrm{^{\circ}C}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Un cable de extensión de cobre de \(30\,\mathrm{m}\) (ida y vuelta: \(60\,\mathrm{m}\)) tiene alambre de \(1.3\,\mathrm{mm}\) de diámetro y alimenta una sierra de \(12\,\mathrm{A}\). ¿Cuánto voltaje se pierde en el cable y qué potencia se desperdicia?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\Delta V=\) \(9.33\,\mathrm{V}\); \(P=\) \(112\,\mathrm{W}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Una línea de transmisión de aluminio de \(100\,\mathrm{km}\) y \(2.0\,\mathrm{cm}\) de diámetro transporta \(100\,\mathrm{MW}\). Compara la potencia perdida si transmite a \(10\,\mathrm{kV}\) y a \(345\,\mathrm{kV}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(P_{10\,\mathrm{kV}}=\) \(8.44\times10^{8}\,\mathrm{W}\); \(P_{345\,\mathrm{kV}}=\) \(7.09\times10^{5}\,\mathrm{W}\); a 10 kV se perdería más de lo transmitido: imposible en la práctica</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Una batería de auto de \(12\,\mathrm{V}\) tiene \(60\,\mathrm{A\cdot h}\). ¿Cuánta carga y energía guarda? ¿Cuánto tiempo puede tener encendidas dos luces de \(55\,\mathrm{W}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(Q=\) \(2.16\times10^{5}\,\mathrm{C}\); \(E=\) \(2.59\times10^{6}\,\mathrm{J}\); \(t=\) \(6.55\,\mathrm{h}\)</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Cambias 10 bombillas de \(60\,\mathrm{W}\) por LED de \(9.0\,\mathrm{W}\) que dan la misma luz. Si están encendidas \(5.0\,\mathrm{h}\) diarias, ¿cuánto ahorras al año a \(\$0.25\) el kWh?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>$233</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Un circuito de \(120\,\mathrm{V}\) tiene un cortacircuitos de \(15\,\mathrm{A}\). ¿Puedes usar a la vez un microondas de \(1100\,\mathrm{W}\), una cafetera de \(900\,\mathrm{W}\) y una tostadora de \(800\,\mathrm{W}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>No: suman 2800 W, es decir \(23.3\,\mathrm{A}\), más de 15 A</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>¿Qué diámetro debe tener un alambre de aluminio para tener la misma resistencia por metro que uno de cobre de \(2.0\,\mathrm{mm}\)? ¿Cuál pesa menos? (Densidades: Al \(2700\), Cu \(8900\,\mathrm{kg/m^3}\).)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(d_{\text{Al}}=\) \(0.00248\,\mathrm{m}\); el de aluminio pesa 47% del de cobre</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>El voltaje en una casa es \(v(t)=170\sin(2\pi\cdot60\,t)\). Con un calentador de \(24\,\mathrm{\Omega}\), halla la corriente máxima, la rms y la potencia media.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(I_0=\) \(7.08\,\mathrm{A}\); \(I_{\text{rms}}=\) \(5.01\,\mathrm{A}\); \(P=\) \(602\,\mathrm{W}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Un ave toca con sus patas dos puntos del mismo cable de aluminio (\(2.0\,\mathrm{cm}\) de diámetro) separados \(4.0\,\mathrm{cm}\), que lleva \(500\,\mathrm{A}\). ¿Qué voltaje hay entre sus patas?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.00169\,\mathrm{V}\) (inofensivo)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>Una persona de pie descalza en suelo mojado (resistencia total \(1500\,\mathrm{\Omega}\)) toca un cable de \(120\,\mathrm{V}\). ¿Qué corriente pasa? Un GFCI corta a \(5\,\mathrm{mA}\): ¿qué resistencia mínima evitaría que dispare?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(I=\) \(0.0800\,\mathrm{A}\); harían falta al menos \(24000\,\mathrm{\Omega}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>Un calentador de inmersión de \(500\,\mathrm{W}\) calienta \(1.0\,\mathrm{kg}\) de agua de \(20\) a \(100^{\circ}\)C. ¿Cuánto tarda (sin pérdidas)? ¿Cuánto cuesta a \(\$0.25\) el kWh?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(670\,\mathrm{s}\); unos 2.3 centavos</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> A partir de \(P=IV\) y \(V=IR\), demuestra que \(P=I^{2}R=V^{2}/R\), y explica por qué una bombilla de \(100\,\mathrm{W}\) tiene menos resistencia que una de \(60\,\mathrm{W}\) al mismo voltaje.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(P=IV=I(IR)=I^{2}R\) y \(P=(V/R)V=V^{2}/R\). Con \(V\) fijo, \(R=V^{2}/P\): más potencia implica menos resistencia.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Un auto eléctrico tiene una batería de \(60\,\mathrm{kWh}\) y gasta \(0.17\,\mathrm{kWh/km}\). ¿Qué autonomía tiene? Si se carga a \(7.2\,\mathrm{kW}\), ¿cuánto tarda en cargar del \(20\%\) al \(100\%\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(d=\) \(353\,\mathrm{km}\); \(t=\) \(6.67\,\mathrm{h}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Un fusible de alambre de estaño (\(\rho=1.1\times10^{-7}\,\mathrm{\Omega\cdot m}\)) de \(2.0\,\mathrm{cm}\) y \(0.30\,\mathrm{mm}\) de diámetro se funde al disipar \(0.50\,\mathrm{W}\). ¿A qué corriente se funde?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(4.01\,\mathrm{A}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>Un termistor de platino (\(\alpha=3.9\times10^{-3}\)) tiene \(100\,\mathrm{\Omega}\) a \(0^{\circ}\)C. Si mide \(138.5\,\mathrm{\Omega}\), ¿qué temperatura indica?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(98.7\,\mathrm{^{\circ}C}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>Un rayo lleva \(30\,000\,\mathrm{A}\) durante \(50\,\mathrm{\mu s}\). ¿Cuánta carga transfiere? Si cae sobre un pararrayos de cobre de \(1.0\,\mathrm{cm}\) de diámetro y \(10\,\mathrm{m}\), ¿qué energía se disipa en él?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(Q=\) \(1.50\,\mathrm{C}\); \(E=\) \(98.5\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>Una calculadora solar usa \(0.20\,\mathrm{mW}\) a \(3.0\,\mathrm{V}\). ¿Qué corriente usa? ¿Cuántos electrones por segundo son?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(I=\) \(6.67\times10^{-5}\,\mathrm{A}\); \(n=\) \(4.17\times10^{14}\,\mathrm{s^{-1}}\)</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="I8-3"><a class="nw-pdf" href="../../repasos/ing-04/Teoria_I8-3.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/ing-04/Basicos_I8-3.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/ing-04/Practica_I8-3.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/ing-04/Respuestas_I8-3.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="I8-3"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../ing-04/I8-2.html">← <span data-en="Potential and capacitors">Potencial y capacitores</span></a><a href="../ing-04/I8-4.html"><span data-en="Direct-current circuits and Kirchhoff’s rules">Circuitos de corriente directa y leyes de Kirchhoff</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

@@ -8,7 +8,10 @@ window.NW_PROFESORES = [
     "nombre": "Frank Rafael Sánchez Monteza",
     "detalle": "Estudiante de Maestría en Ciencias Físicas, UPR Mayagüez",
     "detalleEn": "Master's student in Physical Sciences, UPR Mayagüez",
-    "cursos": ["general", "laboratorios"],
+    "cursos": [
+      "general",
+      "laboratorios"
+    ],
     "otros": "",
     "modalidad": "",
     "correo": "frank.sanchez@upr.edu",

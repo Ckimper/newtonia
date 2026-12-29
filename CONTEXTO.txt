@@ -285,9 +285,21 @@ Copia de la 2.2 con ?v=2.3. Se sirve en local con serve23.js (puerto 8783). La 2
 Copia de la 2.3 con ?v=3.1. Se sirve en local con node herramientas/serve.js (puerto 8784). La 2.3 queda igual.
 - profesores.html: profesores particulares, con WhatsApp y correo. Enlace «Profesores» en el menú y el pie.
 - js/profesores-datos.js: la lista. El primero recibe las solicitudes. WhatsApp de Frank: puesto.
-- Registro sin servidor: el formulario recorta la foto (JPG, hasta 432 px), descarga ficha-profesor.json y abre un correo.
+- Registro: el formulario envía la solicitud con Web3Forms (misma clave que el contacto de FRSM). Si falla, descarga ficha-profesor.json y ofrece un correo. Envío real probado el 26 dic 2026: llega completo al correo ligado a la clave.
   Para publicar una ficha revisada: node herramientas/agregar-profesor.js ficha.json
 - Todos los profesores usan foto real (JPG cuadrado, hasta 432 px). El retrato en pixeles quedó sin usar en herramientas/.
 - No publicar la carpeta herramientas\ (junto con los demás archivos internos).
 - Arreglado: en la portada (ancho >= 992 px) el título «Elige tu tema» tapaba el selector Física General / Física (z-index en .nw-spectrum .nw-ver).
 - herramientas/revisa-botones.js: comprueba que ningún botón o enlace esté tapado (42 páginas, sin fallos).
+
+3.1, lecciones web (28 dic 2026)
+- lecciones\<ing-01..fis-11>\<id>.html: 177 lecciones (teoría, 12 básicos, 20 de práctica y
+  respuestas plegadas; figuras TikZ en SVG dentro de la página). I2.4 y F3.1 siguen en
+  mecanica-segunda-ley.html. Enlazadas desde cursos.html y mecanica.html.
+- Se generan de los .tex de los repasos:  node herramientas/genera-lecciones.js [I3.1 ...]
+  Para cambiar una lección, editar su .tex (o su .js del generador de repasos) y volver a correrlo.
+  No editar a mano los .html de lecciones\.
+- Solo en español; en inglés la página lo avisa.
+- Para publicar hay que subir lecciones\, cursos.html, mecanica.html,
+  mecanica-segunda-ley.html y css\newtonia.css.
+- Figura de circuitos de I8.4 corregida (subir tambien repasos\ing-04\Teoria_I8-4.pdf).

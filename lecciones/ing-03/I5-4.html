@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Viscosity, Poiseuille and turbulence | Newtonia">Viscosidad, Poiseuille y turbulencia | Newtonia</title>
+<meta name="description" content="Lección I5.4 de Newtonia: Viscosidad, Poiseuille y turbulencia. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#i5" data-en="5. Fluids">5. Fluidos</a></p><h1 class="frsm-title" data-en="Viscosity, Poiseuille and turbulence">Viscosidad, Poiseuille y turbulencia</h1><p class="frsm-lead"><span data-en="Lesson I5.4">Lección I5.4</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>¿Por qué la miel fluye más despacio que el agua? ¿Por qué un pequeño estrechamiento de una arteria reduce tanto el flujo de sangre? ¿Cuándo se vuelve turbulento un flujo? Necesitamos ir más allá del fluido ideal: los fluidos reales tienen fricción interna, la <b>viscosidad</b>.</p><h3>Ideas fundamentales</h3><p>En un fluido viscoso que fluye por un tubo, la capa pegada a la pared está quieta y la del centro va más rápido: el perfil de velocidad es parabólico. Para mantener el flujo hace falta una diferencia de presión que venza la fricción entre capas. La <b>viscosidad</b> \(\eta\) mide esa fricción.</p><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343" height="68" role="img" aria-label="Figura" viewBox="0 0 228.83 45.6">
+<defs>
+<g>
+<g id="fI5-4-5-glyph-0-0">
+<path d="M 5.47 0 C 5.47 -0.06 5.42 -0.11 5.36 -0.11 C 5.27 -0.11 5.25 -0.03 5.23 -0.02 C 5.08 0.52 4.63 0.73 4.28 0.73 C 4.02 0.73 3.81 0.63 3.7 -0.06 C 4.94 -0.5 6.17 -1.84 6.17 -3.41 C 6.17 -4.7 5.27 -5.56 4.02 -5.56 C 2.17 -5.56 0.41 -3.73 0.41 -1.97 C 0.41 -0.77 1.25 0.17 2.58 0.17 C 2.8 0.17 3.06 0.14 3.39 0.06 C 3.39 0.16 3.38 0.45 3.38 0.52 C 3.38 0.84 3.38 1.53 4.09 1.53 C 5.03 1.53 5.47 0.14 5.47 0 Z M 5.44 -3.62 C 5.44 -3.2 5.28 -1.27 3.66 -0.34 C 3.56 -0.8 3.41 -1.19 2.89 -1.19 C 2.44 -1.19 2.05 -0.8 2.05 -0.39 C 2.05 -0.31 2.06 -0.25 2.08 -0.19 C 1.45 -0.42 1.14 -1 1.14 -1.77 C 1.14 -2.3 1.33 -3.33 1.97 -4.2 C 2.48 -4.89 3.25 -5.33 3.94 -5.33 C 4.78 -5.33 5.44 -4.73 5.44 -3.62 Z M 3.39 -0.23 C 3.22 -0.16 2.94 -0.08 2.64 -0.08 C 2.55 -0.08 2.27 -0.08 2.27 -0.39 C 2.27 -0.67 2.55 -0.97 2.91 -0.97 C 3.25 -0.97 3.39 -0.77 3.39 -0.23 Z M 3.39 -0.23 "/>
+</g>
+<g id="fI5-4-5-glyph-0-1">
+<path d="M 6.25 -4.19 C 6.25 -4.86 5.63 -5.41 4.59 -5.41 L 1.94 -5.41 C 1.8 -5.41 1.69 -5.41 1.69 -5.25 C 1.69 -5.14 1.8 -5.14 1.92 -5.14 C 2.19 -5.14 2.41 -5.14 2.41 -5.02 C 2.41 -4.98 2.41 -4.97 2.38 -4.87 L 1.33 -0.62 C 1.25 -0.33 1.23 -0.27 0.67 -0.27 C 0.48 -0.27 0.41 -0.27 0.41 -0.11 C 0.41 -0.08 0.42 0 0.53 0 C 0.69 0 0.88 -0.02 1.02 -0.03 L 1.53 -0.03 C 2.28 -0.03 2.48 0 2.55 0 C 2.59 0 2.7 0 2.7 -0.16 C 2.7 -0.27 2.59 -0.27 2.47 -0.27 C 2.44 -0.27 2.3 -0.27 2.17 -0.28 C 2 -0.3 1.98 -0.31 1.98 -0.39 C 1.98 -0.42 2 -0.47 2.02 -0.52 L 2.48 -2.47 L 3.92 -2.47 C 5.06 -2.47 6.25 -3.25 6.25 -4.19 Z M 5.48 -4.36 C 5.48 -4.27 5.45 -3.56 5 -3.12 C 4.89 -3 4.5 -2.7 3.73 -2.7 L 2.53 -2.7 L 3.06 -4.84 C 3.14 -5.11 3.14 -5.14 3.47 -5.14 L 4.34 -5.14 C 4.98 -5.14 5.48 -4.95 5.48 -4.36 Z M 5.48 -4.36 "/>
+</g>
+<g id="fI5-4-5-glyph-0-2">
+<path d="M 4.78 -3.19 C 4.78 -3.41 4.58 -3.41 4.44 -3.41 L 1.59 -3.41 C 1.42 -3.41 1.13 -3.41 0.73 -3.03 C 0.45 -2.75 0.23 -2.37 0.23 -2.33 C 0.23 -2.25 0.28 -2.23 0.34 -2.23 C 0.42 -2.23 0.44 -2.25 0.48 -2.31 C 0.88 -2.89 1.34 -2.89 1.53 -2.89 L 1.98 -2.89 C 1.75 -2.05 1.34 -1.09 1.05 -0.52 C 0.98 -0.39 0.91 -0.23 0.91 -0.17 C 0.91 0 1.05 0.08 1.17 0.08 C 1.47 0.08 1.55 -0.22 1.72 -0.87 L 2.25 -2.89 L 3.16 -2.89 C 2.98 -2.17 2.84 -1.58 2.84 -1 C 2.84 -0.94 2.84 -0.59 2.94 -0.31 C 3.03 0.02 3.11 0.08 3.25 0.08 C 3.44 0.08 3.61 -0.08 3.61 -0.27 C 3.61 -0.31 3.61 -0.33 3.58 -0.41 C 3.41 -0.77 3.28 -1.14 3.28 -1.8 C 3.28 -1.97 3.28 -2.31 3.41 -2.89 L 4.36 -2.89 C 4.48 -2.89 4.58 -2.89 4.66 -2.95 C 4.75 -3.03 4.78 -3.14 4.78 -3.19 Z M 4.78 -3.19 "/>
+</g>
+<g id="fI5-4-5-glyph-0-3">
+<path d="M 3.66 -2.92 C 3.66 -3.2 3.41 -3.48 2.95 -3.48 C 2.42 -3.48 2.06 -3.12 1.89 -2.92 C 1.73 -3.48 1.19 -3.48 1.11 -3.48 C 0.83 -3.48 0.63 -3.31 0.5 -3.06 C 0.33 -2.7 0.23 -2.3 0.23 -2.28 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.2 0.52 -2.41 C 0.61 -2.8 0.77 -3.27 1.09 -3.27 C 1.3 -3.27 1.34 -3.06 1.34 -2.89 C 1.34 -2.75 1.3 -2.59 1.23 -2.34 L 1.08 -1.7 L 0.78 -0.52 C 0.75 -0.39 0.7 -0.2 0.7 -0.17 C 0.7 0.02 0.86 0.08 0.95 0.08 C 1.23 0.08 1.28 -0.14 1.36 -0.41 L 1.53 -1.09 L 1.78 -2.12 C 1.78 -2.14 1.84 -2.36 1.84 -2.41 C 1.88 -2.47 2.08 -2.8 2.28 -3 C 2.53 -3.22 2.8 -3.27 2.94 -3.27 C 3.03 -3.27 3.17 -3.25 3.28 -3.16 C 2.94 -3.09 2.89 -2.8 2.89 -2.73 C 2.89 -2.55 3.03 -2.44 3.2 -2.44 C 3.42 -2.44 3.66 -2.61 3.66 -2.92 Z M 3.66 -2.92 "/>
+</g>
+<g id="fI5-4-5-glyph-0-4">
+<path d="M 3.23 1.34 L 4.13 -2.19 C 4.16 -2.3 4.19 -2.44 4.19 -2.61 C 4.19 -3.2 3.77 -3.48 3.2 -3.48 C 2.56 -3.48 2.16 -3.09 1.92 -2.8 C 1.86 -3.23 1.52 -3.48 1.11 -3.48 C 0.83 -3.48 0.63 -3.31 0.5 -3.06 C 0.33 -2.7 0.23 -2.3 0.23 -2.28 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.2 0.52 -2.41 C 0.63 -2.81 0.77 -3.27 1.09 -3.27 C 1.28 -3.27 1.34 -3.08 1.34 -2.89 C 1.34 -2.75 1.3 -2.59 1.23 -2.34 L 1.08 -1.7 L 0.78 -0.52 C 0.75 -0.39 0.7 -0.2 0.7 -0.17 C 0.7 0.02 0.86 0.08 0.95 0.08 C 1.09 0.08 1.22 -0.02 1.27 -0.11 C 1.3 -0.16 1.36 -0.42 1.41 -0.59 L 1.58 -1.3 C 1.61 -1.42 1.69 -1.72 1.7 -1.83 C 1.81 -2.27 1.81 -2.27 2 -2.53 C 2.27 -2.92 2.63 -3.27 3.16 -3.27 C 3.45 -3.27 3.61 -3.09 3.61 -2.73 C 3.61 -2.58 3.55 -2.28 3.55 -2.28 L 2.66 1.27 C 2.63 1.39 2.63 1.45 2.63 1.45 C 2.63 1.66 2.78 1.7 2.88 1.7 C 3.16 1.7 3.22 1.44 3.23 1.34 Z M 3.23 1.34 "/>
+</g>
+<g id="fI5-4-5-glyph-0-5">
+<path d="M 3.08 -0.67 C 3.08 -0.72 3.03 -0.8 2.95 -0.8 C 2.92 -0.8 2.89 -0.78 2.83 -0.72 C 2.5 -0.42 2.13 -0.12 1.77 -0.12 C 1.34 -0.12 1.25 -0.69 1.25 -1.17 C 1.25 -1.23 1.25 -1.37 1.27 -1.53 L 1.3 -1.58 C 1.38 -1.64 1.45 -1.72 1.53 -1.8 C 2.08 -2.36 2.45 -2.86 2.66 -3.16 C 3.05 -3.78 3.27 -4.42 3.27 -4.91 C 3.27 -5.28 3.13 -5.56 2.77 -5.56 C 1.8 -5.56 0.75 -3.05 0.75 -1.56 C 0.75 -1.47 0.75 -1.45 0.77 -1.39 L 0.22 -0.87 C 0.08 -0.75 0.08 -0.73 0.08 -0.7 C 0.08 -0.66 0.13 -0.58 0.19 -0.58 C 0.22 -0.58 0.23 -0.58 0.34 -0.69 L 0.78 -1.08 C 0.86 -0.59 1.08 0.09 1.75 0.09 C 2.05 0.09 2.34 -0.06 2.56 -0.2 C 2.69 -0.28 3.08 -0.58 3.08 -0.67 Z M 3.03 -4.94 C 3.03 -4.84 3.03 -4.19 2.41 -3.23 C 1.98 -2.59 1.39 -2 1.34 -1.95 C 1.42 -2.41 1.69 -3.55 1.94 -4.19 C 2.03 -4.42 2.39 -5.34 2.77 -5.34 C 2.95 -5.34 3.03 -5.19 3.03 -4.94 Z M 3.03 -4.94 "/>
+</g>
+<g id="fI5-4-5-glyph-1-0">
+<path d="M 6.06 -2.81 C 6.06 -3 5.86 -3 5.75 -3 L 0.78 -3 C 0.66 -3 0.47 -3 0.47 -2.81 C 0.47 -2.62 0.63 -2.62 0.75 -2.62 L 5.78 -2.62 C 5.89 -2.62 6.06 -2.62 6.06 -2.81 Z M 6.06 -1.14 C 6.06 -1.33 5.89 -1.33 5.78 -1.33 L 0.75 -1.33 C 0.63 -1.33 0.47 -1.33 0.47 -1.14 C 0.47 -0.95 0.66 -0.95 0.78 -0.95 L 5.75 -0.95 C 5.86 -0.95 6.06 -0.95 6.06 -1.14 Z M 6.06 -1.14 "/>
+</g>
+<g id="fI5-4-5-glyph-1-1">
+<path d="M 6.58 -0.08 C 6.58 -0.08 6.58 -0.11 6.53 -0.2 L 3.73 -5.48 C 3.64 -5.64 3.55 -5.64 3.5 -5.64 C 3.44 -5.64 3.34 -5.64 3.25 -5.48 L 0.45 -0.2 C 0.41 -0.11 0.41 -0.08 0.41 -0.08 C 0.41 0 0.47 0 0.59 0 L 6.39 0 C 6.53 0 6.58 0 6.58 -0.08 Z M 5.48 -0.62 L 0.98 -0.62 L 3.23 -4.87 Z M 5.48 -0.62 "/>
+</g>
+<g id="fI5-4-5-glyph-1-2">
+<path d="M 3.84 -1.33 C 3.84 -1.83 3.58 -2.16 3.45 -2.3 C 3.31 -2.42 3.31 -2.42 2.63 -2.86 C 3.06 -3.06 3.61 -3.47 3.61 -4.08 C 3.61 -4.83 2.84 -5.25 2.11 -5.25 C 1.27 -5.25 0.58 -4.69 0.58 -3.94 C 0.58 -3.64 0.69 -3.37 0.89 -3.14 C 1.02 -2.98 1.05 -2.97 1.55 -2.66 C 0.56 -2.22 0.34 -1.64 0.34 -1.2 C 0.34 -0.33 1.22 0.17 2.09 0.17 C 3.06 0.17 3.84 -0.48 3.84 -1.33 Z M 3.2 -4.08 C 3.2 -3.62 2.86 -3.23 2.39 -3 L 1.41 -3.59 C 1.17 -3.73 0.98 -3.97 0.98 -4.23 C 0.98 -4.73 1.53 -5.05 2.09 -5.05 C 2.7 -5.05 3.2 -4.64 3.2 -4.08 Z M 3.39 -1.06 C 3.39 -0.45 2.75 -0.08 2.11 -0.08 C 1.41 -0.08 0.8 -0.55 0.8 -1.2 C 0.8 -1.8 1.23 -2.27 1.78 -2.52 L 2.86 -1.86 C 2.98 -1.78 3.39 -1.53 3.39 -1.06 Z M 3.39 -1.06 "/>
+</g>
+<g id="fI5-4-5-glyph-2-0">
+<path d="M 3.34 -0.97 L 3.34 -1.2 L 2.64 -1.2 L 2.64 -3.81 C 2.64 -3.95 2.64 -4 2.5 -4 C 2.39 -4 2.38 -3.98 2.33 -3.91 L 0.27 -1.2 L 0.27 -0.97 L 2.11 -0.97 L 2.11 -0.5 C 2.11 -0.3 2.11 -0.23 1.61 -0.23 L 1.44 -0.23 L 1.44 0 L 2.38 -0.03 L 3.31 0 L 3.31 -0.23 L 3.14 -0.23 C 2.64 -0.23 2.64 -0.3 2.64 -0.5 L 2.64 -0.97 Z M 2.16 -1.2 L 0.53 -1.2 L 2.16 -3.36 Z M 2.16 -1.2 "/>
+</g>
+<g id="fI5-4-5-glyph-3-0">
+<path d="M 2.11 0 L 2.11 -0.27 C 1.61 -0.27 1.52 -0.27 1.52 -0.61 L 1.52 -5.48 L 0.33 -5.41 L 0.33 -5.14 C 0.88 -5.14 0.94 -5.08 0.94 -4.7 L 0.94 -0.61 C 0.94 -0.27 0.84 -0.27 0.33 -0.27 L 0.33 0 C 0.64 -0.03 1.08 -0.03 1.22 -0.03 C 1.38 -0.03 1.8 -0.03 2.11 0 Z M 2.11 0 "/>
+</g>
+<g id="fI5-4-5-glyph-3-1">
+<path d="M 4.06 -0.72 L 4.06 -1.14 L 3.81 -1.14 L 3.81 -0.72 C 3.81 -0.39 3.7 -0.27 3.53 -0.27 C 3.23 -0.27 3.23 -0.62 3.23 -0.72 L 3.23 -2.36 C 3.23 -3.12 2.48 -3.53 1.77 -3.53 C 1.11 -3.53 0.53 -3.27 0.53 -2.75 C 0.53 -2.52 0.7 -2.37 0.91 -2.37 C 1.13 -2.37 1.27 -2.53 1.27 -2.75 C 1.27 -2.94 1.16 -3.06 0.98 -3.11 C 1.27 -3.31 1.7 -3.31 1.75 -3.31 C 2.2 -3.31 2.64 -3 2.64 -2.34 L 2.64 -2.11 C 2.19 -2.08 1.66 -2.06 1.09 -1.83 C 0.41 -1.53 0.27 -1.06 0.27 -0.81 C 0.27 -0.12 1.06 0.08 1.61 0.08 C 2.19 0.08 2.55 -0.25 2.72 -0.56 C 2.77 -0.27 2.97 0.05 3.31 0.05 C 3.39 0.05 4.06 0.02 4.06 -0.72 Z M 2.64 -1.11 C 2.64 -0.34 2 -0.14 1.67 -0.14 C 1.27 -0.14 0.92 -0.42 0.92 -0.8 C 0.92 -1.33 1.41 -1.86 2.64 -1.89 Z M 2.64 -1.11 "/>
+</g>
+<g id="fI5-4-5-glyph-3-2">
+<path d="M 4.38 -1.7 C 4.38 -2.7 3.58 -3.48 2.63 -3.48 C 2.31 -3.48 1.86 -3.41 1.45 -3 L 1.45 -3.48 L 0.28 -3.41 L 0.28 -3.14 C 0.84 -3.14 0.88 -3.09 0.88 -2.77 L 0.88 0.92 C 0.88 1.27 0.78 1.27 0.28 1.27 L 0.28 1.53 C 0.61 1.52 0.97 1.52 1.17 1.52 C 1.41 1.52 1.73 1.52 2.08 1.53 L 2.08 1.27 C 1.58 1.27 1.48 1.27 1.48 0.92 L 1.48 -0.39 C 1.84 0.02 2.25 0.08 2.5 0.08 C 3.52 0.08 4.38 -0.7 4.38 -1.7 Z M 3.67 -1.7 C 3.67 -0.8 3.11 -0.14 2.47 -0.14 C 2.19 -0.14 1.83 -0.27 1.58 -0.66 C 1.48 -0.8 1.48 -0.8 1.48 -0.95 L 1.48 -2.62 C 1.66 -2.95 2.06 -3.23 2.55 -3.23 C 3.16 -3.23 3.67 -2.56 3.67 -1.7 Z M 3.67 -1.7 "/>
+</g>
+<g id="fI5-4-5-glyph-3-3">
+<path d="M 3.03 -2.98 C 3.03 -3.27 2.78 -3.48 2.44 -3.48 C 1.92 -3.48 1.58 -3.09 1.41 -2.66 L 1.41 -3.48 L 0.28 -3.41 L 0.28 -3.14 C 0.81 -3.14 0.88 -3.08 0.88 -2.7 L 0.88 -0.61 C 0.88 -0.27 0.78 -0.27 0.28 -0.27 L 0.28 0 C 0.58 -0.03 1.02 -0.03 1.2 -0.03 C 1.67 -0.03 1.69 -0.03 2.2 0 L 2.2 -0.27 L 2.05 -0.27 C 1.47 -0.27 1.45 -0.34 1.45 -0.62 L 1.45 -1.8 C 1.45 -2.39 1.7 -3.25 2.45 -3.27 C 2.41 -3.23 2.33 -3.17 2.33 -2.98 C 2.33 -2.75 2.52 -2.62 2.69 -2.62 C 2.88 -2.62 3.03 -2.77 3.03 -2.98 Z M 3.03 -2.98 "/>
+</g>
+<g id="fI5-4-5-glyph-3-4">
+<path d="M 3.48 -0.95 C 3.48 -0.98 3.47 -1.06 3.36 -1.06 C 3.27 -1.06 3.25 -1 3.23 -0.95 C 2.95 -0.19 2.28 -0.17 2.14 -0.17 C 1.78 -0.17 1.42 -0.33 1.17 -0.7 C 0.94 -1.06 0.94 -1.56 0.94 -1.8 L 3.27 -1.8 C 3.44 -1.8 3.48 -1.8 3.48 -1.98 C 3.48 -2.69 3.09 -3.53 1.98 -3.53 C 1 -3.53 0.23 -2.72 0.23 -1.73 C 0.23 -0.72 1.09 0.08 2.09 0.08 C 3.09 0.08 3.48 -0.77 3.48 -0.95 Z M 2.95 -2.02 L 0.95 -2.02 C 1.02 -3.11 1.69 -3.31 1.98 -3.31 C 2.91 -3.31 2.94 -2.19 2.95 -2.02 Z M 2.95 -2.02 "/>
+</g>
+<g id="fI5-4-5-glyph-3-5">
+<path d="M 4.38 0 L 4.38 -0.27 C 3.84 -0.27 3.78 -0.31 3.78 -0.7 L 3.78 -5.48 L 2.59 -5.41 L 2.59 -5.14 C 3.14 -5.14 3.2 -5.08 3.2 -4.7 L 3.2 -3.03 C 2.92 -3.33 2.55 -3.48 2.14 -3.48 C 1.16 -3.48 0.28 -2.72 0.28 -1.7 C 0.28 -0.73 1.06 0.08 2.06 0.08 C 2.53 0.08 2.92 -0.14 3.17 -0.42 L 3.17 0.08 Z M 3.17 -0.98 C 3.17 -0.84 3.17 -0.81 3.06 -0.64 C 2.84 -0.33 2.47 -0.14 2.11 -0.14 C 1.73 -0.14 1.42 -0.33 1.23 -0.62 C 1.02 -0.94 0.98 -1.33 0.98 -1.69 C 0.98 -2.16 1.05 -2.47 1.23 -2.75 C 1.42 -3.05 1.78 -3.27 2.19 -3.27 C 2.56 -3.27 2.94 -3.08 3.17 -2.67 Z M 3.17 -0.98 "/>
+</g>
+<g id="fI5-4-5-glyph-3-6">
+<path d="M 2.98 -5 C 2.98 -5.34 2.66 -5.56 2.23 -5.56 C 1.64 -5.56 0.94 -5.14 0.94 -4.3 L 0.94 -3.41 L 0.28 -3.41 L 0.28 -3.14 L 0.94 -3.14 L 0.94 -0.61 C 0.94 -0.27 0.84 -0.27 0.33 -0.27 L 0.33 0 C 0.64 -0.03 1.08 -0.03 1.27 -0.03 C 1.73 -0.03 1.75 -0.03 2.27 0 L 2.27 -0.27 L 2.11 -0.27 C 1.53 -0.27 1.52 -0.34 1.52 -0.62 L 1.52 -3.14 L 2.45 -3.14 L 2.45 -3.41 L 1.48 -3.41 L 1.48 -4.3 C 1.48 -4.98 1.88 -5.34 2.22 -5.34 C 2.34 -5.34 2.42 -5.31 2.45 -5.31 C 2.31 -5.23 2.27 -5.09 2.27 -5 C 2.27 -4.8 2.42 -4.64 2.63 -4.64 C 2.84 -4.64 2.98 -4.8 2.98 -5 Z M 2.98 -5 "/>
+</g>
+<g id="fI5-4-5-glyph-3-7">
+<path d="M 4.44 0 L 4.44 -0.27 C 3.94 -0.27 3.84 -0.27 3.84 -0.61 L 3.84 -2.39 C 3.84 -3.06 3.55 -3.48 2.72 -3.48 C 1.92 -3.48 1.58 -2.92 1.48 -2.73 L 1.47 -2.73 L 1.47 -3.48 L 0.33 -3.41 L 0.33 -3.14 C 0.86 -3.14 0.92 -3.08 0.92 -2.7 L 0.92 -0.61 C 0.92 -0.27 0.83 -0.27 0.33 -0.27 L 0.33 0 C 0.67 -0.03 1.02 -0.03 1.22 -0.03 C 1.45 -0.03 1.78 -0.03 2.13 0 L 2.13 -0.27 C 1.63 -0.27 1.53 -0.27 1.53 -0.61 L 1.53 -2.05 C 1.53 -2.87 2.16 -3.27 2.64 -3.27 C 3.13 -3.27 3.23 -2.92 3.23 -2.42 L 3.23 -0.61 C 3.23 -0.27 3.14 -0.27 2.64 -0.27 L 2.64 0 C 2.98 -0.03 3.33 -0.03 3.55 -0.03 C 3.77 -0.03 4.11 -0.03 4.44 0 Z M 4.44 0 "/>
+</g>
+<g id="fI5-4-5-glyph-3-8">
+<path d="M 4.38 0 L 4.38 -0.27 C 3.88 -0.27 3.78 -0.27 3.78 -0.61 L 3.78 -5.48 L 3.47 -5.44 C 3.44 -5.44 3.42 -5.45 3.39 -5.47 C 3.13 -5.56 2.78 -5.56 2.69 -5.56 C 1.83 -5.56 0.88 -5.14 0.88 -4.28 L 0.88 -3.41 L 0.23 -3.41 L 0.23 -3.14 L 0.88 -3.14 L 0.88 -0.61 C 0.88 -0.27 0.78 -0.27 0.28 -0.27 L 0.28 0 C 0.58 -0.03 1.03 -0.03 1.16 -0.03 C 1.33 -0.03 1.75 -0.03 2.06 0 L 2.06 -0.27 C 1.55 -0.27 1.45 -0.27 1.45 -0.61 L 1.45 -3.14 L 3.2 -3.14 L 3.2 -0.61 C 3.2 -0.27 3.11 -0.27 2.59 -0.27 L 2.59 0 C 2.91 -0.03 3.36 -0.03 3.48 -0.03 C 3.64 -0.03 4.08 -0.03 4.38 0 Z M 3.2 -3.41 L 1.44 -3.41 L 1.44 -4.27 C 1.44 -4.98 2.05 -5.34 2.69 -5.34 C 2.97 -5.34 3.09 -5.31 3.17 -5.3 C 3.06 -5.22 3.03 -5.11 3.03 -5 C 3.03 -4.77 3.19 -4.69 3.2 -4.69 Z M 3.2 -3.41 "/>
+</g>
+<g id="fI5-4-5-glyph-3-9">
+<path d="M 4.44 0 L 4.44 -0.27 C 3.91 -0.27 3.84 -0.31 3.84 -0.7 L 3.84 -3.48 L 2.64 -3.41 L 2.64 -3.14 C 3.17 -3.14 3.23 -3.08 3.23 -2.7 L 3.23 -1.33 C 3.23 -0.64 2.83 -0.14 2.23 -0.14 C 1.56 -0.14 1.53 -0.48 1.53 -0.87 L 1.53 -3.48 L 0.33 -3.41 L 0.33 -3.14 C 0.92 -3.14 0.92 -3.11 0.92 -2.41 L 0.92 -1.22 C 0.92 -0.66 0.92 0.08 2.19 0.08 C 2.94 0.08 3.22 -0.48 3.25 -0.56 L 3.27 -0.56 L 3.27 0.08 Z M 4.44 0 "/>
+</g>
+<g id="fI5-4-5-glyph-3-10">
+<path d="M 2.06 0 L 2.06 -0.27 C 1.55 -0.27 1.52 -0.3 1.52 -0.61 L 1.52 -3.48 L 0.36 -3.41 L 0.36 -3.14 C 0.86 -3.14 0.94 -3.09 0.94 -2.7 L 0.94 -0.61 C 0.94 -0.27 0.84 -0.27 0.33 -0.27 L 0.33 0 C 0.64 -0.03 1.08 -0.03 1.2 -0.03 C 1.3 -0.03 1.78 -0.03 2.06 0 Z M 1.61 -4.77 C 1.61 -5.02 1.41 -5.2 1.17 -5.2 C 0.94 -5.2 0.73 -5.02 0.73 -4.77 C 0.73 -4.53 0.92 -4.33 1.17 -4.33 C 1.42 -4.33 1.61 -4.53 1.61 -4.77 Z M 1.61 -4.77 "/>
+</g>
+<g id="fI5-4-5-glyph-3-11">
+<path d="M 3.95 -1.69 C 3.95 -2.67 3.14 -3.53 2.09 -3.53 C 1.05 -3.53 0.23 -2.67 0.23 -1.69 C 0.23 -0.7 1.08 0.08 2.09 0.08 C 3.11 0.08 3.95 -0.7 3.95 -1.69 Z M 3.25 -1.75 C 3.25 -1.39 3.23 -0.95 3.02 -0.62 C 2.8 -0.31 2.44 -0.17 2.09 -0.17 C 1.67 -0.17 1.34 -0.37 1.16 -0.64 C 0.97 -0.97 0.94 -1.36 0.94 -1.75 C 0.94 -2.06 0.94 -2.53 1.19 -2.87 C 1.39 -3.14 1.72 -3.31 2.09 -3.31 C 2.5 -3.31 2.84 -3.11 3.03 -2.83 C 3.23 -2.5 3.25 -2.08 3.25 -1.75 Z M 3.25 -1.75 "/>
+</g>
+</g>
+<clipPath id="fI5-4-5-clip-0">
+<path clip-rule="nonzero" d="M 24 24 L 52 24 L 52 45.21 L 24 45.21 Z M 24 24 "/>
+</clipPath>
+<clipPath id="fI5-4-5-clip-1">
+<path clip-rule="nonzero" d="M 22 0 L 67 0 L 67 45.21 L 22 45.21 Z M 22 0 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 102.05 0 M 0 40.82 L 102.05 40.82 " transform="matrix(0.99, 0, 0, -0.99, 3.28, 42.84)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 25.51 5.1 L 34 5.1 " transform="matrix(0.99, 0, 0, -0.99, 3.28, 42.84)"/>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" d="M 40.09 37.78 L 35.75 36.14 L 37.18 37.78 L 35.75 39.42 Z M 40.09 37.78 "/>
+<g clip-path="url(#fI5-4-5-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.65 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.99, 0, 0, -0.99, 34.47, 37.78)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 25.51 12.75 L 49.31 12.75 " transform="matrix(0.99, 0, 0, -0.99, 3.28, 42.84)"/>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.99, 0, 0, -0.99, 49.65, 30.19)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 25.51 20.41 L 54.41 20.41 " transform="matrix(0.99, 0, 0, -0.99, 3.28, 42.84)"/>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.99, 0, 0, -0.99, 54.7, 22.6)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 25.51 28.06 L 49.31 28.06 " transform="matrix(0.99, 0, 0, -0.99, 3.28, 42.84)"/>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.65 Z M 5.67 0 " transform="matrix(0.99, 0, 0, -0.99, 49.65, 15.02)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 25.51 35.72 L 34 35.72 " transform="matrix(0.99, 0, 0, -0.99, 3.28, 42.84)"/>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.65 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.99, 0, 0, -0.99, 34.47, 7.43)"/>
+<g clip-path="url(#fI5-4-5-clip-1)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 25.51 0 C 68.88 20.41 68.88 20.41 25.51 40.82 " transform="matrix(0.99, 0, 0, -0.99, 3.28, 42.84)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-0-0" x="138.45" y="18.97"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-1-0" x="147.38" y="18.97"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-1-1" x="157.43" y="13.47"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-0-1" x="164.42" y="13.47"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-0-2" x="172.31" y="13.47"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-0-3" x="177.42" y="13.47"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-2-0" x="181.44" y="10.68"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 28.37 0 " transform="matrix(0.99, 0, 0, -0.99, 157.43, 17)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-1-2" x="165.43" y="24.89"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-0-4" x="169.63" y="24.89"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-0-5" x="174.12" y="24.89"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-3-0" x="138.45" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-1" x="140.78" y="36.81"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-3-2" x="147.77" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-1" x="152.44" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-3" x="156.63" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-4" x="159.91" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-5" x="163.64" y="36.81"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-3-6" x="171.1" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-3" x="173.66" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-4" x="176.94" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-7" x="180.67" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-1" x="185.33" y="36.81"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-3-1" x="192.33" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-0" x="196.52" y="36.81"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-5-glyph-3-8" x="201.66" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-9" x="206.32" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-10" x="210.99" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-5" x="213.32" y="36.81"/>
+<use xlink:href="#fI5-4-5-glyph-3-11" x="217.98" y="36.81"/>
+</g>
+</svg>
+</div></div><p>La <b>ley de Poiseuille</b> da el caudal en flujo laminar por un tubo de radio \(r\) y longitud \(\ell\):</p><div class="nw-eq">\[Q=\frac{\pi r^{4}\,\Delta P}{8\eta\ell}=\frac{\Delta P}{R_f},\qquad R_f=\frac{8\eta\ell}{\pi r^{4}}.\]</div><p>El caudal depende de la <b>cuarta potencia</b> del radio: si el radio se reduce a la mitad, el caudal cae a \(1/16\). Por eso el cuerpo regula el flujo de sangre con pequeños cambios en el diámetro de los vasos.</p><p>A gran rapidez el flujo deja de ser ordenado y se vuelve <b>turbulento</b>, con remolinos. El <b>número de Reynolds</b> \(N_R=2\rho vr/\eta\) predice el régimen: en un tubo, laminar si \(N_R&lt;2000\) y turbulento si \(N_R&gt;3000\).</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>Poiseuille: \(Q=\Delta P\,\pi r^{4}/(8\eta\ell)\). El radio manda (cuarta potencia). Reynolds: \(N_R=2\rho vr/\eta\) decide si el flujo es laminar.</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Cantidad</b></td><td><b>Símbolo</b></td><td><b>Unidad SI</b></td></tr><tr><td>Viscosidad</td><td>\(\eta\)</td><td>\(\mathrm{Pa\cdot s}\)</td></tr><tr><td>Resistencia al flujo</td><td>\(R_f\)</td><td>\(\mathrm{Pa\cdot s/m^3}\)</td></tr><tr><td>Número de Reynolds</td><td>\(N_R\)</td><td>sin unidades</td></tr><tr><td>Longitud del tubo</td><td>\(\ell\)</td><td>m</td></tr></table></div></div><p>La viscosidad de los líquidos baja mucho al calentarse (piensa en el aceite caliente); la de los gases sube un poco.</p><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>Poiseuille: \(Q=\dfrac{\pi r^{4}\Delta P}{8\eta\ell}\) (flujo laminar, tubo cilíndrico, fluido newtoniano).</li><li>Resistencia: \(R_f=\dfrac{8\eta\ell}{\pi r^{4}}\); en serie se suman; en paralelo se suman las inversas.</li><li>Potencia para mantener el flujo: \(P=Q\,\Delta P\).</li><li>Reynolds en un tubo: \(N_R=\dfrac{2\rho vr}{\eta}\), con \(v\) la rapidez media.</li><li>Ley de Stokes (esfera pequeña en flujo laminar): \(F=6\pi r\eta v\); rapidez terminal \(v_T=\dfrac{2r^{2}g(\rho_e-\rho_f)}{9\eta}\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: arteria parcialmente obstruida</h4><p>Una placa reduce el radio de una arteria al \(80\%\) de su valor normal. Si la diferencia de presión no cambia, ¿qué porcentaje del caudal normal circula?</p><p><b>Solución.</b> \(Q\propto r^{4}\), así que \(Q_2/Q_1=(0.80)^{4}=0.410\): solo el \(41\%\).</p><p><b>Verificación.</b> Para recuperar el caudal, \(\Delta P\) debería multiplicarse por \(1/0.410=2.44\): el corazón trabajaría mucho más. Una reducción modesta del radio tiene un efecto enorme, como predice la cuarta potencia.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Usar \(r^{2}\) en lugar de \(r^{4}\) en Poiseuille, o el diámetro en lugar del radio.</li><li>Aplicar Poiseuille a un flujo turbulento.</li><li>Usar Bernoulli (fluido ideal) en tubos largos y delgados donde domina la viscosidad.</li><li>Olvidar que en la fórmula de Reynolds aparece el radio, con el factor 2 (o el diámetro sin el 2).</li><li>Confundir viscosidad con densidad: el aceite es más viscoso que el agua pero menos denso.</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lección I5.3 (caudal y Bernoulli) e I2.6 (arrastre).</p><p><b>Sigue con:</b> lección I6.1, temperatura y dilatación.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(Q=\dfrac{\pi r^{4}\Delta P}{8\eta\ell}=\dfrac{\Delta P}{R_f}\)</td><td>\(R_f=\dfrac{8\eta\ell}{\pi r^{4}}\)</td></tr><tr><td>\(N_R=\dfrac{2\rho vr}{\eta}\) (laminar si \(&lt;2000\))</td><td>Stokes: \(F=6\pi r\eta v\)</td></tr><tr><td>\(P=Q\,\Delta P\)</td><td>\(v_T=\dfrac{2r^{2}g(\rho_e-\rho_f)}{9\eta}\)</td></tr></table></div><p><b>Idea clave:</b> en flujo laminar \(Q=\pi r^{4}\Delta P/(8\eta\ell)\): el caudal depende de la cuarta potencia del radio.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Si el radio de un tubo se duplica y todo lo demás se mantiene, ¿cuántas veces aumenta el caudal laminar?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="126" height="55" role="img" aria-label="Figura" viewBox="0 0 84.15 36.53">
+<defs>
+<clipPath id="fI5-4-1-clip-0">
+<path clip-rule="nonzero" d="M 15 17 L 42 17 L 42 36.07 L 15 36.07 Z M 15 17 "/>
+</clipPath>
+<clipPath id="fI5-4-1-clip-1">
+<path clip-rule="nonzero" d="M 27 11 L 54 11 L 54 36.07 L 27 36.07 Z M 27 11 "/>
+</clipPath>
+<clipPath id="fI5-4-1-clip-2">
+<path clip-rule="nonzero" d="M 16 0 L 53 0 L 53 36.07 L 16 36.07 Z M 16 0 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 79.37 0 M 0 31.75 L 79.37 31.75 " transform="matrix(0.99, 0, 0, -0.99, 2.48, 33.71)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 19.84 3.97 L 25.5 3.97 " transform="matrix(0.99, 0, 0, -0.99, 2.48, 33.71)"/>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" d="M 30.74 29.79 L 26.41 28.15 L 27.85 29.79 L 26.41 31.42 Z M 30.74 29.79 "/>
+<g clip-path="url(#fI5-4-1-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.99, 0, 0, -0.99, 25.15, 29.79)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 19.84 9.92 L 37.4 9.92 " transform="matrix(0.99, 0, 0, -0.99, 2.48, 33.71)"/>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" d="M 42.5 23.91 L 38.17 22.27 L 39.6 23.91 L 38.17 25.55 Z M 42.5 23.91 "/>
+<g clip-path="url(#fI5-4-1-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.99, 0, 0, -0.99, 36.9, 23.91)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 19.84 15.88 L 41.37 15.88 " transform="matrix(0.99, 0, 0, -0.99, 2.48, 33.71)"/>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.99, 0, 0, -0.99, 40.82, 18.03)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 19.84 21.83 L 37.4 21.83 " transform="matrix(0.99, 0, 0, -0.99, 2.48, 33.71)"/>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.65 Z M 5.67 0 " transform="matrix(0.99, 0, 0, -0.99, 36.9, 12.16)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 19.84 27.78 L 25.5 27.78 " transform="matrix(0.99, 0, 0, -0.99, 2.48, 33.71)"/>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0.99, 0, 0, -0.99, 25.15, 6.28)"/>
+<g clip-path="url(#fI5-4-1-clip-2)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 19.84 0 C 53.58 15.88 53.58 15.88 19.84 31.75 " transform="matrix(0.99, 0, 0, -0.99, 2.48, 33.71)"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(Q\propto r^{4}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>16 veces.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Calcula la resistencia al flujo de un tubo de \(1.0\,\mathrm{m}\) y \(2.0\,\mathrm{mm}\) de radio para agua.</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(R_f=\dfrac{8\eta\ell}{\pi r^{4}}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.59\times10^{8}\,\mathrm{Pa\cdot s/m^3}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>¿Qué caudal produce una diferencia de presión de \(2000\,\mathrm{Pa}\) en el tubo del ejercicio anterior?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(Q=\dfrac{\Delta P}{R_f}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.26\times10^{-5}\,\mathrm{m^3/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Un tubo tiene \(R_f=5.0\times10^{8}\,\mathrm{Pa\cdot s/m^3}\) y lleva \(2.0\times10^{-6}\,\mathrm{m^3/s}\). ¿Qué diferencia de presión hay entre sus extremos?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta P=QR_f\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1000\,\mathrm{Pa}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Si el radio de un vaso sanguíneo se reduce un \(10\%\), ¿qué fracción del caudal original pasa (igual \(\Delta P\))?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\dfrac{Q_2}{Q_1}=\left(\dfrac{r_2}{r_1}\right)^{4}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.656\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Agua a \(0.50\,\mathrm{m/s}\) fluye por un tubo de \(1.0\,\mathrm{cm}\) de radio. Calcula el número de Reynolds. ¿Es laminar?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(N_R=\dfrac{2\rho vr}{\eta}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(10000\); turbulento</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>¿Qué rapidez máxima puede tener el agua en un tubo de \(5.0\,\mathrm{mm}\) de radio para que el flujo siga siendo laminar (\(N_R=2000\))?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(v=\dfrac{N_R\eta}{2\rho r}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.200\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Una bomba mueve \(3.0\times10^{-4}\,\mathrm{m^3/s}\) con \(\Delta P=8.0\times10^{4}\,\mathrm{Pa}\). ¿Qué potencia gasta?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(P=Q\,\Delta P\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(24.0\,\mathrm{W}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Dos tubos de \(R_f=2.0\times10^{8}\) y \(3.0\times10^{8}\,\mathrm{Pa\cdot s/m^3}\) están en serie. ¿Cuál es la resistencia total?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Serie: \(R=R_1+R_2\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(5.00\times10^{8}\,\mathrm{Pa\cdot s/m^3}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Los mismos dos tubos del ejercicio anterior se conectan en paralelo. ¿Cuál es la resistencia equivalente?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Paralelo: \(\dfrac1R=\dfrac1{R_1}+\dfrac1{R_2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.20\times10^{8}\,\mathrm{Pa\cdot s/m^3}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>¿Qué fuerza de Stokes actúa sobre una esfera de \(1.0\,\mathrm{mm}\) de radio que se mueve a \(2.0\,\mathrm{cm/s}\) en aceite de motor?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(F=6\pi r\eta v\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(7.54\times10^{-5}\,\mathrm{N}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Si la longitud de una manguera se duplica, con la misma diferencia de presión, ¿qué pasa con el caudal?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="151" height="49" role="img" aria-label="Figura" viewBox="0 0 100.9 32.67">
+<defs>
+<g>
+<g id="fI5-4-2-glyph-0-0">
+<path d="M 3.06 -0.66 C 3.06 -0.7 3.03 -0.8 2.95 -0.8 C 2.91 -0.8 2.89 -0.77 2.83 -0.72 C 2.5 -0.42 2.13 -0.12 1.77 -0.12 C 1.33 -0.12 1.25 -0.67 1.25 -1.17 C 1.25 -1.23 1.25 -1.37 1.27 -1.53 L 1.3 -1.56 C 1.38 -1.64 1.45 -1.72 1.52 -1.8 C 2.08 -2.34 2.45 -2.86 2.64 -3.14 C 3.03 -3.77 3.27 -4.42 3.27 -4.91 C 3.27 -5.27 3.11 -5.56 2.75 -5.56 C 1.8 -5.56 0.75 -3.03 0.75 -1.55 C 0.75 -1.47 0.75 -1.45 0.75 -1.37 L 0.22 -0.87 C 0.08 -0.73 0.08 -0.73 0.08 -0.7 C 0.08 -0.66 0.13 -0.58 0.19 -0.58 C 0.22 -0.58 0.23 -0.58 0.34 -0.67 L 0.78 -1.08 C 0.86 -0.59 1.08 0.09 1.75 0.09 C 2.05 0.09 2.34 -0.06 2.56 -0.2 C 2.67 -0.28 3.06 -0.58 3.06 -0.66 Z M 3.02 -4.92 C 3.02 -4.83 3.02 -4.17 2.41 -3.23 C 1.98 -2.59 1.38 -2 1.33 -1.95 C 1.41 -2.41 1.69 -3.53 1.94 -4.17 C 2.03 -4.42 2.39 -5.33 2.75 -5.33 C 2.94 -5.33 3.02 -5.19 3.02 -4.92 Z M 3.02 -4.92 "/>
+</g>
+<g id="fI5-4-2-glyph-1-0">
+<path d="M 3.77 -1.41 L 3.52 -1.41 C 3.5 -1.25 3.44 -0.86 3.34 -0.7 C 3.3 -0.64 2.69 -0.64 2.56 -0.64 L 1.16 -0.64 L 2.22 -1.61 C 2.34 -1.73 2.69 -1.98 2.81 -2.09 C 3.3 -2.55 3.77 -2.98 3.77 -3.7 C 3.77 -4.64 2.97 -5.25 1.98 -5.25 C 1.05 -5.25 0.42 -4.53 0.42 -3.83 C 0.42 -3.44 0.72 -3.39 0.84 -3.39 C 1 -3.39 1.25 -3.5 1.25 -3.8 C 1.25 -4.22 0.86 -4.22 0.75 -4.22 C 0.98 -4.8 1.52 -4.98 1.91 -4.98 C 2.64 -4.98 3.02 -4.36 3.02 -3.7 C 3.02 -2.87 2.44 -2.28 1.5 -1.33 L 0.52 -0.3 C 0.42 -0.22 0.42 -0.2 0.42 0 L 3.53 0 Z M 3.77 -1.41 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 39.69 0 M 0 7.94 L 39.69 7.94 " transform="matrix(0.99, 0, 0, -0.99, 2.83, 12.24)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 -15.87 L 79.37 -15.87 M 0 -7.94 L 79.37 -7.94 " transform="matrix(0.99, 0, 0, -0.99, 2.83, 12.24)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-2-glyph-0-0" x="47.87" y="11.05"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-2-glyph-1-0" x="87.16" y="26.76"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-2-glyph-0-0" x="91.35" y="26.76"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(Q\propto\dfrac{1}{\ell}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Se reduce a la mitad.</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> En invierno, el aceite del motor de un auto está más frío. ¿Por qué cuesta más arrancar el motor? ¿Por qué se usan aceites «multigrado»?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Al enfriarse, la viscosidad del aceite aumenta mucho y opone más resistencia. Los multigrado varían menos su viscosidad con la temperatura.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Una aguja hipodérmica tiene \(2.5\,\mathrm{cm}\) de largo y \(0.15\,\mathrm{mm}\) de radio interior. ¿Qué diferencia de presión se necesita para inyectar \(2.0\,\mathrm{mL}\) de agua en \(10\,\mathrm{s}\)?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170" height="28" role="img" aria-label="Figura" viewBox="0 0 113.63 18.39">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 13.6 L 56.7 13.6 L 56.7 0 Z M 0 0 " transform="matrix(0.97, 0, 0, -0.97, 17.13, 15.48)"/>
+<path fill-rule="nonzero" fill="rgb(86.18%, 88.53%, 92.06%)" fill-opacity="1" d="M 28.11 14.39 L 28.11 3.41 L 70.91 3.41 L 70.91 14.39 Z M 28.11 14.39 "/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -13.6 6.8 L 0 6.8 " transform="matrix(0.97, 0, 0, -0.97, 17.13, 15.48)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -13.6 2.27 L -13.6 11.34 " transform="matrix(0.97, 0, 0, -0.97, 17.13, 15.48)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 56.7 6.8 L 95.24 6.8 " transform="matrix(0.97, 0, 0, -0.97, 17.13, 15.48)"/>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(25200\,\mathrm{Pa}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Un suero (\(\eta=1.0\times10^{-3}\,\mathrm{Pa\cdot s}\)) fluye por una aguja de \(3.0\,\mathrm{cm}\) de largo y \(0.20\,\mathrm{mm}\) de radio. La presión manométrica en la vena es \(1.3\,\mathrm{kPa}\). ¿A qué altura sobre la aguja debe estar la bolsa para que pasen \(1.0\,\mathrm{mL/min}\)? (\(\rho=1020\,\mathrm{kg/m^3}\); desprecia la resistencia del resto del tubo.)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.210\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Un oleoducto de \(0.50\,\mathrm{m}\) de radio y \(10\,\mathrm{km}\) de largo transporta crudo (\(\eta=0.10\,\mathrm{Pa\cdot s}\)) a razón de \(0.50\,\mathrm{m^3/s}\). ¿Qué diferencia de presión necesita? ¿Qué potencia de bombeo?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\Delta P=\) \(20400\,\mathrm{Pa}\); \(P=\) \(10200\,\mathrm{W}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Una arteria se estrecha y su caudal cae al \(50\%\) con la misma \(\Delta P\). ¿En qué porcentaje se redujo su radio?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(15.9\%\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>La aorta (radio \(1.0\,\mathrm{cm}\)) lleva sangre (\(\rho=1060\,\mathrm{kg/m^3}\)) a \(0.20\,\mathrm{m/s}\) de media. ¿Es laminar el flujo? ¿Y durante el ejercicio, a \(1.2\,\mathrm{m/s}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(N_{R,0.20}=\) \(1570\); \(N_{R,1.2}=\) \(9420\): laminar en reposo y turbulento en ejercicio</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Un tubo de riego de \(20\,\mathrm{m}\) y \(1.0\,\mathrm{cm}\) de radio interno se conecta a una red con \(\Delta P=1.5\times10^{5}\,\mathrm{Pa}\). Según Poiseuille, ¿qué caudal daría? Calcula la rapidez media y \(N_R\). ¿Es válido el resultado?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(Q=\) \(0.0295\,\mathrm{m^3/s}\); \(v=\) \(93.8\,\mathrm{m/s}\); \(N_R=\) \(1.88\times10^{6}\): no es válido, el flujo sería turbulento</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>¿Cuál es la rapidez terminal de una gota de lluvia de \(0.050\,\mathrm{mm}\) de radio en el aire (ley de Stokes, \(\rho_{\text{agua}}=1000\,\mathrm{kg/m^3}\), desprecia la densidad del aire)? Comprueba que \(N_R\) (con \(N_R=2\rho_{\text{aire}}vr/\eta\), \(\rho_{\text{aire}}=1.29\)) es pequeño.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(v_T=\) \(0.302\,\mathrm{m/s}\); \(N_R=\) \(2.17\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Una esfera de acero (\(7800\,\mathrm{kg/m^3}\)) de \(1.0\,\mathrm{mm}\) de radio cae en glicerina (\(\rho=1260\,\mathrm{kg/m^3}\)). Llega a \(v_T=1.1\,\mathrm{cm/s}\). ¿Cuál es la viscosidad de la glicerina?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="53" height="102" role="img" aria-label="Figura" viewBox="0 0 35.62 68.28">
+<defs>
+<g>
+<g id="fI5-4-4-glyph-0-0">
+<path d="M 3.92 -2.87 C 3.92 -3.48 3.56 -3.48 3.53 -3.48 C 3.34 -3.48 3.13 -3.28 3.13 -3.08 C 3.13 -2.95 3.19 -2.89 3.27 -2.83 C 3.44 -2.67 3.55 -2.45 3.55 -2.2 C 3.55 -1.84 3.03 -0.14 2.13 -0.14 C 1.78 -0.14 1.5 -0.33 1.5 -0.83 C 1.5 -1.25 1.75 -1.87 1.94 -2.34 C 2.03 -2.61 2.05 -2.67 2.05 -2.81 C 2.05 -3.23 1.7 -3.48 1.34 -3.48 C 0.56 -3.48 0.23 -2.37 0.23 -2.27 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.22 0.48 -2.3 C 0.69 -2.98 1.03 -3.27 1.31 -3.27 C 1.44 -3.27 1.5 -3.19 1.5 -3 C 1.5 -2.81 1.44 -2.64 1.36 -2.44 C 0.97 -1.44 0.94 -1.19 0.94 -0.94 C 0.94 -0.08 1.64 0.08 2.09 0.08 C 3.41 0.08 3.92 -2.27 3.92 -2.87 Z M 3.92 -2.87 "/>
+</g>
+<g id="fI5-4-4-glyph-1-0">
+<path d="M 4.83 -2.77 L 4.98 -3.91 C 4.98 -4 4.92 -4 4.8 -4 L 0.95 -4 C 0.8 -4 0.78 -4 0.75 -3.87 L 0.36 -2.8 C 0.34 -2.73 0.34 -2.7 0.34 -2.7 C 0.34 -2.69 0.34 -2.62 0.44 -2.62 C 0.53 -2.62 0.53 -2.64 0.59 -2.8 C 0.86 -3.52 1.03 -3.77 1.8 -3.77 L 2.34 -3.77 C 2.45 -3.77 2.47 -3.77 2.53 -3.75 L 1.73 -0.52 C 1.69 -0.34 1.66 -0.3 1.5 -0.27 C 1.33 -0.23 0.98 -0.23 0.98 -0.23 C 0.83 -0.23 0.81 -0.23 0.8 -0.22 C 0.77 -0.2 0.73 -0.11 0.73 -0.08 C 0.73 -0.08 0.75 0 0.86 0 C 1.02 0 1.19 -0.02 1.34 -0.02 L 1.91 -0.03 L 2.44 -0.02 C 2.61 -0.02 2.8 0 2.97 0 C 3.02 0 3.06 0 3.08 -0.05 C 3.09 -0.06 3.11 -0.12 3.11 -0.16 C 3.09 -0.23 3.06 -0.23 2.88 -0.23 L 2.48 -0.25 C 2.34 -0.27 2.28 -0.27 2.28 -0.36 L 3.08 -3.56 C 3.13 -3.75 3.14 -3.77 3.38 -3.77 L 3.92 -3.77 C 4.56 -3.77 4.66 -3.58 4.66 -3.23 C 4.66 -3.16 4.64 -3 4.61 -2.81 C 4.61 -2.8 4.59 -2.73 4.59 -2.72 C 4.59 -2.66 4.64 -2.62 4.7 -2.62 C 4.8 -2.62 4.81 -2.67 4.83 -2.77 Z M 4.83 -2.77 "/>
+</g>
+</g>
+</defs>
+<path fill-rule="nonzero" fill="rgb(96.76%, 90.88%, 85%)" fill-opacity="1" d="M 2.37 65.2 L 2.37 6.86 L 29.29 6.86 L 29.29 65.2 Z M 2.37 65.2 "/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 63.5 L 0 0 L 27.21 0 L 27.21 63.5 " transform="matrix(0.99, 0, 0, -0.99, 2.37, 65.2)"/>
+<path fill-rule="nonzero" fill="rgb(65%, 65%, 65%)" fill-opacity="1" d="M 18.52 29.29 C 18.52 27.81 17.32 26.6 15.83 26.6 C 14.34 26.6 13.14 27.81 13.14 29.29 C 13.14 30.78 14.34 31.99 15.83 31.99 C 17.32 31.99 18.52 30.78 18.52 29.29 Z M 18.52 29.29 "/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 13.61 32.88 L 13.61 22.4 " transform="matrix(0.99, 0, 0, -0.99, 2.37, 65.2)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0, 0.99, 0.99, 0, 15.83, 40.51)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-4-glyph-0-0" x="19.82" y="48.28"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI5-4-4-glyph-1-0" x="23.9" y="49.61"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.29\,\mathrm{Pa\cdot s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Un sistema de calefacción tiene dos tubos en paralelo, de radios \(1.0\,\mathrm{cm}\) y \(1.5\,\mathrm{cm}\), con el mismo largo. ¿Qué fracción del caudal total pasa por el tubo grueso?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(83.5\%\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Una manguera de jardín de \(15\,\mathrm{m}\) da \(0.20\,\mathrm{L/s}\). Se reemplaza por otra de \(30\,\mathrm{m}\) con un radio \(20\%\) mayor. Con la misma \(\Delta P\), ¿qué caudal da?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.207\,\mathrm{L/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>¿Cuánta potencia gasta el corazón para mover \(5.0\,\mathrm{L/min}\) por el circuito sistémico, si la resistencia total es \(1.6\times10^{8}\,\mathrm{Pa\cdot s/m^3}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.11\,\mathrm{W}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>Un capilar sanguíneo tiene \(1.0\,\mathrm{mm}\) de largo y \(4.0\,\mathrm{\mu m}\) de radio; la sangre lo cruza con \(\Delta P=2.0\,\mathrm{kPa}\). Halla el caudal en un capilar y la rapidez media.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(Q=\) \(7.45\times10^{-14}\,\mathrm{m^3/s}\); \(v=\) \(0.00148\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>Un río de \(2.0\,\mathrm{m}\) de profundidad fluye a \(0.80\,\mathrm{m/s}\). Tomando como \(r\) la profundidad, estima \(N_R\). ¿Es laminar o turbulento?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3.20\times10^{6}\): turbulento</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> A partir de Poiseuille, demuestra que para un tubo de largo fijo y \(\Delta P\) fija, el caudal crece como \(r^{4}\) pero la rapidez media (\(v=Q/\pi r^{2}\)) crece solo como \(r^{2}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(Q=\pi r^{4}\Delta P/(8\eta\ell)\propto r^{4}\); \(v=Q/(\pi r^{2})=r^{2}\Delta P/(8\eta\ell)\propto r^{2}\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Para que una aguja de \(0.10\,\mathrm{mm}\) de radio dé el mismo caudal que una de \(0.20\,\mathrm{mm}\) (igual largo y fluido), ¿por qué factor debe aumentar \(\Delta P\)? Si la de mayor radio necesita \(20\,\mathrm{kPa}\), ¿cuánto necesita la delgada?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Factor 16; \(320\,\mathrm{kPa}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Dos tramos en serie: \(10\,\mathrm{m}\) de tubo de \(1.0\,\mathrm{cm}\) de radio y \(5.0\,\mathrm{m}\) de \(0.50\,\mathrm{cm}\). Con aceite de motor y \(\Delta P_{\text{total}}=5.0\times10^{4}\,\mathrm{Pa}\), halla el caudal y la caída de presión en cada tramo.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(Q=\) \(1.09\times10^{-5}\,\mathrm{m^3/s}\); \(\Delta P_1=\) \(5560\,\mathrm{Pa}\); \(\Delta P_2=\) \(44400\,\mathrm{Pa}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>Un microorganismo esférico de \(5.0\,\mathrm{\mu m}\) de radio nada a \(30\,\mathrm{\mu m/s}\) en agua. Halla la fuerza de arrastre y la potencia que gasta.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(F=\) \(2.83\times10^{-12}\,\mathrm{N}\); \(P=\) \(8.48\times10^{-17}\,\mathrm{W}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>En una arteria, la sangre va a \(0.30\,\mathrm{m/s}\) con \(N_R=1200\). Una placa reduce el radio a la mitad en un tramo corto. Con el mismo caudal, ¿qué rapidez y qué \(N_R\) tiene en el tramo estrecho? ¿Puede volverse turbulento?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(v=\) \(1.20\,\mathrm{m/s}\); \(N_R=\) \(2400\): sí, puede pasar a turbulento</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>Un fluido sube por una pajilla de \(20\,\mathrm{cm}\) y \(3.0\,\mathrm{mm}\) de radio. Para beber un batido (\(\eta=1.5\,\mathrm{Pa\cdot s}\), \(\rho=1100\,\mathrm{kg/m^3}\)) a \(1.0\,\mathrm{mL/s}\) con la pajilla vertical, ¿qué reducción de presión en la boca necesitas (viscosa más la de subir \(0.20\,\mathrm{m}\))?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(11600\,\mathrm{Pa}\)</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="I5-4"><a class="nw-pdf" href="../../repasos/ing-03/Teoria_I5-4.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/ing-03/Basicos_I5-4.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/ing-03/Practica_I5-4.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/ing-03/Respuestas_I5-4.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="I5-4"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../ing-03/I5-3.html">← <span data-en="Flow rate and Bernoulli’s equation">Caudal y ecuación de Bernoulli</span></a><a href="../ing-03/I6-1.html"><span data-en="Temperature and thermal expansion">Temperatura y dilatación térmica</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

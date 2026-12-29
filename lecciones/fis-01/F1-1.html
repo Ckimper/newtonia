@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Mechanics | Newtonia">Mecánica | Newtonia</title>
+<meta name="description" content="Lección F1.1 de Newtonia: Mecánica. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#f1" data-en="1. Physics review with calculus">1. Repaso de física con cálculo</a></p><h1 class="frsm-title" data-en="Mechanics">Mecánica</h1><p class="frsm-lead"><span data-en="Lesson F1.1">Lección F1.1</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>¿Cómo se mueve un cuerpo cuando conocemos las fuerzas que actúan sobre él? La mecánica de Newton describe desde una pelota hasta un satélite con unas pocas ideas: posición, velocidad, aceleración, fuerza, energía y momento. Aquí se repasan con el lenguaje del cálculo.</p><h3>Ideas fundamentales</h3><p>La velocidad es la derivada de la posición y la aceleración, la derivada de la velocidad: \(v=\dot x\), \(a=\dot v=\ddot x\). Al revés, integrando: \(x(t)=x_0+\int_0^t v\,dt\). La <b>segunda ley</b> relaciona la aceleración con la fuerza neta,</p><div class="nw-eq">\[\boldsymbol{F}_{\text{neta}}=m\boldsymbol{a}=\frac{d\boldsymbol{p}}{dt}.\]</div><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377" height="104" role="img" aria-label="Figura" viewBox="0 0 251.35 69.16">
+<defs>
+<g>
+<g id="fF1-1-4-glyph-0-0">
+<path d="M 2.67 -1.12 C 2.67 -1.22 2.61 -1.23 2.56 -1.23 C 2.47 -1.23 2.47 -1.2 2.41 -1.08 C 2.25 -0.7 1.86 -0.14 1.38 -0.14 C 1.22 -0.14 1.13 -0.25 1.13 -0.52 C 1.13 -0.66 1.14 -0.75 1.17 -0.84 L 1.73 -3.14 L 2.52 -3.14 C 2.66 -3.14 2.75 -3.14 2.75 -3.28 C 2.75 -3.39 2.66 -3.39 2.52 -3.39 L 1.8 -3.39 L 2.09 -4.52 C 2.13 -4.62 2.13 -4.67 2.13 -4.67 C 2.13 -4.84 2 -4.92 1.86 -4.92 C 1.59 -4.92 1.53 -4.7 1.45 -4.36 L 1.2 -3.39 L 0.45 -3.39 C 0.3 -3.39 0.2 -3.39 0.2 -3.25 C 0.2 -3.14 0.3 -3.14 0.44 -3.14 L 1.14 -3.14 L 0.67 -1.25 C 0.63 -1.05 0.55 -0.77 0.55 -0.66 C 0.55 -0.19 0.94 0.08 1.36 0.08 C 2.2 0.08 2.67 -1.03 2.67 -1.12 Z M 2.67 -1.12 "/>
+</g>
+<g id="fF1-1-4-glyph-0-1">
+<path d="M 4.14 -1.12 C 4.14 -1.2 4.08 -1.23 4.02 -1.23 C 3.92 -1.23 3.91 -1.17 3.88 -1.09 C 3.72 -0.56 3.28 -0.14 2.81 -0.14 C 2.56 -0.14 2.38 -0.31 2.38 -0.64 C 2.38 -0.8 2.42 -0.98 2.53 -1.42 L 2.8 -2.5 C 2.91 -2.91 3.19 -3.25 3.53 -3.25 C 3.58 -3.25 3.78 -3.25 3.95 -3.14 C 3.59 -3.06 3.58 -2.75 3.58 -2.72 C 3.58 -2.55 3.72 -2.42 3.89 -2.42 C 4.06 -2.42 4.33 -2.56 4.33 -2.89 C 4.33 -3.34 3.83 -3.47 3.55 -3.47 C 3.17 -3.47 2.88 -3.22 2.69 -2.91 C 2.52 -3.33 2.11 -3.47 1.78 -3.47 C 0.92 -3.47 0.45 -2.48 0.45 -2.27 C 0.45 -2.2 0.5 -2.17 0.56 -2.17 C 0.66 -2.17 0.67 -2.2 0.7 -2.3 C 0.88 -2.87 1.36 -3.25 1.77 -3.25 C 2.08 -3.25 2.22 -3.03 2.22 -2.75 C 2.22 -2.59 2.13 -2.23 2.06 -1.98 L 1.8 -0.89 C 1.69 -0.47 1.41 -0.14 1.05 -0.14 C 1.02 -0.14 0.81 -0.14 0.64 -0.25 C 1.02 -0.34 1.02 -0.67 1.02 -0.67 C 1.02 -0.86 0.86 -0.97 0.69 -0.97 C 0.48 -0.97 0.25 -0.78 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.45 0.08 1.75 -0.23 1.89 -0.48 C 2.06 -0.11 2.42 0.08 2.8 0.08 C 3.66 0.08 4.14 -0.91 4.14 -1.12 Z M 4.14 -1.12 "/>
+</g>
+<g id="fF1-1-4-glyph-0-2">
+<path d="M 3.91 -2.86 C 3.91 -3.48 3.56 -3.48 3.53 -3.48 C 3.34 -3.48 3.13 -3.28 3.13 -3.08 C 3.13 -2.94 3.19 -2.89 3.25 -2.83 C 3.44 -2.67 3.55 -2.45 3.55 -2.2 C 3.55 -1.83 3.03 -0.14 2.13 -0.14 C 1.78 -0.14 1.5 -0.33 1.5 -0.81 C 1.5 -1.25 1.73 -1.87 1.92 -2.34 C 2.03 -2.59 2.05 -2.66 2.05 -2.8 C 2.05 -3.23 1.7 -3.47 1.34 -3.47 C 0.56 -3.47 0.23 -2.36 0.23 -2.27 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.22 0.48 -2.3 C 0.69 -2.98 1.03 -3.25 1.31 -3.25 C 1.44 -3.25 1.5 -3.19 1.5 -3 C 1.5 -2.81 1.44 -2.62 1.36 -2.44 C 0.97 -1.44 0.94 -1.19 0.94 -0.94 C 0.94 -0.08 1.64 0.08 2.09 0.08 C 3.39 0.08 3.91 -2.27 3.91 -2.86 Z M 3.91 -2.86 "/>
+</g>
+<g id="fF1-1-4-glyph-0-3">
+<path d="M 3.77 -3.86 C 3.77 -4.84 3.39 -5.55 2.73 -5.55 C 1.56 -5.55 0.34 -3.36 0.34 -1.59 C 0.34 -0.84 0.61 0.08 1.39 0.08 C 2.53 0.08 3.77 -2.06 3.77 -3.86 Z M 2.97 -2.86 L 1.23 -2.86 C 1.59 -4.45 2.25 -5.33 2.73 -5.33 C 3.2 -5.33 3.2 -4.48 3.2 -4.33 C 3.2 -3.89 3.06 -3.25 2.97 -2.86 Z M 2.89 -2.59 C 2.53 -1.02 1.88 -0.14 1.39 -0.14 C 0.97 -0.14 0.92 -0.77 0.92 -1.14 C 0.92 -1.62 1.08 -2.27 1.16 -2.59 Z M 2.89 -2.59 "/>
+</g>
+<g id="fF1-1-4-glyph-0-4">
+<path d="M 7.14 -1.12 C 7.14 -1.2 7.08 -1.23 7.03 -1.23 C 6.94 -1.23 6.92 -1.17 6.89 -1.09 C 6.7 -0.44 6.38 -0.14 6.08 -0.14 C 5.95 -0.14 5.88 -0.22 5.88 -0.41 C 5.88 -0.58 5.95 -0.75 6.03 -0.95 C 6.14 -1.25 6.48 -2.16 6.48 -2.59 C 6.48 -3.19 6.08 -3.47 5.52 -3.47 C 4.97 -3.47 4.52 -3.19 4.17 -2.7 C 4.11 -3.33 3.59 -3.47 3.19 -3.47 C 2.83 -3.47 2.34 -3.34 1.91 -2.78 C 1.86 -3.25 1.48 -3.47 1.11 -3.47 C 0.83 -3.47 0.64 -3.31 0.5 -3.05 C 0.31 -2.67 0.23 -2.27 0.23 -2.27 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.2 0.52 -2.41 C 0.61 -2.78 0.75 -3.25 1.09 -3.25 C 1.3 -3.25 1.34 -3.06 1.34 -2.87 C 1.34 -2.73 1.3 -2.59 1.23 -2.33 L 1.08 -1.69 L 0.78 -0.52 C 0.75 -0.39 0.7 -0.2 0.7 -0.17 C 0.7 0.02 0.84 0.08 0.95 0.08 C 1.09 0.08 1.22 -0.02 1.27 -0.11 C 1.3 -0.16 1.36 -0.42 1.39 -0.59 L 1.58 -1.3 C 1.59 -1.41 1.67 -1.7 1.7 -1.83 C 1.72 -1.91 1.77 -2.09 1.78 -2.17 C 1.8 -2.22 2.06 -2.72 2.41 -2.98 C 2.67 -3.19 2.94 -3.25 3.16 -3.25 C 3.45 -3.25 3.61 -3.08 3.61 -2.72 C 3.61 -2.53 3.56 -2.34 3.47 -2 L 3.23 -1.05 L 3.13 -0.58 C 3.08 -0.44 3.03 -0.2 3.03 -0.17 C 3.03 0.02 3.17 0.08 3.28 0.08 C 3.42 0.08 3.53 -0.02 3.59 -0.11 C 3.61 -0.16 3.67 -0.42 3.72 -0.59 L 3.89 -1.3 C 3.92 -1.41 4 -1.7 4.03 -1.83 C 4.14 -2.25 4.14 -2.27 4.31 -2.52 C 4.58 -2.91 4.95 -3.25 5.47 -3.25 C 5.75 -3.25 5.92 -3.09 5.92 -2.72 C 5.92 -2.28 5.59 -1.37 5.44 -1 C 5.36 -0.8 5.34 -0.73 5.34 -0.59 C 5.34 -0.14 5.7 0.08 6.05 0.08 C 6.81 0.08 7.14 -1.03 7.14 -1.12 Z M 7.14 -1.12 "/>
+</g>
+<g id="fF1-1-4-glyph-0-5">
+<path d="M 3.05 0.53 L 3.91 -2.91 C 3.94 -3.03 3.94 -3.08 3.94 -3.08 C 3.94 -3.27 3.78 -3.33 3.69 -3.33 C 3.5 -3.33 3.36 -3.19 3.33 -3.02 C 3.27 -3.14 3.03 -3.47 2.56 -3.47 C 1.63 -3.47 0.59 -2.42 0.59 -1.28 C 0.59 -0.42 1.16 0 1.73 0 C 2.11 0 2.42 -0.2 2.69 -0.42 C 2.56 0.08 2.64 -0.22 2.52 0.28 C 2.42 0.61 2.38 0.84 2.06 1.11 C 1.73 1.39 1.44 1.39 1.23 1.39 C 1.05 1.39 0.84 1.38 0.66 1.34 C 0.83 1.25 0.91 1.08 0.91 0.94 C 0.91 0.75 0.77 0.66 0.61 0.66 C 0.41 0.66 0.17 0.81 0.17 1.13 C 0.17 1.58 0.78 1.61 1.25 1.61 C 2.38 1.61 2.92 1.02 3.05 0.53 Z M 2.84 -1.05 C 2.78 -0.81 2.61 -0.66 2.45 -0.52 C 2.38 -0.45 2.08 -0.22 1.75 -0.22 C 1.44 -0.22 1.22 -0.48 1.22 -0.95 C 1.22 -1.28 1.41 -2.14 1.63 -2.55 C 1.88 -3 2.25 -3.25 2.56 -3.25 C 3.09 -3.25 3.23 -2.67 3.23 -2.59 L 3.2 -2.48 Z M 2.84 -1.05 "/>
+</g>
+<g id="fF1-1-4-glyph-0-6">
+<path d="M 7.22 -5.27 C 7.22 -5.31 7.17 -5.37 7.09 -5.37 C 7.05 -5.37 6.89 -5.36 6.31 -5.36 C 5.67 -5.36 5.58 -5.37 5.5 -5.37 C 5.38 -5.37 5.36 -5.3 5.36 -5.23 C 5.36 -5.12 5.45 -5.12 5.53 -5.12 C 6.02 -5.11 6.02 -4.89 6.02 -4.78 C 6.02 -4.73 6.02 -4.7 5.98 -4.58 L 5.11 -1.12 L 3.22 -5.23 C 3.16 -5.37 3.14 -5.37 2.94 -5.37 L 1.92 -5.37 C 1.78 -5.37 1.67 -5.37 1.67 -5.23 C 1.67 -5.12 1.77 -5.12 1.94 -5.12 C 2 -5.12 2.23 -5.12 2.42 -5.08 L 1.36 -0.84 C 1.27 -0.45 1.06 -0.28 0.53 -0.27 C 0.48 -0.27 0.39 -0.25 0.39 -0.11 C 0.39 -0.06 0.44 0 0.52 0 C 0.55 0 0.72 -0.03 1.3 -0.03 C 1.91 -0.03 2.03 0 2.11 0 C 2.14 0 2.25 0 2.25 -0.16 C 2.25 -0.25 2.17 -0.27 2.11 -0.27 C 1.83 -0.27 1.59 -0.31 1.59 -0.59 C 1.59 -0.62 1.61 -0.75 1.61 -0.75 L 2.64 -4.86 L 2.66 -4.86 L 4.84 -0.14 C 4.89 -0.02 4.91 0 5 0 C 5.11 0 5.11 -0.03 5.14 -0.17 L 6.23 -4.52 C 6.33 -4.91 6.5 -5.09 7.08 -5.12 C 7.16 -5.12 7.22 -5.17 7.22 -5.27 Z M 7.22 -5.27 "/>
+</g>
+<g id="fF1-1-4-glyph-1-0">
+<path d="M 4.36 -1.7 C 4.36 -2.69 3.56 -3.47 2.61 -3.47 C 2.31 -3.47 1.84 -3.39 1.45 -2.98 L 1.45 -3.47 L 0.28 -3.39 L 0.28 -3.12 C 0.83 -3.12 0.88 -3.08 0.88 -2.75 L 0.88 0.91 C 0.88 1.27 0.78 1.27 0.28 1.27 L 0.28 1.53 C 0.61 1.5 0.95 1.5 1.17 1.5 C 1.41 1.5 1.73 1.5 2.08 1.53 L 2.08 1.27 C 1.56 1.27 1.47 1.27 1.47 0.91 L 1.47 -0.39 C 1.84 0.02 2.25 0.08 2.5 0.08 C 3.5 0.08 4.36 -0.69 4.36 -1.7 Z M 3.66 -1.7 C 3.66 -0.8 3.09 -0.14 2.45 -0.14 C 2.19 -0.14 1.81 -0.27 1.56 -0.66 C 1.47 -0.78 1.47 -0.8 1.47 -0.94 L 1.47 -2.62 C 1.66 -2.94 2.05 -3.23 2.55 -3.23 C 3.16 -3.23 3.66 -2.56 3.66 -1.7 Z M 3.66 -1.7 "/>
+</g>
+<g id="fF1-1-4-glyph-1-1">
+<path d="M 3.47 -0.94 C 3.47 -0.97 3.45 -1.06 3.34 -1.06 C 3.27 -1.06 3.25 -1 3.23 -0.95 C 2.94 -0.19 2.27 -0.17 2.13 -0.17 C 1.77 -0.17 1.41 -0.33 1.17 -0.69 C 0.94 -1.06 0.94 -1.56 0.94 -1.8 L 3.25 -1.8 C 3.42 -1.8 3.47 -1.8 3.47 -1.98 C 3.47 -2.67 3.09 -3.52 1.98 -3.52 C 1 -3.52 0.23 -2.7 0.23 -1.72 C 0.23 -0.7 1.09 0.08 2.08 0.08 C 3.08 0.08 3.47 -0.77 3.47 -0.94 Z M 2.94 -2 L 0.94 -2 C 1.02 -3.11 1.69 -3.3 1.98 -3.3 C 2.89 -3.3 2.92 -2.19 2.94 -2 Z M 2.94 -2 "/>
+</g>
+<g id="fF1-1-4-glyph-1-2">
+<path d="M 4.42 0 L 4.42 -0.27 C 3.92 -0.27 3.83 -0.27 3.83 -0.61 L 3.83 -2.39 C 3.83 -3.05 3.53 -3.47 2.7 -3.47 C 1.92 -3.47 1.56 -2.91 1.47 -2.72 L 1.47 -3.47 L 0.33 -3.39 L 0.33 -3.12 C 0.86 -3.12 0.92 -3.08 0.92 -2.69 L 0.92 -0.61 C 0.92 -0.27 0.83 -0.27 0.33 -0.27 L 0.33 0 C 0.66 -0.03 1.02 -0.03 1.22 -0.03 C 1.45 -0.03 1.78 -0.03 2.13 0 L 2.13 -0.27 C 1.61 -0.27 1.52 -0.27 1.52 -0.61 L 1.52 -2.05 C 1.52 -2.86 2.16 -3.25 2.63 -3.25 C 3.11 -3.25 3.23 -2.91 3.23 -2.42 L 3.23 -0.61 C 3.23 -0.27 3.14 -0.27 2.63 -0.27 L 2.63 0 C 2.97 -0.03 3.31 -0.03 3.53 -0.03 C 3.75 -0.03 4.09 -0.03 4.42 0 Z M 4.42 0 "/>
+</g>
+<g id="fF1-1-4-glyph-1-3">
+<path d="M 4.36 0 L 4.36 -0.27 C 3.83 -0.27 3.77 -0.31 3.77 -0.7 L 3.77 -5.47 L 2.59 -5.37 L 2.59 -5.12 C 3.13 -5.12 3.19 -5.06 3.19 -4.67 L 3.19 -3.02 C 2.91 -3.31 2.55 -3.47 2.14 -3.47 C 1.16 -3.47 0.28 -2.7 0.28 -1.69 C 0.28 -0.72 1.06 0.08 2.06 0.08 C 2.52 0.08 2.91 -0.14 3.17 -0.42 L 3.17 0.08 Z M 3.17 -0.97 C 3.17 -0.83 3.17 -0.8 3.05 -0.64 C 2.83 -0.33 2.47 -0.14 2.09 -0.14 C 1.73 -0.14 1.42 -0.33 1.23 -0.62 C 1.02 -0.92 0.97 -1.31 0.97 -1.69 C 0.97 -2.14 1.05 -2.47 1.23 -2.73 C 1.42 -3.03 1.77 -3.25 2.17 -3.25 C 2.55 -3.25 2.92 -3.06 3.17 -2.66 Z M 3.17 -0.97 "/>
+</g>
+<g id="fF1-1-4-glyph-1-4">
+<path d="M 2.05 0 L 2.05 -0.27 C 1.53 -0.27 1.5 -0.3 1.5 -0.61 L 1.5 -3.47 L 0.36 -3.39 L 0.36 -3.12 C 0.86 -3.12 0.92 -3.08 0.92 -2.69 L 0.92 -0.61 C 0.92 -0.27 0.83 -0.27 0.33 -0.27 L 0.33 0 C 0.64 -0.03 1.08 -0.03 1.2 -0.03 C 1.3 -0.03 1.77 -0.03 2.05 0 Z M 1.59 -4.73 C 1.59 -5 1.39 -5.19 1.17 -5.19 C 0.94 -5.19 0.73 -5 0.73 -4.73 C 0.73 -4.52 0.91 -4.31 1.17 -4.31 C 1.41 -4.31 1.59 -4.52 1.59 -4.73 Z M 1.59 -4.73 "/>
+</g>
+<g id="fF1-1-4-glyph-1-5">
+<path d="M 2.78 -0.98 L 2.78 -1.42 L 2.53 -1.42 L 2.53 -1 C 2.53 -0.45 2.3 -0.17 2 -0.17 C 1.47 -0.17 1.47 -0.84 1.47 -0.97 L 1.47 -3.14 L 2.64 -3.14 L 2.64 -3.39 L 1.47 -3.39 L 1.47 -4.84 L 1.22 -4.84 C 1.22 -4.12 0.89 -3.37 0.16 -3.36 L 0.16 -3.14 L 0.86 -3.14 L 0.86 -0.98 C 0.86 -0.06 1.58 0.08 1.94 0.08 C 2.47 0.08 2.78 -0.39 2.78 -0.98 Z M 2.78 -0.98 "/>
+</g>
+<g id="fF1-1-4-glyph-2-0">
+<path d="M 6.03 -2.8 C 6.03 -2.98 5.84 -2.98 5.72 -2.98 L 0.77 -2.98 C 0.66 -2.98 0.47 -2.98 0.47 -2.8 C 0.47 -2.62 0.63 -2.62 0.73 -2.62 L 5.75 -2.62 C 5.88 -2.62 6.03 -2.62 6.03 -2.8 Z M 6.03 -1.14 C 6.03 -1.31 5.88 -1.31 5.75 -1.31 L 0.73 -1.31 C 0.63 -1.31 0.47 -1.31 0.47 -1.14 C 0.47 -0.95 0.66 -0.95 0.77 -0.95 L 5.72 -0.95 C 5.84 -0.95 6.03 -0.95 6.03 -1.14 Z M 6.03 -1.14 "/>
+</g>
+</g>
+<clipPath id="fF1-1-4-clip-0">
+<path clip-rule="nonzero" d="M 1.18 6 L 116 6 L 116 68.34 L 1.18 68.34 Z M 1.18 6 "/>
+</clipPath>
+<clipPath id="fF1-1-4-clip-1">
+<path clip-rule="nonzero" d="M 140 0 L 249.53 0 L 249.53 68.34 L 140 68.34 Z M 140 0 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 100.8 0 " transform="matrix(0.99, 0, 0, -0.99, 9.1, 60.35)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 108.89, 60.35)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF1-1-4-glyph-0-0" x="112.87" y="62.78"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 47.79 " transform="matrix(0.99, 0, 0, -0.99, 9.1, 60.35)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 9.1, 12.94)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF1-1-4-glyph-0-1" x="6.74" y="8.95"/>
+</g>
+<g clip-path="url(#fF1-1-4-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 1.63 0.09 L 3.27 0.21 L 4.9 0.34 L 6.53 0.51 L 8.17 0.68 L 9.8 0.89 L 11.43 1.11 L 13.07 1.36 L 14.7 1.63 L 16.33 1.92 L 17.97 2.24 L 19.6 2.57 L 21.24 2.93 L 22.87 3.31 L 24.5 3.72 L 26.13 4.14 L 27.77 4.59 L 29.4 5.06 L 31.04 5.55 L 32.67 6.06 L 34.3 6.6 L 35.94 7.16 L 37.57 7.74 L 39.2 8.34 L 40.84 8.96 L 42.47 9.61 L 44.1 10.28 L 45.74 10.97 L 47.37 11.68 L 49 12.42 L 50.64 13.18 L 52.27 13.95 L 53.91 14.75 L 55.54 15.58 L 57.17 16.43 L 58.81 17.29 L 60.44 18.18 L 62.07 19.09 L 63.71 20.03 L 65.34 20.99 L 66.97 21.96 L 68.61 22.96 L 70.24 23.99 L 71.88 25.04 L 73.51 26.1 L 75.14 27.19 L 76.77 28.3 L 78.41 29.44 L 80.04 30.59 L 81.68 31.77 L 83.31 32.97 L 84.94 34.19 L 86.57 35.44 L 88.21 36.7 L 89.84 37.99 L 91.48 39.3 L 93.11 40.64 L 94.74 41.99 L 96.38 43.37 " transform="matrix(0.99, 0, 0, -0.99, 9.1, 60.35)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 24.09 3.61 L 84.33 33.73 " transform="matrix(0.99, 0, 0, -0.99, 9.1, 60.35)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-4-glyph-1-0" x="96.21" y="28.97"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-4-glyph-1-1" x="101.09" y="28.97"/>
+<use xlink:href="#fF1-1-4-glyph-1-2" x="104.81" y="28.97"/>
+<use xlink:href="#fF1-1-4-glyph-1-3" x="109.46" y="28.97"/>
+<use xlink:href="#fF1-1-4-glyph-1-4" x="114.11" y="28.97"/>
+<use xlink:href="#fF1-1-4-glyph-1-1" x="116.43" y="28.97"/>
+<use xlink:href="#fF1-1-4-glyph-1-2" x="120.15" y="28.97"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-4-glyph-1-5" x="124.56" y="28.97"/>
+<use xlink:href="#fF1-1-4-glyph-1-1" x="127.82" y="28.97"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-4-glyph-2-0" x="134.32" y="28.97"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-4-glyph-0-2" x="143.16" y="28.97"/>
+</g>
+<g clip-path="url(#fF1-1-4-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 144.57 0 L 240.95 0 L 240.95 55.42 Z M 144.57 0 " transform="matrix(0.99, 0, 0, -0.99, 9.1, 60.35)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(81.57%, 84.7%, 89.41%)" fill-opacity="1" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 177.99 19.22 L 171.38 30.71 L 188.09 40.31 L 194.7 28.82 Z M 177.99 19.22 " transform="matrix(0.99, 0, 0, -0.99, 9.1, 60.35)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 163.85 0 C 163.85 3.38 162.95 6.71 161.26 9.64 " transform="matrix(0.99, 0, 0, -0.99, 9.1, 60.35)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF1-1-4-glyph-0-3" x="174.87" y="57.85"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 186.73 30.12 L 186.73 10.29 " transform="matrix(0.99, 0, 0, -0.99, 9.1, 60.35)"/>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.65 L 2.74 0 L 1.29 -1.65 Z M 5.67 0 " transform="matrix(0, 0.99, 0.99, 0, 193.6, 47.68)"/>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF1-1-4-glyph-0-4" x="197.59" y="55.33"/>
+<use xlink:href="#fF1-1-4-glyph-0-5" x="204.99" y="55.33"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 186.73 30.12 L 178.02 45.22 " transform="matrix(0.99, 0, 0, -0.99, 9.1, 60.35)"/>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(-0.49, -0.86, -0.86, 0.49, 186.25, 17.85)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-4-glyph-0-6" x="171.42" y="14.72"/>
+</g>
+</svg>
+</div></div><p>El <b>trabajo</b> \(W=\int\boldsymbol{F}\cdot d\boldsymbol{r}\) cambia la energía cinética (\(W_{\text{neto}}=\Delta K\)). Si las fuerzas son conservativas, la energía mecánica \(K+U\) se conserva. Si la fuerza externa neta es cero, se conserva el <b>momento lineal</b> \(\boldsymbol{p}=m\boldsymbol{v}\); si el torque externo es cero, el <b>momento angular</b> \(\boldsymbol{L}=I\boldsymbol{\omega}\). La gravitación universal es \(F=Gm_1m_2/r^{2}\).</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>\(v=dx/dt\), \(a=dv/dt\); \(\boldsymbol{F}=d\boldsymbol{p}/dt\); \(W=\int F\,dx=\Delta K\); con fuerzas conservativas \(K+U\) es constante; sin fuerza externa, \(\boldsymbol{p}\) se conserva.</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Cantidad</b></td><td><b>Símbolo</b></td><td><b>Unidad SI</b></td></tr><tr><td>Posición, velocidad, aceleración</td><td>\(x\), \(v\), \(a\)</td><td>m, m/s, m/s\(^2\)</td></tr><tr><td>Fuerza, momento lineal</td><td>\(F\), \(p\)</td><td>N, kg\(\cdot\)m/s</td></tr><tr><td>Trabajo, energía, potencia</td><td>\(W\), \(E\), \(P\)</td><td>J, J, W</td></tr><tr><td>Momento de inercia, momento angular</td><td>\(I\), \(L\)</td><td>kg\(\cdot\)m\(^2\), kg\(\cdot\)m\(^2\)/s</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>Siempre: \(v=\dfrac{dx}{dt}\), \(a=\dfrac{dv}{dt}\). Con \(a\) constante: \(x=x_0+v_0t+\tfrac12at^{2}\), \(v^{2}=v_0^{2}+2a\Delta x\).</li><li>Segunda ley: \(\sum\boldsymbol{F}=m\boldsymbol{a}\) (masa constante); en general \(\boldsymbol{F}=d\boldsymbol{p}/dt\).</li><li>Trabajo: \(W=\int F\,dx\); potencia \(P=dW/dt=Fv\); energía potencial: \(F=-dU/dx\).</li><li>Gravedad cerca de la superficie: \(U=mgh\); universal: \(U=-GMm/r\).</li><li>Rotación: \(\tau=I\alpha\), \(K=\tfrac12I\omega^{2}\), \(L=I\omega\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: fuerza variable</h4><p>Una fuerza \(F(x)=(6.0x^{2})\,\mathrm{N}\) (\(x\) en m) empuja un bloque de \(2.0\,\mathrm{kg}\) desde el reposo en \(x=0\) hasta \(x=2.0\,\mathrm{m}\) sobre una superficie lisa. ¿Qué rapidez alcanza?</p><p><b>Solución.</b> \(W=\int_0^{2}6x^{2}\,dx=2x^{3}\big|_0^{2}=16\,\mathrm{J}=\tfrac12(2.0)v^{2}\), así que \(v=4.0\,\mathrm{m/s}\).</p><p><b>Verificación.</b> Si la fuerza fuera constante e igual a su valor final (\(24\,\mathrm{N}\)) haría \(48\,\mathrm{J}\); el resultado es menor, como debe ser.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Usar las ecuaciones de aceleración constante cuando la fuerza cambia (hay que integrar).</li><li>Olvidar que la normal no siempre vale \(mg\).</li><li>Conservar la energía mecánica cuando hay fricción.</li><li>Confundir masa (kg) con peso (N).</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> las lecciones I2 e I3 de la versión Ingeniería.</p><p><b>Sigue con:</b> lección F1.2, materia, calor y ondas.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(v=\dfrac{dx}{dt}\),  \(a=\dfrac{dv}{dt}\)</td><td>\(\sum F=ma\),  \(F=\dfrac{dp}{dt}\)</td></tr><tr><td>\(W=\displaystyle\int F\,dx=\Delta K\)</td><td>\(F=-\dfrac{dU}{dx}\),  \(P=Fv\)</td></tr><tr><td>\(F=\dfrac{Gm_1m_2}{r^{2}}\)</td><td>\(\tau=I\alpha\),  \(L=I\omega\)</td></tr></table></div><p><b>Idea clave:</b> la fuerza neta da la aceleración, y derivar o integrar conecta posición, velocidad y aceleración.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Una pelota se lanza hacia arriba. En el punto más alto, ¿cuánto valen su velocidad y su aceleración?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(a=\dfrac{dv}{dt}=-g\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>En el punto más alto \(v=0\), pero la aceleración sigue siendo \(g=9.8\,\mathrm{m/s^2}\) hacia abajo.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>La posición de un carro es \(x(t)=3.0t^{2}-2.0t\) (m, s). ¿Qué velocidad tiene en \(t=2.0\,\mathrm{s}\)?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208" height="91" role="img" aria-label="Figura" viewBox="0 0 138.85 60.66">
+<defs>
+<g>
+<g id="fF1-1-1-glyph-0-0">
+<path d="M 2.69 -1.14 C 2.69 -1.22 2.63 -1.23 2.58 -1.23 C 2.48 -1.23 2.48 -1.2 2.42 -1.08 C 2.27 -0.7 1.88 -0.14 1.39 -0.14 C 1.22 -0.14 1.13 -0.25 1.13 -0.52 C 1.13 -0.67 1.16 -0.75 1.17 -0.86 L 1.75 -3.16 L 2.53 -3.16 C 2.67 -3.16 2.77 -3.16 2.77 -3.3 C 2.77 -3.42 2.67 -3.42 2.53 -3.42 L 1.81 -3.42 L 2.09 -4.55 C 2.13 -4.66 2.13 -4.7 2.13 -4.7 C 2.13 -4.87 2 -4.95 1.88 -4.95 C 1.59 -4.95 1.55 -4.73 1.45 -4.37 L 1.22 -3.42 L 0.45 -3.42 C 0.3 -3.42 0.2 -3.42 0.2 -3.27 C 0.2 -3.16 0.3 -3.16 0.44 -3.16 L 1.16 -3.16 L 0.67 -1.25 C 0.63 -1.05 0.55 -0.78 0.55 -0.67 C 0.55 -0.19 0.94 0.08 1.36 0.08 C 2.2 0.08 2.69 -1.03 2.69 -1.14 Z M 2.69 -1.14 "/>
+</g>
+<g id="fF1-1-1-glyph-0-1">
+<path d="M 4.16 -1.14 C 4.16 -1.22 4.09 -1.23 4.05 -1.23 C 3.94 -1.23 3.92 -1.19 3.91 -1.09 C 3.75 -0.58 3.3 -0.14 2.84 -0.14 C 2.58 -0.14 2.39 -0.31 2.39 -0.66 C 2.39 -0.81 2.44 -0.98 2.55 -1.44 L 2.81 -2.52 C 2.92 -2.94 3.2 -3.27 3.56 -3.27 C 3.59 -3.27 3.8 -3.27 3.97 -3.16 C 3.63 -3.08 3.61 -2.77 3.61 -2.73 C 3.61 -2.56 3.73 -2.44 3.91 -2.44 C 4.09 -2.44 4.36 -2.58 4.36 -2.92 C 4.36 -3.36 3.86 -3.5 3.56 -3.5 C 3.19 -3.5 2.89 -3.23 2.7 -2.92 C 2.53 -3.34 2.13 -3.5 1.8 -3.5 C 0.94 -3.5 0.45 -2.5 0.45 -2.28 C 0.45 -2.2 0.5 -2.17 0.58 -2.17 C 0.67 -2.17 0.69 -2.22 0.7 -2.31 C 0.89 -2.89 1.36 -3.27 1.78 -3.27 C 2.08 -3.27 2.23 -3.05 2.23 -2.77 C 2.23 -2.61 2.14 -2.23 2.08 -1.98 L 1.81 -0.91 C 1.69 -0.47 1.41 -0.14 1.05 -0.14 C 1.02 -0.14 0.81 -0.14 0.66 -0.25 C 1.02 -0.34 1.02 -0.69 1.02 -0.69 C 1.02 -0.86 0.88 -0.97 0.7 -0.97 C 0.48 -0.97 0.25 -0.8 0.25 -0.48 C 0.25 -0.12 0.64 0.08 1.05 0.08 C 1.47 0.08 1.77 -0.23 1.91 -0.48 C 2.08 -0.11 2.44 0.08 2.81 0.08 C 3.69 0.08 4.16 -0.91 4.16 -1.14 Z M 4.16 -1.14 "/>
+</g>
+<g id="fF1-1-1-glyph-0-2">
+<path d="M 3.94 -2.89 C 3.94 -3.5 3.58 -3.5 3.55 -3.5 C 3.36 -3.5 3.14 -3.3 3.14 -3.09 C 3.14 -2.97 3.2 -2.91 3.27 -2.84 C 3.45 -2.69 3.56 -2.47 3.56 -2.2 C 3.56 -1.84 3.05 -0.14 2.13 -0.14 C 1.8 -0.14 1.52 -0.33 1.52 -0.83 C 1.52 -1.27 1.75 -1.89 1.94 -2.36 C 2.03 -2.61 2.06 -2.67 2.06 -2.81 C 2.06 -3.25 1.72 -3.5 1.34 -3.5 C 0.56 -3.5 0.23 -2.37 0.23 -2.28 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.22 0.48 -2.31 C 0.7 -3 1.03 -3.27 1.33 -3.27 C 1.44 -3.27 1.52 -3.2 1.52 -3.02 C 1.52 -2.83 1.44 -2.64 1.36 -2.45 C 0.97 -1.45 0.94 -1.19 0.94 -0.94 C 0.94 -0.08 1.64 0.08 2.09 0.08 C 3.42 0.08 3.94 -2.28 3.94 -2.89 Z M 3.94 -2.89 "/>
+</g>
+<g id="fF1-1-1-glyph-1-0">
+<path d="M 4.39 -1.72 C 4.39 -2.7 3.59 -3.5 2.63 -3.5 C 2.33 -3.5 1.86 -3.42 1.45 -3 L 1.45 -3.5 L 0.28 -3.41 L 0.28 -3.14 C 0.84 -3.14 0.88 -3.09 0.88 -2.77 L 0.88 0.92 C 0.88 1.28 0.78 1.28 0.28 1.28 L 0.28 1.53 C 0.63 1.52 0.97 1.52 1.19 1.52 C 1.41 1.52 1.75 1.52 2.08 1.53 L 2.08 1.28 C 1.58 1.28 1.48 1.28 1.48 0.92 L 1.48 -0.39 C 1.86 0.02 2.25 0.08 2.52 0.08 C 3.52 0.08 4.39 -0.7 4.39 -1.72 Z M 3.69 -1.72 C 3.69 -0.8 3.11 -0.14 2.47 -0.14 C 2.19 -0.14 1.83 -0.27 1.58 -0.66 C 1.48 -0.8 1.48 -0.8 1.48 -0.95 L 1.48 -2.64 C 1.66 -2.95 2.06 -3.25 2.56 -3.25 C 3.17 -3.25 3.69 -2.58 3.69 -1.72 Z M 3.69 -1.72 "/>
+</g>
+<g id="fF1-1-1-glyph-1-1">
+<path d="M 3.5 -0.95 C 3.5 -0.98 3.47 -1.06 3.36 -1.06 C 3.28 -1.06 3.27 -1 3.25 -0.95 C 2.97 -0.19 2.28 -0.17 2.14 -0.17 C 1.78 -0.17 1.42 -0.33 1.19 -0.7 C 0.94 -1.06 0.94 -1.56 0.94 -1.81 L 3.27 -1.81 C 3.45 -1.81 3.5 -1.81 3.5 -1.98 C 3.5 -2.69 3.11 -3.53 1.98 -3.53 C 1 -3.53 0.23 -2.72 0.23 -1.73 C 0.23 -0.72 1.09 0.08 2.09 0.08 C 3.09 0.08 3.5 -0.77 3.5 -0.95 Z M 2.95 -2.02 L 0.95 -2.02 C 1.02 -3.12 1.69 -3.31 1.98 -3.31 C 2.92 -3.31 2.95 -2.19 2.95 -2.02 Z M 2.95 -2.02 "/>
+</g>
+<g id="fF1-1-1-glyph-1-2">
+<path d="M 4.45 0 L 4.45 -0.27 C 3.94 -0.27 3.84 -0.27 3.84 -0.62 L 3.84 -2.41 C 3.84 -3.06 3.55 -3.5 2.72 -3.5 C 1.94 -3.5 1.58 -2.92 1.48 -2.73 L 1.47 -2.73 L 1.47 -3.5 L 0.33 -3.41 L 0.33 -3.14 C 0.86 -3.14 0.92 -3.09 0.92 -2.7 L 0.92 -0.62 C 0.92 -0.27 0.83 -0.27 0.33 -0.27 L 0.33 0 C 0.67 -0.03 1.02 -0.03 1.23 -0.03 C 1.45 -0.03 1.8 -0.03 2.13 0 L 2.13 -0.27 C 1.63 -0.27 1.53 -0.27 1.53 -0.62 L 1.53 -2.05 C 1.53 -2.89 2.16 -3.27 2.64 -3.27 C 3.13 -3.27 3.25 -2.94 3.25 -2.44 L 3.25 -0.62 C 3.25 -0.27 3.16 -0.27 2.64 -0.27 L 2.64 0 C 2.98 -0.03 3.33 -0.03 3.55 -0.03 C 3.78 -0.03 4.11 -0.03 4.45 0 Z M 4.45 0 "/>
+</g>
+<g id="fF1-1-1-glyph-1-3">
+<path d="M 4.39 0 L 4.39 -0.27 C 3.84 -0.27 3.78 -0.31 3.78 -0.7 L 3.78 -5.5 L 2.61 -5.41 L 2.61 -5.16 C 3.14 -5.16 3.2 -5.09 3.2 -4.7 L 3.2 -3.03 C 2.94 -3.33 2.56 -3.5 2.14 -3.5 C 1.16 -3.5 0.28 -2.72 0.28 -1.7 C 0.28 -0.73 1.06 0.08 2.06 0.08 C 2.53 0.08 2.92 -0.14 3.19 -0.42 L 3.19 0.08 Z M 3.19 -0.98 C 3.19 -0.84 3.19 -0.81 3.06 -0.66 C 2.84 -0.33 2.48 -0.14 2.11 -0.14 C 1.75 -0.14 1.42 -0.33 1.23 -0.62 C 1.02 -0.94 0.98 -1.33 0.98 -1.69 C 0.98 -2.16 1.05 -2.48 1.23 -2.75 C 1.42 -3.05 1.78 -3.27 2.19 -3.27 C 2.56 -3.27 2.95 -3.08 3.19 -2.67 Z M 3.19 -0.98 "/>
+</g>
+<g id="fF1-1-1-glyph-1-4">
+<path d="M 2.06 0 L 2.06 -0.27 C 1.55 -0.27 1.52 -0.3 1.52 -0.61 L 1.52 -3.5 L 0.36 -3.41 L 0.36 -3.14 C 0.86 -3.14 0.94 -3.09 0.94 -2.7 L 0.94 -0.62 C 0.94 -0.27 0.84 -0.27 0.33 -0.27 L 0.33 0 C 0.64 -0.03 1.08 -0.03 1.2 -0.03 C 1.31 -0.03 1.78 -0.03 2.06 0 Z M 1.61 -4.77 C 1.61 -5.03 1.41 -5.22 1.17 -5.22 C 0.94 -5.22 0.73 -5.03 0.73 -4.77 C 0.73 -4.55 0.92 -4.33 1.17 -4.33 C 1.42 -4.33 1.61 -4.55 1.61 -4.77 Z M 1.61 -4.77 "/>
+</g>
+<g id="fF1-1-1-glyph-1-5">
+<path d="M 2.8 -0.98 L 2.8 -1.44 L 2.55 -1.44 L 2.55 -1 C 2.55 -0.45 2.31 -0.17 2 -0.17 C 1.47 -0.17 1.47 -0.84 1.47 -0.97 L 1.47 -3.16 L 2.66 -3.16 L 2.66 -3.42 L 1.47 -3.42 L 1.47 -4.87 L 1.23 -4.87 C 1.22 -4.16 0.89 -3.41 0.16 -3.37 L 0.16 -3.16 L 0.88 -3.16 L 0.88 -0.98 C 0.88 -0.06 1.58 0.08 1.95 0.08 C 2.48 0.08 2.8 -0.39 2.8 -0.98 Z M 2.8 -0.98 "/>
+</g>
+<g id="fF1-1-1-glyph-2-0">
+<path d="M 6.06 -2.81 C 6.06 -3 5.88 -3 5.77 -3 L 0.78 -3 C 0.66 -3 0.47 -3 0.47 -2.81 C 0.47 -2.64 0.63 -2.64 0.75 -2.64 L 5.8 -2.64 C 5.91 -2.64 6.06 -2.64 6.06 -2.81 Z M 6.06 -1.14 C 6.06 -1.33 5.91 -1.33 5.8 -1.33 L 0.75 -1.33 C 0.63 -1.33 0.47 -1.33 0.47 -1.14 C 0.47 -0.95 0.66 -0.95 0.78 -0.95 L 5.77 -0.95 C 5.88 -0.95 6.06 -0.95 6.06 -1.14 Z M 6.06 -1.14 "/>
+</g>
+</g>
+<clipPath id="fF1-1-1-clip-0">
+<path clip-rule="nonzero" d="M 0.31 5 L 99 5 L 99 60.32 L 0.31 60.32 Z M 0.31 5 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 82.94 0 " transform="matrix(0.99, 0, 0, -0.99, 8.28, 52.29)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 90.96, 52.29)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF1-1-1-glyph-0-0" x="94.97" y="54.72"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 39.29 " transform="matrix(0.99, 0, 0, -0.99, 8.28, 52.29)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 8.28, 13.02)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF1-1-1-glyph-0-1" x="5.91" y="9.01"/>
+</g>
+<g clip-path="url(#fF1-1-1-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 1.34 0.08 L 2.69 0.17 L 4.04 0.28 L 5.38 0.41 L 6.73 0.56 L 8.07 0.73 L 9.42 0.92 L 10.76 1.12 L 12.11 1.35 L 13.45 1.58 L 14.8 1.84 L 16.14 2.12 L 17.49 2.41 L 18.83 2.73 L 20.18 3.06 L 21.52 3.41 L 22.87 3.78 L 24.21 4.17 L 25.56 4.57 L 26.9 4.99 L 28.25 5.43 L 29.6 5.89 L 30.94 6.37 L 32.29 6.87 L 33.63 7.38 L 34.98 7.91 L 36.32 8.46 L 37.66 9.03 L 39.01 9.62 L 40.35 10.23 L 41.7 10.85 L 43.05 11.49 L 44.39 12.15 L 45.74 12.83 L 47.08 13.53 L 48.43 14.24 L 49.77 14.98 L 51.12 15.73 L 52.46 16.5 L 53.81 17.28 L 55.15 18.09 L 56.5 18.91 L 57.84 19.76 L 59.19 20.62 L 60.53 21.5 L 61.88 22.39 L 63.22 23.31 L 64.57 24.24 L 65.92 25.19 L 67.26 26.16 L 68.61 27.15 L 69.95 28.16 L 71.3 29.18 L 72.64 30.22 L 73.99 31.29 L 75.33 32.37 L 76.68 33.47 L 78.02 34.58 L 79.37 35.72 " transform="matrix(0.99, 0, 0, -0.99, 8.28, 52.29)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M 19.84 2.98 L 69.45 27.78 " transform="matrix(0.99, 0, 0, -0.99, 8.28, 52.29)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-1-glyph-1-0" x="81.16" y="26.62"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-1-glyph-1-1" x="86.06" y="26.62"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-1-glyph-1-2" x="89.81" y="26.62"/>
+<use xlink:href="#fF1-1-1-glyph-1-3" x="94.49" y="26.62"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-1-glyph-1-4" x="99.16" y="26.62"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-1-glyph-1-1" x="101.51" y="26.62"/>
+<use xlink:href="#fF1-1-1-glyph-1-2" x="105.25" y="26.62"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-1-glyph-1-5" x="109.69" y="26.62"/>
+<use xlink:href="#fF1-1-1-glyph-1-1" x="112.97" y="26.62"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-1-glyph-2-0" x="119.52" y="26.62"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-1-glyph-0-2" x="128.4" y="26.62"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(v=\dfrac{dx}{dt}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(10.0\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Para el mismo carro, ¿qué aceleración tiene?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(a=\dfrac{d^{2}x}{dt^{2}}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(6.00\,\mathrm{m/s^2}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Un cuerpo parte del reposo con \(a(t)=4.0t\,\mathrm{m/s^2}\). ¿Qué velocidad tiene en \(t=3.0\,\mathrm{s}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(v=\displaystyle\int_0^t a\,dt\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(18.0\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>¿Qué fuerza neta acelera un auto de \(1200\,\mathrm{kg}\) a \(2.5\,\mathrm{m/s^2}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(F=ma\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3000\,\mathrm{N}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Un bloque baja por un plano liso de \(30^{\circ}\). ¿Qué aceleración tiene?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="126" height="79" role="img" aria-label="Figura" viewBox="0 0 84.15 52.66">
+<defs>
+<g>
+<g id="fF1-1-2-glyph-0-0">
+<path d="M 3.78 -3.87 C 3.78 -4.86 3.41 -5.56 2.75 -5.56 C 1.56 -5.56 0.34 -3.36 0.34 -1.61 C 0.34 -0.84 0.61 0.08 1.39 0.08 C 2.55 0.08 3.78 -2.06 3.78 -3.87 Z M 2.97 -2.87 L 1.23 -2.87 C 1.61 -4.47 2.25 -5.33 2.73 -5.33 C 3.22 -5.33 3.22 -4.48 3.22 -4.34 C 3.22 -3.89 3.06 -3.27 2.97 -2.87 Z M 2.91 -2.61 C 2.53 -1.02 1.89 -0.14 1.39 -0.14 C 0.97 -0.14 0.92 -0.77 0.92 -1.14 C 0.92 -1.64 1.08 -2.27 1.16 -2.61 Z M 2.91 -2.61 "/>
+</g>
+<g id="fF1-1-2-glyph-0-1">
+<path d="M 7.16 -1.12 C 7.16 -1.2 7.09 -1.23 7.03 -1.23 C 6.94 -1.23 6.92 -1.17 6.91 -1.09 C 6.72 -0.44 6.39 -0.14 6.08 -0.14 C 5.95 -0.14 5.89 -0.22 5.89 -0.41 C 5.89 -0.58 5.95 -0.75 6.03 -0.95 C 6.16 -1.25 6.5 -2.16 6.5 -2.61 C 6.5 -3.2 6.09 -3.48 5.53 -3.48 C 4.98 -3.48 4.53 -3.2 4.17 -2.7 C 4.11 -3.34 3.61 -3.48 3.2 -3.48 C 2.83 -3.48 2.34 -3.36 1.92 -2.78 C 1.86 -3.27 1.48 -3.48 1.11 -3.48 C 0.84 -3.48 0.64 -3.31 0.5 -3.05 C 0.31 -2.67 0.23 -2.27 0.23 -2.27 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.2 0.52 -2.41 C 0.61 -2.8 0.75 -3.27 1.09 -3.27 C 1.3 -3.27 1.34 -3.06 1.34 -2.89 C 1.34 -2.75 1.3 -2.59 1.23 -2.33 L 0.78 -0.52 C 0.75 -0.39 0.7 -0.2 0.7 -0.17 C 0.7 0.02 0.86 0.08 0.95 0.08 C 1.09 0.08 1.22 -0.02 1.27 -0.11 C 1.3 -0.16 1.36 -0.42 1.39 -0.59 L 1.58 -1.3 C 1.61 -1.41 1.69 -1.72 1.7 -1.83 C 1.73 -1.91 1.78 -2.09 1.8 -2.17 C 1.81 -2.22 2.06 -2.73 2.42 -2.98 C 2.69 -3.2 2.94 -3.27 3.17 -3.27 C 3.45 -3.27 3.61 -3.08 3.61 -2.72 C 3.61 -2.53 3.56 -2.34 3.48 -2 L 3.25 -1.05 L 3.13 -0.58 C 3.08 -0.44 3.03 -0.2 3.03 -0.17 C 3.03 0.02 3.19 0.08 3.28 0.08 C 3.42 0.08 3.55 -0.02 3.59 -0.11 C 3.63 -0.16 3.69 -0.42 3.72 -0.59 L 3.91 -1.3 C 3.92 -1.41 4.02 -1.72 4.03 -1.83 C 4.14 -2.25 4.14 -2.27 4.33 -2.53 C 4.58 -2.91 4.95 -3.27 5.48 -3.27 C 5.77 -3.27 5.94 -3.09 5.94 -2.72 C 5.94 -2.28 5.61 -1.37 5.45 -1 C 5.38 -0.8 5.34 -0.73 5.34 -0.59 C 5.34 -0.14 5.72 0.08 6.06 0.08 C 6.83 0.08 7.16 -1.03 7.16 -1.12 Z M 7.16 -1.12 "/>
+</g>
+<g id="fF1-1-2-glyph-0-2">
+<path d="M 3.05 0.53 L 3.91 -2.91 C 3.95 -3.03 3.95 -3.08 3.95 -3.08 C 3.95 -3.27 3.8 -3.33 3.69 -3.33 C 3.52 -3.33 3.38 -3.19 3.34 -3.02 C 3.28 -3.14 3.03 -3.48 2.56 -3.48 C 1.63 -3.48 0.59 -2.44 0.59 -1.28 C 0.59 -0.42 1.16 0 1.75 0 C 2.11 0 2.44 -0.2 2.69 -0.42 C 2.56 0.08 2.64 -0.22 2.52 0.28 C 2.44 0.61 2.38 0.84 2.06 1.11 C 1.73 1.39 1.44 1.39 1.23 1.39 C 1.05 1.39 0.86 1.38 0.66 1.34 C 0.84 1.25 0.92 1.08 0.92 0.95 C 0.92 0.75 0.77 0.66 0.61 0.66 C 0.41 0.66 0.17 0.81 0.17 1.13 C 0.17 1.58 0.78 1.61 1.25 1.61 C 2.38 1.61 2.94 1.02 3.05 0.53 Z M 2.84 -1.05 C 2.8 -0.83 2.63 -0.66 2.45 -0.52 C 2.39 -0.45 2.08 -0.22 1.77 -0.22 C 1.44 -0.22 1.22 -0.48 1.22 -0.95 C 1.22 -1.28 1.41 -2.14 1.63 -2.55 C 1.88 -3 2.25 -3.27 2.56 -3.27 C 3.09 -3.27 3.23 -2.67 3.23 -2.61 L 3.22 -2.5 Z M 2.84 -1.05 "/>
+</g>
+<g id="fF1-1-2-glyph-0-3">
+<path d="M 7.23 -5.28 C 7.23 -5.33 7.19 -5.39 7.11 -5.39 C 7.05 -5.39 6.91 -5.36 6.33 -5.36 C 5.69 -5.36 5.59 -5.39 5.52 -5.39 C 5.39 -5.39 5.36 -5.3 5.36 -5.23 C 5.36 -5.14 5.47 -5.12 5.55 -5.12 C 6.02 -5.11 6.02 -4.91 6.02 -4.8 C 6.02 -4.75 6.02 -4.7 5.98 -4.58 L 5.13 -1.12 L 3.22 -5.25 C 3.16 -5.39 3.14 -5.39 2.95 -5.39 L 1.92 -5.39 C 1.78 -5.39 1.69 -5.39 1.69 -5.23 C 1.69 -5.12 1.78 -5.12 1.94 -5.12 C 2 -5.12 2.23 -5.12 2.42 -5.08 L 1.36 -0.84 C 1.27 -0.45 1.06 -0.28 0.53 -0.27 C 0.48 -0.27 0.39 -0.25 0.39 -0.11 C 0.39 -0.06 0.44 0 0.52 0 C 0.55 0 0.72 -0.03 1.3 -0.03 C 1.92 -0.03 2.03 0 2.11 0 C 2.14 0 2.25 0 2.25 -0.16 C 2.25 -0.25 2.17 -0.27 2.11 -0.27 C 1.83 -0.27 1.59 -0.31 1.59 -0.59 C 1.59 -0.62 1.63 -0.75 1.63 -0.75 L 2.66 -4.87 L 4.86 -0.14 C 4.91 -0.02 4.92 0 5 0 C 5.11 0 5.13 -0.03 5.16 -0.17 L 6.25 -4.53 C 6.34 -4.92 6.52 -5.11 7.08 -5.12 C 7.17 -5.12 7.23 -5.17 7.23 -5.28 Z M 7.23 -5.28 "/>
+</g>
+</g>
+<clipPath id="fF1-1-2-clip-0">
+<path clip-rule="nonzero" d="M 0 0.09 L 83.31 0.09 L 83.31 52.23 L 0 52.23 Z M 0 0.09 "/>
+</clipPath>
+<clipPath id="fF1-1-2-clip-1">
+<path clip-rule="nonzero" d="M 10 34 L 24 34 L 24 52.23 L 10 52.23 Z M 10 34 "/>
+</clipPath>
+<clipPath id="fF1-1-2-clip-2">
+<path clip-rule="nonzero" d="M 23 26 L 50 26 L 50 52.23 L 23 52.23 Z M 23 26 "/>
+</clipPath>
+<clipPath id="fF1-1-2-clip-3">
+<path clip-rule="nonzero" d="M 18 0.09 L 48 0.09 L 48 35 L 18 35 Z M 18 0.09 "/>
+</clipPath>
+<clipPath id="fF1-1-2-clip-4">
+<path clip-rule="nonzero" d="M 17 0.09 L 44 0.09 L 44 26 L 17 26 Z M 17 0.09 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#fF1-1-2-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 79.37 0 L 79.37 45.64 Z M 0 0 " transform="matrix(0.99, 0, 0, -0.99, 2.37, 48.24)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(81.57%, 84.7%, 89.41%)" fill-opacity="1" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 27.52 15.82 L 22.08 25.29 L 35.84 33.2 L 41.28 23.74 Z M 27.52 15.82 " transform="matrix(0.99, 0, 0, -0.99, 2.37, 48.24)"/>
+<g clip-path="url(#fF1-1-2-clip-1)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 15.87 0 C 15.87 2.78 15.14 5.52 13.75 7.94 " transform="matrix(0.99, 0, 0, -0.99, 2.37, 48.24)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF1-1-2-glyph-0-0" x="20.92" y="46.66"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 34.73 24.8 L 34.73 9.22 " transform="matrix(0.99, 0, 0, -0.99, 2.37, 48.24)"/>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" d="M 36.75 42.21 L 38.38 37.87 L 36.75 39.3 L 35.11 37.87 Z M 36.75 42.21 "/>
+<g clip-path="url(#fF1-1-2-clip-2)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.65 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(0, 0.99, 0.99, 0, 36.74, 36.59)"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF1-1-2-glyph-0-1" x="40.74" y="44.26"/>
+<use xlink:href="#fF1-1-2-glyph-0-2" x="48.16" y="44.26"/>
+</g>
+<g clip-path="url(#fF1-1-2-clip-3)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 34.73 24.8 L 27.93 36.59 " transform="matrix(0.99, 0, 0, -0.99, 2.37, 48.24)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" d="M 28.46 9.34 L 29.21 13.91 L 29.91 11.85 L 32.05 12.27 Z M 28.46 9.34 "/>
+<g clip-path="url(#fF1-1-2-clip-4)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.66 Z M 5.67 0 " transform="matrix(-0.49, -0.86, -0.86, 0.49, 31.27, 14.2)"/>
+</g>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-2-glyph-0-3" x="16.42" y="11.06"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(a=g\sin\theta\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(4.90\,\mathrm{m/s^2}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>¿Qué trabajo hace la fuerza \(F(x)=5.0x\,\mathrm{N}\) entre \(x=0\) y \(x=4.0\,\mathrm{m}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(W=\displaystyle\int F\,dx\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(40.0\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Una piedra cae desde \(20\,\mathrm{m}\). ¿Con qué rapidez llega al suelo?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(mgh=\tfrac12mv^{2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(19.8\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Un resorte tiene \(U(x)=50x^{2}\,\mathrm{J}\). ¿Qué fuerza hace en \(x=0.10\,\mathrm{m}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(F=-\dfrac{dU}{dx}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(-10.0\,\mathrm{N}\) (hacia \(x=0\))</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Un carro de \(1000\,\mathrm{kg}\) a \(20\,\mathrm{m/s}\) choca y se pega a otro de \(1500\,\mathrm{kg}\) en reposo. ¿Qué rapidez tienen juntos?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(m_1v_1=(m_1+m_2)v\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(8.00\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>¿Con qué fuerza se atraen la Tierra (\(5.97\times10^{24}\,\mathrm{kg}\)) y la Luna (\(7.35\times10^{22}\,\mathrm{kg}\)) a \(3.84\times10^{8}\,\mathrm{m}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(F=\dfrac{Gm_1m_2}{r^{2}}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.98\times10^{20}\,\mathrm{N}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Una rueda con \(I=0.50\,\mathrm{kg\cdot m^2}\) gira a \(10\,\mathrm{rad/s}\). ¿Qué energía cinética de rotación tiene?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(K=\tfrac12I\omega^{2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(25.0\,\mathrm{J}\)</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Un astronauta en la Estación Espacial flota. ¿Es porque allí no hay gravedad? Explica qué ocurre realmente.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Sí hay gravedad (casi el \(90\%\) de la de la superficie). El astronauta y la estación caen libremente juntos alrededor de la Tierra; por eso no se empujan entre sí y parece que flota.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>La posición de una partícula es \(x(t)=t^{3}-6t^{2}+9t\) (m, s). ¿En qué instantes está en reposo? ¿Qué aceleración tiene en esos instantes?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(t_1=\) \(1.00\,\mathrm{s}\); \(a(1)=\) \(-6.00\,\mathrm{m/s^2}\); \(t_2=\) \(3.00\,\mathrm{s}\); \(a(3)=\) \(6.00\,\mathrm{m/s^2}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Un cohete de juguete sube con \(a(t)=(12-2t)\,\mathrm{m/s^2}\) desde el reposo durante \(6.0\,\mathrm{s}\). ¿Qué velocidad y qué altura alcanza al apagarse el motor?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(v=\) \(36.0\,\mathrm{m/s}\); \(h=\) \(144\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Un bloque de \(5.0\,\mathrm{kg}\) sube por un plano de \(25^{\circ}\) con \(\mu_k=0.20\), empujado por una fuerza de \(40\,\mathrm{N}\) paralela al plano. ¿Qué aceleración tiene?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="135" height="83" role="img" aria-label="Figura" viewBox="0 0 89.82 55.23">
+<defs>
+<g>
+<g id="fF1-1-3-glyph-0-0">
+<path d="M 3.77 -3.86 C 3.77 -4.84 3.39 -5.53 2.73 -5.53 C 1.56 -5.53 0.34 -3.34 0.34 -1.59 C 0.34 -0.84 0.61 0.08 1.39 0.08 C 2.53 0.08 3.77 -2.05 3.77 -3.86 Z M 2.97 -2.86 L 1.22 -2.86 C 1.59 -4.45 2.23 -5.31 2.73 -5.31 C 3.2 -5.31 3.2 -4.47 3.2 -4.33 C 3.2 -3.87 3.06 -3.25 2.97 -2.86 Z M 2.89 -2.59 C 2.52 -1.02 1.88 -0.14 1.39 -0.14 C 0.97 -0.14 0.92 -0.77 0.92 -1.12 C 0.92 -1.62 1.06 -2.27 1.16 -2.59 Z M 2.89 -2.59 "/>
+</g>
+<g id="fF1-1-3-glyph-0-1">
+<path d="M 7.13 -1.12 C 7.13 -1.2 7.06 -1.22 7.02 -1.22 C 6.92 -1.22 6.91 -1.17 6.88 -1.09 C 6.69 -0.44 6.36 -0.14 6.06 -0.14 C 5.94 -0.14 5.88 -0.22 5.88 -0.41 C 5.88 -0.58 5.94 -0.75 6.02 -0.95 C 6.13 -1.25 6.47 -2.16 6.47 -2.59 C 6.47 -3.19 6.06 -3.47 5.5 -3.47 C 4.95 -3.47 4.52 -3.19 4.16 -2.7 C 4.09 -3.33 3.59 -3.47 3.19 -3.47 C 2.83 -3.47 2.34 -3.34 1.91 -2.78 C 1.86 -3.25 1.48 -3.47 1.11 -3.47 C 0.83 -3.47 0.64 -3.3 0.5 -3.03 C 0.31 -2.67 0.23 -2.27 0.23 -2.27 C 0.23 -2.19 0.3 -2.16 0.36 -2.16 C 0.45 -2.16 0.47 -2.19 0.52 -2.39 C 0.61 -2.78 0.75 -3.25 1.08 -3.25 C 1.28 -3.25 1.34 -3.05 1.34 -2.87 C 1.34 -2.73 1.3 -2.58 1.23 -2.33 L 1.06 -1.69 L 0.78 -0.52 C 0.75 -0.39 0.7 -0.2 0.7 -0.17 C 0.7 0.02 0.84 0.08 0.95 0.08 C 1.09 0.08 1.2 -0.02 1.27 -0.11 C 1.28 -0.16 1.36 -0.42 1.39 -0.59 L 1.58 -1.28 C 1.59 -1.41 1.67 -1.7 1.7 -1.83 C 1.72 -1.91 1.77 -2.09 1.78 -2.17 C 1.8 -2.2 2.06 -2.72 2.41 -2.98 C 2.67 -3.19 2.94 -3.25 3.16 -3.25 C 3.44 -3.25 3.59 -3.08 3.59 -2.72 C 3.59 -2.52 3.55 -2.34 3.47 -1.98 L 3.23 -1.05 L 3.11 -0.58 C 3.08 -0.44 3.02 -0.2 3.02 -0.17 C 3.02 0.02 3.17 0.08 3.27 0.08 C 3.41 0.08 3.53 -0.02 3.58 -0.11 C 3.61 -0.16 3.67 -0.42 3.7 -0.59 L 3.89 -1.28 C 3.91 -1.41 4 -1.7 4.02 -1.83 C 4.13 -2.25 4.13 -2.25 4.31 -2.52 C 4.56 -2.91 4.94 -3.25 5.47 -3.25 C 5.75 -3.25 5.91 -3.08 5.91 -2.72 C 5.91 -2.28 5.58 -1.37 5.44 -1 C 5.36 -0.8 5.33 -0.73 5.33 -0.59 C 5.33 -0.14 5.7 0.08 6.03 0.08 C 6.81 0.08 7.13 -1.02 7.13 -1.12 Z M 7.13 -1.12 "/>
+</g>
+<g id="fF1-1-3-glyph-0-2">
+<path d="M 3.05 0.53 L 3.89 -2.91 C 3.94 -3.02 3.94 -3.08 3.94 -3.08 C 3.94 -3.25 3.78 -3.31 3.67 -3.31 C 3.5 -3.31 3.36 -3.17 3.33 -3.02 C 3.27 -3.12 3.03 -3.47 2.55 -3.47 C 1.63 -3.47 0.59 -2.42 0.59 -1.27 C 0.59 -0.42 1.16 0 1.73 0 C 2.09 0 2.42 -0.2 2.69 -0.42 C 2.55 0.08 2.64 -0.22 2.5 0.28 C 2.42 0.61 2.36 0.84 2.06 1.09 C 1.73 1.39 1.44 1.39 1.23 1.39 C 1.03 1.39 0.84 1.38 0.66 1.34 C 0.83 1.23 0.91 1.08 0.91 0.94 C 0.91 0.75 0.77 0.66 0.61 0.66 C 0.41 0.66 0.17 0.81 0.17 1.13 C 0.17 1.58 0.78 1.61 1.25 1.61 C 2.36 1.61 2.92 1 3.05 0.53 Z M 2.84 -1.03 C 2.78 -0.81 2.61 -0.66 2.44 -0.52 C 2.38 -0.45 2.08 -0.22 1.75 -0.22 C 1.44 -0.22 1.2 -0.48 1.2 -0.95 C 1.2 -1.28 1.41 -2.14 1.63 -2.53 C 1.88 -2.98 2.23 -3.25 2.55 -3.25 C 3.08 -3.25 3.22 -2.67 3.22 -2.59 L 3.2 -2.48 Z M 2.84 -1.03 "/>
+</g>
+<g id="fF1-1-3-glyph-0-3">
+<path d="M 7.2 -5.27 C 7.2 -5.31 7.16 -5.37 7.08 -5.37 C 7.03 -5.37 6.88 -5.34 6.3 -5.34 C 5.67 -5.34 5.56 -5.37 5.5 -5.37 C 5.38 -5.37 5.34 -5.28 5.34 -5.22 C 5.34 -5.11 5.45 -5.11 5.52 -5.11 C 6 -5.09 6 -4.87 6 -4.77 C 6 -4.73 6 -4.69 5.97 -4.56 L 5.09 -1.12 L 3.2 -5.22 C 3.14 -5.37 3.13 -5.37 2.94 -5.37 L 1.92 -5.37 C 1.78 -5.37 1.67 -5.37 1.67 -5.22 C 1.67 -5.11 1.77 -5.11 1.94 -5.11 C 2 -5.11 2.23 -5.11 2.41 -5.06 L 1.36 -0.84 C 1.27 -0.45 1.06 -0.28 0.53 -0.27 C 0.48 -0.27 0.39 -0.25 0.39 -0.11 C 0.39 -0.06 0.44 0 0.52 0 C 0.55 0 0.72 -0.03 1.28 -0.03 C 1.91 -0.03 2.03 0 2.09 0 C 2.13 0 2.25 0 2.25 -0.16 C 2.25 -0.25 2.16 -0.27 2.11 -0.27 C 1.83 -0.27 1.59 -0.31 1.59 -0.59 C 1.59 -0.62 1.61 -0.75 1.61 -0.75 L 2.64 -4.84 L 2.66 -4.84 L 4.83 -0.14 C 4.89 -0.02 4.89 0 4.98 0 C 5.09 0 5.09 -0.03 5.13 -0.17 L 6.22 -4.52 C 6.31 -4.89 6.48 -5.08 7.06 -5.11 C 7.14 -5.11 7.2 -5.16 7.2 -5.27 Z M 7.2 -5.27 "/>
+</g>
+</g>
+<clipPath id="fF1-1-3-clip-0">
+<path clip-rule="nonzero" d="M 0.53 0 L 89.11 0 L 89.11 54.46 L 0.53 54.46 Z M 0.53 0 "/>
+</clipPath>
+<clipPath id="fF1-1-3-clip-1">
+<path clip-rule="nonzero" d="M 11 36 L 26 36 L 26 54.46 L 11 54.46 Z M 11 36 "/>
+</clipPath>
+<clipPath id="fF1-1-3-clip-2">
+<path clip-rule="nonzero" d="M 26 29 L 53 29 L 53 54.46 L 26 54.46 Z M 26 29 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#fF1-1-3-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 85.04 0 L 85.04 48.9 Z M 0 0 " transform="matrix(0.99, 0, 0, -0.99, 2.89, 50.8)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(81.57%, 84.7%, 89.41%)" fill-opacity="1" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 29.49 16.95 L 23.66 27.09 L 38.4 35.57 L 44.23 25.43 Z M 29.49 16.95 " transform="matrix(0.99, 0, 0, -0.99, 2.89, 50.8)"/>
+<g clip-path="url(#fF1-1-3-clip-1)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 17.01 0 C 17.01 2.98 16.22 5.92 14.73 8.5 " transform="matrix(0.99, 0, 0, -0.99, 2.89, 50.8)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF1-1-3-glyph-0-0" x="22.84" y="48.92"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 37.21 26.58 L 37.21 9.58 " transform="matrix(0.99, 0, 0, -0.99, 2.89, 50.8)"/>
+<path fill-rule="nonzero" fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1" d="M 39.58 44.44 L 41.21 40.12 L 39.58 41.55 L 37.95 40.12 Z M 39.58 44.44 "/>
+<g clip-path="url(#fF1-1-3-clip-2)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.65 Z M 5.67 0 " transform="matrix(0, 0.99, 0.99, 0, 39.58, 38.85)"/>
+</g>
+<g fill="rgb(66.67%, 7.84%, 7.84%)" fill-opacity="1">
+<use xlink:href="#fF1-1-3-glyph-0-1" x="43.56" y="46.49"/>
+<use xlink:href="#fF1-1-3-glyph-0-2" x="50.95" y="46.49"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 37.21 26.58 L 29.77 39.46 " transform="matrix(0.99, 0, 0, -0.99, 2.89, 50.8)"/>
+<path fill-rule="nonzero" fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.67 0 L 1.29 1.66 L 2.74 0 L 1.29 -1.65 Z M 5.67 0 " transform="matrix(-0.49, -0.85, -0.85, 0.49, 33.5, 14.05)"/>
+<g fill="rgb(7.84%, 23.53%, 47.06%)" fill-opacity="1">
+<use xlink:href="#fF1-1-3-glyph-0-3" x="18.7" y="10.92"/>
+</g>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2.08\,\mathrm{m/s^2}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Un ascensor de \(800\,\mathrm{kg}\) acelera hacia arriba a \(1.5\,\mathrm{m/s^2}\). ¿Qué tensión tiene el cable?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(9040\,\mathrm{N}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Una fuerza \(F(x)=(20-4x)\,\mathrm{N}\) actúa sobre un cuerpo de \(2.0\,\mathrm{kg}\) que parte del reposo en \(x=0\). ¿Qué rapidez tiene en \(x=5.0\,\mathrm{m}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(7.07\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Un motor de \(2.0\,\mathrm{kW}\) sube una carga de \(150\,\mathrm{kg}\) a rapidez constante. ¿Con qué rapidez la sube?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.36\,\mathrm{m/s}\)</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Un péndulo de \(1.5\,\mathrm{m}\) se suelta a \(40^{\circ}\) de la vertical. ¿Qué rapidez tiene en el punto más bajo y qué tensión siente si la masa es \(0.50\,\mathrm{kg}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(v=\) \(2.62\,\mathrm{m/s}\); \(T=\) \(7.19\,\mathrm{N}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Una bala de \(10\,\mathrm{g}\) a \(400\,\mathrm{m/s}\) se incrusta en un bloque de \(2.0\,\mathrm{kg}\) colgado (péndulo balístico). ¿A qué altura sube el bloque?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.202\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>¿A qué altura sobre la Tierra (\(R=6.37\times10^{6}\,\mathrm{m}\), \(M=5.97\times10^{24}\,\mathrm{kg}\)) orbita un satélite con periodo de \(2.0\,\mathrm{h}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.69\times10^{6}\,\mathrm{m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Un disco de \(2.0\,\mathrm{kg}\) y \(0.30\,\mathrm{m}\) de radio rueda sin deslizar a \(3.0\,\mathrm{m/s}\). ¿Qué fracción de su energía cinética es de rotación?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.333\) (un tercio)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Una patinadora gira a \(2.0\,\mathrm{rev/s}\) con \(I=3.0\,\mathrm{kg\cdot m^2}\) y encoge los brazos hasta \(I=1.2\,\mathrm{kg\cdot m^2}\). ¿A qué ritmo gira? ¿Cambió su energía cinética?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(5.00\,\mathrm{rev/s}\); sí, aumentó (ella hace trabajo)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>¿Qué rapidez de escape tiene la superficie de la Luna (\(M=7.35\times10^{22}\,\mathrm{kg}\), \(R=1.74\times10^{6}\,\mathrm{m}\))?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2370\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>Un camión de \(3000\,\mathrm{kg}\) a \(15\,\mathrm{m/s}\) frena hasta detenerse en \(4.0\,\mathrm{s}\). ¿Qué impulso y qué fuerza media actúan sobre él?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(J=\) \(-45000\,\mathrm{N\cdot s}\); \(F=\) \(-11300\,\mathrm{N}\)</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra que con \(a\) constante se cumple \(v^{2}=v_0^{2}+2a(x-x_0)\), usando \(a=v\,\dfrac{dv}{dx}\) e integrando.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\int_{v_0}^{v}v\,dv=\int_{x_0}^{x}a\,dx\Rightarrow\tfrac12(v^{2}-v_0^{2})=a(x-x_0)\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Un cuerpo cae con arrastre lineal: \(m\dot v=mg-bv\). Halla la velocidad terminal para \(m=0.10\,\mathrm{kg}\) y \(b=0.050\,\mathrm{kg/s}\), y el tiempo que tarda en alcanzar el \(90\%\) de ella.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(v_t=\) \(19.6\,\mathrm{m/s}\); \(t=\) \(4.61\,\mathrm{s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Una cadena de \(2.0\,\mathrm{m}\) y \(4.0\,\mathrm{kg}\) está sobre una mesa lisa con \(0.50\,\mathrm{m}\) colgando. ¿Con qué rapidez sale el último eslabón de la mesa? (Usa energía.)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(4.29\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>Un bloque de \(1.0\,\mathrm{kg}\) comprime \(0.20\,\mathrm{m}\) un resorte de \(k=500\,\mathrm{N/m}\) y se suelta en una pista lisa con un rizo de \(0.40\,\mathrm{m}\) de radio. ¿Completa el rizo?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Sí: arriba tiene \(2.08\,\mathrm{m/s}\), más que \(\sqrt{gR}=1.98\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>Una esfera maciza rueda sin deslizar desde el reposo por un plano de \(3.0\,\mathrm{m}\) de altura. ¿Con qué rapidez llega abajo? Compárala con un bloque sin fricción.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(v_{\text{esf}}=\) \(6.48\,\mathrm{m/s}\); \(v_{\text{bloque}}=\) \(7.67\,\mathrm{m/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>Dos bolas de billar de igual masa chocan elásticamente; una iba a \(2.0\,\mathrm{m/s}\) y la otra estaba quieta. Tras el choque, la primera sale a \(30^{\circ}\) de su dirección original. ¿Qué rapidez y dirección tiene cada una?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(v_1=\) \(1.73\,\mathrm{m/s}\); \(v_2=\) \(1.00\,\mathrm{m/s}\); la segunda sale a \(60^{\circ}\) del otro lado</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="F1-1"><a class="nw-pdf" href="../../repasos/fis-01/Teoria_F1-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/fis-01/Basicos_F1-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/fis-01/Practica_F1-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/fis-01/Respuestas_F1-1.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="F1-1"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><span></span><a href="../fis-01/F1-2.html"><span data-en="Matter, heat and waves">Materia, calor y ondas</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

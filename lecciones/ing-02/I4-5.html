@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Angular momentum and gyroscopes | Newtonia">Momento angular y giróscopos | Newtonia</title>
+<meta name="description" content="Lección I4.5 de Newtonia: Momento angular y giróscopos. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#i4" data-en="4. Statics, rotation and materials">4. Estática, rotación y materiales</a></p><h1 class="frsm-title" data-en="Angular momentum and gyroscopes">Momento angular y giróscopos</h1><p class="frsm-lead"><span data-en="Lesson I4.5">Lección I4.5</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>¿Por qué una patinadora gira más rápido al recoger los brazos? ¿Por qué una bicicleta en movimiento no se cae y un trompo no se tumba? La respuesta es una nueva ley de conservación: la del <b>momento angular</b>.</p><h3>Ideas fundamentales</h3><p>El momento angular es la versión rotacional del momento lineal:</p><div class="nw-eq">\[L=I\omega.\]</div><p>Así como la fuerza neta cambia el momento lineal, el torque neto cambia el momento angular: \(\sum\tau=\Delta L/\Delta t\). Si el torque externo neto es cero, el momento angular se conserva:</p><div class="nw-eq">\[I_i\omega_i=I_f\omega_f.\]</div><p>Al recoger los brazos, la patinadora reduce su momento de inercia; como \(L\) no cambia, \(\omega\) aumenta.</p><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284" height="125" role="img" aria-label="Figura" viewBox="0 0 189.49 83.08">
+<defs>
+<g>
+<g id="fI4-5-4-glyph-0-0">
+<path d="M 4.02 -5.28 C 4.02 -5.28 4.02 -5.39 3.88 -5.39 C 3.77 -5.39 3.52 -5.37 3.39 -5.36 L 2.3 -5.36 C 2.19 -5.37 1.91 -5.39 1.8 -5.39 C 1.77 -5.39 1.64 -5.39 1.64 -5.23 C 1.64 -5.12 1.73 -5.12 1.89 -5.12 C 2.39 -5.12 2.39 -5.08 2.39 -4.98 C 2.39 -4.98 2.39 -4.94 2.36 -4.81 L 1.31 -0.62 C 1.23 -0.34 1.22 -0.27 0.63 -0.27 C 0.44 -0.27 0.36 -0.27 0.36 -0.11 C 0.36 -0.08 0.39 0 0.48 0 C 0.59 0 0.86 -0.02 0.97 -0.03 L 2.06 -0.03 C 2.17 -0.02 2.47 0 2.58 0 C 2.63 0 2.73 0 2.73 -0.16 C 2.73 -0.27 2.64 -0.27 2.47 -0.27 C 2.34 -0.27 2.3 -0.27 2.17 -0.28 C 2.03 -0.3 1.97 -0.3 1.97 -0.39 C 1.97 -0.42 1.98 -0.42 2 -0.53 L 3.06 -4.78 C 3.13 -5.05 3.14 -5.12 3.73 -5.12 C 3.92 -5.12 4.02 -5.12 4.02 -5.28 Z M 4.02 -5.28 "/>
+</g>
+<g id="fI4-5-4-glyph-0-1">
+<path d="M 4.88 -1.89 C 4.95 -2.2 5.05 -2.58 5.05 -2.89 C 5.05 -3.11 5 -3.3 4.86 -3.42 C 4.81 -3.45 4.73 -3.48 4.66 -3.48 C 4.56 -3.48 4.45 -3.44 4.36 -3.34 C 4.3 -3.27 4.25 -3.17 4.25 -3.08 C 4.25 -2.98 4.28 -2.91 4.36 -2.86 C 4.55 -2.7 4.66 -2.47 4.66 -2.19 C 4.66 -2.11 4.64 -2.02 4.63 -1.94 C 4.45 -1.23 3.97 -0.53 3.34 -0.53 C 2.91 -0.53 2.64 -0.8 2.55 -1.16 C 2.66 -1.39 2.73 -1.64 2.8 -1.89 C 2.81 -1.94 2.81 -2 2.81 -2.06 C 2.81 -2.2 2.77 -2.31 2.63 -2.31 C 2.47 -2.31 2.34 -2.12 2.31 -1.94 C 2.23 -1.67 2.2 -1.42 2.22 -1.19 C 1.95 -0.81 1.56 -0.53 1.14 -0.53 C 0.66 -0.53 0.42 -0.94 0.42 -1.44 C 0.42 -1.58 0.44 -1.73 0.47 -1.89 C 0.59 -2.34 0.88 -2.78 1.19 -3.19 C 1.2 -3.22 1.22 -3.27 1.22 -3.3 C 1.22 -3.34 1.19 -3.39 1.14 -3.42 C 1.13 -3.44 1.09 -3.45 1.06 -3.45 C 1.02 -3.45 0.95 -3.42 0.91 -3.37 C 0.58 -2.92 0.36 -2.44 0.23 -1.94 C 0.17 -1.66 0.13 -1.39 0.13 -1.12 C 0.13 -0.45 0.39 0.08 1.05 0.08 C 1.53 0.08 1.95 -0.25 2.28 -0.7 C 2.41 -0.23 2.7 0.08 3.23 0.08 C 4.06 0.08 4.63 -0.92 4.88 -1.89 Z M 4.88 -1.89 "/>
+</g>
+<g id="fI4-5-4-glyph-1-0">
+<path d="M 4.06 -3.17 C 4.06 -3.3 3.97 -3.56 3.61 -3.56 C 3.48 -3.56 3.09 -3.53 2.73 -3.2 C 2.55 -3.34 2.23 -3.48 1.86 -3.48 C 1.08 -3.48 0.5 -2.94 0.5 -2.31 C 0.5 -1.95 0.7 -1.67 0.88 -1.52 C 0.7 -1.31 0.64 -1.06 0.64 -0.87 C 0.64 -0.55 0.8 -0.31 0.97 -0.17 C 0.56 -0.06 0.23 0.25 0.23 0.61 C 0.23 1.17 1.05 1.63 2.09 1.63 C 3.08 1.63 3.95 1.22 3.95 0.59 C 3.95 0.17 3.69 -0.17 3.44 -0.3 C 2.97 -0.55 2.58 -0.55 1.81 -0.55 L 1.36 -0.55 C 1.13 -0.56 0.92 -0.78 0.92 -1.06 C 0.92 -1.25 0.97 -1.33 1.03 -1.39 C 1.36 -1.2 1.67 -1.16 1.86 -1.16 C 2.64 -1.16 3.22 -1.7 3.22 -2.31 C 3.22 -2.62 3.08 -2.87 2.89 -3.08 C 3 -3.17 3.27 -3.34 3.64 -3.34 C 3.61 -3.33 3.58 -3.28 3.58 -3.16 C 3.58 -3.02 3.67 -2.91 3.81 -2.91 C 3.92 -2.91 4.06 -2.98 4.06 -3.17 Z M 2.59 -2.31 C 2.59 -2.03 2.55 -1.83 2.44 -1.67 C 2.25 -1.44 2 -1.39 1.86 -1.39 C 1.13 -1.39 1.13 -2.14 1.13 -2.31 C 1.13 -2.61 1.17 -2.81 1.28 -2.97 C 1.42 -3.16 1.64 -3.25 1.86 -3.25 C 2.59 -3.25 2.59 -2.5 2.59 -2.31 Z M 3.48 0.59 C 3.48 1.03 2.88 1.39 2.09 1.39 C 1.3 1.39 0.7 1.03 0.7 0.59 C 0.7 0.44 0.83 -0.03 1.47 -0.03 L 2.23 -0.03 C 2.45 -0.03 3.48 -0.03 3.48 0.59 Z M 3.48 0.59 "/>
+</g>
+<g id="fI4-5-4-glyph-1-1">
+<path d="M 3.03 -2.98 C 3.03 -3.27 2.78 -3.48 2.44 -3.48 C 1.92 -3.48 1.56 -3.09 1.41 -2.66 L 1.39 -2.66 L 1.39 -3.48 L 0.28 -3.39 L 0.28 -3.12 C 0.81 -3.12 0.88 -3.08 0.88 -2.69 L 0.88 -0.61 C 0.88 -0.27 0.78 -0.27 0.28 -0.27 L 0.28 0 C 0.58 -0.03 1.02 -0.03 1.2 -0.03 C 1.67 -0.03 1.69 -0.03 2.2 0 L 2.2 -0.27 L 2.05 -0.27 C 1.47 -0.27 1.45 -0.34 1.45 -0.62 L 1.45 -1.8 C 1.45 -2.39 1.7 -3.25 2.45 -3.27 C 2.41 -3.23 2.33 -3.17 2.33 -2.98 C 2.33 -2.73 2.52 -2.62 2.67 -2.62 C 2.86 -2.62 3.03 -2.75 3.03 -2.98 Z M 3.03 -2.98 "/>
+</g>
+<g id="fI4-5-4-glyph-1-2">
+<path d="M 4.06 -0.7 L 4.06 -1.14 L 3.81 -1.14 L 3.81 -0.7 C 3.81 -0.39 3.69 -0.27 3.53 -0.27 C 3.23 -0.27 3.23 -0.62 3.23 -0.7 L 3.23 -2.34 C 3.23 -3.12 2.48 -3.52 1.77 -3.52 C 1.11 -3.52 0.53 -3.27 0.53 -2.75 C 0.53 -2.52 0.69 -2.37 0.91 -2.37 C 1.13 -2.37 1.27 -2.53 1.27 -2.73 C 1.27 -2.92 1.16 -3.06 0.98 -3.09 C 1.27 -3.3 1.7 -3.3 1.75 -3.3 C 2.19 -3.3 2.64 -2.98 2.64 -2.34 L 2.64 -2.09 C 2.17 -2.08 1.66 -2.05 1.09 -1.83 C 0.41 -1.52 0.27 -1.06 0.27 -0.81 C 0.27 -0.12 1.06 0.08 1.61 0.08 C 2.19 0.08 2.55 -0.25 2.72 -0.56 C 2.75 -0.27 2.95 0.05 3.31 0.05 C 3.39 0.05 4.06 0.02 4.06 -0.7 Z M 2.64 -1.11 C 2.64 -0.34 1.98 -0.14 1.67 -0.14 C 1.27 -0.14 0.92 -0.42 0.92 -0.8 C 0.92 -1.31 1.41 -1.86 2.64 -1.89 Z M 2.64 -1.11 "/>
+</g>
+<g id="fI4-5-4-glyph-1-3">
+<path d="M 4.44 0 L 4.44 -0.27 C 3.92 -0.27 3.83 -0.27 3.83 -0.61 L 3.83 -2.39 C 3.83 -3.05 3.53 -3.48 2.7 -3.48 C 1.92 -3.48 1.56 -2.91 1.47 -2.72 L 1.47 -3.48 L 0.33 -3.39 L 0.33 -3.12 C 0.86 -3.12 0.92 -3.08 0.92 -2.69 L 0.92 -0.61 C 0.92 -0.27 0.83 -0.27 0.33 -0.27 L 0.33 0 C 0.66 -0.03 1.02 -0.03 1.22 -0.03 C 1.45 -0.03 1.78 -0.03 2.13 0 L 2.13 -0.27 C 1.63 -0.27 1.52 -0.27 1.52 -0.61 L 1.52 -2.05 C 1.52 -2.87 2.16 -3.27 2.64 -3.27 C 3.11 -3.27 3.23 -2.92 3.23 -2.42 L 3.23 -0.61 C 3.23 -0.27 3.14 -0.27 2.64 -0.27 L 2.64 0 C 2.97 -0.03 3.33 -0.03 3.53 -0.03 C 3.77 -0.03 4.09 -0.03 4.44 0 Z M 4.44 0 "/>
+</g>
+<g id="fI4-5-4-glyph-1-4">
+<path d="M 4.38 0 L 4.38 -0.27 C 3.83 -0.27 3.77 -0.31 3.77 -0.7 L 3.77 -5.47 L 2.59 -5.39 L 2.59 -5.12 C 3.13 -5.12 3.2 -5.08 3.2 -4.69 L 3.2 -3.02 C 2.92 -3.33 2.55 -3.48 2.14 -3.48 C 1.16 -3.48 0.28 -2.72 0.28 -1.7 C 0.28 -0.72 1.06 0.08 2.06 0.08 C 2.53 0.08 2.91 -0.14 3.17 -0.42 L 3.17 0.08 Z M 3.17 -0.98 C 3.17 -0.84 3.17 -0.81 3.05 -0.64 C 2.83 -0.33 2.47 -0.14 2.09 -0.14 C 1.73 -0.14 1.42 -0.33 1.23 -0.62 C 1.02 -0.94 0.98 -1.31 0.98 -1.69 C 0.98 -2.14 1.05 -2.47 1.23 -2.75 C 1.42 -3.03 1.78 -3.27 2.17 -3.27 C 2.56 -3.27 2.94 -3.06 3.17 -2.66 Z M 3.17 -0.98 "/>
+</g>
+<g id="fI4-5-4-glyph-1-5">
+<path d="M 3.48 -0.95 C 3.48 -0.98 3.45 -1.06 3.36 -1.06 C 3.27 -1.06 3.25 -1 3.23 -0.95 C 2.95 -0.19 2.27 -0.17 2.13 -0.17 C 1.78 -0.17 1.41 -0.33 1.17 -0.69 C 0.94 -1.06 0.94 -1.56 0.94 -1.8 L 3.27 -1.8 C 3.44 -1.8 3.48 -1.8 3.48 -1.98 C 3.48 -2.69 3.09 -3.52 1.98 -3.52 C 1 -3.52 0.23 -2.7 0.23 -1.73 C 0.23 -0.7 1.09 0.08 2.08 0.08 C 3.08 0.08 3.48 -0.77 3.48 -0.95 Z M 2.94 -2 L 0.95 -2 C 1.02 -3.11 1.69 -3.3 1.98 -3.3 C 2.91 -3.3 2.94 -2.19 2.94 -2 Z M 2.94 -2 "/>
+</g>
+<g id="fI4-5-4-glyph-1-6">
+<path d="M 1.7 -0.03 C 1.7 -0.47 1.53 -0.87 1.16 -0.87 C 0.91 -0.87 0.72 -0.67 0.72 -0.44 C 0.72 -0.2 0.89 0 1.17 0 C 1.34 0 1.45 -0.09 1.47 -0.12 C 1.47 0.13 1.47 0.77 0.88 1.33 C 0.86 1.34 0.83 1.36 0.83 1.41 C 0.83 1.48 0.91 1.53 0.94 1.53 C 1.05 1.53 1.7 0.92 1.7 -0.03 Z M 1.7 -0.03 "/>
+</g>
+<g id="fI4-5-4-glyph-1-7">
+<path d="M 4.38 -1.7 C 4.38 -2.69 3.58 -3.48 2.63 -3.48 C 2.31 -3.48 1.86 -3.41 1.45 -2.98 L 1.45 -3.48 L 0.28 -3.39 L 0.28 -3.12 C 0.84 -3.12 0.88 -3.08 0.88 -2.75 L 0.88 0.92 C 0.88 1.27 0.78 1.27 0.28 1.27 L 0.28 1.53 C 0.61 1.5 0.97 1.5 1.17 1.5 C 1.41 1.5 1.73 1.5 2.08 1.53 L 2.08 1.27 C 1.56 1.27 1.47 1.27 1.47 0.92 L 1.47 -0.39 C 1.84 0.02 2.25 0.08 2.5 0.08 C 3.5 0.08 4.38 -0.69 4.38 -1.7 Z M 3.67 -1.7 C 3.67 -0.8 3.09 -0.14 2.47 -0.14 C 2.19 -0.14 1.83 -0.27 1.56 -0.66 C 1.47 -0.8 1.47 -0.8 1.47 -0.95 L 1.47 -2.62 C 1.66 -2.94 2.05 -3.23 2.55 -3.23 C 3.16 -3.23 3.67 -2.56 3.67 -1.7 Z M 3.67 -1.7 "/>
+</g>
+<g id="fI4-5-4-glyph-1-8">
+<path d="M 4.38 1.53 L 4.38 1.27 C 3.88 1.27 3.78 1.27 3.78 0.92 L 3.78 -3.48 L 3.56 -3.48 L 3.27 -2.8 C 3 -3.22 2.63 -3.48 2.13 -3.48 C 1.14 -3.48 0.28 -2.72 0.28 -1.7 C 0.28 -0.7 1.09 0.08 2.06 0.08 C 2.63 0.08 2.98 -0.23 3.19 -0.47 L 3.19 0.92 C 3.19 1.27 3.08 1.27 2.58 1.27 L 2.58 1.53 C 2.92 1.5 3.27 1.5 3.48 1.5 C 3.7 1.5 4.05 1.5 4.38 1.53 Z M 3.2 -1.12 C 3.2 -1 3.2 -0.95 3.08 -0.73 C 2.8 -0.27 2.38 -0.14 2.11 -0.14 C 1.47 -0.14 0.98 -0.84 0.98 -1.7 C 0.98 -2.59 1.56 -3.23 2.19 -3.23 C 2.83 -3.23 3.2 -2.59 3.2 -2.16 Z M 3.2 -1.12 "/>
+</g>
+<g id="fI4-5-4-glyph-1-9">
+<path d="M 4.44 0 L 4.44 -0.27 C 3.89 -0.27 3.83 -0.31 3.83 -0.7 L 3.83 -3.48 L 2.64 -3.39 L 2.64 -3.12 C 3.17 -3.12 3.23 -3.08 3.23 -2.69 L 3.23 -1.31 C 3.23 -0.64 2.83 -0.14 2.23 -0.14 C 1.55 -0.14 1.52 -0.48 1.52 -0.87 L 1.52 -3.48 L 0.33 -3.39 L 0.33 -3.12 C 0.92 -3.12 0.92 -3.11 0.92 -2.41 L 0.92 -1.22 C 0.92 -0.66 0.92 0.08 2.19 0.08 C 2.92 0.08 3.22 -0.48 3.25 -0.56 L 3.27 -0.56 L 3.27 0.08 Z M 4.44 0 "/>
+</g>
+<g id="fI4-5-4-glyph-1-10">
+<path d="M 4.44 0 L 4.44 -0.27 C 3.92 -0.27 3.83 -0.27 3.83 -0.61 L 3.83 -2.39 C 3.83 -3.05 3.53 -3.48 2.7 -3.48 C 1.92 -3.48 1.56 -2.91 1.47 -2.72 L 1.47 -3.48 L 0.33 -3.39 L 0.33 -3.12 C 0.86 -3.12 0.92 -3.08 0.92 -2.69 L 0.92 -0.61 C 0.92 -0.27 0.83 -0.27 0.33 -0.27 L 0.33 0 C 0.66 -0.03 1.02 -0.03 1.22 -0.03 C 1.45 -0.03 1.78 -0.03 2.13 0 L 2.13 -0.27 C 1.63 -0.27 1.52 -0.27 1.52 -0.61 L 1.52 -2.05 C 1.52 -2.87 2.16 -3.27 2.64 -3.27 C 3.11 -3.27 3.23 -2.92 3.23 -2.42 L 3.23 -0.61 C 3.23 -0.27 3.14 -0.27 2.64 -0.27 L 2.64 0 C 2.97 -0.03 3.33 -0.03 3.53 -0.03 C 3.77 -0.03 4.09 -0.03 4.44 0 Z M 3.72 -5 L 3.56 -5.14 C 3.25 -4.8 3 -4.8 2.91 -4.8 C 2.73 -4.8 2.56 -4.87 2.38 -4.97 C 2.16 -5.08 2.02 -5.14 1.84 -5.14 C 1.53 -5.14 1.38 -4.98 0.95 -4.52 L 1.11 -4.36 C 1.42 -4.72 1.67 -4.72 1.77 -4.72 C 1.94 -4.72 2.11 -4.64 2.3 -4.53 C 2.52 -4.44 2.66 -4.36 2.83 -4.36 C 3.14 -4.36 3.3 -4.53 3.72 -5 Z M 3.72 -5 "/>
+</g>
+<g id="fI4-5-4-glyph-1-11">
+<path d="M 3.95 -1.69 C 3.95 -2.67 3.13 -3.52 2.09 -3.52 C 1.05 -3.52 0.23 -2.67 0.23 -1.69 C 0.23 -0.69 1.08 0.08 2.09 0.08 C 3.11 0.08 3.95 -0.69 3.95 -1.69 Z M 3.25 -1.75 C 3.25 -1.39 3.23 -0.95 3 -0.62 C 2.8 -0.31 2.44 -0.17 2.09 -0.17 C 1.67 -0.17 1.33 -0.37 1.16 -0.64 C 0.97 -0.97 0.94 -1.36 0.94 -1.75 C 0.94 -2.05 0.94 -2.53 1.19 -2.86 C 1.39 -3.14 1.72 -3.3 2.09 -3.3 C 2.5 -3.3 2.84 -3.09 3.02 -2.83 C 3.23 -2.5 3.25 -2.06 3.25 -1.75 Z M 3.25 -1.75 "/>
+</g>
+</g>
+</defs>
+<path fill-rule="nonzero" fill="rgb(53.92%, 61.76%, 73.53%)" fill-opacity="1" d="M 49.58 7.52 C 49.58 4.46 47.09 1.97 44.03 1.97 C 40.96 1.97 38.48 4.46 38.48 7.52 C 38.48 10.59 40.96 13.07 44.03 13.07 C 47.09 13.07 49.58 10.59 49.58 7.52 Z M 49.58 7.52 "/>
+<path fill="none" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 35.72 L 0 10.21 M 0 10.21 L -5.1 -7.65 M 0 10.21 L 5.1 -7.65 " transform="matrix(0.99, 0, 0, -0.99, 44.03, 47.9)"/>
+<path fill="none" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 30.61 L -28.06 30.61 M 0 30.61 L 28.06 30.61 " transform="matrix(0.99, 0, 0, -0.99, 44.03, 47.9)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -15.31 -12.75 C -12.18 -15.4 -2.66 -16.77 5.95 -15.8 C 10.55 -15.29 14.18 -14.17 15.55 -13.01 " transform="matrix(0.99, 0, 0, -0.99, 44.03, 47.9)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.76, -0.64, -0.64, -0.76, 59.56, 60.64)"/>
+<path fill-rule="nonzero" fill="rgb(53.92%, 61.76%, 73.53%)" fill-opacity="1" d="M 150.51 7.52 C 150.51 4.46 148.03 1.97 144.96 1.97 C 141.89 1.97 139.41 4.46 139.41 7.52 C 139.41 10.59 141.89 13.07 144.96 13.07 C 148.03 13.07 150.51 10.59 150.51 7.52 Z M 150.51 7.52 "/>
+<path fill="none" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 102.05 35.72 L 102.05 10.21 M 102.05 10.21 L 96.94 -7.65 M 102.05 10.21 L 107.15 -7.65 " transform="matrix(0.99, 0, 0, -0.99, 44.03, 47.9)"/>
+<path fill="none" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 102.05 30.61 L 95.67 17.86 M 102.05 30.61 L 108.43 17.86 " transform="matrix(0.99, 0, 0, -0.99, 44.03, 47.9)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 86.74 -12.75 C 89.87 -15.4 99.39 -16.77 107.99 -15.8 C 112.6 -15.29 116.23 -14.17 117.6 -13.01 " transform="matrix(0.99, 0, 0, -0.99, 44.03, 47.9)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.76, -0.64, -0.64, -0.76, 160.49, 60.64)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 38.27 20.41 L 80.84 20.41 " transform="matrix(0.99, 0, 0, -0.99, 44.03, 47.9)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.55 3.11 C -2.09 1.25 -1.05 0.36 0 0 C -1.05 -0.36 -2.09 -1.25 -2.55 -3.11 " transform="matrix(0.99, 0, 0, -0.99, 124.38, 27.71)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI4-5-4-glyph-0-0" x="6.35" y="75.08"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI4-5-4-glyph-1-0" x="13.39" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-1" x="17.57" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-2" x="20.84" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-3" x="25.03" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-4" x="29.68" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-5" x="34.33" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-6" x="38.06" y="75.08"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI4-5-4-glyph-0-1" x="43.17" y="75.08"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI4-5-4-glyph-1-7" x="51.46" y="75.08"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI4-5-4-glyph-1-5" x="56.35" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-8" x="60.07" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-9" x="64.49" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-5" x="69.14" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-10" x="72.86" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-2" x="77.52" y="75.08"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI4-5-4-glyph-0-0" x="107.28" y="75.08"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI4-5-4-glyph-1-7" x="114.32" y="75.08"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI4-5-4-glyph-1-5" x="119.21" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-8" x="122.93" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-9" x="127.35" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-5" x="132.01" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-10" x="135.73" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-11" x="140.38" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-6" x="144.57" y="75.08"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI4-5-4-glyph-0-1" x="149.69" y="75.08"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fI4-5-4-glyph-1-0" x="157.97" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-1" x="162.16" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-2" x="165.42" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-3" x="169.61" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-4" x="174.26" y="75.08"/>
+<use xlink:href="#fI4-5-4-glyph-1-5" x="178.92" y="75.08"/>
+</g>
+</svg>
+</div></div><p>El momento angular es un <b>vector</b> a lo largo del eje de giro (regla de la mano derecha). Un torque perpendicular a \(\boldsymbol{L}\) no cambia su tamaño sino su dirección: así se explica la <b>precesión</b> de un trompo o un giróscopo, cuyo eje gira lentamente en lugar de caer. Para una partícula que se mueve en línea recta, \(L=mvr_{\perp}\) respecto a un punto.</p><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>Sin torque externo, \(L=I\omega\) se conserva: si \(I\) baja, \(\omega\) sube. Pero la energía cinética de rotación no se conserva necesariamente: al recoger los brazos, la patinadora hace trabajo.</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Cantidad</b></td><td><b>Símbolo</b></td><td><b>Unidad SI</b></td></tr><tr><td>Momento angular</td><td>\(L\)</td><td>\(\mathrm{kg\cdot m^2/s}\)</td></tr><tr><td>Momento de inercia</td><td>\(I\)</td><td>\(\mathrm{kg\cdot m^2}\)</td></tr><tr><td>Velocidad angular</td><td>\(\omega\)</td><td>rad/s</td></tr><tr><td>Rapidez angular de precesión</td><td>\(\Omega\)</td><td>rad/s</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>\(L=I\omega\) (cuerpo rígido que gira en torno a un eje de simetría).</li><li>Partícula: \(L=mvr_{\perp}=mvr\sin\phi\) respecto a un punto.</li><li>\(\sum\tau=\dfrac{\Delta L}{\Delta t}\).</li><li><b>Conservación</b> (torque externo nulo): \(\sum I_i\omega_i=\sum I_f\omega_f\). Vale en choques rotacionales: un objeto que cae sobre un disco que gira, una persona que salta a un carrusel.</li><li><b>Precesión</b> de un giróscopo con el eje horizontal, a distancia \(r\) del apoyo: \(\Omega=\dfrac{Mgr}{I\omega}\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: arcilla sobre un torno</h4><p>Un torno de alfarero (disco de \(8.0\,\mathrm{kg}\) y \(0.25\,\mathrm{m}\)) gira a \(6.0\,\mathrm{rad/s}\). Se deja caer un trozo de arcilla de \(1.5\,\mathrm{kg}\) (como partícula) a \(0.15\,\mathrm{m}\) del eje. ¿Con qué \(\omega\) sigue girando?</p><p><b>Solución.</b> \(I_i=\tfrac12(8.0)(0.25)^{2}=0.250\,\mathrm{kg\cdot m^2}\); \(I_f=0.250+1.5(0.15)^{2}=0.284\,\mathrm{kg\cdot m^2}\). \(\omega_f=\dfrac{0.250(6.0)}{0.284}=5.29\,\mathrm{rad/s}\).</p><p><b>Verificación.</b> \(\omega\) baja, como se espera al añadir inercia. La energía cinética pasa de \(4.50\) a \(3.97\,\mathrm{J}\): se pierde energía, como en un choque inelástico.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Conservar la energía cinética en lugar del momento angular en un «choque» rotacional.</li><li>Olvidar el momento de inercia del objeto añadido (o el de la persona).</li><li>Aplicar conservación cuando hay un torque externo (por ejemplo, un motor o fricción en el eje).</li><li>Mezclar rpm con rad/s: en el cociente \(\omega_f/\omega_i\) da igual, pero no en \(L\) ni en \(K\).</li><li>Pensar que el giróscopo cae hacia donde apunta el torque: precesa.</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lecciones I4.4 (dinámica de rotación) e I3.4 (momento lineal).</p><p><b>Sigue con:</b> lección I5.1, presión y manómetros.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(L=I\omega\);  partícula: \(L=mvr_{\perp}\)</td><td>\(\sum\tau=\dfrac{\Delta L}{\Delta t}\)</td></tr><tr><td>Sin torque externo: \(I_i\omega_i=I_f\omega_f\)</td><td>Precesión: \(\Omega=\dfrac{Mgr}{I\omega}\)</td></tr></table></div><p><b>Idea clave:</b> sin torque externo, \(L=I\omega\) se conserva: \(I_i\omega_i=I_f\omega_f\).</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Un clavadista se encoge en el aire para dar más vueltas. ¿Qué cantidad se conserva y cuál cambia? ¿Cambia su energía cinética?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140" height="71" role="img" aria-label="Figura" viewBox="0 0 93.59 47.02">
+<defs>
+<clipPath id="fI4-5-1-clip-0">
+<path clip-rule="nonzero" d="M 1 0 L 42 0 L 42 46.05 L 1 46.05 Z M 1 0 "/>
+</clipPath>
+<clipPath id="fI4-5-1-clip-1">
+<path clip-rule="nonzero" d="M 6 35 L 38 35 L 38 46.05 L 6 46.05 Z M 6 35 "/>
+</clipPath>
+<clipPath id="fI4-5-1-clip-2">
+<path clip-rule="nonzero" d="M 60 0 L 92.43 0 L 92.43 46.05 L 60 46.05 Z M 60 0 "/>
+</clipPath>
+<clipPath id="fI4-5-1-clip-3">
+<path clip-rule="nonzero" d="M 59 0 L 92.43 0 L 92.43 38 L 59 38 Z M 59 0 "/>
+</clipPath>
+<clipPath id="fI4-5-1-clip-4">
+<path clip-rule="nonzero" d="M 64 35 L 92.43 35 L 92.43 46.05 L 64 46.05 Z M 64 35 "/>
+</clipPath>
+</defs>
+<path fill-rule="nonzero" fill="rgb(53.92%, 61.76%, 73.53%)" fill-opacity="1" d="M 25.29 5.62 C 25.29 3.59 23.64 1.95 21.62 1.95 C 19.6 1.95 17.96 3.59 17.96 5.62 C 17.96 7.64 19.6 9.28 21.62 9.28 C 23.64 9.28 25.29 7.64 25.29 5.62 Z M 25.29 5.62 "/>
+<g clip-path="url(#fI4-5-1-clip-0)">
+<path fill="none" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 23.81 L 0 6.8 M 0 6.8 L -3.4 -5.1 M 0 6.8 L 3.4 -5.1 " transform="matrix(0.98, 0, 0, -0.98, 21.62, 32.27)"/>
+</g>
+<path fill="none" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 20.41 L -18.71 20.41 M 0 20.41 L 18.71 20.41 " transform="matrix(0.98, 0, 0, -0.98, 21.62, 32.27)"/>
+<g clip-path="url(#fI4-5-1-clip-1)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -10.2 -8.5 C -8.12 -10.27 -1.77 -11.18 3.96 -10.54 C 7.03 -10.19 9.46 -9.45 10.27 -8.76 " transform="matrix(0.98, 0, 0, -0.98, 21.62, 32.27)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.75, -0.63, -0.63, -0.75, 31.83, 40.73)"/>
+<path fill-rule="nonzero" fill="rgb(53.92%, 61.76%, 73.53%)" fill-opacity="1" d="M 83.59 5.62 C 83.59 3.59 81.95 1.95 79.93 1.95 C 77.91 1.95 76.27 3.59 76.27 5.62 C 76.27 7.64 77.91 9.28 79.93 9.28 C 81.95 9.28 83.59 7.64 83.59 5.62 Z M 83.59 5.62 "/>
+<g clip-path="url(#fI4-5-1-clip-2)">
+<path fill="none" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 59.53 23.81 L 59.53 6.8 M 59.53 6.8 L 56.13 -5.1 M 59.53 6.8 L 62.93 -5.1 " transform="matrix(0.98, 0, 0, -0.98, 21.62, 32.27)"/>
+</g>
+<g clip-path="url(#fI4-5-1-clip-3)">
+<path fill="none" stroke-width="1.2" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 59.53 20.41 L 55.28 11.91 M 59.53 20.41 L 63.78 11.91 " transform="matrix(0.98, 0, 0, -0.98, 21.62, 32.27)"/>
+</g>
+<g clip-path="url(#fI4-5-1-clip-4)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 49.32 -8.5 C 51.41 -10.27 57.76 -11.18 63.49 -10.54 C 66.56 -10.19 68.98 -9.45 69.8 -8.76 " transform="matrix(0.98, 0, 0, -0.98, 21.62, 32.27)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0.75, -0.63, -0.63, -0.75, 90.14, 40.73)"/>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(I_i\omega_i=I_f\omega_f\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Se conserva su momento angular. Al encogerse baja \(I\) y aumenta \(\omega\). Su energía cinética de rotación aumenta: los músculos hacen trabajo.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Un disco con \(I=0.40\,\mathrm{kg\cdot m^2}\) gira a \(15\,\mathrm{rad/s}\). ¿Cuál es su momento angular?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(L=I\omega\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(6.00\,\mathrm{kg\cdot m^2/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>La Tierra (\(I=8.0\times10^{37}\,\mathrm{kg\cdot m^2}\)) da una vuelta por día. ¿Cuál es su momento angular de rotación?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(L=I\omega\),  \(\omega=\dfrac{2\pi}{T}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(5.82\times10^{33}\,\mathrm{kg\cdot m^2/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Una patinadora gira a \(2.0\,\mathrm{rev/s}\) con \(I=3.0\,\mathrm{kg\cdot m^2}\). Al recoger los brazos, \(I=1.2\,\mathrm{kg\cdot m^2}\). ¿A qué rapidez gira?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(I_i\omega_i=I_f\omega_f\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(5.00\,\mathrm{rev/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Una pelota de \(0.20\,\mathrm{kg}\) se mueve a \(8.0\,\mathrm{m/s}\) en una línea que pasa a \(0.50\,\mathrm{m}\) de un punto \(O\). ¿Cuál es su momento angular respecto a \(O\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(L=mvr_{\perp}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.800\,\mathrm{kg\cdot m^2/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Un torque de \(4.0\,\mathrm{N\cdot m}\) actúa durante \(3.0\,\mathrm{s}\) sobre una rueda. ¿Cuánto cambia su momento angular?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Delta L=\tau\,\Delta t\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(12.0\,\mathrm{kg\cdot m^2/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Una rueda de \(I=0.50\,\mathrm{kg\cdot m^2}\) que gira a \(10\,\mathrm{rad/s}\) se acopla a otra igual en reposo. ¿Con qué \(\omega\) giran juntas?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="102" height="74" role="img" aria-label="Figura" viewBox="0 0 68.28 49.13">
+<defs>
+<clipPath id="fI4-5-2-clip-0">
+<path clip-rule="nonzero" d="M 5 0 L 40 0 L 40 48.28 L 5 48.28 Z M 5 0 "/>
+</clipPath>
+<clipPath id="fI4-5-2-clip-1">
+<path clip-rule="nonzero" d="M 28 0 L 63 0 L 63 48.28 L 28 48.28 Z M 28 0 "/>
+</clipPath>
+<clipPath id="fI4-5-2-clip-2">
+<path clip-rule="nonzero" d="M 2 0 L 18 0 L 18 48.28 L 2 48.28 Z M 2 0 "/>
+</clipPath>
+</defs>
+<path fill-rule="nonzero" fill="rgb(90%, 90%, 90%)" fill-opacity="1" d="M 27.93 25.55 C 27.93 14.78 25.32 6.05 22.09 6.05 C 18.86 6.05 16.23 14.78 16.23 25.55 C 16.23 36.32 18.86 45.05 22.09 45.05 C 25.32 45.05 27.93 36.32 27.93 25.55 Z M 27.93 25.55 "/>
+<g clip-path="url(#fI4-5-2-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 5.95 0 C 5.95 10.96 3.29 19.84 0 19.84 C -3.29 19.84 -5.95 10.96 -5.95 0 C -5.95 -10.96 -3.29 -19.84 0 -19.84 C 3.29 -19.84 5.95 -10.96 5.95 0 Z M 5.95 0 " transform="matrix(0.98, 0, 0, -0.98, 22.08, 25.55)"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(80%, 80%, 80%)" fill-opacity="1" d="M 51.33 25.55 C 51.33 14.78 48.71 6.05 45.48 6.05 C 42.25 6.05 39.63 14.78 39.63 25.55 C 39.63 36.32 42.25 45.05 45.48 45.05 C 48.71 45.05 51.33 36.32 51.33 25.55 Z M 51.33 25.55 "/>
+<g clip-path="url(#fI4-5-2-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 29.76 0 C 29.76 10.96 27.1 19.84 23.81 19.84 C 20.53 19.84 17.86 10.96 17.86 0 C 17.86 -10.96 20.53 -19.84 23.81 -19.84 C 27.1 -19.84 29.76 -10.96 29.76 0 Z M 29.76 0 " transform="matrix(0.98, 0, 0, -0.98, 22.08, 25.55)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -19.84 0 L 43.65 0 " transform="matrix(0.98, 0, 0, -0.98, 22.08, 25.55)"/>
+<g clip-path="url(#fI4-5-2-clip-2)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -9.92 23.81 C -13.01 19.31 -14.6 5.65 -13.48 -6.71 C -12.88 -13.32 -11.57 -18.53 -10.15 -20.61 " transform="matrix(0.98, 0, 0, -0.98, 22.08, 25.55)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.56, 0.81, 0.81, -0.56, 12.22, 45.97)"/>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(I_1\omega_1=(I_1+I_2)\omega_f\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(5.00\,\mathrm{rad/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Un niño de \(30\,\mathrm{kg}\) salta al borde de un carrusel (\(I=400\,\mathrm{kg\cdot m^2}\), radio \(2.0\,\mathrm{m}\)) que gira a \(1.5\,\mathrm{rad/s}\), cayendo verticalmente. ¿Con qué \(\omega\) gira después?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(I\omega_i=(I+mR^{2})\omega_f\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.15\,\mathrm{rad/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Un satélite (partícula de \(500\,\mathrm{kg}\)) orbita a \(7.5\times10^{3}\,\mathrm{m/s}\) a \(6.8\times10^{6}\,\mathrm{m}\) del centro de la Tierra. ¿Cuál es su momento angular orbital?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(L=mvr\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2.55\times10^{13}\,\mathrm{kg\cdot m^2/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Un motor lleva una rueda de \(I=2.0\,\mathrm{kg\cdot m^2}\) de reposo a \(L=60\,\mathrm{kg\cdot m^2/s}\) en \(5.0\,\mathrm{s}\). ¿Qué torque promedio aplica?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\tau=\dfrac{\Delta L}{\Delta t}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(12.0\,\mathrm{N\cdot m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Una estrella de radio \(7.0\times10^{8}\,\mathrm{m}\) que gira una vez cada \(30\) días colapsa a \(1.0\times10^{4}\,\mathrm{m}\) (estrella de neutrones). Tratándola como esfera uniforme, ¿cuál es su nuevo período?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(R_i^{2}\omega_i=R_f^{2}\omega_f\) &emsp; (\(I\propto R^{2}\))</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(5.29\times10^{-4}\,\mathrm{s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Un giróscopo (\(I=5.0\times10^{-3}\,\mathrm{kg\cdot m^2}\), masa \(0.30\,\mathrm{kg}\)) gira a \(200\,\mathrm{rad/s}\) con su centro a \(0.040\,\mathrm{m}\) del apoyo. ¿Cuál es su rapidez de precesión?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\Omega=\dfrac{Mgr}{I\omega}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.118\,\mathrm{rad/s}\)</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> Un gato cae de espaldas y logra girar para caer de pie sin girar todo el cuerpo a la vez. Si su momento angular inicial es cero, ¿cómo puede lograrlo?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Gira partes de su cuerpo en sentidos opuestos y cambia su forma (recoge unas patas, extiende otras), de modo que el momento angular total sigue siendo cero pero su orientación cambia.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Una patinadora gira a \(1.5\,\mathrm{rev/s}\) con los brazos abiertos (\(I=4.0\,\mathrm{kg\cdot m^2}\)). Al cerrarlos gira a \(4.0\,\mathrm{rev/s}\). Halla su \(I\) final y el cambio de energía cinética.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(I_f=\) \(1.50\,\mathrm{kg\cdot m^2}\); \(\Delta K=\) \(296\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Un disco de \(2.0\,\mathrm{kg}\) y \(0.20\,\mathrm{m}\) gira a \(30\,\mathrm{rad/s}\). Se deja caer encima, centrado, un anillo de \(1.0\,\mathrm{kg}\) y \(0.20\,\mathrm{m}\) de radio sin girar. ¿Con qué \(\omega\) giran juntos?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="113" height="67" role="img" aria-label="Figura" viewBox="0 0 75.61 44.47">
+<defs>
+<clipPath id="fI4-5-3-clip-0">
+<path clip-rule="nonzero" d="M 0.25 14 L 74.97 14 L 74.97 43.94 L 0.25 43.94 Z M 0.25 14 "/>
+</clipPath>
+<clipPath id="fI4-5-3-clip-1">
+<path clip-rule="nonzero" d="M 0.25 0 L 74.97 0 L 74.97 30 L 0.25 30 Z M 0.25 0 "/>
+</clipPath>
+<clipPath id="fI4-5-3-clip-2">
+<path clip-rule="nonzero" d="M 0.25 26 L 74.97 26 L 74.97 43.94 L 0.25 43.94 Z M 0.25 26 "/>
+</clipPath>
+</defs>
+<path fill-rule="nonzero" fill="rgb(90%, 90%, 90%)" fill-opacity="1" d="M 67.13 33.73 C 67.13 29.4 53.96 25.89 37.71 25.89 C 21.47 25.89 8.3 29.4 8.3 33.73 C 8.3 38.07 21.47 41.58 37.71 41.58 C 53.96 41.58 67.13 38.07 67.13 33.73 Z M 67.13 33.73 "/>
+<g clip-path="url(#fI4-5-3-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 29.76 0 C 29.76 4.38 16.44 7.94 0 7.94 C -16.44 7.94 -29.77 4.38 -29.77 0 C -29.77 -4.38 -16.44 -7.94 0 -7.94 C 16.44 -7.94 29.76 -4.38 29.76 0 Z M 29.76 0 " transform="matrix(0.99, 0, 0, -0.99, 37.71, 33.73)"/>
+</g>
+<g clip-path="url(#fI4-5-3-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 29.76 23.81 C 29.76 28.19 16.44 31.75 0 31.75 C -16.44 31.75 -29.77 28.19 -29.77 23.81 C -29.77 19.43 -16.44 15.88 0 15.88 C 16.44 15.88 29.76 19.43 29.76 23.81 Z M 29.76 23.81 " transform="matrix(0.99, 0, 0, -0.99, 37.71, 33.73)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 13.89 L 0 9.33 " transform="matrix(0.99, 0, 0, -0.99, 37.71, 33.73)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.7 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.7 -0.96 -2.07 -2.39 " transform="matrix(0, 0.99, 0.99, 0, 37.71, 24.71)"/>
+<g clip-path="url(#fI4-5-3-clip-2)">
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -35.71 1.98 C -32.29 -3.41 -13.77 -7.02 5.66 -6.06 C 20.44 -5.34 32.03 -2.12 34.42 1.65 " transform="matrix(0.99, 0, 0, -0.99, 37.71, 33.73)"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.95 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.53, -0.83, -0.83, -0.53, 71.83, 31.94)"/>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(15.0\,\mathrm{rad/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Una persona de \(70\,\mathrm{kg}\) está en el borde de un carrusel en reposo (\(I=500\,\mathrm{kg\cdot m^2}\), radio \(2.5\,\mathrm{m}\)) y comienza a caminar a \(1.2\,\mathrm{m/s}\) respecto al suelo por el borde. ¿Con qué \(\omega\) gira el carrusel, y en qué sentido?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.420\,\mathrm{rad/s}\) en sentido opuesto al de la persona</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Un estudiante en una silla giratoria (\(I_{\text{total}}=6.0\,\mathrm{kg\cdot m^2}\) con brazos extendidos y pesas) gira a \(1.0\,\mathrm{rad/s}\). Al recoger las pesas, \(I\) baja a \(2.0\,\mathrm{kg\cdot m^2}\). Halla la nueva \(\omega\) y explica de dónde sale la energía extra.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3.00\,\mathrm{rad/s}\); la energía extra sale del trabajo de los brazos al acercar las pesas</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Una bala de \(10\,\mathrm{g}\) a \(400\,\mathrm{m/s}\) se incrusta en el borde de una puerta (\(15\,\mathrm{kg}\), \(1.0\,\mathrm{m}\) de ancho, que gira por las bisagras), perpendicular a la puerta. ¿Con qué \(\omega\) empieza a girar?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.798\,\mathrm{rad/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Una rueda de bicicleta (aro de \(2.0\,\mathrm{kg}\), \(0.35\,\mathrm{m}\)) gira a \(15\,\mathrm{rad/s}\). ¿Qué torque constante la detiene en \(6.0\,\mathrm{s}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.612\,\mathrm{N\cdot m}\)</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Un cometa tiene rapidez de \(54\,\mathrm{km/s}\) en su perihelio, a \(8.8\times10^{10}\,\mathrm{m}\) del Sol. ¿Qué rapidez tiene en su afelio, a \(5.3\times10^{12}\,\mathrm{m}\)? (En esos puntos \(\boldsymbol{v}\perp\boldsymbol{r}\).)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.897\,\mathrm{km/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Dos discos coaxiales giran en sentidos opuestos: \(I_1=0.60\,\mathrm{kg\cdot m^2}\) a \(+20\,\mathrm{rad/s}\) e \(I_2=0.40\,\mathrm{kg\cdot m^2}\) a \(-25\,\mathrm{rad/s}\). Se acoplan. Halla \(\omega_f\) y la energía perdida.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\omega_f=\) \(2.00\,\mathrm{rad/s}\); \(E_{\text{perdida}}=\) \(243\,\mathrm{J}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Un satélite (cilindro macizo de \(200\,\mathrm{kg}\) y \(1.0\,\mathrm{m}\) de radio) gira a \(1.0\,\mathrm{rev/s}\). Despliega dos paneles (cada uno, partícula de \(10\,\mathrm{kg}\)) hasta \(3.0\,\mathrm{m}\) del eje. ¿Cuál es su nueva rapidez de giro, en rev/s?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.357\,\mathrm{rev/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Un helicóptero tiene un rotor con \(I=5000\,\mathrm{kg\cdot m^2}\) que gira a \(40\,\mathrm{rad/s}\). ¿Por qué necesita un rotor de cola? ¿Qué torque debe compensar si el rotor principal alcanza esa rapidez en \(20\,\mathrm{s}\) desde el reposo?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Para compensar el torque de reacción sobre el fuselaje: \(10000\,\mathrm{N\cdot m}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Un niño de \(25\,\mathrm{kg}\) corre a \(4.0\,\mathrm{m/s}\) tangente al borde de un carrusel en reposo (disco de \(150\,\mathrm{kg}\) y \(1.5\,\mathrm{m}\)) y salta sobre él. Halla \(\omega\) final y el porcentaje de energía cinética perdida.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\omega=\) \(0.667\,\mathrm{rad/s}\); se pierde un \(75.0\%\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>El momento de inercia de la Tierra es \(8.0\times10^{37}\,\mathrm{kg\cdot m^2}\). Si toda la humanidad (\(8.0\times10^{9}\) personas de \(60\,\mathrm{kg}\)) corriera hacia el este a \(5.0\,\mathrm{m/s}\) en el ecuador (\(R=6.4\times10^{6}\,\mathrm{m}\)), ¿cuánto cambiaría la duración del día? (Estima con \(\Delta\omega/\omega\).)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>El día se alargaría unos \(2.28\times10^{-10}\,\mathrm{s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>Una rueda de bicicleta de \(I=0.25\,\mathrm{kg\cdot m^2}\) gira a \(30\,\mathrm{rad/s}\) con su eje horizontal apoyado en un extremo, a \(0.20\,\mathrm{m}\) del centro de la rueda (\(M=2.5\,\mathrm{kg}\)). Halla la rapidez de precesión y el tiempo de una vuelta de precesión.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\Omega=\) \(0.653\,\mathrm{rad/s}\); \(T=\) \(9.62\,\mathrm{s}\)</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra que al reducir su momento de inercia de \(I_i\) a \(I_f\) sin torque externo, la energía cinética de rotación aumenta en el factor \(I_i/I_f\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(L\) constante: \(K=L^{2}/2I\), así que \(K_f/K_i=I_i/I_f\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Una varilla uniforme de \(1.0\,\mathrm{m}\) y \(2.0\,\mathrm{kg}\) está en reposo sobre una mesa sin fricción, con un pivote en el centro. Una bola de arcilla de \(0.10\,\mathrm{kg}\) a \(12\,\mathrm{m/s}\) golpea un extremo perpendicularmente y se pega. Halla \(\omega\) final.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(3.13\,\mathrm{rad/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>Un disco horizontal de \(4.0\,\mathrm{kg}\) y \(0.50\,\mathrm{m}\) gira libremente a \(3.0\,\mathrm{rad/s}\). Un insecto de \(20\,\mathrm{g}\) camina desde el centro hasta el borde. Halla la \(\omega\) final. ¿Y si fuera un ratón de \(0.40\,\mathrm{kg}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\omega_{\text{insecto}}=\) \(2.97\,\mathrm{rad/s}\); \(\omega_{\text{ratón}}=\) \(2.50\,\mathrm{rad/s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>Una estrella como el Sol (\(R=7.0\times10^{8}\,\mathrm{m}\), período de \(25\) días) colapsa a enana blanca de \(7.0\times10^{6}\,\mathrm{m}\). Halla el nuevo período y cuántas veces aumenta su energía de rotación.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(216\,\mathrm{s}\) (unos \(3.60\,\mathrm{min}\)); \(K\) aumenta \(10000\) veces</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>Un trompo (\(I=4.0\times10^{-4}\,\mathrm{kg\cdot m^2}\), masa \(0.15\,\mathrm{kg}\), centro a \(3.0\,\mathrm{cm}\) de la punta) precesa una vuelta cada \(2.0\,\mathrm{s}\). ¿A qué rapidez gira sobre su eje, en rpm?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(335\,\mathrm{rpm}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>Una persona de \(60\,\mathrm{kg}\) está a \(1.5\,\mathrm{m}\) del centro de una plataforma (\(I=300\,\mathrm{kg\cdot m^2}\)) que gira a \(0.80\,\mathrm{rad/s}\). Camina hasta \(0.50\,\mathrm{m}\) del centro. Halla la nueva \(\omega\) y el trabajo que hizo la persona.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\omega=\) \(1.10\,\mathrm{rad/s}\); \(W=\) \(53.0\,\mathrm{J}\)</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="I4-5"><a class="nw-pdf" href="../../repasos/ing-02/Teoria_I4-5.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/ing-02/Basicos_I4-5.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/ing-02/Practica_I4-5.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/ing-02/Respuestas_I4-5.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="I4-5"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../ing-02/I4-4.html">← <span data-en="Rotational dynamics and moment of inertia">Dinámica de rotación y momento de inercia</span></a><a href="../ing-02/I5-1.html"><span data-en="Pressure and manometers">Presión y manómetros</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

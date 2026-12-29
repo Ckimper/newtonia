@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-en="Wells, barriers and tunnelling | Newtonia">Pozos, barreras y efecto túnel | Newtonia</title>
+<meta name="description" content="Lección F11.5 de Newtonia: Pozos, barreras y efecto túnel. Teoría, ejercicios y respuestas.">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+   <link rel="stylesheet" href="../../css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../css/style.css?v=3.1">
+   <link rel="stylesheet" href="../../css/responsive.css?v=3.1">
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+   <link rel="stylesheet" href="../../css/frsm2.css?v=3.1">
+   <link rel="stylesheet" href="../../css/newtonia.css?v=3.1">
+   <script>(function(){var l;try{l=localStorage.getItem('newtonia-lang')}catch(e){}if(l!=='es'&&l!=='en')l=/^en\b/i.test(navigator.language||'')?'en':'es';document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l})();</script>
+   <script>(function(){var v,h=location.hash;try{v=localStorage.getItem('newtonia-ver')}catch(e){}if(/^#i\d/.test(h))v='ing';if(/^#f\d/.test(h))v='fis';document.documentElement.setAttribute('data-ver',v==='fis'?'fis':'ing')})();</script>
+</head>
+<body>
+<div class="header_section header_bg">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-dark">
+            <a class="nw-logo" href="../../index.html"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú" data-en-aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="menu">
+               <ul class="navbar-nav ml-auto">
+                  <li class="nav-item active"><a class="nav-link" href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li class="nav-item"><a class="nav-link" href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </nav>
+      </div>
+   </div>
+
+   <nav class="lab-subnav" aria-label="En esta lección" data-en-aria-label="In this lesson"><div class="container"><a href="#teoria" data-en="Theory">Teoría</a><a href="#basicos" data-en="Basics">Básicos</a><a href="#practica" data-en="Practice">Práctica</a><a href="#final" data-en="PDF and next">PDF y siguiente</a></div></nav>
+<main class="nw-main">
+<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text"><p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#f11" data-en="11. Quantum mechanics I">11. Mecánica cuántica I</a></p><h1 class="frsm-title" data-en="Wells, barriers and tunnelling">Pozos, barreras y efecto túnel</h1><p class="frsm-lead"><span data-en="Lesson F11.5">Lección F11.5</span></p></div></div></header>
+<div class="container nw-lesson"><div class="nw-body" lang="es">
+<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>
+<section id="teoria"><h2 data-en="Theory">Teoría</h2><h3>Qué pregunta responde el tema</h3><p>Los potenciales por tramos (pozos, escalones, barreras) son el laboratorio más simple de la mecánica cuántica en una dimensión. ¿Cuántos estados ligados tiene un pozo finito? ¿Qué fracción de una onda atraviesa una barrera? Las respuestas salen de pegar soluciones exponenciales y oscilantes con condiciones de continuidad.</p><h3>Ideas fundamentales</h3><p>En cada región, \(\psi''=-k^{2}\psi\) si \(E&gt;V\) (oscila, \(k=\sqrt{2m(E-V)}/\hbar\)) o \(\psi''=\kappa^{2}\psi\) si \(E&lt;V\) (exponencial, \(\kappa=\sqrt{2m(V-E)}/\hbar\)). En las fronteras, \(\psi\) y \(\psi'\) son continuas (excepto en paredes infinitas o deltas). Los <b>estados ligados</b> (\(E&lt;V\) a ambos lados) tienen energías discretas; los de <b>dispersión</b> (\(E&gt;V\) lejos) tienen espectro continuo y se describen con coeficientes de reflexión \(R\) y transmisión \(T\), \(R+T=1\).</p><div class="nwt-centro"><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="476" height="157" role="img" aria-label="Figura" viewBox="0 0 317.49 104.4">
+<defs>
+<g>
+<g id="fF11-5-3-glyph-0-0">
+<path d="M 6.44 -5.3 C 6.44 -5.33 6.42 -5.41 6.33 -5.41 C 6.23 -5.41 6.27 -5.39 5.69 -5.39 C 5.19 -5.39 4.97 -5.41 4.94 -5.41 C 4.89 -5.41 4.78 -5.41 4.78 -5.27 C 4.78 -5.16 4.88 -5.16 4.92 -5.16 C 5.14 -5.14 5.23 -5.05 5.23 -4.91 C 5.23 -4.78 5.17 -4.69 5.13 -4.62 L 2.55 -0.72 L 1.89 -4.8 C 1.89 -4.86 1.88 -4.91 1.88 -4.92 C 1.88 -5.03 2 -5.16 2.41 -5.16 C 2.5 -5.16 2.59 -5.16 2.59 -5.3 C 2.59 -5.33 2.58 -5.41 2.47 -5.41 C 2.41 -5.41 2.08 -5.39 2.02 -5.39 L 1.52 -5.39 C 0.81 -5.39 0.7 -5.41 0.64 -5.41 C 0.61 -5.41 0.48 -5.41 0.48 -5.27 C 0.48 -5.16 0.59 -5.16 0.7 -5.16 C 1.11 -5.16 1.11 -5.08 1.16 -4.87 L 1.92 -0.06 C 1.95 0.11 1.95 0.17 2.11 0.17 C 2.23 0.17 2.3 0.09 2.34 0.02 L 5.31 -4.47 C 5.7 -5.06 6 -5.14 6.33 -5.16 C 6.41 -5.16 6.44 -5.23 6.44 -5.3 Z M 6.44 -5.3 "/>
+</g>
+<g id="fF11-5-3-glyph-0-1">
+<path d="M 4.22 -1.14 C 4.22 -1.19 4.19 -1.23 4.09 -1.23 C 4 -1.23 3.98 -1.19 3.94 -0.98 C 3.83 -0.55 3.67 -0.14 3.36 -0.14 C 3.19 -0.14 3.11 -0.3 3.11 -0.52 C 3.11 -0.66 3.19 -0.92 3.23 -1.11 L 3.44 -1.94 C 3.52 -2.22 3.52 -2.28 3.59 -2.53 C 3.63 -2.72 3.72 -3.06 3.72 -3.09 C 3.72 -3.28 3.56 -3.34 3.47 -3.34 C 3.34 -3.34 3.14 -3.27 3.11 -3.02 C 3.03 -3.16 2.8 -3.5 2.33 -3.5 C 1.38 -3.5 0.34 -2.39 0.34 -1.22 C 0.34 -0.39 0.88 0.08 1.48 0.08 C 1.98 0.08 2.42 -0.33 2.56 -0.48 C 2.7 0.06 3.25 0.08 3.34 0.08 C 3.7 0.08 3.89 -0.22 3.95 -0.36 C 4.11 -0.64 4.22 -1.09 4.22 -1.14 Z M 2.56 -0.86 C 2.17 -0.31 1.77 -0.14 1.5 -0.14 C 1.14 -0.14 0.95 -0.47 0.95 -0.89 C 0.95 -1.27 1.17 -2.11 1.34 -2.45 C 1.58 -2.94 1.97 -3.27 2.33 -3.27 C 2.84 -3.27 3 -2.69 3 -2.59 C 3 -2.56 2.8 -1.8 2.75 -1.58 C 2.64 -1.22 2.64 -1.2 2.56 -0.86 Z M 2.56 -0.86 "/>
+</g>
+<g id="fF11-5-3-glyph-0-2">
+<path d="M 3.2 0.75 C 3.2 0.61 3.16 0.45 3.06 0.34 C 2.95 0.23 2.86 0.2 2.41 0.05 C 1.72 -0.2 1.2 -0.39 1.08 -0.45 C 0.83 -0.59 0.66 -0.78 0.66 -1.05 C 0.66 -1.37 0.95 -1.98 1.61 -2.34 C 1.91 -2.22 2.19 -2.22 2.38 -2.22 C 2.64 -2.22 3.16 -2.22 3.16 -2.52 C 3.16 -2.75 2.72 -2.75 2.45 -2.75 C 2.3 -2.75 2.05 -2.75 1.75 -2.64 C 1.56 -2.81 1.5 -3.03 1.5 -3.25 C 1.5 -3.7 1.81 -4.27 2.39 -4.55 C 2.56 -4.36 2.77 -4.36 2.94 -4.36 C 3.23 -4.36 3.69 -4.37 3.69 -4.64 C 3.69 -4.87 3.25 -4.87 2.98 -4.87 C 2.84 -4.87 2.7 -4.87 2.48 -4.84 C 2.47 -4.91 2.45 -4.98 2.45 -5.08 C 2.45 -5.2 2.48 -5.33 2.48 -5.36 L 2.48 -5.41 C 2.48 -5.47 2.44 -5.52 2.38 -5.52 C 2.2 -5.52 2.2 -5.17 2.2 -5.09 C 2.2 -4.94 2.23 -4.81 2.25 -4.8 C 1.36 -4.56 0.81 -3.92 0.81 -3.3 C 0.81 -2.91 1.03 -2.64 1.33 -2.47 C 0.48 -1.98 0.19 -1.19 0.19 -0.81 C 0.19 -0.09 0.92 0.17 1.17 0.27 C 1.61 0.42 1.63 0.42 2.02 0.56 C 2.2 0.64 2.53 0.75 2.58 0.78 C 2.7 0.86 2.7 0.97 2.7 1.02 C 2.7 1.17 2.61 1.39 2.36 1.39 C 2.3 1.39 1.97 1.38 1.64 1.19 C 1.56 1.14 1.56 1.13 1.52 1.13 C 1.44 1.13 1.41 1.2 1.41 1.23 C 1.41 1.36 1.92 1.61 2.36 1.61 C 2.89 1.61 3.2 1.11 3.2 0.75 Z M 3.38 -4.62 C 3.3 -4.61 3.22 -4.58 2.94 -4.58 C 2.77 -4.58 2.73 -4.58 2.64 -4.62 C 2.77 -4.66 2.86 -4.66 3 -4.66 C 3.2 -4.66 3.27 -4.66 3.38 -4.62 Z M 2.86 -2.48 C 2.78 -2.47 2.7 -2.45 2.39 -2.45 C 2.23 -2.45 2.16 -2.45 2.03 -2.48 C 2.2 -2.53 2.31 -2.53 2.45 -2.53 C 2.67 -2.53 2.73 -2.52 2.86 -2.48 Z M 2.86 -2.48 "/>
+</g>
+<g id="fF11-5-3-glyph-0-3">
+<path d="M 3.25 1.34 L 4.13 -2.19 C 4.16 -2.31 4.19 -2.44 4.19 -2.61 C 4.19 -3.2 3.78 -3.5 3.2 -3.5 C 2.56 -3.5 2.16 -3.11 1.92 -2.8 C 1.88 -3.23 1.52 -3.5 1.11 -3.5 C 0.83 -3.5 0.64 -3.31 0.5 -3.06 C 0.33 -2.7 0.23 -2.31 0.23 -2.28 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.2 0.52 -2.42 C 0.63 -2.81 0.77 -3.27 1.09 -3.27 C 1.3 -3.27 1.34 -3.09 1.34 -2.91 C 1.34 -2.75 1.31 -2.61 1.25 -2.34 L 1.08 -1.7 L 0.78 -0.52 C 0.75 -0.39 0.7 -0.2 0.7 -0.17 C 0.7 0.02 0.86 0.08 0.95 0.08 C 1.09 0.08 1.22 -0.02 1.28 -0.11 C 1.3 -0.16 1.36 -0.42 1.41 -0.59 L 1.58 -1.3 C 1.61 -1.42 1.69 -1.72 1.72 -1.84 C 1.83 -2.27 1.83 -2.28 2 -2.53 C 2.27 -2.92 2.64 -3.27 3.17 -3.27 C 3.45 -3.27 3.63 -3.11 3.63 -2.73 C 3.63 -2.58 3.56 -2.28 3.56 -2.28 L 2.66 1.28 C 2.63 1.39 2.63 1.45 2.63 1.45 C 2.63 1.66 2.78 1.7 2.89 1.7 C 3.16 1.7 3.22 1.44 3.25 1.34 Z M 3.25 1.34 "/>
+</g>
+<g id="fF11-5-3-glyph-0-4">
+<path d="M 3.67 -1.16 C 3.67 -1.22 3.61 -1.25 3.55 -1.25 C 3.47 -1.25 3.45 -1.2 3.42 -1.12 C 3.27 -0.73 2.83 -0.52 2.44 -0.52 C 2.28 -0.52 2.11 -0.55 1.88 -0.62 C 1.53 -0.7 1.45 -0.7 1.34 -0.7 C 1.27 -0.7 1.22 -0.7 1.16 -0.69 C 1.44 -0.98 1.52 -1.06 2.22 -1.64 C 2.31 -1.72 2.86 -2.17 3.08 -2.39 C 3.58 -2.87 3.88 -3.31 3.88 -3.41 C 3.88 -3.47 3.81 -3.5 3.77 -3.5 C 3.69 -3.5 3.67 -3.48 3.59 -3.36 C 3.34 -3 3.17 -2.94 3.03 -2.94 C 2.89 -2.94 2.78 -3 2.63 -3.16 C 2.42 -3.34 2.27 -3.5 2.02 -3.5 C 1.38 -3.5 0.98 -2.78 0.98 -2.56 C 0.98 -2.56 0.98 -2.47 1.11 -2.47 C 1.19 -2.47 1.2 -2.5 1.23 -2.59 C 1.34 -2.81 1.67 -2.91 1.92 -2.91 C 2.09 -2.91 2.3 -2.86 2.48 -2.8 C 2.81 -2.7 2.89 -2.7 3.06 -2.7 C 2.91 -2.53 2.67 -2.31 2.06 -1.81 C 1.73 -1.53 1.41 -1.27 1.19 -1.06 C 0.61 -0.48 0.34 -0.09 0.34 -0.02 C 0.34 0.06 0.41 0.08 0.47 0.08 C 0.55 0.08 0.56 0.06 0.61 0 C 0.77 -0.23 1 -0.48 1.31 -0.48 C 1.48 -0.48 1.56 -0.41 1.72 -0.27 C 1.97 -0.02 2.11 0.08 2.34 0.08 C 3.17 0.08 3.67 -0.91 3.67 -1.16 Z M 3.67 -1.16 "/>
+</g>
+<g id="fF11-5-3-glyph-1-0">
+<path d="M 3.27 -1.89 C 3.27 -2.33 3.27 -3.95 1.81 -3.95 C 0.36 -3.95 0.36 -2.33 0.36 -1.89 C 0.36 -1.47 0.36 0.13 1.81 0.13 C 3.27 0.13 3.27 -1.47 3.27 -1.89 Z M 2.7 -1.97 C 2.7 -1.59 2.7 -0.98 2.59 -0.66 C 2.44 -0.14 2 -0.06 1.81 -0.06 C 1.56 -0.06 1.16 -0.19 1.02 -0.67 C 0.92 -1.02 0.92 -1.61 0.92 -1.97 C 0.92 -2.37 0.92 -2.83 1 -3.14 C 1.16 -3.69 1.61 -3.77 1.81 -3.77 C 2.08 -3.77 2.47 -3.62 2.61 -3.17 C 2.7 -2.86 2.7 -2.42 2.7 -1.97 Z M 2.7 -1.97 "/>
+</g>
+<g id="fF11-5-3-glyph-2-0">
+<path d="M 5.83 -1.98 C 5.83 -2.16 5.66 -2.16 5.55 -2.16 L 0.98 -2.16 C 0.88 -2.16 0.7 -2.16 0.7 -1.98 C 0.7 -1.8 0.88 -1.8 0.98 -1.8 L 5.55 -1.8 C 5.66 -1.8 5.83 -1.8 5.83 -1.98 Z M 5.83 -1.98 "/>
+</g>
+</g>
+<clipPath id="fF11-5-3-clip-0">
+<path clip-rule="nonzero" d="M 0.65 57 L 47 57 L 47 83 L 0.65 83 Z M 0.65 57 "/>
+</clipPath>
+<clipPath id="fF11-5-3-clip-1">
+<path clip-rule="nonzero" d="M 200 4 L 255 4 L 255 103.81 L 200 103.81 Z M 200 4 "/>
+</clipPath>
+<clipPath id="fF11-5-3-clip-2">
+<path clip-rule="nonzero" d="M 244 9 L 288 9 L 288 103.81 L 244 103.81 Z M 244 9 "/>
+</clipPath>
+<clipPath id="fF11-5-3-clip-3">
+<path clip-rule="nonzero" d="M 200 13 L 293 13 L 293 103.81 L 200 103.81 Z M 200 13 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -59.24 43.09 L -26.93 43.09 L -26.93 0 L 26.93 0 L 26.93 43.09 L 59.25 43.09 " transform="matrix(0.99, 0, 0, -0.99, 61.94, 83.98)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-3-glyph-0-0" x="121.68" y="43.3"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-3-glyph-1-0" x="126.59" y="44.4"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-3-glyph-2-0" x="29.65" y="92.66"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-3-glyph-0-1" x="36.2" y="92.66"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-3-glyph-0-1" x="86.47" y="92.38"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -26.93 15.26 L -25.55 16.03 L -24.17 16.79 L -22.79 17.53 L -21.41 18.24 L -20.03 18.93 L -18.65 19.59 L -17.26 20.21 L -15.88 20.8 L -14.5 21.35 L -13.12 21.85 L -11.74 22.31 L -10.36 22.73 L -8.98 23.1 L -7.6 23.42 L -6.22 23.69 L -4.84 23.9 L -3.46 24.06 L -2.08 24.17 L -0.7 24.23 L 0.68 24.23 L 2.06 24.17 L 3.44 24.07 L 4.83 23.9 L 6.21 23.69 L 7.59 23.42 L 8.97 23.1 L 10.35 22.74 L 11.73 22.32 L 13.11 21.86 L 14.49 21.35 L 15.87 20.81 L 17.25 20.22 L 18.63 19.6 L 20.01 18.94 L 21.39 18.25 L 22.77 17.54 L 24.16 16.8 L 25.53 16.04 L 26.92 15.26 " transform="matrix(0.99, 0, 0, -0.99, 61.94, 83.98)"/>
+<g clip-path="url(#fF11-5-3-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -59.24 12.34 L -58.13 12.36 L -57.02 12.39 L -55.9 12.41 L -54.79 12.44 L -53.67 12.47 L -52.56 12.51 L -51.45 12.54 L -50.33 12.58 L -49.22 12.63 L -48.1 12.67 L -46.99 12.73 L -45.88 12.78 L -44.76 12.85 L -43.65 12.92 L -42.54 12.99 L -41.42 13.08 L -40.3 13.17 L -39.19 13.27 L -38.08 13.38 L -36.97 13.5 L -35.85 13.63 L -34.74 13.77 L -33.62 13.94 L -32.51 14.11 L -31.39 14.3 L -30.28 14.5 L -29.17 14.73 L -28.05 14.98 L -26.94 15.25 " transform="matrix(0.99, 0, 0, -0.99, 61.94, 83.98)"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 26.93 15.26 L 28.04 14.98 L 29.16 14.73 L 30.27 14.5 L 31.38 14.3 L 32.5 14.11 L 33.61 13.94 L 34.73 13.78 L 35.84 13.63 L 36.95 13.5 L 38.07 13.38 L 39.18 13.27 L 40.3 13.17 L 41.41 13.08 L 42.53 13 L 43.64 12.92 L 44.75 12.85 L 45.86 12.78 L 48.1 12.67 L 49.21 12.63 L 50.32 12.58 L 51.44 12.54 L 52.55 12.51 L 53.66 12.47 L 54.78 12.44 L 55.89 12.41 L 57.01 12.39 L 58.12 12.36 L 59.23 12.34 " transform="matrix(0.99, 0, 0, -0.99, 61.94, 83.98)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(50%, 50%, 50%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M -59.24 12.12 L 59.25 12.12 " transform="matrix(0.99, 0, 0, -0.99, 61.94, 83.98)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 150.8 -10.77 L 241.96 -10.77 " transform="matrix(0.99, 0, 0, -0.99, 61.94, 83.98)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 302.72, 94.69)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-3-glyph-0-2" x="306.73" y="96.67"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 150.8 -10.77 L 150.8 69.62 " transform="matrix(0.99, 0, 0, -0.99, 61.94, 83.98)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 211.88, 14.56)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-3-glyph-0-3" x="209.63" y="9.01"/>
+</g>
+<g clip-path="url(#fF11-5-3-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 150.8 -10.77 L 151.62 -10.75 L 152.45 -10.67 L 153.27 -10.54 L 154.09 -10.37 L 154.91 -10.14 L 155.73 -9.86 L 156.55 -9.53 L 157.37 -9.14 L 158.19 -8.69 L 159.02 -8.19 L 159.84 -7.62 L 160.66 -6.99 L 161.48 -6.3 L 162.3 -5.54 L 163.13 -4.71 L 163.95 -3.79 L 164.77 -2.8 L 165.59 -1.73 L 166.41 -0.56 L 167.23 0.71 L 168.05 2.09 L 168.87 3.58 L 169.69 5.19 L 170.51 6.95 L 171.34 8.85 L 172.16 10.91 L 172.98 13.17 L 173.8 15.63 L 174.62 18.32 L 175.45 21.26 L 176.27 24.51 L 177.09 28.09 L 177.91 32.07 L 178.73 36.49 L 179.55 41.45 L 180.37 47.05 L 181.19 53.41 L 182.02 60.71 L 182.84 69.16 " transform="matrix(0.99, 0, 0, -0.99, 61.94, 83.98)"/>
+</g>
+<g clip-path="url(#fF11-5-3-clip-2)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 194.43 -8.62 L 194.98 -7.69 L 195.53 -6.73 L 196.09 -5.74 L 196.64 -4.72 L 197.19 -3.68 L 197.74 -2.61 L 198.29 -1.5 L 198.84 -0.37 L 199.4 0.8 L 199.95 2 L 200.5 3.24 L 201.06 4.51 L 201.61 5.83 L 202.16 7.18 L 202.71 8.58 L 203.26 10.02 L 203.82 11.51 L 204.37 13.04 L 204.92 14.63 L 205.47 16.27 L 206.03 17.97 L 206.58 19.72 L 207.13 21.54 L 207.68 23.43 L 208.23 25.39 L 208.79 27.41 L 209.34 29.52 L 209.89 31.72 L 210.45 34 L 211 36.37 L 211.55 38.85 L 212.1 41.43 L 212.65 44.13 L 213.2 46.95 L 213.76 49.9 L 214.31 53 L 214.86 56.25 L 215.41 59.66 L 215.96 63.26 " transform="matrix(0.99, 0, 0, -0.99, 61.94, 83.98)"/>
+</g>
+<g clip-path="url(#fF11-5-3-clip-3)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 220.82 -10.77 L 220.76 -7.96 L 220.59 -5.14 L 220.31 -2.33 L 219.91 0.46 L 219.4 3.23 L 218.78 5.98 L 218.05 8.71 L 217.21 11.4 L 216.27 14.05 L 215.21 16.67 L 214.06 19.24 L 212.79 21.76 L 211.44 24.24 L 209.98 26.65 L 208.42 29 L 206.78 31.29 L 205.04 33.51 L 203.2 35.66 L 201.3 37.73 L 199.3 39.72 L 197.23 41.63 L 195.08 43.46 L 192.86 45.2 L 190.57 46.85 L 188.22 48.4 L 185.81 49.86 L 183.34 51.22 L 180.82 52.48 L 178.25 53.64 L 175.63 54.69 L 172.97 55.64 L 170.28 56.48 L 167.56 57.21 L 164.81 57.83 L 162.03 58.33 L 159.24 58.73 L 156.44 59.01 L 153.62 59.18 L 150.8 59.24 " transform="matrix(0.99, 0, 0, -0.99, 61.94, 83.98)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-3-glyph-0-4" x="282.83" y="63.72"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-3-glyph-1-0" x="286.75" y="64.82"/>
+</g>
+</svg>
+</div></div><p>En el <b>pozo finito</b> de ancho \(2a\) y profundidad \(V_0\), las energías salen de cortar las curvas \(\eta=\xi\tan\xi\) (pares) y \(\eta=-\xi\cot\xi\) (impares) con el círculo de radio \(z_0\): siempre hay al menos un estado ligado, y el número es \(N=\lceil 2z_0/\pi\rceil\). En una <b>barrera</b> de ancho \(L\) con \(E&lt;V_0\), la transmisión exacta es</p><div class="nw-eq">\[T=\left[1+\frac{V_0^{2}\sinh^{2}(\kappa L)}{4E(V_0-E)}\right]^{-1}\approx16\frac{E}{V_0}\Big(1-\frac{E}{V_0}\Big)e^{-2\kappa L}.\]</div><div class="nwt-caja nwt-idea"><h4>Idea clave</h4><p>Continuidad de \(\psi\) y \(\psi'\). Pozo finito: \(N=\lceil2z_0/\pi\rceil\) estados, \(z_0=a\sqrt{2mV_0}/\hbar\). Barrera: \(T\approx16\tfrac E{V_0}(1-\tfrac E{V_0})e^{-2\kappa L}\). Delta \(-\alpha\delta(x)\): un estado, \(E=-m\alpha^{2}/2\hbar^{2}\).</p></div><h3>Cantidades, símbolos y unidades</h3><div class="nwt-centro"><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr class="nwt-cab"><td><b>Caso</b></td><td><b>Resultado</b></td><td><b>Nota</b></td></tr><tr><td>Escalón \(E&gt;V_0\)</td><td>\(R=\left(\tfrac{k_1-k_2}{k_1+k_2}\right)^{2}\)</td><td>reflexión sin análogo clásico</td></tr><tr><td>Escalón \(E&lt;V_0\)</td><td>\(R=1\)</td><td>penetra \(\sim1/\kappa\)</td></tr><tr><td>Pozo finito</td><td>\(z_0\) fija el número de estados</td><td>siempre \(\ge1\)</td></tr><tr><td>Barrera</td><td>\(T\sim e^{-2\kappa L}\)</td><td>túnel</td></tr></table></div></div><h3>Ecuaciones y cuándo vale cada una</h3><ul><li>Corriente \(j=\tfrac\hbar m\mathrm{Im}(\psi^{*}\psi')\): \(T=j_t/j_i\) (cuidado con el cambio de \(k\)).</li><li>Resonancias en un pozo (\(E&gt;0\)): \(T=1\) cuando \(2k'a=n\pi\) (efecto Ramsauer).</li><li>Delta: \(\psi'\) salta \(-\tfrac{2m\alpha}{\hbar^{2}}\psi(0)\).</li><li>WKB para barreras suaves: \(T\approx e^{-2\int\kappa\,dx}\).</li></ul><div class="nwt-caja nwt-ejemplo"><h4>Ejemplo resuelto: número de estados</h4><p>Un electrón en un pozo de ancho \(2a=1.0\,\mathrm{nm}\) y \(V_0=2.0\,\mathrm{eV}\). ¿Cuántos estados ligados tiene?</p><p><b>Solución.</b> \(z_0=a\sqrt{2mV_0}/\hbar=0.5\sqrt{2.0/0.0381}=3.62\). \(N=\lceil2(3.62)/\pi\rceil=\lceil2.31\rceil=3\).</p><p><b>Verificación.</b> Un pozo infinito del mismo ancho tendría \(E_1=0.376\,\mathrm{eV}\), \(E_2=1.50\,\mathrm{eV}\), \(E_3=3.38\,\mathrm{eV}\): dos por debajo de \(2\,\mathrm{eV}\), y el finito, más «ancho» efectivo, admite tres.</p></div><h3>Errores comunes</h3><div class="nwt-caja nwt-errores"><h4>Errores comunes</h4><ul><li>Calcular \(T\) como \(|F/A|^{2}\) sin el factor \(k_3/k_1\) cuando cambia el potencial.</li><li>Olvidar la solución que crece exponencialmente en una barrera finita.</li><li>Pensar que un pozo 1D muy poco profundo no tiene estados ligados (siempre tiene uno).</li><li>Usar la aproximación \(e^{-2\kappa L}\) cuando \(\kappa L\lesssim1\).</li></ul></div><h3>Antes y después</h3><p><b>Repasa antes:</b> lecciones F10.4 y F11.4.</p><p><b>Sigue con:</b> lección F11.6, oscilador armónico.</p></section>
+<section id="basicos"><h2 data-en="Basic exercises">Ejercicios básicos</h2><p data-en="Each one uses a single idea. Solve it before opening the answer.">Cada uno usa una sola idea. Resuélvelo antes de abrir la respuesta.</p><div class="nwt-caja nwt-idea"><h4 data-en="Formula sheet">Formulario</h4><div class="nw-tablewrap"><table class="nw-table nwt-tabla"><tr><td>\(k=\sqrt{2m(E-V)}/\hbar\),  \(\kappa=\sqrt{2m(V-E)}/\hbar\)</td><td>\(z_0=a\sqrt{2mV_0}/\hbar\),  \(N=\lceil2z_0/\pi\rceil\)</td></tr><tr><td>\(T=\left[1+\dfrac{V_0^{2}\sinh^{2}\kappa L}{4E(V_0-E)}\right]^{-1}\)</td><td>\(R=\left(\dfrac{k_1-k_2}{k_1+k_2}\right)^{2}\)</td></tr><tr><td>Delta: \(E=-\dfrac{m\alpha^{2}}{2\hbar^{2}}\)</td><td>\(j=\tfrac\hbar m\mathrm{Im}(\psi^{*}\psi')\)</td></tr></table></div><p><b>Idea clave:</b> se pegan soluciones oscilantes y exponenciales con \(\psi\) y \(\psi'\) continuas; salen niveles discretos y túnel.</p></div><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> ¿Por qué un pozo finito 1D siempre tiene al menos un estado ligado?</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="148" height="137" role="img" aria-label="Figura" viewBox="0 0 98.5 91.65">
+<defs>
+<g>
+<g id="fF11-5-1-glyph-0-0">
+<path d="M 3.2 0.75 C 3.2 0.61 3.16 0.45 3.06 0.34 C 2.95 0.23 2.86 0.2 2.41 0.05 C 1.72 -0.2 1.2 -0.39 1.08 -0.45 C 0.83 -0.59 0.66 -0.78 0.66 -1.05 C 0.66 -1.37 0.95 -1.98 1.61 -2.34 C 1.91 -2.22 2.19 -2.22 2.38 -2.22 C 2.64 -2.22 3.16 -2.22 3.16 -2.52 C 3.16 -2.75 2.72 -2.75 2.45 -2.75 C 2.3 -2.75 2.05 -2.75 1.75 -2.64 C 1.56 -2.81 1.5 -3.03 1.5 -3.25 C 1.5 -3.7 1.81 -4.27 2.39 -4.55 C 2.56 -4.36 2.77 -4.36 2.94 -4.36 C 3.23 -4.36 3.69 -4.37 3.69 -4.64 C 3.69 -4.87 3.25 -4.87 2.98 -4.87 C 2.84 -4.87 2.7 -4.87 2.48 -4.84 C 2.47 -4.91 2.45 -4.98 2.45 -5.08 C 2.45 -5.2 2.48 -5.33 2.48 -5.36 L 2.48 -5.41 C 2.48 -5.47 2.44 -5.52 2.38 -5.52 C 2.2 -5.52 2.2 -5.17 2.2 -5.09 C 2.2 -4.94 2.23 -4.81 2.25 -4.8 C 1.36 -4.56 0.81 -3.92 0.81 -3.3 C 0.81 -2.91 1.03 -2.64 1.33 -2.47 C 0.48 -1.98 0.19 -1.19 0.19 -0.81 C 0.19 -0.09 0.92 0.17 1.17 0.27 C 1.61 0.42 1.63 0.42 2.02 0.56 C 2.2 0.64 2.53 0.75 2.58 0.78 C 2.7 0.86 2.7 0.97 2.7 1.02 C 2.7 1.17 2.61 1.39 2.36 1.39 C 2.3 1.39 1.97 1.38 1.64 1.19 C 1.56 1.14 1.56 1.13 1.52 1.13 C 1.44 1.13 1.41 1.2 1.41 1.23 C 1.41 1.36 1.92 1.61 2.36 1.61 C 2.89 1.61 3.2 1.11 3.2 0.75 Z M 3.38 -4.62 C 3.3 -4.61 3.22 -4.58 2.94 -4.58 C 2.77 -4.58 2.73 -4.58 2.64 -4.62 C 2.77 -4.66 2.86 -4.66 3 -4.66 C 3.2 -4.66 3.27 -4.66 3.38 -4.62 Z M 2.86 -2.48 C 2.78 -2.47 2.7 -2.45 2.39 -2.45 C 2.23 -2.45 2.16 -2.45 2.03 -2.48 C 2.2 -2.53 2.31 -2.53 2.45 -2.53 C 2.67 -2.53 2.73 -2.52 2.86 -2.48 Z M 2.86 -2.48 "/>
+</g>
+<g id="fF11-5-1-glyph-0-1">
+<path d="M 3.25 1.34 L 4.13 -2.19 C 4.16 -2.31 4.19 -2.44 4.19 -2.61 C 4.19 -3.2 3.78 -3.5 3.2 -3.5 C 2.56 -3.5 2.16 -3.11 1.92 -2.8 C 1.88 -3.23 1.52 -3.5 1.11 -3.5 C 0.83 -3.5 0.64 -3.31 0.5 -3.06 C 0.33 -2.7 0.23 -2.31 0.23 -2.28 C 0.23 -2.2 0.3 -2.17 0.36 -2.17 C 0.45 -2.17 0.47 -2.2 0.52 -2.42 C 0.63 -2.81 0.77 -3.27 1.09 -3.27 C 1.3 -3.27 1.34 -3.09 1.34 -2.91 C 1.34 -2.75 1.31 -2.61 1.25 -2.34 L 1.08 -1.7 L 0.78 -0.52 C 0.75 -0.39 0.7 -0.2 0.7 -0.17 C 0.7 0.02 0.86 0.08 0.95 0.08 C 1.09 0.08 1.22 -0.02 1.28 -0.11 C 1.3 -0.16 1.36 -0.42 1.41 -0.59 L 1.58 -1.3 C 1.61 -1.42 1.69 -1.72 1.72 -1.84 C 1.83 -2.27 1.83 -2.28 2 -2.53 C 2.27 -2.92 2.64 -3.27 3.17 -3.27 C 3.45 -3.27 3.63 -3.11 3.63 -2.73 C 3.63 -2.58 3.56 -2.28 3.56 -2.28 L 2.66 1.28 C 2.63 1.39 2.63 1.45 2.63 1.45 C 2.63 1.66 2.78 1.7 2.89 1.7 C 3.16 1.7 3.22 1.44 3.25 1.34 Z M 3.25 1.34 "/>
+</g>
+<g id="fF11-5-1-glyph-0-2">
+<path d="M 3.67 -1.16 C 3.67 -1.22 3.61 -1.25 3.55 -1.25 C 3.47 -1.25 3.45 -1.2 3.42 -1.12 C 3.27 -0.73 2.83 -0.52 2.44 -0.52 C 2.28 -0.52 2.11 -0.55 1.88 -0.62 C 1.53 -0.7 1.45 -0.7 1.34 -0.7 C 1.27 -0.7 1.22 -0.7 1.16 -0.69 C 1.44 -0.98 1.52 -1.06 2.22 -1.64 C 2.31 -1.72 2.86 -2.17 3.08 -2.39 C 3.58 -2.87 3.88 -3.31 3.88 -3.41 C 3.88 -3.47 3.81 -3.5 3.77 -3.5 C 3.69 -3.5 3.67 -3.48 3.59 -3.36 C 3.34 -3 3.17 -2.94 3.03 -2.94 C 2.89 -2.94 2.78 -3 2.63 -3.16 C 2.42 -3.34 2.27 -3.5 2.02 -3.5 C 1.38 -3.5 0.98 -2.78 0.98 -2.56 C 0.98 -2.56 0.98 -2.47 1.11 -2.47 C 1.19 -2.47 1.2 -2.5 1.23 -2.59 C 1.34 -2.81 1.67 -2.91 1.92 -2.91 C 2.09 -2.91 2.3 -2.86 2.48 -2.8 C 2.81 -2.7 2.89 -2.7 3.06 -2.7 C 2.91 -2.53 2.67 -2.31 2.06 -1.81 C 1.73 -1.53 1.41 -1.27 1.19 -1.06 C 0.61 -0.48 0.34 -0.09 0.34 -0.02 C 0.34 0.06 0.41 0.08 0.47 0.08 C 0.55 0.08 0.56 0.06 0.61 0 C 0.77 -0.23 1 -0.48 1.31 -0.48 C 1.48 -0.48 1.56 -0.41 1.72 -0.27 C 1.97 -0.02 2.11 0.08 2.34 0.08 C 3.17 0.08 3.67 -0.91 3.67 -1.16 Z M 3.67 -1.16 "/>
+</g>
+<g id="fF11-5-1-glyph-1-0">
+<path d="M 3.28 -1.91 C 3.28 -2.33 3.28 -3.95 1.81 -3.95 C 0.36 -3.95 0.36 -2.33 0.36 -1.91 C 0.36 -1.47 0.36 0.13 1.81 0.13 C 3.28 0.13 3.28 -1.47 3.28 -1.91 Z M 2.7 -1.97 C 2.7 -1.59 2.7 -1 2.61 -0.66 C 2.44 -0.14 2.02 -0.06 1.81 -0.06 C 1.56 -0.06 1.16 -0.19 1.02 -0.67 C 0.92 -1.03 0.92 -1.61 0.92 -1.97 C 0.92 -2.37 0.92 -2.83 1 -3.16 C 1.16 -3.69 1.61 -3.77 1.81 -3.77 C 2.09 -3.77 2.48 -3.64 2.61 -3.19 C 2.7 -2.87 2.7 -2.44 2.7 -1.97 Z M 2.7 -1.97 "/>
+</g>
+</g>
+<clipPath id="fF11-5-1-clip-0">
+<path clip-rule="nonzero" d="M 0 3 L 46 3 L 46 91.24 L 0 91.24 Z M 0 3 "/>
+</clipPath>
+<clipPath id="fF11-5-1-clip-1">
+<path clip-rule="nonzero" d="M 33 8 L 74 8 L 74 91.24 L 33 91.24 Z M 33 8 "/>
+</clipPath>
+<clipPath id="fF11-5-1-clip-2">
+<path clip-rule="nonzero" d="M 0 12 L 78 12 L 78 91.24 L 0 91.24 Z M 0 12 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 76.7 0 " transform="matrix(0.99, 0, 0, -0.99, 7.86, 82.12)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0.99, 0, 0, -0.99, 84.37, 82.12)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-1-glyph-0-0" x="88.38" y="84.1"/>
+</g>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0 67.63 " transform="matrix(0.99, 0, 0, -0.99, 7.86, 82.12)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -2.07 2.39 C -1.69 0.96 -0.85 0.28 0 0 C -0.85 -0.28 -1.69 -0.96 -2.07 -2.39 " transform="matrix(0, -0.99, -0.99, 0, 7.86, 14.63)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-1-glyph-0-1" x="5.6" y="9.07"/>
+</g>
+<g clip-path="url(#fF11-5-1-clip-0)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0 0 L 0.69 0.02 L 1.38 0.08 L 2.08 0.19 L 2.77 0.34 L 3.46 0.53 L 4.15 0.77 L 4.84 1.05 L 5.53 1.38 L 6.23 1.75 L 6.92 2.18 L 7.61 2.65 L 8.3 3.18 L 8.99 3.76 L 9.69 4.41 L 10.38 5.11 L 11.07 5.88 L 11.76 6.71 L 12.45 7.62 L 13.14 8.6 L 13.84 9.67 L 14.53 10.83 L 15.22 12.08 L 15.91 13.44 L 16.6 14.92 L 17.29 16.52 L 17.99 18.26 L 18.68 20.16 L 19.37 22.23 L 20.06 24.49 L 20.75 26.98 L 21.44 29.71 L 22.14 32.73 L 22.83 36.07 L 23.52 39.8 L 24.21 43.98 L 24.9 48.7 L 25.59 54.05 L 26.29 60.2 L 26.98 67.31 " transform="matrix(0.99, 0, 0, -0.99, 7.86, 82.12)"/>
+</g>
+<g clip-path="url(#fF11-5-1-clip-1)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(66.67%, 7.84%, 7.84%)" stroke-opacity="1" stroke-miterlimit="10" d="M 36.74 1.81 L 37.2 2.6 L 37.67 3.41 L 38.13 4.24 L 38.6 5.09 L 39.06 5.97 L 39.53 6.87 L 39.99 7.8 L 40.46 8.76 L 40.92 9.74 L 41.39 10.76 L 41.85 11.8 L 42.32 12.87 L 42.78 13.98 L 43.25 15.12 L 43.71 16.29 L 44.18 17.51 L 44.64 18.76 L 45.11 20.05 L 45.57 21.39 L 46.04 22.77 L 46.5 24.2 L 46.97 25.68 L 47.43 27.21 L 47.9 28.8 L 48.36 30.45 L 48.83 32.16 L 49.29 33.93 L 49.76 35.78 L 50.22 37.7 L 50.69 39.7 L 51.15 41.79 L 51.62 43.96 L 52.09 46.24 L 52.55 48.61 L 53.02 51.09 L 53.48 53.71 L 53.95 56.44 L 54.41 59.31 L 54.87 62.34 " transform="matrix(0.99, 0, 0, -0.99, 7.86, 82.12)"/>
+</g>
+<g clip-path="url(#fF11-5-1-clip-2)">
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 58.96 0 L 58.91 2.37 L 58.77 4.74 L 58.53 7.1 L 58.19 9.46 L 57.77 11.79 L 57.24 14.11 L 56.63 16.4 L 55.93 18.67 L 55.13 20.91 L 54.24 23.11 L 53.27 25.28 L 52.2 27.4 L 51.06 29.48 L 49.83 31.51 L 48.52 33.49 L 47.13 35.42 L 45.67 37.29 L 44.13 39.1 L 42.52 40.84 L 40.84 42.52 L 39.1 44.13 L 37.29 45.67 L 35.42 47.13 L 33.49 48.52 L 31.51 49.83 L 29.48 51.06 L 27.4 52.21 L 25.27 53.27 L 23.11 54.24 L 20.91 55.13 L 18.67 55.92 L 16.4 56.63 L 14.11 57.25 L 11.79 57.76 L 9.46 58.19 L 7.11 58.53 L 4.75 58.77 L 2.38 58.91 L 0 58.96 " transform="matrix(0.99, 0, 0, -0.99, 7.86, 82.12)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-1-glyph-0-2" x="67" y="56.2"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-1-glyph-1-0" x="70.92" y="57.3"/>
+</g>
+</svg>
+</div><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>Curvas y círculo</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>La curva par \(\eta=\xi\tan\xi\) arranca en el origen, así que corta al círculo de cualquier radio \(z_0&gt;0\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Un electrón en un pozo de \(2a=0.50\,\mathrm{nm}\) y \(V_0=5.0\,\mathrm{eV}\). ¿Qué \(z_0\) tiene?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(z_0=a\sqrt{2mV_0}/\hbar\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2.86\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>¿Cuántos estados ligados tiene?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(N=\lceil2z_0/\pi\rceil\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>¿A qué profundidad decae \(\psi\) por un factor \(e\) dentro de una pared de \(1.0\,\mathrm{eV}\) sobre la energía?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(1/\kappa\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.195\,\mathrm{nm}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Un escalón de \(3.0\,\mathrm{eV}\) recibe electrones de \(4.0\,\mathrm{eV}\). ¿Qué \(R\) tiene?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(R=\left(\tfrac{k_1-k_2}{k_1+k_2}\right)^{2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.111\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>¿Y qué \(T\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(T=1-R\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.889\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Una barrera de \(1.0\,\mathrm{eV}\) y \(0.50\,\mathrm{nm}\); electrón de \(0.50\,\mathrm{eV}\). ¿Qué \(\kappa L\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(\kappa=\sqrt{2m(V_0-E)}/\hbar\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.81\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>¿Qué \(T\) exacto tiene?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(T=[1+\tfrac{V_0^{2}\sinh^{2}\kappa L}{4E(V_0-E)}]^{-1}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.101\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>¿Y con la aproximación de barrera gruesa?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(16\tfrac E{V_0}(1-\tfrac E{V_0})e^{-2\kappa L}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.107\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Un pozo delta \(-\alpha\delta(x)\) con \(\alpha=0.10\,\mathrm{eV\cdot nm}\) para un electrón. ¿Qué energía tiene su estado ligado?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(E=-m\alpha^{2}/2\hbar^{2}\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(-0.0656\,\mathrm{eV}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>¿Qué longitud de decaimiento tiene ese estado?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(1/\kappa=\hbar^{2}/m\alpha\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.762\,\mathrm{nm}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>¿Qué energía mínima (\(E&gt;0\)) da transmisión perfecta (\(2k'a=n\pi\)) sobre un pozo de \(2a=1.0\,\mathrm{nm}\) y \(V_0=2.0\,\mathrm{eV}\)?</p><details><summary data-en="Formulas you need">Fórmulas necesarias</summary><div><p>\(2k'a=\pi\), \(k'=\sqrt{2m(E+V_0)}/\hbar\)</p></div></details><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(1.38\,\mathrm{eV}\) (\(2k'a=3\pi\))</p></div></details></article></section>
+<section id="practica"><h2 data-en="Practice">Práctica</h2><p data-en="Twenty exercises without formulas: decide which equations to use.">Veinte ejercicios sin fórmulas: decide tú qué ecuaciones usar.</p><h3 class="nwt-verde" data-en="Basic">Básico</h3><article class="nwt-ej"><h4><span data-en="Exercise 1">Ejercicio 1</span></h4><p><i>(Conceptual.)</i> ¿Por qué hay reflexión en un escalón de potencial aunque \(E&gt;V_0\), si clásicamente la partícula pasaría siempre?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>La onda cambia de \(k\) bruscamente; la continuidad de \(\psi\) y \(\psi'\) exige una onda reflejada si \(k_1\ne k_2\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 2">Ejercicio 2</span></h4><p>Resuelve el pozo finito y deduce las ecuaciones trascendentes \(\eta=\xi\tan\xi\) y \(\eta=-\xi\cot\xi\).</p><div class="nwt-fig"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185" height="93" role="img" aria-label="Figura" viewBox="0 0 123.4 61.93">
+<defs>
+<g>
+<g id="fF11-5-2-glyph-0-0">
+<path d="M 6.45 -5.31 C 6.45 -5.33 6.44 -5.42 6.34 -5.42 C 6.25 -5.42 6.28 -5.39 5.7 -5.39 C 5.19 -5.39 4.98 -5.42 4.94 -5.42 C 4.91 -5.42 4.78 -5.42 4.78 -5.27 C 4.78 -5.17 4.89 -5.16 4.92 -5.16 C 5.14 -5.14 5.25 -5.06 5.25 -4.92 C 5.25 -4.8 5.17 -4.69 5.14 -4.62 L 2.56 -0.72 L 1.89 -4.8 C 1.89 -4.87 1.88 -4.91 1.88 -4.94 C 1.88 -5.05 2 -5.16 2.41 -5.16 C 2.5 -5.16 2.61 -5.16 2.61 -5.31 C 2.61 -5.34 2.58 -5.42 2.47 -5.42 C 2.41 -5.42 2.09 -5.41 2.03 -5.39 L 1.53 -5.39 C 0.81 -5.39 0.7 -5.42 0.64 -5.42 C 0.61 -5.42 0.48 -5.42 0.48 -5.27 C 0.48 -5.16 0.59 -5.16 0.7 -5.16 C 1.11 -5.16 1.13 -5.09 1.16 -4.89 L 1.92 -0.06 C 1.95 0.11 1.95 0.17 2.11 0.17 C 2.25 0.17 2.3 0.09 2.34 0.02 L 5.31 -4.48 C 5.72 -5.08 6.02 -5.14 6.33 -5.16 C 6.42 -5.17 6.45 -5.25 6.45 -5.31 Z M 6.45 -5.31 "/>
+</g>
+<g id="fF11-5-2-glyph-0-1">
+<path d="M 4.23 -1.14 C 4.23 -1.19 4.2 -1.23 4.11 -1.23 C 4.02 -1.23 4 -1.19 3.94 -0.98 C 3.83 -0.56 3.69 -0.14 3.38 -0.14 C 3.19 -0.14 3.13 -0.3 3.13 -0.52 C 3.13 -0.66 3.19 -0.92 3.23 -1.12 L 3.44 -1.94 C 3.52 -2.23 3.53 -2.28 3.59 -2.55 C 3.64 -2.73 3.72 -3.06 3.72 -3.11 C 3.72 -3.28 3.58 -3.34 3.47 -3.34 C 3.34 -3.34 3.16 -3.27 3.11 -3.03 C 3.05 -3.16 2.81 -3.5 2.33 -3.5 C 1.38 -3.5 0.34 -2.39 0.34 -1.22 C 0.34 -0.39 0.88 0.08 1.48 0.08 C 2 0.08 2.42 -0.33 2.58 -0.48 C 2.72 0.06 3.25 0.08 3.34 0.08 C 3.72 0.08 3.89 -0.22 3.95 -0.36 C 4.13 -0.64 4.23 -1.11 4.23 -1.14 Z M 2.58 -0.86 C 2.17 -0.31 1.77 -0.14 1.52 -0.14 C 1.14 -0.14 0.95 -0.47 0.95 -0.89 C 0.95 -1.27 1.17 -2.11 1.34 -2.45 C 1.58 -2.94 1.97 -3.28 2.33 -3.28 C 2.84 -3.28 3 -2.7 3 -2.61 C 3 -2.58 2.8 -1.8 2.75 -1.59 C 2.66 -1.22 2.66 -1.2 2.58 -0.86 Z M 2.58 -0.86 "/>
+</g>
+<g id="fF11-5-2-glyph-1-0">
+<path d="M 3.28 -1.91 C 3.28 -2.33 3.28 -3.95 1.81 -3.95 C 0.36 -3.95 0.36 -2.33 0.36 -1.91 C 0.36 -1.47 0.36 0.13 1.81 0.13 C 3.28 0.13 3.28 -1.47 3.28 -1.91 Z M 2.7 -1.97 C 2.7 -1.59 2.7 -1 2.61 -0.66 C 2.44 -0.14 2.02 -0.06 1.81 -0.06 C 1.56 -0.06 1.16 -0.19 1.02 -0.67 C 0.92 -1.03 0.92 -1.61 0.92 -1.97 C 0.92 -2.37 0.92 -2.83 1 -3.16 C 1.16 -3.69 1.61 -3.77 1.81 -3.77 C 2.09 -3.77 2.48 -3.64 2.61 -3.19 C 2.7 -2.87 2.7 -2.44 2.7 -1.97 Z M 2.7 -1.97 "/>
+</g>
+<g id="fF11-5-2-glyph-2-0">
+<path d="M 5.84 -1.98 C 5.84 -2.17 5.67 -2.17 5.56 -2.17 L 0.98 -2.17 C 0.88 -2.17 0.7 -2.17 0.7 -1.98 C 0.7 -1.8 0.88 -1.8 0.98 -1.8 L 5.56 -1.8 C 5.67 -1.8 5.84 -1.8 5.84 -1.98 Z M 5.84 -1.98 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -53.01 38.55 L -24.09 38.55 L -24.09 0 L 24.09 0 L 24.09 38.55 L 53.01 38.55 " transform="matrix(1, 0, 0, -1, 55.13, 47.34)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-2-glyph-0-0" x="108.16" y="11.14"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-2-glyph-1-0" x="113.06" y="12.24"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-2-glyph-2-0" x="25.64" y="55.32"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-2-glyph-0-1" x="32.19" y="55.32"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#fF11-5-2-glyph-0-1" x="76.87" y="55.04"/>
+</g>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -24.09 13.65 L -22.86 14.35 L -21.63 15.03 L -20.39 15.68 L -19.15 16.32 L -17.92 16.94 L -16.68 17.53 L -15.45 18.09 L -14.21 18.61 L -12.98 19.1 L -11.74 19.55 L -10.5 19.97 L -9.27 20.34 L -8.04 20.67 L -6.8 20.95 L -5.57 21.19 L -4.33 21.38 L -3.09 21.53 L -1.86 21.63 L -0.62 21.68 L 0.61 21.68 L 1.85 21.63 L 3.08 21.53 L 4.32 21.39 L 5.55 21.2 L 6.79 20.96 L 8.02 20.67 L 9.26 20.34 L 10.5 19.97 L 11.73 19.56 L 12.97 19.1 L 14.2 18.61 L 15.43 18.09 L 16.67 17.53 L 17.91 16.94 L 19.14 16.33 L 20.38 15.69 L 21.61 15.03 L 22.85 14.35 L 24.08 13.66 " transform="matrix(1, 0, 0, -1, 55.13, 47.34)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M -53.01 11.04 L -52.01 11.06 L -51.01 11.08 L -50.02 11.1 L -47.03 11.19 L -46.03 11.22 L -45.04 11.26 L -44.04 11.3 L -43.04 11.34 L -42.04 11.39 L -41.05 11.44 L -40.05 11.5 L -39.05 11.56 L -38.06 11.63 L -37.06 11.7 L -36.06 11.78 L -35.07 11.87 L -34.07 11.97 L -33.08 12.08 L -32.08 12.2 L -31.08 12.32 L -30.08 12.47 L -29.09 12.62 L -28.09 12.79 L -27.09 12.98 L -26.1 13.18 L -25.1 13.4 L -24.1 13.65 " transform="matrix(1, 0, 0, -1, 55.13, 47.34)"/>
+<path fill="none" stroke-width="0.8" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(7.84%, 23.53%, 47.06%)" stroke-opacity="1" stroke-miterlimit="10" d="M 24.09 13.65 L 25.09 13.4 L 26.09 13.18 L 27.08 12.98 L 28.08 12.79 L 29.08 12.62 L 30.08 12.47 L 31.07 12.32 L 32.07 12.2 L 33.06 12.08 L 34.06 11.97 L 35.06 11.87 L 36.05 11.78 L 37.05 11.7 L 38.05 11.63 L 39.05 11.56 L 40.04 11.5 L 42.04 11.39 L 43.03 11.34 L 44.03 11.3 L 45.02 11.26 L 46.02 11.22 L 48.01 11.16 L 50.01 11.1 L 51.01 11.08 L 52 11.06 L 53 11.04 " transform="matrix(1, 0, 0, -1, 55.13, 47.34)"/>
+<path fill="none" stroke-width="0.4" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(50%, 50%, 50%)" stroke-opacity="1" stroke-dasharray="2.99 2.99" stroke-miterlimit="10" d="M -53.01 10.84 L 53.01 10.84 " transform="matrix(1, 0, 0, -1, 55.13, 47.34)"/>
+</svg>
+</div><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Dentro \(\cos(\ell x)\) o \(\sin(\ell x)\), fuera \(e^{-\kappa|x|}\); igualar \(\psi'/\psi\) en \(x=a\) da \(\kappa=\ell\tan\ell a\) o \(\kappa=-\ell\cot\ell a\); con \(\xi=\ell a\), \(\eta=\kappa a\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 3">Ejercicio 3</span></h4><p>Halla numéricamente las energías de los estados ligados del pozo del ejemplo (\(z_0=3.62\)).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(E=\) -1.771, -1.113, -0.185 eV</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 4">Ejercicio 4</span></h4><p>Compara esas energías con las del pozo infinito del mismo ancho.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Pozo infinito, con el mismo cero (borde del pozo): -1.624, -0.496, 1.384 eV; los del finito están más abajo</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 5">Ejercicio 5</span></h4><p>Deduce la transmisión exacta de una barrera rectangular.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Con ondas \(Ae^{ikx}+Be^{-ikx}\), \(Ce^{\kappa x}+De^{-\kappa x}\), \(Fe^{ikx}\), y las 4 condiciones de pegado.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 6">Ejercicio 6</span></h4><p>Un STM: electrón de \(E=4.0\,\mathrm{eV}\) bajo una barrera de \(5.0\,\mathrm{eV}\) (función trabajo). ¿Cuánto cambia la corriente si la separación pasa de \(0.50\) a \(0.60\,\mathrm{nm}\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>La corriente baja a \(35.9\%\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 7">Ejercicio 7</span></h4><p>Calcula la transmisión sobre una barrera con \(E&gt;V_0\): \(E=2V_0\), \(V_0=1.0\,\mathrm{eV}\), \(L=0.50\,\mathrm{nm}\). ¿Para qué \(L\) es \(T=1\)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(T=\) \(0.964\); \(L_{T=1}=\) \(0.613\,\mathrm{nm}\) (y sus múltiplos)</p></div></details></article>
+<h3 class="nwt-naranja" data-en="Intermediate">Intermedio</h3><article class="nwt-ej"><h4><span data-en="Exercise 8">Ejercicio 8</span></h4><p>Resuelve el pozo delta: halla \(\psi\), \(E\) y la normalización.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(\psi=\sqrt\kappa e^{-\kappa|x|}\), \(\kappa=m\alpha/\hbar^{2}\), \(E=-m\alpha^{2}/2\hbar^{2}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 9">Ejercicio 9</span></h4><p>Halla la transmisión de una delta repulsiva \(\alpha\delta(x)\): \(T=\left(1+\dfrac{m\alpha^{2}}{2\hbar^{2}E}\right)^{-1}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>El salto de \(\psi'\) en \(0\) más la continuidad dan \(T=1/(1+\beta^{2})\) con \(\beta=m\alpha/\hbar^{2}k\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 10">Ejercicio 10</span></h4><p>Un doble pozo delta \(-\alpha[\delta(x-a)+\delta(x+a)]\). Muestra que el estado par está más ligado que el impar.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>El par no tiene nodo entre las deltas; su \(\kappa\) cumple \(\kappa=\tfrac{m\alpha}{\hbar^{2}}(1+e^{-2\kappa a})\), mayor que el del impar.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 11">Ejercicio 11</span></h4><p>Explica el efecto Ramsauer-Townsend: electrones de \(\sim0.7\,\mathrm{eV}\) atraviesan átomos de argón casi sin dispersarse.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Para ciertas energías el pozo atractivo del átomo cumple \(2k'a=n\pi\) y la onda pasa sin reflexión.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 12">Ejercicio 12</span></h4><p>Con WKB, estima el túnel a través de una barrera triangular (emisión de campo): \(V=W-eEx\), \(W=4.5\,\mathrm{eV}\), \(\mathcal E=5\times10^{9}\,\mathrm{V/m}\). (\(T\approx\exp[-\tfrac43\sqrt{2m}W^{3/2}/\hbar e\mathcal E]\).)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2.17\times10^{-6}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 13">Ejercicio 13</span></h4><p>Un pozo finito muy poco profundo (\(z_0\ll1\)). Muestra que la energía de enlace es aproximadamente \(\hbar^{2}z_0^{4}/2ma^{2}\), proporcional a \(V_0^{2}\).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Para \(z_0\ll1\): \(\eta\approx\xi^{2}\approx z_0^{2}\), \(E_b=\tfrac{\hbar^{2}\eta^{2}}{2ma^{2}}\approx\tfrac{\hbar^{2}z_0^{4}}{2ma^{2}}\propto V_0^{2}\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 14">Ejercicio 14</span></h4><p>¿Qué profundidad mínima necesita un pozo de \(2a=1.0\,\mathrm{nm}\) para tener un segundo estado ligado (electrón)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(0.376\,\mathrm{eV}\)</p></div></details></article>
+<h3 class="nwt-rojo" data-en="Advanced">Avanzado</h3><article class="nwt-ej"><h4><span data-en="Exercise 15">Ejercicio 15</span></h4><p><i>(Demostración.)</i> Demuestra que en una dimensión los estados ligados no son degenerados.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>Si \(\psi_1\), \(\psi_2\) tienen la misma \(E\), el wronskiano \(\psi_1\psi_2'-\psi_2\psi_1'\) es constante y nulo en el infinito: son proporcionales.</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 16">Ejercicio 16</span></h4><p>Demuestra que \(R+T=1\) a partir de la conservación de la corriente de probabilidad.</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>En un estado estacionario \(dj/dx=0\): \(j_{\text{inc}}-j_{\text{ref}}=j_{\text{trans}}\).</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 17">Ejercicio 17</span></h4><p>El deuterón: un protón y un neutrón (\(\mu=m_p/2\)) en un pozo de \(2a=4.0\,\mathrm{fm}\). ¿Qué \(V_0\) mínimo da un estado ligado con \(E\approx0\)? (En 3D, onda \(s\): \(z_0=\pi/2\).)</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(25.6\,\mathrm{MeV}\) (el real, \(\sim35\,\mathrm{MeV}\), da un ligado débil de \(2.2\,\mathrm{MeV}\))</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 18">Ejercicio 18</span></h4><p>Un electrón de \(10\,\mathrm{eV}\) choca con un escalón de \(-10\,\mathrm{eV}\) (pozo profundo). ¿Qué fracción se refleja?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2.94\%\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 19">Ejercicio 19</span></h4><p>Estima la vida de un electrón atrapado en un pozo de \(1\,\mathrm{nm}\) y \(E=1\,\mathrm{eV}\) tras una barrera de \(2\,\mathrm{eV}\) y \(1\,\mathrm{nm}\) (intentos \(v/2a\)).</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>\(2.38\times10^{-11}\,\mathrm{s}\)</p></div></details></article>
+<article class="nwt-ej"><h4><span data-en="Exercise 20">Ejercicio 20</span></h4><p>¿Por qué el radón y el uranio tienen vidas medias tan distintas si emiten alfas de energía parecida (5.5 y 4.2 MeV)?</p><details class="nwt-resp"><summary data-en="Show answer">Ver respuesta</summary><div><p>La transmisión depende exponencialmente de \(1/\sqrt E\): unos MeV de diferencia cambian \(T\) en muchos órdenes de magnitud (Geiger-Nuttall).</p></div></details></article></section>
+<section id="final"><h2 data-en="PDF and next lesson">PDF y lección siguiente</h2><p><span class="nw-pdfs" data-pdf="F11-5"><a class="nw-pdf" href="../../repasos/fis-07/Teoria_F11-5.pdf?v=3.1" target="_blank" rel="noopener" data-en="Theory">Teoría</a><a class="nw-pdf" href="../../repasos/fis-07/Basicos_F11-5.pdf?v=3.1" target="_blank" rel="noopener" data-en="Basics">Básicos</a><a class="nw-pdf" href="../../repasos/fis-07/Practica_F11-5.pdf?v=3.1" target="_blank" rel="noopener" data-en="Practice">Práctica</a><a class="nw-pdf" href="../../repasos/fis-07/Respuestas_F11-5.pdf?v=3.1" target="_blank" rel="noopener" data-en="Ans." title="Respuestas" data-en-title="Answers">Resp.</a></span></p><div class="no-print"><div class="nw-actions"><button type="button" class="pub-btn" data-mark="F11-5"></button><button type="button" class="pub-btn ghost" data-print data-en="Print or save as PDF">Imprimir o guardar en PDF</button></div><p data-en="Your progress is saved only in this browser.">Tu avance se guarda solo en este navegador.</p><p class="nwt-paso"><a href="../fis-06/F11-4.html">← <span data-en="Time evolution: Schrödinger and Heisenberg">Evolución temporal: Schrödinger y Heisenberg</span></a><a href="../fis-07/F11-6.html"><span data-en="Harmonic oscillator">Oscilador armónico</span> →</a></p></div></section>
+</div></div>
+</main>
+
+<footer class="footer_section site-footer">
+      <div class="container">
+         <div class="sf-grid">
+            <div class="sf-col sf-about">
+               <a href="../../index.html" class="nw-logo"><img src="../../images/prisma.svg" alt="">Newton<b>ia</b></a>
+               <p data-en="University physics study material, for engineering and for physics.">Material de estudio de física universitaria, para ingeniería y para física.</p>
+            </div>
+            <div class="sf-col">
+               <h2 class="sf-h" data-en="Contents">Contenido</h2>
+               <ul class="sf-links">
+                  <li><a href="../../cursos.html" data-en="Courses">Cursos</a></li>
+                  <li><a href="../../laboratorios.html" data-en="Labs">Laboratorios</a></li>
+                  <li><a href="../../tutoria.html">Tutor<b class="tu-ia">IA</b></a></li>
+                  <li><a href="../../profesores.html" data-en="Tutors">Profesores</a></li>
+                  <li><a href="../../informes-latex.html" data-en="Reports in LaTeX">Informes en LaTeX</a></li>
+                  <li><a href="../../mecanica-segunda-ley.html#simulador" data-en="Simulator">Simulador</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <div class="copyright_section">
+      <div class="container">
+         <p class="copyright_text" data-en="&amp;copy; 2026 Newtonia. Adapted from &lt;a href=&quot;https://html.design&quot;>Free Html Templates&lt;/a> &amp;middot; Distribution by &lt;a href=&quot;https://themewagon.com&quot;>ThemeWagon&lt;/a>">&copy; 2026 Newtonia. Adaptado de <a href="https://html.design">Free Html Templates</a> &middot; Distribución de <a href="https://themewagon.com">ThemeWagon</a></p>
+      </div>
+   </div>
+
+   <script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.bundle.min.js"></script>
+<script src="../../js/i18n.js?v=3.1"></script>
+<script src="../../js/frsm.js?v=3.1"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="../../js/newtonia.js?v=3.1"></script>
+</body>
+</html>

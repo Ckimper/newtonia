@@ -64,9 +64,10 @@
 
       <section class="pf-sec" id="registro"><div class="container">
          <h2 data-en="Register as a tutor">Regístrate como profesor</h2>
-         <p data-en="Fill in your details. Your photo is cropped to a square in your browser. When you press the button, your file is downloaded and an email opens: attach the file and send it. Your card appears once it is reviewed.">Llena tus datos. Tu foto se recorta en cuadrado en tu navegador. Al pulsar el botón se descarga tu ficha y se abre un correo: adjunta el archivo y envíalo. Tu tarjeta aparece después de revisarla.</p>
+         <p data-en="Fill in your details and press the button: your application is sent by email through Web3Forms. Your photo is cropped to a square in your browser. Your card appears once it is reviewed.">Llena tus datos y pulsa el botón: tu solicitud se envía por correo a través de Web3Forms. Tu foto se recorta en cuadrado en tu navegador. Tu tarjeta aparece después de revisarla.</p>
          <div class="pf-reg">
             <form class="pf-form" id="pf-form">
+            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
             <label><span data-en="Full name">Nombre completo</span><input name="nombre" required maxlength="60" autocomplete="name"></label>
             <label><span data-en="Studies or experience">Estudios o experiencia</span><input name="detalle" maxlength="90"></label>
             <label><span data-en="Email">Correo electrónico</span><input type="email" name="correo" required maxlength="80" autocomplete="email"></label>
