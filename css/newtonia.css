@@ -751,3 +751,11 @@ html[data-ver="ing"] [data-for="fis"], html[data-ver="fis"] [data-for="ing"] { d
 .nw-main .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
 .nw-main .nwt-paso { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 24px; margin-top: 18px; font-weight: 600; }
 @media print { .nw-main .nwt-ej { break-inside: avoid; } }
+
+/* 3.1: los títulos de las lecciones van sin la línea amarilla; se subrayan solo al pasar o enfocar */
+.nw-topics .nw-link, .nw-path h2 .nw-link, .nwt-paso a { text-decoration: none !important; }
+.nw-topics .nw-link:hover, .nw-topics .nw-link:focus-visible, .nw-path h2 .nw-link:hover, .nwt-paso a:hover { text-decoration: underline !important; text-decoration-color: currentColor !important; text-decoration-thickness: 1px !important; }
+
+/* 3.1: en mecanica.html todos los temas tienen lección, así que ya no se resaltan */
+.nw-path .ready > div { background: none; padding: 0 0 4px; margin-top: 0; }
+.nw-path .ready .pub-btn { margin-top: 4px; }

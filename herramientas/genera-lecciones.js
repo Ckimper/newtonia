@@ -300,7 +300,7 @@ function pagina(t, i) {
     '<main class="nw-main">\n<header class="nw-head nw-lesson-head"><div class="container"><div class="nw-head-text">' +
     '<p class="nw-crumb no-print"><a href="../../cursos.html" data-en="Courses">Cursos</a> <span aria-hidden="true">/</span> <a href="../../cursos.html#' + t.modulo.id + '" data-en="' + attr(t.modulo.en || '') + '">' + (t.modulo.es || '') + '</a></p>' +
     '<h1 class="frsm-title" data-en="' + attr(t.en) + '">' + t.es + '</h1>' +
-    '<p class="frsm-lead">' + T('span', 'Lesson ' + num, 'Lección ' + num) + '</p></div></div></header>\n' +
+    '<p class="frsm-lead">' + T('span', 'Lesson ' + num, 'Lección ' + num) + '</p></div>' + escena(t.modulo.id) + '</div></header>\n' +
     '<div class="container nw-lesson"><div class="nw-body" lang="es">\n' +
     '<p class="nw-state" data-only="en">The text of this lesson is available in Spanish only.</p>\n' +
     '<section id="teoria"><h2 data-en="Theory">Teoría</h2>' + teoria + '</section>\n' +
@@ -332,6 +332,17 @@ function pagina(t, i) {
   fs.mkdirSync(out, { recursive: true });
   fs.writeFileSync(path.join(out, t.id + '.html'), html);
   return { mates: cv.mates, figs: figs.length };
+}
+
+/* escena de Newton del encabezado, según el módulo */
+function escena(mod) {
+  const E = { manzana: [128, 112, 8], cuna: [128, 80, 4], balde: [116, 108, 12], disco: [120, 84, 12], vacio: [124, 104, 11],
+    enfriamiento: [128, 92, 12], orbita: [128, 128, 19], prisma: [144, 84, 6], telescopio: [144, 104, 12], principia: [128, 92, 9], malabares: [96, 104, 6] };
+  const M = { i1: 'principia', i2: 'manzana', i3: 'cuna', i4: 'disco', i5: 'balde', i6: 'enfriamiento', i7: 'malabares', i8: 'vacio', i9: 'vacio', i10: 'prisma',
+    f1: 'principia', f2: 'principia', f3: 'manzana', f4: 'cuna', f5: 'balde', f6: 'telescopio', f7: 'vacio', f8: 'vacio', f9: 'prisma', f10: 'prisma',
+    f11: 'malabares', f12: 'malabares', f13: 'enfriamiento', f14: 'enfriamiento', f15: 'disco', f16: 'vacio', f17: 'telescopio' };
+  const n = M[mod] || 'principia', [w, h, c] = E[n];
+  return '<div class="nw-scene nw-once" aria-hidden="true"><div class="nw-px" style="--w:' + w + ';--h:' + h + ';--f:' + c + ';background-image:url(../../animaciones-newton/newton-' + n + '-sprites.png)"></div></div>';
 }
 
 /* ---------- generar ---------- */
