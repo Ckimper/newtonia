@@ -68,7 +68,9 @@
    }
    function pinta() {
       grid.textContent = '';
-      lista.forEach(function (p) { grid.appendChild(tarjeta(p)); });
+      var visibles = lista.filter(function (p) { return !p.oculto; });
+      visibles.forEach(function (p) { grid.appendChild(tarjeta(p)); });
+      if (!visibles.length) grid.appendChild(el('p', 'pf-vacio', T('Registration is open: the first tutors will appear here soon.', 'El registro está abierto: pronto aparecerán aquí los primeros profesores.')));
       vista.textContent = '';
       vista.appendChild(tarjeta(ficha(), true));
    }
